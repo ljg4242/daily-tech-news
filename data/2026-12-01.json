@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T03:23:24.843639+08:00",
+  "generated_at": "2026-12-01T05:22:28.645145+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "OpenAI 反诉苹果：指控其窃取硬件机密并施压供应商",
+              "brief": "OpenAI 周五正式对苹果提起反诉，指控苹果窃取商业机密。据称，一名曾在 OpenAI 工作六个月的苹果前员工，将未发布产品的设备设计图纸和制造结果等机密文件发送至个人手机和邮箱，随后返回苹果，并向苹果高层通报了 OpenAI 的硬件计划。OpenAI 认为该员工入职目的就是为苹果窃取机密。此外，OpenAI 指控苹果施压供应商限制与 OpenAI 的合作，部分供应商因担心失去苹果业务而拒绝支持 OpenAI 项目，还有供应商将 OpenAI 的阳极氧化工作调整至夜班进行，迫使 OpenAI 另寻制造商并耗费额外时间和成本。",
+              "source_url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-01T04:31:46+08:00"
+            },
             {
               "title": "WhatsApp 停止支持旧款 iPhone，并警告安全漏洞风险",
               "brief": "WhatsApp 今日终止对运行旧版 iOS 的 iPhone 的支持，最低支持版本从 iOS 15.1 提升至 iOS 15.5。此变更影响无法升级到 iOS 15.8.8 以上版本的 iPhone 6s、6s Plus、第一代 iPhone SE、iPhone 7 和 7 Plus。WhatsApp 早在 6 月就宣布了逐步淘汰部分 iOS 版本的计划。WhatsApp 负责人库纳尔·沙阿敦促用户更新至最新版 iOS，以防范恶意软件。WhatsApp 安全团队发现恶意软件正在感染运行旧版 iOS 的脆弱 iPhone。目前，如果检测到账户被入侵，WhatsApp 会将用户登出，并要求更新系统后才允许重新登录，同时向使用易受攻击版本 iOS 的用户显示应用内警告。仍在使用 iOS 15.1 至 15.4 的用户可通过“设置 > 通用 > 软件更新”进行升级。",
@@ -35,13 +42,6 @@
               "source_url": "https://www.macrumors.com/2026/11/30/apple-music-most-popular-song-in-2026/",
               "source_name": "MacRumors",
               "published_at": "2026-12-01T00:19:03+08:00"
-            },
-            {
-              "title": "假日流媒体优惠今日截止：Apple TV 与 Disney+/Hulu 捆绑包",
-              "brief": "黑色星期五期间推出的两项流媒体优惠今日最后一天。Apple TV 方面，Apple 面向新用户和符合资格的回归订阅者提供促销，符合条件的用户可以每月 6.99 美元的价格获得六个月的 Apple TV 服务，相比原价 14.99 美元折扣超过 50%；六个月后恢复为每月 14.99 美元的常规价格。现有订阅者及通过第三方服务计费的用户不符合资格。Disney+ 与 Hulu 捆绑包方面，新用户第一年每月仅需 4.99 美元起，而当前含广告套餐原价为每月 12.99 美元；无广告的高级版第一年为每月 14.99 美元，原价 21.99 美元。两项优惠均于 11 月 30 日结束。",
-              "source_url": "https://www.macrumors.com/2026/11/30/last-chance-streaming-deals/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-01T00:09:31+08:00"
             }
           ]
         },
@@ -49,45 +49,59 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "精选10多个网络星期一超值优惠，价格或再难出现",
+              "brief": "网络星期一促销期间，9to5Mac 编辑团队精选了十余款最值得入手的优惠商品，涵盖苹果生态相关配件、智能设备等品类。文章指出，这些商品当前的价格处于近期最低水平，之后可能很难再降到如此低的价位，建议有购买计划的用户把握这次促销机会尽快下单。文中列出了每款商品的具体折扣信息和购买链接，方便读者直接选购，并对每件商品的优缺点和适用人群做了简要说明，帮助读者在众多促销商品中快速做出选择，避免错过限时低价。",
+              "source_url": "https://9to5mac.com/2026/11/30/our-10-favorite-cyber-monday-deals-that-might-not-be-this-low-again/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T05:17:05+08:00"
+            },
+            {
+              "title": "报告：研究人员发现App Store中伪装成诊断应用的间谍软件",
+              "brief": "安全研究人员发现，苹果App Store中出现了一款伪装成系统诊断工具的间谍软件应用。该应用声称可以帮助用户检测设备状态，但实际会在后台收集用户的敏感信息。研究人员在报告中详细说明了这款应用的工作原理和危害性，并提醒用户注意辨别此类恶意软件。此事也引发了外界对App Store应用审核机制的讨论，苹果官方通常会根据报告对违规应用进行下架处理。文章建议用户谨慎下载来路不明的工具类应用，并定期检查设备上已安装的软件，确保个人信息安全。",
+              "source_url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T04:45:27+08:00"
+            },
+            {
+              "title": "据报道，苹果改变iPhone Duo屏幕碎裂的整机更换维修方式",
+              "brief": "据媒体报道，苹果正在改变针对iPhone Duo屏幕碎裂问题的维修策略，不再直接为用户更换全新整机，而是转向仅更换损坏的显示屏幕。这一调整意味着用户在屏幕碎裂后送修时，设备上的数据可以保留，无需迁移和恢复数据，维修过程也更为简便。此前苹果在部分维修场景中采用整机更换的方式，费用较高且数据需要备份。新政策有望降低维修成本并提升服务效率。文章提到该消息目前仍属传闻，具体实施细节和适用机型范围尚待苹果官方进一步确认和公布。",
+              "source_url": "https://9to5mac.com/2026/11/30/apple-reportedly-moves-away-from-unit-replacements-for-cracked-iphone-duo-displays/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T03:58:44+08:00"
+            },
+            {
+              "title": "MagSafe星期一：Anker MagStand支架将三个充电器集成于易拉罐大小的底座",
+              "brief": "在MagSafe星期一栏目中，9to5Mac介绍了Anker推出的MagStand磁吸充电支架。这款产品将三个充电器整合在一起，分别支持为iPhone、Apple Watch和AirPods同时充电，整体尺寸仅相当于一罐可乐大小，便于随身携带。支架采用磁吸设计，iPhone吸附后可支持iPhone的待机显示模式，方便用户查看时间和通知。文章对产品的做工、充电功率和便携性进行了评测，认为其适合经常出差或桌面空间有限的用户使用，是目前市面上较为紧凑的多设备充电解决方案之一，并附上了购买渠道和价格信息。",
+              "source_url": "https://9to5mac.com/2026/11/30/anker-magstand/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T03:30:00+08:00"
+            },
+            {
               "title": "9to5Mac 每日播报：苹果与 OpenAI 纠纷进展、Apple Music Replay 上线",
               "brief": "本期 9to5Mac Daily 播客回顾了 11 月 30 日的苹果要闻，其中包括苹果与 OpenAI 之间相关事件的最新进展，以及 Apple Music Replay 年度听歌回顾功能的最新动态。节目同时提及苹果推出的一系列全新 (RED) 公益红色产品，涵盖 AirTag、Apple Watch 和 HomePod 等品类。听众可通过音频节目快速了解当天苹果生态内的重点新闻，掌握软件更新、服务功能与硬件产品等方面的最新变化。",
               "source_url": "https://9to5mac.com/2026/11/30/daily-november-30-2026/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-01T02:58:20+08:00"
-            },
-            {
-              "title": "SpaceX 为 Cursor 更换新名称并带来更快的界面",
-              "brief": "据 9to5Mac 报道，SpaceX 旗下的 Cursor 产品迎来了重大更新，官方为其更换了全新的名称，同时对界面进行了优化，带来了更快的操作体验。此次改版旨在提升用户的使用效率，让界面响应更加流畅。新名称与新界面的组合，显示出 SpaceX 希望进一步提升该产品的辨识度与易用性。文中介绍了更新的具体内容与变化细节，用户可以借此了解该产品最新的命名方式以及界面改进后的实际使用体验。",
-              "source_url": "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T02:56:06+08:00"
-            },
-            {
-              "title": "《Ted Lasso》主创新作回归，被誉“电视上最搞笑的节目”",
-              "brief": "由苹果剧集《Ted Lasso》（《足球教练》）创作者打造的一部 Apple TV 喜剧新作正式回归，一经播出便获得媒体与观众的高度评价，被誉为“电视上最搞笑的节目”。该剧延续了创作者一贯的幽默风格，以轻松诙谐的叙事和鲜明的角色塑造赢得口碑。9to5Mac 在文中介绍了这部喜剧的回归情况、评价来源以及观众的反应，对苹果流媒体服务的原创内容布局而言，该剧的良好口碑进一步丰富了 Apple TV 的喜剧内容阵容。",
-              "source_url": "https://9to5mac.com/2026/11/30/apple-tv-comedy-from-ted-lasso-creator-hailed-as-tvs-funniest-show-in-return/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T02:52:27+08:00"
-            },
-            {
-              "title": "售价 999 美元的 M5 MacBook Air 是 Mac 中性价比之王[视频]",
-              "brief": "9to5Mac 发布视频评测指出，售价 999 美元的 M5 版 MacBook Air 是目前 Mac 产品线中性价比最高的选择。文章将其与其他 Mac 机型进行了对比分析，认为该机型在价格与性能之间达到了最佳平衡，能够满足大多数日常使用场景的需求。相比之下，价格更高的机型虽然性能更强，但对普通用户而言性价比并不突出。视频还展示了这款笔记本在实际使用中的表现，为有购机计划的消费者提供了选购参考。",
-              "source_url": "https://9to5mac.com/2026/11/30/999-macbook-air-best-value-mac-versus-neo/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T02:39:13+08:00"
-            },
-            {
-              "title": "网络星期一优惠：Apple Watch 降价 150 美元、MacBook Air 降价 400 美元等",
-              "brief": "网络星期一购物季期间，苹果多款产品出现大幅降价。其中 Apple Watch 优惠幅度达 150 美元，MacBook Air 最高降价 400 美元，是入手笔记本的好时机。此外，Apple Pencil 也有相应折扣，EarPods 有线耳机降至仅 10 美元，价格十分诱人。9to5Mac 汇总整理了此次购物季中的各类苹果产品优惠信息，涵盖可穿戴设备、笔记本电脑和配件等多个品类，消费者可趁促销期间以更低价格购入心仪的苹果产品。",
-              "source_url": "https://9to5mac.com/2026/11/30/cyber-monday-deals-apple-watch-macbook-earpods/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T01:52:43+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "Journey 推出内置 Android Find Hub 追踪功能的磁吸卡包 LOC8",
+              "brief": "9to5Google 体验了 Journey 推出的 LOC8 Urban 磁吸卡包，其内置 Find Hub 追踪器，可完美适配 Pixel 手机。该卡包背面为金属背板，内置电池和追踪模块，支持 USB-C 充电，质感出色。上部采用皮革加弹性材质设计，可轻松容纳两张信用卡、证件、医保卡等，官方称最多可放 10 张卡片，另有独立夹层可放现金。卡包通过 Qi2（MagSafe）磁吸连接手机，在 Pixel 10 和 Pixel 11 Pro XL 上贴合稳固，不易滑动。追踪功能同时支持 Android Find Hub 和 Apple Find My 网络（不可同时使用），添加设备快捷方便，实际使用表现良好。",
+              "source_url": "https://9to5google.com/2026/11/30/journey-loc8-android-find-hub-wallet-pixel/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-01T03:30:00+08:00"
+            },
+            {
+              "title": "网络星期一：大量安卓游戏和应用促销优惠上线",
+              "brief": "9to5toys 报道，亚马逊 2026 年网络星期一大型促销活动现已上线，活动当天提供数百万条优惠信息。此次促销涵盖 Google Play 平台上的大量安卓游戏和应用，是购买付费应用和游戏的好时机。活动仅限当天，感兴趣的安卓用户可前往查看相关折扣详情，挑选自己心仪的游戏和应用产品。",
+              "source_url": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-01T03:21:44+08:00"
+            },
             {
               "title": "LTE版Pixel Watch 5再降100美元并附赠两年免费数据",
               "brief": "网络星期一促销期间，Olive配色Pixel Watch 5 LTE版价格降至299美元，与蓝牙版持平，直降200美元。该优惠还包括Google Fi两年免费数据套餐，用户无需额外付费即可实现手表全天候脱离手机的独立连接。Pixel Watch 5支持脉搏消失检测功能，目前该功能仅在美国、英国、加拿大、德国、法国、日本等部分国家和地区可用。手表与新的Google Health应用配合良好，可将各类健身穿戴设备的数据汇总到一个简洁界面中，并包含多项Gemini驱动的智能功能，帮助用户理解血氧等监测数据的含义。由于LTE版与蓝牙版同价，消费者可直接选择LTE版本获得更全面的连接体验。",
@@ -108,19 +122,26 @@
               "source_url": "https://9to5google.com/2026/11/30/cyber-monday-deals-s26-ultra-kindle-surface-laptops-pixel/",
               "source_name": "9to5Google",
               "published_at": "2026-12-01T00:59:57+08:00"
-            },
-            {
-              "title": "YouTube 移动端为顶部导航按钮加入玻璃质感胶囊样式",
-              "brief": "在近期改版将订阅标签从底部导航栏移除后，谷歌正在优化移动端顶栏的外观与体验。YouTube 移动端主页面顶部有一条横向频道栏，包含首页、订阅、音乐、直播、Playables 和更多选项。为呼应此前 YouTube TV 应用加入的玻璃质感设计，谷歌修改了移动端顶部导航胶囊按钮的样式：当前选中的标签不再使用实色色块或红色下划线，而是以半透明玻璃质感胶囊呈现，配以浅色椭圆形边框；未选中项则显示为纯文本。浅色模式下，选中的首页胶囊呈现柔和的暖色调磨砂光泽，深色模式下则变为半透明炭灰色气泡并带微弱光晕。底部导航栏保持不变，仍为首页、Shorts、创建和你四个入口。",
-              "source_url": "https://9to5google.com/2026/11/30/youtube-on-mobile-adds-glassy-pill-navigation-buttons/",
-              "source_name": "9to5Google",
-              "published_at": "2026-11-30T23:42:53+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "亚马逊再度进军办公软件领域，这次主打AI智能体",
+              "brief": "亚马逊宣布面向企业推出自有文字处理、电子表格和幻灯片演示应用，即Quick Docs、Quick Sheets和Quick Slides，隶属于2025年10月上线的AWS Quick AI助手，该助手包含AI智能体、工作流自动化和生成式AI聊天机器人。与其他面向企业的办公套件类似，这些云端应用内置AI智能体辅助用户，但亚马逊的应用更强调让智能体承担核心任务并主动进行编辑。据亚马逊介绍，智能体可以保持数据更新、发表或回复评论、进行可追踪的编辑，Quick还配有专属光标，员工可以随时看到智能体的工作位置。智能体还能跟踪项目进度和历史决策、回答问题、提供建议，并可标注可能影响当前草稿的新邮件或突发新闻，例如根据客户邮件反馈更新幻灯片段落，或在表格中添加聊天中新敲定的价格信息。",
+              "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-01T04:13:36+08:00"
+            },
+            {
+              "title": "特朗普时期FCC主席无视ABC胜诉，誓言继续监管电视网络",
+              "brief": "美国联邦通信委员会主席布伦丹·卡尔明确表示，尽管法官上周裁定该委员会必须停止对ABC电视台执照的报复性审查，他仍将继续对广播电视内容进行监管。卡尔多次声称FCC的公共利益标准赋予他对广播电视网络内容的广泛权力，这与此前认为第一修正案禁止FCC基于新闻内容吊销执照的主席立场不同。他在接受CNBC采访时表示，广播机构与美国公众有特殊契约，应当以公共利益为准则运作，很多人多年来忽视了这一标准，FCC将继续追究广播机构的责任。当被问及针对ABC的行动是否主要针对深夜节目主持人吉米·金默尔时，卡尔称广播机构应代表其服务的整个社区。此前ABC在哥伦比亚特区联邦地区法院获得初步禁令，法院命令停止卡尔对八家电视台启动的提前执照审查。",
+              "source_url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-01T03:38:05+08:00"
+            },
             {
               "title": "国会质询黄仁勋前，英伟达被施压公布特朗普会谈记录",
               "brief": "英伟达首席执行官黄仁勋首次出席国会听证前，公司仍处于危机公关状态。英伟达既要为恢复黄仁勋职务的决定辩护，又须应对其任内部分最先进芯片被非法转运至中国的证据。据彭博社报道，证据包括在与中国前Megaspeed创始人、被指为中国间谍的Alice Huang相关的数据中心发现的Blackwell芯片，而她正是黄仁勋承认有过婚外情的女性之一。特朗普政府曾施压英伟达恢复黄仁勋职务，并暗示不会对其刑事调查。特朗普自称说服了董事会，称股价下跌50%让说服变得容易。两党议员均不满意黄仁勋未将公司利益置于国家安全之上的说法，众议院外交事务委员会等三个小组委员会将对其进行质询。",
@@ -141,20 +162,6 @@
               "source_url": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-01T01:39:34+08:00"
-            },
-            {
-              "title": "Anthropic推迟AI模型预训练以解决安全与“自我改进”担忧",
-              "brief": "Anthropic首席执行官达里奥·阿莫迪在博客文章中解释了公司新宣布的六周预训练延迟：下一代模型的训练周期将从11月推迟至1月。他表示此次延迟并非针对任何具体安全事件，而是主动举措，目的是修复内部系统中新发现的安全隐患、用自研代码替换第三方依赖，并达到比以往更高的对齐与安全标准。为此，数十名技术员工已从预训练岗位转向对齐、安全、监控和防护项目，另有超过100名员工正在进行类似调动。阿莫迪强调，新设立的14天等待期旨在为AI“自我改进”设置限速。若1月前安全目标仍未达成，模型发布将进一步推迟，同时公司也在加强模型权重的安全管控。",
-              "source_url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-01T01:22:08+08:00"
-            },
-            {
-              "title": "卡塔尔F1大奖赛：这条赛道明显是为摩托车设计的",
-              "brief": "2026年F1赛季接近尾声，上周末在卡塔尔卢塞尔赛道举行的是倒数第二场比赛——卡塔尔大奖赛。与拉斯维加斯的临时街道赛道不同，卢塞尔只有一条直道和一系列连贯的长高速弯，由泛光灯照明的夜赛条件让中东沙漠的夜间赛道温度约为美国西南部的两倍。卢塞尔原本为摩托车赛设计，而对依赖空气动力学下压力的赛车来说，前车产生的紊流会让后车下压力减少，轮胎打滑加剧，过弯更慢且磨损更快。因此尽管赛前期待大量超车，比赛实际相当乏味，乔治·拉塞尔也延续了整年霉运。",
-              "source_url": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-01T00:31:39+08:00"
             }
           ]
         },
@@ -162,39 +169,39 @@
           "name": "Android Authority",
           "articles": [
             {
-              "title": "WAVLINK 带固态硬盘插槽的雷电5扩展坞降至历史最低价",
-              "brief": "WAVLINK 13合1雷电5扩展坞现已在亚马逊降价至232.74美元，比399.99美元的原价便宜167美元，降幅42%，为历史最低价。该扩展坞通过一根线缆即可提供最高120Gbps的雷电5带宽，用于连接显示器、存储和外设，并支持最高140W的笔记本充电。其特色是内置M.2 NVMe插槽，装入固态硬盘后可作为常驻桌面的高速外部存储，适合视频剪辑、照片库和备份。共13个接口，兼容Mac和Windows上的雷电5及雷电4笔记本，亚马逊用户评分为4.5星。该商品由第三方卖家销售，由亚马逊发货。",
-              "source_url": "https://www.androidauthority.com/wavlink-thunderbolt-5-dock-deal-3741381/",
+              "title": "Galaxy Watch 8 Classic 蜂窝版网络星期一优惠直降 150 美元",
+              "brief": "网络星期一促销期间，三星 Galaxy Watch 8 Classic 蜂窝版在亚马逊降价 150 美元，是入手这款高端智能手表的好时机。蜂窝版支持独立 LTE 连接，无需手机也能通话、收发消息和在线听歌，适合运动时解放双手。手表配备旋转表圈和经典表扣设计，健康监测与运动追踪功能齐全。此次折扣力度可观，库存和优惠期限可能有限，有需要的用户可尽快下单，享受这款旗舰穿戴设备的超值价格。",
+              "source_url": "https://www.androidauthority.com/galaxy-watch-8-classic-lte-deal-cyber-monday-3741429/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-01T03:04:01+08:00"
+              "published_at": "2026-12-01T05:17:07+08:00"
             },
             {
-              "title": "雷蛇巴塞利斯蛇V3 Pro 35K无线游戏鼠标降至历史最低价99.99美元",
-              "brief": "雷蛇巴塞利斯蛇V3 Pro 35K无线游戏鼠标现已在亚马逊降价至99.99美元，比169.99美元的原价便宜70美元，降幅41%，为历史最低价。幻影绿和幻影白版本均为99.99美元，标准黑色版为119.99美元。该鼠标采用适合掌握的人体工学设计，拥有13个可自定义控件，搭载35K光学传感器实现精准追踪，HyperScroll倾斜滚轮可在刻度模式与自由滚动间切换，并配备Chroma RGB灯效。连接方面支持HyperSpeed无线、蓝牙和有线三种方式，电池续航最高达140小时，亚马逊用户评分为4.5星。",
-              "source_url": "https://www.androidauthority.com/razer-basilisk-v3-pro-35k-deal-3739519/",
+              "title": "苹果 MacBook Neo 网络星期一降至 599 美元",
+              "brief": "苹果最便宜的 MacBook 在网络星期一进一步降价。搭载 A18 Pro 芯片、256GB 存储的 MacBook Neo 在亚马逊售价 599 美元，比 699 美元原价便宜 100 美元，跌幅 14%，距历史最低价仅差 10 美元。它采用 13 英寸 Liquid Retina 显示屏，分辨率 2408x1506，亮度 500 尼特，整机重仅 2.7 磅。A18 Pro 拥有 6 核 CPU 和 16 核神经引擎，足以应对浏览、文档、视频通话和轻度修图，并支持 macOS 上的 Apple Intelligence。官方标称续航可达 16 小时视频播放，随附 20W USB-C 充电器，另配备 1080p FaceTime 摄像头、双扬声器空间音频、Wi-Fi 6E、双 USB-C 接口和耳机孔。亚马逊超 1700 条评价给出 4.6 星，适合学生或预算有限的用户。",
+              "source_url": "https://www.androidauthority.com/macbook-neo-deal-3741435/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-01T02:58:03+08:00"
+              "published_at": "2026-12-01T05:12:32+08:00"
             },
             {
-              "title": "网络星期一：256GB三星Galaxy A57降价170美元",
-              "brief": "网络星期一促销期间，三星Galaxy A57 5G 256GB版本现已在亚马逊降价至509.99美元，比679.99美元的原价便宜170美元，降幅25%，为该型号三个月来的最低价。该机配备6.7英寸120Hz Super AMOLED屏幕，采用大猩猩玻璃Victus+保护，机身厚6.9毫米、重179克，支持IP68防尘防水。内部搭载Exynos 1680芯片，5000mAh电池支持全天续航和45W有线快充。后置5000万像素主摄的三摄系统，支持eSIM和NFC。256GB存储空间充足，亚马逊用户评分为4.4星，为美版无锁机型并带美国保修。",
-              "source_url": "https://www.androidauthority.com/samsung-galaxy-a57-deal-cyber-monday-3741378/",
+              "title": "谷歌计划将搜索打造为主动式个人知识智能体",
+              "brief": "据内部文件披露，谷歌希望将搜索转变为由用户数据驱动的主动式个人知识智能体。这一智能体需要具备推理和规划能力的更强 AI 模型，并获取教科书、专业医学内容等此前难以访问的数据集。为实现个性化体验，智能体还需深度访问用户的应用、数据和偏好。文件称：不了解用户就无法打造最个人化的知识智能体，搜索用得越多就会越好用。谷歌还希望搜索能代表用户采取行动以节省时间，并主动提供符合用户兴趣的 AI 生成内容，同时正在用 AI 重造 Discover 信息流，即使没人写过相关内容也能生成。不过负责人里德在邮件中承认，公众对 AI 的负面情绪正在上升，用户对低质量内容感到疲惫。",
+              "source_url": "https://www.androidauthority.com/google-search-personal-knowledge-agent-3741411/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-01T02:53:33+08:00"
+              "published_at": "2026-12-01T05:12:16+08:00"
             },
             {
-              "title": "谷歌搜索将允许用户在保留搜索历史的同时选择退出AI训练",
-              "brief": "谷歌搜索即将推出新功能，让用户可以选择退出将自己的搜索数据用于AI模型训练，同时无需删除搜索历史记录。这意味着用户不必在保留个人搜索记录和阻止数据被用于人工智能训练之间二选一。该功能为关注隐私的用户提供了更灵活的控制选项，使他们能够继续享受个性化搜索体验，同时避免其数据被纳入AI训练。",
-              "source_url": "https://www.androidauthority.com/google-search-ai-training-opt-out-3741373/",
+              "title": "Status Pro X 三单元耳机亚马逊半价促销",
+              "brief": "每边耳机配备三个发声单元的产品仍属罕见，而 Status Pro X 如今半价出售。这款耳机在亚马逊售价 149 美元，比 299 美元原价直降 150 美元，跌幅 50%，为历史最低价。每只耳塞包含一个 12mm 动圈单元负责低频，以及两个楼氏平衡电枢单元负责中高频，分工配合使声音各频段清晰细腻，音质广受好评。安卓用户在兼容手机上可获得最高 24-bit/96kHz 的 LDAC 高清音频，同时支持 AAC 和 SBC。主动降噪标称可达 -52dB，六颗波束成形麦克风保证通话清晰，可通过 Status Hub 应用的均衡器调节音色。关闭降噪单次续航约 8 小时，配合充电盒总计 24 小时，具备 IP55 防护和双设备多点连接，发货来自亚马逊。",
+              "source_url": "https://www.androidauthority.com/status-pro-x-deal-3741438/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-01T02:13:53+08:00"
+              "published_at": "2026-12-01T05:10:10+08:00"
             },
             {
-              "title": "Bowers & Wilkins Px8 S2耳机降至历史最低价679美元",
-              "brief": "Bowers & Wilkins旗舰耳机Px8 S2现已在亚马逊降价至679美元，比799美元的原价便宜120美元，降幅15%，为亚马逊历史最低价。该耳机耳罩采用Nappa皮革包裹，配以纤细铝制支架，内置40毫米碳锥形单元及专用DSP和放大器，S2版设计比原版更纤薄，佩戴更舒适。支持aptX Lossless和aptX Adaptive，兼容安卓手机，并有Google快速配对、双设备多点连接和USB-C有线高清音频。降噪采用六麦克风监测环境，开启降噪续航可达30小时，充电15分钟约可使用7小时，亚马逊用户评分为4.4星。",
-              "source_url": "https://www.androidauthority.com/bowers-wilkins-px8-s2-deal-3741379/",
+              "title": "坚果 N1S 4K 三色激光投影仪创 629 美元新低",
+              "brief": "大屏 4K 体验门槛再度降低。坚果 N1S 4K 智能便携投影仪在亚马逊售价 629 美元，比 829 美元原价直降 200 美元，跌幅 24%，创历史最低价。它采用三色激光光源，标称亮度 1100 ISO 流明，色域覆盖 BT.2020 色彩空间的 110%，支持 HDR10，可投射最大 200 英寸画面，把白墙变成家庭影院。内置云台支架是亮点，可倾斜指向墙面甚至天花板，即时自动对焦保证画面清晰。系统内置 Google TV 并官方支持 Netflix，无需另购电视棒，Wi-Fi 6 保障播放流畅。10W 杜比音频扬声器满足日常观影，还支持蓝光 3D。亚马逊买家评分 4.4 星，订单由亚马逊发货，是一款性价比很高的全能激光投影产品。",
+              "source_url": "https://www.androidauthority.com/jmgo-n1s-projector-deal-3741434/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-01T01:45:30+08:00"
+              "published_at": "2026-12-01T04:56:39+08:00"
             }
           ]
         },
@@ -202,39 +209,39 @@
           "name": "Engadget",
           "articles": [
             {
-              "title": "《RuneScape》开发商遭遇数据泄露，呼吁玩家修改密码",
-              "brief": "《RuneScape》开发商Jagex在11月28日检测到部分系统遭未授权访问后，敦促用户修改密码，并将《RuneScape》和《Old School RuneScape》的登录服务器暂时下线以保护账户。截至当晚，内部系统已恢复稳定。初步调查显示，攻击者可能获取了用户邮箱地址、哈希密码和验证器令牌信息，但支付细节、游戏数据等敏感信息未受影响。Jagex建议玩家修改Jagex账户密码及在其他网站重复使用的凭据，开启多因素认证的用户需重新设置，并警惕钓鱼攻击。受停机影响的会员将获得一天会员时长补偿。",
-              "source_url": "https://www.engadget.com/2331303/runescrape-developer-tells-players-to-change-their-passwords-after-a-data-breach/",
+              "title": "苹果日历将在 iOS 27.3 中迎来两项新功能",
+              "brief": "苹果在 11 月 16 日发布的 iOS 27.3 第二个开发者测试版中，把日历应用的新建事件和搜索按钮从右上角移到屏幕底部并排显示，方便单手操作。当前月份显示移到顶部中央，“今天”按钮也会显示日期。苹果还宣布日历是获得全新 Siri AI 操作的 15 个应用之一。预计更新将于 12 月上半月推送给所有符合条件的用户，但苹果尚未公布正式日期。新布局适用于所有运行 iOS 27 的 iPhone，而 AI 功能仅限较新的硬件。用户可前往 beta.apple.com 加入测试版体验。",
+              "source_url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
               "source_name": "Engadget",
-              "published_at": "2026-12-01T03:03:23+08:00"
+              "published_at": "2026-12-01T05:00:00+08:00"
             },
             {
-              "title": "Fraimic评测：一款无需订阅的AI艺术画框",
-              "brief": "Fraimic是今年CES上备受关注的E Ink画框，可显示用户选择的艺术作品或图片，并提供语音转图像的AI创作模式，且AI生成功能无需订阅。产品有两种尺寸：13.3英寸屏幕的标准画框售价349美元，31.5英寸屏幕的大尺寸版本售价1199美元。评测款采用E Ink Spectra 6技术，分辨率1600x1200，仅在更新画面或连接Wi-Fi时耗电，官方宣称电池可使用多年。画框通过USB-C充电，边框哑光部分支持触控和语音指令。其优点是外观逼真、续航长，缺点是AI生成结果不可预测，免费额度可能很快耗尽。",
-              "source_url": "https://www.engadget.com/2331256/fraimic-review-a-compelling-ai-art-frame/",
+              "title": "谷歌将提供退出 AI 训练计划的新方式",
+              "brief": "今年早些时候，谷歌悄然实施政策，允许将用户上传到搜索工具的图片、文件及音视频录制内容用作 AI 服务的训练材料，且默认开启，用户需深入设置才能关闭，引发众多不满。11 月 30 日，谷歌宣布调整做法，推出新的退出控制选项。未来几个月，用户可以选择阻止未来的搜索活动被用于训练 AI，同时保留完整的搜索历史记录。该开关可防止包括谷歌搜索、地图和购物在内的服务把数据输送给 AI 程序，设置位于“搜索服务历史”页面。不过谷歌等 AI 公司仍有其他途径获取数据用作训练材料。",
+              "source_url": "https://www.engadget.com/2331512/google-is-adding-a-new-way-to-opt-out-of-its-ai-training-programs/",
               "source_name": "Engadget",
-              "published_at": "2026-12-01T03:00:00+08:00"
+              "published_at": "2026-12-01T04:57:05+08:00"
             },
             {
-              "title": "五项苹果设备独有的实用功能",
-              "brief": "苹果的产品生态是其最大优势之一。iPhone、iPad、MacBook、AirPods、Apple Watch和Apple TV之间能无缝协作，例如AirPods Max在接听来电时会自动将音频从iPad切换到iPhone。这种深度整合带来了极高的便利性，也形成了强大的生态锁定效应——从iPhone换到Android不只是换一部手机，还需重新考虑手表、平板和电脑等设备如何与生态融合。谷歌和三星虽也在构建自己的互联产品生态，但苹果凭借紧密整合仍占据明显优势。文章盘点了五项苹果独有的功能及其背后的生态逻辑。",
-              "source_url": "https://www.engadget.com/2328000/apple-devices-exclusive-features/",
+              "title": "Paramount+ Premium 网络星期一优惠：两月月费降至 2.99 美元",
+              "brief": "11 月 30 日是注册 Paramount+ Premium 黑五折扣价的最后一天，新用户和符合条件的回归用户可以每月 2.99 美元的价格订阅两个月。较低档的 Paramount+ Essential 也是同样的价格，但存在广告等限制，且回归用户无法在 Apple、Google 或 Roku 设备上兑换该优惠。两个月后费用将恢复为 Essential 每月 8.99 美元、Premium 每月 13.99 美元。此外，年付计划可使用优惠码 SAVEANNUAL30 享七折，Essential 折后 63 美元、Premium 折后 98 美元；另有优惠码 712ZCSHH80Q 可让 Premium 年费半价至 70 美元。",
+              "source_url": "https://www.engadget.com/2331475/paramount-plus-premium-cyber-monday-savings-2026/",
               "source_name": "Engadget",
-              "published_at": "2026-12-01T03:00:00+08:00"
+              "published_at": "2026-12-01T04:40:00+08:00"
             },
             {
-              "title": "iOS 27支持FaceTime通话同时开启前后双摄像头",
-              "brief": "以往视频通话中切换到后置摄像头时，自己的画面会从屏幕上消失。iOS 27新增的Dual Capture功能终于改变了这一点，用户可在FaceTime通话中同时开启前后摄像头。该功能默认启用，无需设置，只需运行iOS 27或更新版本的兼容iPhone。使用时，在通话中点击自己的视频窗口调出相机控制，然后点击切换后置摄像头按钮即可，后置画面为主视图，面部显示在小窗口中，还支持点击1x按钮或捏合屏幕变焦。该功能虽为iPhone Duo设计，但也适用于其他机型。",
-              "source_url": "https://www.engadget.com/2327928/how-to-use-two-cameras-facetime-ios-27/",
+              "title": "网络星期一：索尼 WH-1000XM6 耳机降价 112 美元",
+              "brief": "索尼 WH-1000XM6 是 Engadget 最爱的降噪耳机，凭借取代 XM3 以来所用芯片的新处理芯片，实现了系列最佳的主动降噪性能，音质出色且具备基于位置、连接设备和手势的自动化功能。该耳机去年发布时官方售价 450 美元，后上调至 460 美元。网络星期一促销期间，亚马逊及多数零售商售价降至 348 美元，追平历史最低价。若在索尼官方商店订阅新闻通讯，可获得 25 美元即时优惠券，实付仅 323 美元，共省 137 美元。预算有限的用户可考虑仍售 198 美元的 XM5，叠加优惠券后不到 180 美元。",
+              "source_url": "https://www.engadget.com/2331420/sony-wh-1000xm6-cyber-monday-headphone-deal/",
               "source_name": "Engadget",
-              "published_at": "2026-12-01T02:15:00+08:00"
+              "published_at": "2026-12-01T04:08:08+08:00"
             },
             {
-              "title": "《星球大战：星际战机》首支预告片发布",
-              "brief": "迪士尼发布了《星球大战：星际战机》的首支预告片，影片将于2027年5月28日上映。瑞恩·高斯林饰演一名叫凯德·奥伯伦的飞行员，藏在银河系边缘，预告片中未点亮的光剑暗示他可能是绝地武士。影片讲述他保护一个孩子的故事，情节类似《曼达洛人》，主角风格则接近汉·索罗或星爵。该片设定在续集三部曲之后、第一秩序被击败的时代，是首部以后续时代为背景的星战电影。影片由肖恩·利维执导、乔纳森·特罗珀编剧，能否重振票房仍有待观察。",
-              "source_url": "https://www.engadget.com/2331213/we-finally-have-a-trailer-for-the-mysterious-star-wars-starfighter/",
+              "title": "Perplexity 因 Comet 浏览器隐私问题遭集体诉讼",
+              "brief": "Perplexity 用户在加州联邦法院对其提起集体诉讼，指控其 Comet 代理浏览器在用户关闭浏览历史访问设置（BHAS）后，仍继续捕获用户访问网站的完整 URL。完整 URL 可能包含用户的搜索查询、密码或账号等敏感信息，还能揭示健康史、搜索的商品以及政治和宗教内容。诉讼称该开关功能“比完全没有隐私保护更糟”，因为欺骗用户以为浏览历史已被保密；即使 BHAS 已关闭且 AI 助手从未打开，Comet 仍向 Perplexity 服务器传输用户访问的每个页面的完整 URL。诉讼要求 Perplexity 更新该功能以防止继续侵权。",
+              "source_url": "https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/",
               "source_name": "Engadget",
-              "published_at": "2026-12-01T02:09:15+08:00"
+              "published_at": "2026-12-01T03:33:48+08:00"
             }
           ]
         },
@@ -242,39 +249,39 @@
           "name": "The Verge",
           "articles": [
             {
+              "title": "网络星期一游戏本促销：最新Nvidia显卡机型价格更划算",
+              "brief": "The Verge整理了2026年网络星期一期间的游戏笔记本电脑促销信息。由于Nvidia自2025年后未发布新显卡，2026年机型主要是CPU升级，但因内存涨价导致整体价格上升。目前从入门级、中端到高端都有不少折扣，价格从约1100美元起，例如MSI Stealth 16这类搭载RTX 5070 Ti显卡的机型也在降价。作者表示虽然折扣未达到令人惊艳的程度，但如果正好想购买游戏本，这些 deal 仍值得考虑。",
+              "source_url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T15:38:00-05:00"
+            },
+            {
+              "title": "大学理事会称SAT考生数据遭泄露，攻击疑借助AI工具",
+              "brief": "美国大学理事会（College Board）证实发生数据泄露事件，暴露了与SAT和大学先修课程（AP）考试相关的学生及专业人士的姓名和电子邮箱。该机构在博客文章中表示，攻击者可能使用“复杂的AI工具”入侵用于创建账户和申请财政援助的系统，并在部分情况下提交了密码重置请求，但强调没有证据显示考试分数和内容库遭到不当访问。大学理事会告诉NPR，事件带有开源AI平台ARTEX协助攻击的特征，微软、亚马逊已就该工具发出警告。",
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T15:32:52-05:00"
+            },
+            {
+              "title": "网络星期一黑胶唱机优惠：低成本入门黑胶世界",
+              "brief": "The Verge在2026年网络星期一期间推荐多款黑胶唱机优惠，帮助有意入门的读者以更低价格开始收藏唱片。作者认为听黑胶是一种亲自动手的体验：从封套中取出唱片、放到转盘上、放下唱针再调大音量，这种仪式感正是黑胶的魅力所在，让人以更主动、更投入的方式欣赏音乐。文章同时指出，如今几乎所有唱片在制作过程中都包含一定程度的数字处理。文中推荐了如Audio-Technica LP120XUSB等适合中端入门的机型。",
+              "source_url": "https://www.theverge.com/gadgets/1046035/best-record-player-turntable-deals-cyber-monday-2026",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T15:30:00-05:00"
+            },
+            {
+              "title": "Govee智能台灯网络星期一降价超三成，起价54美元",
+              "brief": "网络星期一期间，Govee多款智能灯具在亚马逊、Target、沃尔玛和Govee官网降价促销。其中作者最喜爱的Govee Table Lamp 2现售价53.99美元，直降26美元，与其历史最低价持平，该灯曾作为礼物送给作者本人。更大的Uplighter落地灯也降价60美元，售价119.99美元。这类智能台灯与普通台灯不同，可以方便地调节灯光效果，既适合节日聚会营造气氛，也适合在家度过温馨夜晚，是节日礼物和智能照明的不错选择。",
+              "source_url": "https://www.theverge.com/gadgets/1046688/govee-table-lamp-2-cyber-monday-2026-deal-sale",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T14:15:00-05:00"
+            },
+            {
               "title": "OpenAI反诉苹果窃取商业秘密",
               "brief": "几个月前，苹果起诉OpenAI窃取商业秘密，指控其前工程师跳槽至OpenAI时带走了机密信息，用于推进OpenAI首个AI硬件设备的研发计划。如今OpenAI在加州提交反诉，声称苹果通过一名前OpenAI员工窃取了其机密信息，并指控苹果阻碍竞争，以“威胁和胁迫”手段破坏供应商关系，还通过不公平的人事政策阻止员工跳槽。双方围绕这些指控持续交锋，OpenAI表示，如果苹果不是自己也在窃取OpenAI的商业秘密，苹果的指控就不会如此令人愤怒。",
               "source_url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
               "source_name": "The Verge",
               "published_at": "2026-11-30T14:14:07-05:00"
-            },
-            {
-              "title": "网络星期一任天堂Switch 2降价50美元",
-              "brief": "网络星期一促销期间，任天堂对其两款当前主机套装之一降价50美元，暂时回撤了9月初生效的50美元涨价。参与促销的是Switch 2与《马力欧卡丁车：世界》捆绑套装，价格从550美元降至499美元，可在亚马逊、沃尔玛和百思买等渠道购买。该促销将持续至12月5日星期六，为消费者提供几天时间利用这一优惠。Switch 2作为掌机与家用机混合主机，本已是游戏领域性价比最高的产品之一，此次促销使其更具吸引力。",
-              "source_url": "https://www.theverge.com/gadgets/1038181/nintendo-switch-2-black-friday-deal-mario-kart-world-bundle-2026-sale",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T14:00:00-05:00"
-            },
-            {
-              "title": "索尼、LG和TCL多款热门电视网络星期一折扣超五成",
-              "brief": "网络星期一促销期间，多款备受好评的电视大幅降价，包括OLED、RGB LED和量子点LED等各类面板技术产品。其中获奖的索尼Bravia 8 II OLED电视折扣超过30%，部分索尼、LG和TCL机型的优惠幅度超过一半。电视是大多数人日常生活中使用频繁的设备，无论是观看电影、电视剧、新闻还是玩游戏，虽然属于大额消费，但通常可以使用多年。此次促销让消费者能以远低于平日的价格购入心仪的优质电视产品。",
-              "source_url": "https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T13:50:02-05:00"
-            },
-            {
-              "title": "网络星期一苹果设备最佳优惠：手表、iPad 等",
-              "brief": "网络星期一为错过黑色星期五优惠的消费者提供了再次购买苹果设备的机会。许多黑色星期五期间的苹果设备和配件优惠在网络星期一仍然有效，包括最新的 AirPods Max 和 Apple Watch 等。这些优惠有助于抵消今年早些时候的部分涨价，甚至涵盖了新发布的产品。例如，Apple Watch Series 12 和触屏版 MacBook Pro 目前均处于历史最低价。这是假日购物季前节省开支的最后机会之一，适合计划入手苹果产品的用户关注。",
-              "source_url": "https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T12:21:28-05:00"
-            },
-            {
-              "title": "《星球大战：星际战机》首支预告片开启全新时代",
-              "brief": "卢卡斯影业发布了由瑞恩·高斯林主演的《星球大战：星际战机》首支预告片。该片将开辟全新的时间线，官方称其发生在星球大战故事叙述的全新时代，采用全新角色和场景。预告片包含经典的星战元素，如飞船动作场面。影片讲述愤世嫉俗的浪人凯德·奥伯伦在神秘过往被揭开后，被迫卷入一场横跨银河系的危险冒险。影片定于明年五月上映，片中还有多位大牌演员参演。",
-              "source_url": "https://www.theverge.com/entertainment/1046815/star-wars-starfighter-trailer-ryan-gosling",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T12:19:12-05:00"
             }
           ]
         }
@@ -287,39 +294,39 @@
           "name": "IGN",
           "articles": [
             {
-              "title": "《战神金刚》真人电影首曝剧照，亨利·卡维尔等主演亮相",
-              "brief": "IGN独家曝光亚马逊米高梅出品的《战神金刚》真人电影首批剧照，影片将于2027年登陆Prime Video。导演罗森·马歇尔·瑟伯表示，他9岁时爱上这部作品，希望拍出一部让全球10岁孩子和大人都感到兴奋的电影。故事基于原版动画而非Netflix《传奇守护者》，聚焦比初代驾驶员晚两代的新一代狮子驾驶员。亨利·卡维尔饰阿尔提亚国王阿尔林，斯特林·K·布朗饰反派扎肯三世，丽塔·奥拉饰女巫哈加尔。IGN将于12月1日早6点独家首播首支预告片。",
-              "source_url": "https://www.ign.com/articles/voltron-first-look-at-the-live-action-movie-with-henry-cavill-and-sterling-k-brown",
+              "title": "小岛秀夫曾考虑在恐怖游戏OD特别版中附赠纸尿裤",
+              "brief": "在东京小岛工作室十周年展览的KOJI10播客现场录制中，小岛秀夫透露，他曾考虑在即将推出的恐怖游戏OD的特别版中附赠纸尿裤，以应对玩家可能被吓得大小便失禁的情况。面对一位表示期待被吓到尿裤子的粉丝，小岛回应称连“二号”也会出来，因此一度考虑随特别版附赠纸尿裤，但动画导演押井守表示自己受不了这种恐怖，小岛也称自己也容易害怕。他还重申OD将加入一套系统，让胆小的玩家也能享受游戏，并希望带来类似美食般的情感释放，而非造成心理创伤。他还谈到在观众已知晓制作者身份的情况下制作恐怖的难度，并以《异形》为例说明未知恐惧的效果。",
+              "source_url": "https://www.ign.com/articles/hideo-kojima-diapers-horror-game-od",
               "source_name": "IGN",
-              "published_at": "2026-12-01T02:00:00+08:00"
+              "published_at": "2026-12-01T04:00:01+08:00"
             },
             {
-              "title": "《堡垒之夜》预热“无限”新篇章，曝光新地图与免费皮肤",
-              "brief": "随着第七章“寻宝者”迷你赛季接近尾声，Epic Games周末起陆续放出与《堡垒之夜》下一篇章相关的图片和视频。官方预告称，12月5日上午11点（太平洋时间）开启的“时间之外”章节终局活动将揭晓神秘角色“X队长”、超级宝箱内容以及“七人组”的命运。网上流传的“堡垒之夜无限”预热图疑似展示新大逃杀地图，包含雪地、山脚森林和一座巨型水坝，引发玩家将其与《进击的巨人》《光环》比较。该更新被称为“所有堡垒之夜章节的史诗终章”，也有人猜测这相当于“堡垒之夜2”的揭晓。",
-              "source_url": "https://www.ign.com/articles/fortnite-teases-new-map-free-skins-and-maybe-even-drake-ahead-of-infinite-reveal",
+              "title": "窃贼现实作案时冒用GTA6主角杰森·杜瓦尔之名",
+              "brief": "感恩节清晨，华盛顿特区一名21岁男子达奇·阿灵顿·多德尔在实施一连串真实犯罪时，被拦截后谎称自己名为“杰森·杜瓦尔”，即GTA 6的双主角之一。据报道，他当天凌晨先劫车，殴打一名Lyft司机并抢走车辆，随后驾车前往T街西北的一处住宅行窃，屋主及其兄弟当时正在屋内睡觉。屋主被声响惊醒后在卧室发现他，多德尔报出假名后逃跑。警方随后在处理同一街道另一处入室盗窃报案时，将手持绿色啤酒瓶开门的多德尔逮捕，屋内一名女性也指认他闯入卧室。警方还在他身上发现六袋白色粉末，据测呈可卡因阳性。他面临劫车、两项入室盗窃、肇事逃逸、持有管制物品及无证携带手枪等多项指控。",
+              "source_url": "https://www.ign.com/articles/thief-behind-real-life-robberies-uses-name-of-gta-6-protagonist-jason-duval-during-thanksgiving-day-crime-spree",
               "source_name": "IGN",
-              "published_at": "2026-12-01T01:46:03+08:00"
+              "published_at": "2026-12-01T03:44:58+08:00"
             },
             {
-              "title": "Rockstar修复《GTA 6》Xbox 60帧漏洞",
-              "brief": "Rockstar在《GTA 6》1.003.000版本补丁说明中表示，已修复“在Xbox Series X和S主机上恢复游戏后导致帧率异常”的问题。该漏洞的触发方式是：主机以60Hz输出启动游戏，返回主页后切换至120Hz模式，启动另一款游戏，再通过快速恢复进入《GTA 6》，从而获得解锁帧率。不过即便成功，游戏也只在水中仰望天空时接近60帧，其余场景峰值约40帧，繁忙区域仍会掉帧。《GTA 6》全平台以30帧为目标，PS5 Pro也不足以在60帧下运行其复杂模拟。玩家若想更高帧率，可能需等待PC版或下一代主机移植版。",
-              "source_url": "https://www.ign.com/articles/rockstar-kills-gta-6-xbox-60fps-glitch-with-latest-patch",
+              "title": "MindsEye开发商起诉YouTube主播，索赔2亿美元指控其破坏游戏",
+              "brief": "MindsEye是由前Rockstar制作人莱斯利·本泽斯创立的工作室Build a Rocket Boy于2025年推出的动作冒险游戏，但表现惨淡，Metacritic评分仅39分，IGN给出4分，批评其充满bug、优化糟糕且战斗和关卡设计平庸。过去一年半里，工作室高层一直声称游戏失败源于蓄意破坏者，甚至专门推出一个让玩家“消灭”破坏责任人的更新。如今他们指认的对象是名为Cyber Boi的YouTuber。该主播在视频中称，是工作室先在此前更新中公布了他的私人信息并指示玩家击杀他的角色。今年8月，据报道工作室还派人持高等法院命令前往Cyber Boi家中复制其电子设备作为潜在证据。",
+              "source_url": "https://www.ign.com/articles/mindseye-developer-is-suing-a-youtuber-in-200-million-lawsuit-alleging-he-sabotaged-the-game",
               "source_name": "IGN",
-              "published_at": "2026-12-01T01:41:04+08:00"
+              "published_at": "2026-12-01T03:44:34+08:00"
             },
             {
-              "title": "迪士尼发布首支《星球大战：星际战机》预告",
-              "brief": "预告片以某森林星球（可能是恩多）的天空开场，几架星际战机掠过，随后展开缠斗。瑞恩·高斯林饰演的凯德·奥伯龙驾驶一种新型战机，可将机翼末端引擎翻转向后射击追击者。片中一个孩子在酒吧找到凯德，说“我妈妈让我来找你”，似乎成为故事起点。预告还短暂出现马特·史密斯，造型像穿风衣的博格人，以及米娅·高斯，举手拉下兜帽的样子颇有绝地武士风范。故事设定在《天行者崛起》中帕尔帕廷克隆人军队被击败约五年后，似乎围绕护送一名孩子穿越银河展开，片尾还出现红色光剑点燃的画面。",
-              "source_url": "https://www.ign.com/articles/disney-debuts-first-star-wars-starfighter-trailer",
+              "title": "妻子因丈夫熬夜玩游戏雇玩家在魔兽世界中围杀其角色",
+              "brief": "据《南华早报》报道，中国广东一名陈姓女子因丈夫李姓男子连续多晚玩《魔兽世界》到凌晨4点、影响其睡眠，在抖音发布视频，公布丈夫的游戏昵称“天天开心”及角色位置，请其他玩家在凌晨1点左右击杀他的角色，促使他早点睡觉。视频发布后，玩家们纷纷追杀该角色，效果显著：第一晚他的角色被反复击杀，第二晚他便在正常时间上床睡觉。暴雪也加入了这波热闹，在抖音发布视频回应这则“悬赏”。据悉第四晚李换用了带有隐身机制的职业试图躲避围杀，但仍被玩家找到并攻击。目前李已不再熬夜玩《魔兽世界》，至少暂时如此。",
+              "source_url": "https://www.ign.com/articles/wife-sends-players-to-kill-husbands-character-in-wow-because-he-was-staying-up-too-late",
               "source_name": "IGN",
-              "published_at": "2026-12-01T01:07:28+08:00"
+              "published_at": "2026-12-01T03:30:50+08:00"
             },
             {
-              "title": "《博德之门3》粉丝模组扩充恋爱内容",
-              "brief": "Nexus Mods用户TheGreatArchitect发布模组“Romantic Pursuits”，几天内下载量已达数百次。该模组为玩家与恋爱对象提供更多互动，长休时可与伴侣同床共枕（需对方同意），让原本只靠对话暗示同床、实际分开睡觉的设定更具沉浸感。作者表示，多年來一直希望恋爱系统更有代入感，因此亲自制作内容，未来计划加入更多动画组合、自定义床位选择以及符合世界观的亲密事件，还打算为短休添加独特活动，例如角色与伴侣互相处理伤口。该模组目前仅通过Nexus Mods在PC端提供。",
-              "source_url": "https://www.ign.com/articles/a-baldurs-gate-3-fan-is-adding-a-bunch-of-new-romance-content",
+              "title": "Bethesda为40周年公布复古风格新标志和动画",
+              "brief": "Bethesda于1986年成立，在40周年之际，公司在社交媒体上展示了新标志和动画。新设计保留了标志性的齿轮盒形标志，但采用了类似《银翼杀手》的复古配色。公司表示这一新标志动画并非临时之作，将“在未来Bethesda游戏发行中逐步启用”，但尚未透露哪款游戏将首次采用。此次换标之际，Bethesda正经历诸多变革：微软大规模裁员波及公司，7月起转向聚焦“最强IP”的新战略，黑曜石娱乐也被并入Bethesda。公司总裁吉尔·布拉夫告诉《华盛顿邮报》，ZeniMax Media已正式更名为Bethesda Softworks，并回应了黑曜石疑似取消《Avowed 2》的传闻，称“没有人被迫做自己不想做的东西”。",
+              "source_url": "https://www.ign.com/articles/bethesda-reveals-retro-new-logo-and-animation-for-40th-anniversary",
               "source_name": "IGN",
-              "published_at": "2026-12-01T00:25:04+08:00"
+              "published_at": "2026-12-01T02:46:06+08:00"
             }
           ]
         },
