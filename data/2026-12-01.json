@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T07:23:51.863177+08:00",
+  "generated_at": "2026-12-01T09:22:59.226077+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,20 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "Anthropic 推迟下一代 Claude 模型训练，呼吁竞争对手跟进",
+              "brief": "Anthropic CEO 达里奥·阿莫迪宣布，公司推迟下一代前沿 Claude 模型的预训练，时间从 11 月延至明年 1 月，以加强安全防护并确保模型按预期运行。他表示在竞争激烈的 AI 行业中，六周的延迟代价可观，但此次推迟出于安全考虑，并非由安全事件触发；若 1 月安全条件仍不达标，训练可能继续推迟。期间公司将修复超过 1.8 万个漏洞，调派 100 余名员工加入对齐、安全和监控团队，并采用严格受限的计算集群防止模型被盗。为防止完全递归自我改进，Anthropic 还规定新模型训练完成后需等待 14 天方可用于改进后续模型。他同时呼吁制定前沿 AI 立法，要求风险评估、测试审计及算力限制等措施。",
+              "source_url": "https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-01T07:53:14+08:00"
+            },
+            {
+              "title": "伪装成网络测试应用的间谍软件曾藏身 App Store 数月",
+              "brief": "据 404 Media 报道，一款间谍软件曾在 App Store 中潜伏六个月。该软件由意大利间谍软件供应商 Robco 开发，据报道出售给政府客户，可开启 iPhone 麦克风、追踪位置、访问照片和视频，并在部分设备上读取 WhatsApp 聊天记录。这款名为 MySupport 的应用针对意大利用户，由意大利数字权利组织研究人员发现，被命名为 UltraMob。应用声称用于检测通话质量和网络速度，监控功能需输入 Pro 访问码才会激活，目标用户可能通过短信或电话收到验证码。应用借音频测试诱导用户授予麦克风权限，并用静音 MP3 文件在后台持续运行，解锁时暂停录音以隐藏麦克风指示器。其最新版本利用漏洞逃离沙盒访问 WhatsApp 数据，苹果已在 8 月修复该漏洞，升级至 iOS 26.6.2 或更高版本即可防范。该应用于 4 月上架，研究人员通报苹果后于 10 月初下架。",
+              "source_url": "https://www.macrumors.com/2026/11/30/app-store-spyware-issue/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-01T07:24:56+08:00"
+            },
             {
               "title": "HomePod mini 2 最新测试版开始支持 Siri AI",
               "brief": "苹果在今天推出的 HomePod Software 27.3 和 iOS 27.3 第三个测试版中，为 HomePod mini 2 加入 Siri AI 支持。升级后，用户可以在家庭应用中看到开启 Siri AI 测试版的选项。由于 HomePod mini 2 仅有 2GB 内存，它需要搭配支持 Apple Intelligence 的 iPhone 或 iPad 来处理 Siri AI 的个人化请求。配合兼容设备使用时，Siri AI 可以利用广泛的常识和个人情境帮助用户完成日常事务，支持自然对话、详细回答以及改进的智能家居控制。iOS 27.3 和 HomePod Software 27.3 正式版预计于 12 月发布。",
@@ -28,20 +42,6 @@
               "source_url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",
               "source_name": "MacRumors",
               "published_at": "2026-12-01T05:36:48+08:00"
-            },
-            {
-              "title": "苹果发布 watchOS 27.3、tvOS 27.3 和 visionOS 27.3 第三个测试版",
-              "brief": "在发布 iOS 27.3 和 iPadOS 27.3 新测试版的同时，苹果也推出了 watchOS 27.3、tvOS 27.3 和 visionOS 27.3 的第三个测试版，距离第二个测试版发布两周。注册开发者可以在各设备的设置应用中下载这些测试版。watchOS 27.3 将为 Apple Watch Series 12 和 Apple Watch Ultra 4 带来两项新的音频智能功能：实时回放允许用户双击数码表冠获取过去 15 秒对话的转录文字；Siri 回顾则可将用户一天中的对话整理成摘要笔记。苹果尚未透露 visionOS 27.3 和 tvOS 27.3 会新增哪些内容，预计这些更新将在 12 月正式推出。",
-              "source_url": "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-01T05:35:00+08:00"
-            },
-            {
-              "title": "OpenAI 反诉苹果：指控其窃取硬件机密并施压供应商",
-              "brief": "OpenAI 周五正式对苹果提起反诉，指控苹果窃取商业机密。据称，一名曾在 OpenAI 工作六个月的苹果前员工，将未发布产品的设备设计图纸和制造结果等机密文件发送至个人手机和邮箱，随后返回苹果，并向苹果高层通报了 OpenAI 的硬件计划。OpenAI 认为该员工入职目的就是为苹果窃取机密。此外，OpenAI 指控苹果施压供应商限制与 OpenAI 的合作，部分供应商因担心失去苹果业务而拒绝支持 OpenAI 项目，还有供应商将 OpenAI 的阳极氧化工作调整至夜班进行，迫使 OpenAI 另寻制造商并耗费额外时间和成本。",
-              "source_url": "https://www.macrumors.com/2026/11/30/openai-apple-counterclaim/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-01T04:31:46+08:00"
             }
           ]
         },
@@ -49,39 +49,39 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "WhatsApp 即日起停止支持旧版 iOS 和 iPadOS",
+              "brief": "WhatsApp 宣布从今日起正式停止支持较旧版本的 iOS 和 iPadOS 系统。受到影响的用户将无法继续使用 WhatsApp，需要将设备升级到系统要求的最低版本才能继续接收消息和使用应用的各项功能。此次调整是为了让开发团队更好地利用较新系统提供的接口和特性，提升应用性能与安全性。用户可以在设置中查看当前系统版本，若设备支持新系统，建议尽快前往系统设置完成更新，以避免服务中断和数据同步问题。",
+              "source_url": "https://9to5mac.com/2026/11/30/whatsapp-drops-support-for-older-ios-and-ipados-versions-starting-today/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T09:11:41+08:00"
+            },
+            {
+              "title": "OpenAI 的“圆点”正是 Siri AI 应该做到的一切",
+              "brief": "文章对比了 OpenAI 推出的全新语音交互界面“圆点”（dots）与苹果 Siri 的 AI 体验。OpenAI 的方案响应迅速、对话自然，能够流畅处理连续的多轮交流，并提供实时打断和上下文记忆能力，展现出理想语音助手的形态。相比之下，苹果承诺已久的 Siri 智能化改造一再推迟，在实际体验中仍存在响应慢、能力有限等问题。作者认为 Siri AI 本应也能够达到类似水准，苹果需要加快在语音交互方面的创新步伐，以满足用户对智能助手的期待。",
+              "source_url": "https://9to5mac.com/2026/11/30/openais-dots-are-everything-siri-ai-should-and-could-be/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T08:18:04+08:00"
+            },
+            {
+              "title": "MacBook Neo 对比 MacBook Air：现在该买哪款？",
+              "brief": "这篇购买指南对比了苹果新款 MacBook Neo 与 MacBook Air 两款笔记本，帮助用户根据需求做出选择。MacBook Neo 定位更低，价格更实惠，适合日常浏览网页、处理文档和轻度办公的学生与普通用户；而 MacBook Air 搭载更强的芯片和更优质的显示屏，在性能、续航和便携性方面表现更全面，适合需要多任务处理和专业应用的用户。文章从价格、芯片性能、屏幕、接口和适用人群等维度进行了详细分析，给出了不同预算和用途下的推荐建议。",
+              "source_url": "https://9to5mac.com/2026/11/30/macbook-air-vs-macbook-neo-buying-guide/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T07:46:31+08:00"
+            },
+            {
+              "title": "Apple TV 启动为期 18 天的“假日每日特惠”活动",
+              "brief": "Apple TV 宣布启动为期 18 天的“假日每日特惠”（Holiday Deal of the Day）促销活动。活动期间，平台将每天推出一款影视内容或应用的限时优惠，包括电影租赁和购买的折扣、热门剧集专题以及应用内购优惠等，折扣力度每日不同，部分内容优惠幅度相当可观。用户可以每天登录 Apple TV 应用查看当日的特价内容，把握限时机会以更低价格购买心仪的电影、剧集和应用。此次促销活动将持续至假日季结束，是节日观影囤货的好时机。",
+              "source_url": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T07:33:41+08:00"
+            },
+            {
               "title": "苹果升级对OpenAI诉讼，指控前硬件副总裁离职前克隆工作Mac",
               "brief": "苹果对其前硬件副总裁提起的诉讼进一步升级。苹果在诉讼中指控这位前高管在离开公司之前，克隆了自己用于工作的Mac电脑，涉嫌将公司的机密资料和数据带走。苹果方面认为该行为违反了其与公司之间的保密与竞业义务，并已采取法律行动追究责任。此案涉及苹果与OpenAI之间的人才竞争纠纷，引发了外界对科技巨头核心技术保密措施和人才流动规则的关注，后续进展仍有待法院进一步审理。",
               "source_url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-01T07:20:11+08:00"
-            },
-            {
-              "title": "苹果通过iOS 27.3 beta 3为HomePod mini 2启用Siri AI",
-              "brief": "苹果在最新发布的iOS 27.3第三个测试版中，为HomePod mini 2启用了Siri AI功能。此前该机型虽已上市，但新一代基于大模型的Siri智能功能尚未正式开放。随着本次测试版的推送，HomePod mini 2用户可以体验升级后的Siri，包括更自然流畅的语言理解能力和更强大的智能助手服务。此举表明苹果正在加速推进其AI战略在智能音箱产品线上的落地，正式版本预计将随iOS 27.3正式版一同向所有用户推送。",
-              "source_url": "https://9to5mac.com/2026/11/30/apple-enables-siri-ai-on-homepod-mini-2-with-ios-27-3-beta-3/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T06:39:33+08:00"
-            },
-            {
-              "title": "macOS 27.3 beta 3现已推出，新功能一览",
-              "brief": "苹果向开发者推送了macOS 27.3的第三个测试版。本次更新延续此前测试版的节奏，主要围绕系统稳定性改进、错误修复以及新功能的完善展开。macOS 27.3预计将带来与iOS 27.3配套的多项功能，包括Siri AI相关能力的增强、系统性能优化以及安全性提升。开发者可通过系统设置中的软件更新频道下载并安装该测试版本，体验最新功能并向苹果反馈问题。正式版有望在完成数轮测试后向全体Mac用户发布。",
-              "source_url": "https://9to5mac.com/2026/11/30/macos-27-3-beta-3-now-available-heres-whats-coming/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T05:51:10+08:00"
-            },
-            {
-              "title": "macOS Sequoia 15.8.4与macOS Tahoe 26.7.4第三个RC版开始推送",
-              "brief": "苹果开始向测试人员推送macOS Sequoia 15.8.4和macOS Tahoe 26.7.4的第三个候选发布版本。这两个版本分别面向无法升级到最新系统的旧版macOS用户，属于维护性更新，主要包含安全补丁和错误修复，用于提升系统的稳定性与安全性。候选发布版本通常意味着开发工作已接近尾声，如果没有发现重大问题，正式版将在近期内向所有符合条件的Mac用户推送。使用旧系统的用户建议及时更新以获得最新的安全防护。",
-              "source_url": "https://9to5mac.com/2026/11/30/third-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T05:41:38+08:00"
-            },
-            {
-              "title": "苹果面向iPhone发布iOS 27.3 beta 3",
-              "brief": "苹果向开发者和公测用户发布了iOS 27.3的第三个测试版。本次测试版继续打磨即将随正式版推出的各项功能，包括Siri AI能力的改进、系统性能优化以及漏洞修复。注册开发者可以在设置中的软件更新页面下载该测试版，公测用户也可通过公测计划获取。按照苹果以往的发布节奏，iOS 27.3在经历多个测试版本后即将进入候选发布阶段，正式版预计将在近期面向所有支持的iPhone机型推送，届时用户即可升级体验完整新功能。",
-              "source_url": "https://9to5mac.com/2026/11/30/apple-releases-ios-27-3-beta-3-for-iphone/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T05:33:48+08:00"
             }
           ]
         },
@@ -129,6 +129,13 @@
           "name": "Ars Technica",
           "articles": [
             {
+              "title": "Romanoff Renovations 迁移 VMware 后 IT 成本降低 40%",
+              "brief": "Romanoff Renovations 是一家为 Home Depot 提供地板安装服务的公司，业务覆盖 13 个州，拥有超过 500 名员工和分包商。该公司使用 vSphere 已超过 15 年，在今年收到一份报价后决定迁移，其 IT 高级经理 Curtis Hanible 称该报价几乎是原有支出的三倍。公司与托管基础设施提供商 Summit 合作，将混合云基础设施从 vSphere 迁移到 Microsoft Hyper-V，共迁移了 65 台虚拟机，IT 成本降低约 40%。Hanible 表示不要惧怕改变，虽然迁移需要学习新技术、培训员工并寻找替代方案，但克服障碍后效率显著提升。目前该公司仍在异地备份和灾难恢复环境中使用 vCenter 和 vSphere。",
+              "source_url": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-01T07:29:26+08:00"
+            },
+            {
               "title": "Valve 取消二月 Steam 新品节：AI 生成游戏激增致审核积压",
               "brief": "Valve 宣布取消原定于 2027 年 2 月举行的 Steam 新品节，理由是近期在 Steam 上发布的游戏数量大幅增加，导致其传统审核流程出现延迟。近几周，许多独立开发者抱怨原本只需 3-5 个工作日的常规审核被拉长至数周。Valve 指出，新品节前后大量试玩 Demo 申请审核使问题更加严重，新入驻 Steam 的开发者等待上线流程的时间也明显变长。Valve 表示正利用这段时间改进提交流程，帮助开发者自行解决问题，并计划招聘更多员工应对提交量激增。尽管公告未直接提及 AI 生成内容，外界普遍认为 AI 辅助制作的 Demo 大量涌入是主因。",
               "source_url": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
@@ -155,13 +162,6 @@
               "source_url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-01T04:13:36+08:00"
-            },
-            {
-              "title": "特朗普时期FCC主席无视ABC胜诉，誓言继续监管电视网络",
-              "brief": "美国联邦通信委员会主席布伦丹·卡尔明确表示，尽管法官上周裁定该委员会必须停止对ABC电视台执照的报复性审查，他仍将继续对广播电视内容进行监管。卡尔多次声称FCC的公共利益标准赋予他对广播电视网络内容的广泛权力，这与此前认为第一修正案禁止FCC基于新闻内容吊销执照的主席立场不同。他在接受CNBC采访时表示，广播机构与美国公众有特殊契约，应当以公共利益为准则运作，很多人多年来忽视了这一标准，FCC将继续追究广播机构的责任。当被问及针对ABC的行动是否主要针对深夜节目主持人吉米·金默尔时，卡尔称广播机构应代表其服务的整个社区。此前ABC在哥伦比亚特区联邦地区法院获得初步禁令，法院命令停止卡尔对八家电视台启动的提前执照审查。",
-              "source_url": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-01T03:38:05+08:00"
             }
           ]
         },
@@ -209,6 +209,27 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "Googlebook 上 Chrome 157 的 8 个实用功能",
+              "brief": "Chrome 虽然不再是 Googlebook 的命名核心，但仍是该操作系统的核心体验。Google 通过 Play 商店发布专门的 Chrome 版本，每两周更新一次。11 月 16 日推送的 M157 更新中，垂直标签页用户只需将光标移入移出标签栏即可自动展开或收起标签栏，无需再点击展开/收起按钮，提升了日常使用的便利性。此外，垂直标签栏还新增了可调整宽度的功能，但需先关闭悬停自动展开选项，方法是右键点击标签栏并取消勾选相应选项。该功能默认开启。不过，许多更新内容对 2026 年而言显得过于基础，谷歌也承认 Googlebook 版 Chrome 一直在追赶其他平台 Chrome 多年前就有的标准功能。",
+              "source_url": "https://www.engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-01T08:30:00+08:00"
+            },
+            {
+              "title": "让手机为假日公路旅行做好准备的三个方法",
+              "brief": "在美国和加拿大，冬季公路旅行因滑雪等季节性运动以及感恩节、圣诞节假期而十分普遍。除了准备衣物和检查车辆，智能手机也是容易被忽视的重要准备事项。旅途中电池续航和移动网络连接可能成为严重问题，在偏远地区甚至可能危及生命。首先是应对电力紧急情况：雪天或结冰路况下，出发前充满电可能不够，若车辆受困或抛锚可能滞留数小时，应将车载电量留给供暖或继续行驶，因此建议行车时将手机接入车载 USB 充电，并携带一个高质量充电宝，10000mAh 的容量通常能在体积与电量之间取得良好平衡，可为大多数手机至少充满一次电。",
+              "source_url": "https://www.engadget.com/2328190/ways-get-your-phone-ready-holiday-road-trip/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-01T08:00:00+08:00"
+            },
+            {
+              "title": "苹果 Spotlight 能做的远不止搜索应用",
+              "brief": "Spotlight 是 iPhone 和 Mac 上快速启动应用的好工具，但它的功能远不止于此。苹果的内置搜索工具还能搜索邮件和信息内容，甚至直接进行数学计算，无需打开其他应用。随着 iOS 27 和 macOS 27 的推出，Spotlight 借助 Siri AI 变得更强大，能更好地理解用户请求的上下文，无论是查找应用、文件还是提问，都是很好的起点。在 iPhone 或 iPad 上，从主屏幕中部向下滑动即可打开 Spotlight，连接键盘的 iPad 可按 Command + 空格键；输入时结果即时出现，复杂问题可调用 Siri AI 搜索。在 Mac 上，可通过 Command + 空格键、F4 键或菜单栏 Siri 按钮打开。",
+              "source_url": "https://www.engadget.com/2328187/apple-spotlight-search-capabilities/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-01T07:30:00+08:00"
+            },
+            {
               "title": "家庭太阳能电池板何时值得投资？",
               "brief": "专业安装的太阳能系统造价通常约2万美元，实际价格按每瓦计算，美国均价为每瓦2.78美元（不含激励补贴）。5千瓦系统约1.4万美元，10千瓦系统接近2.8万美元。若报价低于每瓦2.5美元算划算，2.5至3.25美元居中，超过3.5美元除非屋顶复杂或包含电池安装，否则偏贵。值得注意的是，电池板本身只占总成本约12%，逆变器、布线、支架、人工、许可和安装商开销才是大头。电费账单决定系统规模，投资前应仔细计算用电量，并确认报价未包含的项目，因为电池板升级和屋顶工程可能大幅推高总价。地理位置也影响回本时间，有的州六年即可收回成本。",
               "source_url": "https://www.engadget.com/2328186/when-home-solar-panels-worth-investment/",
@@ -221,27 +242,6 @@
               "source_url": "https://www.engadget.com/2331653/cyber-monday-2026-tv-deals/",
               "source_name": "Engadget",
               "published_at": "2026-12-01T06:10:30+08:00"
-            },
-            {
-              "title": "Cursor 正式更名为 Grok Build",
-              "brief": "继SpaceX于8月收购AI初创公司Cursor后，该公司将其AI编程工具整合为统一名称，宣布Cursor正式更名为Grok Build。对现有用户而言，应用换了名字，但保留了许多令其广受欢迎的功能。公司还从头重写了用户管理编程代理的界面，称响应速度提升三倍，切换长对话几乎即时完成。SpaceX自家的终端工具保留原有界面，但改用Cursor软件协调编程代理，并支持Anthropic、Google的模型及部分开放权重系统。OpenAI原计划11月12日切断Cursor的访问权限，当天宣布临时延长访问，但未说明截止时间。团队成员还可在同一项目中与代理协作，代理可打开桌面应用检查改动。12月7日起，在Slack和GitHub等应用中需用@Build替代@Cursor。",
-              "source_url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-01T06:01:43+08:00"
-            },
-            {
-              "title": "一款间谍软件应用据称在 App Store 存在六个月",
-              "brief": "据404 Media报道，一家疑似向意大利政府客户出售技术的公司的间谍软件应用绕过苹果审核，在App Store上存在约六个月。意大利数字权利组织Osservatorio Nessuno的研究人员发现，开发者Robco为iOS和Android开发了名为UltraMob的恶意软件。iOS版本可追踪设备位置、开启麦克风，并访问照片、视频，某些情况下还能获取WhatsApp对话。该软件伪装成名为MySupport的应用，声称帮助意大利用户进行网速测试和通话音质检测，诱导用户授予权限，如让用户重复数字来启用麦克风。访问WhatsApp数据则利用了旧版iOS的漏洞，苹果已于8月修复。操作者通过让目标用户兑换Pro版激活码来定向监听。研究人员通报苹果后，该应用于9月被下架，苹果确认其含隐藏的数据窃取代码。",
-              "source_url": "https://www.engadget.com/2331602/a-government-spyware-app-was-reportedly-on-the-app-store-for-six-months/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-01T05:42:31+08:00"
-            },
-            {
-              "title": "苹果日历将在 iOS 27.3 中迎来两项新功能",
-              "brief": "苹果在 11 月 16 日发布的 iOS 27.3 第二个开发者测试版中，把日历应用的新建事件和搜索按钮从右上角移到屏幕底部并排显示，方便单手操作。当前月份显示移到顶部中央，“今天”按钮也会显示日期。苹果还宣布日历是获得全新 Siri AI 操作的 15 个应用之一。预计更新将于 12 月上半月推送给所有符合条件的用户，但苹果尚未公布正式日期。新布局适用于所有运行 iOS 27 的 iPhone，而 AI 功能仅限较新的硬件。用户可前往 beta.apple.com 加入测试版体验。",
-              "source_url": "https://www.engadget.com/2328106/apple-calendar-ios-27-3-new-features/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-01T05:00:00+08:00"
             }
           ]
         },
@@ -249,39 +249,39 @@
           "name": "The Verge",
           "articles": [
             {
+              "title": "网络星期一：多款节日热门礼物大幅折扣",
+              "brief": "网络星期一是完成节日购物的绝佳时机，但从海量折扣中筛选颇为耗时。The Verge重新回顾了过去几年的节日礼品指南，整理出历来推荐产品的最佳折扣，涵盖不同预算和兴趣。推荐商品包括售价约90美元的带摄像头喂鸟器、电子阅读器，以及刚迎来首次降价的亚马逊Alexa相框等。这些经过编辑认可的礼物目前均有可观优惠，方便读者以更低价格完成节日采购。",
+              "source_url": "https://www.theverge.com/gadgets/1046897/best-cyber-monday-gift-deals-2026",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T20:00:00-05:00"
+            },
+            {
+              "title": "网络星期一最值得买的苹果手表是Apple Watch SE 3",
+              "brief": "黑色星期五与网络星期一促销期间，Apple Watch SE 3的40mm GPS版在亚马逊和Target售价约179美元，降价70美元，比此前最低价还低20美元；44mm版在两家平台售价约209美元，同样降价70美元，也刷新了历史低价。SE 3是苹果最便宜的智能手表，新增常亮显示屏，功能与其他型号接近。对大多数想入手苹果手表的用户来说，这是目前性价比最高的选择。",
+              "source_url": "https://www.theverge.com/gadgets/1040313/apple-watch-se-3-black-friday-2026-deal-sale",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T19:44:30-05:00"
+            },
+            {
+              "title": "100美元以下仍有72个网络星期一超值优惠",
+              "brief": "年底节日出行、送礼以及各类开支上涨，让人钱包吃紧。The Verge整理出目前仍可入手的100美元以下最佳网络星期一优惠，共72项，涵盖降噪耳机、电子阅读器、Hoto 3.6V电动螺丝刀套装以及最新款智能马克杯等各类商品。这些优惠价格实惠，适合想趁年底促销添置科技产品又不想超支的用户，但折扣时限有限，需尽快下手。",
+              "source_url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T19:24:30-05:00"
+            },
+            {
+              "title": "8BitDo Ultimate 2手柄罕见跌破50美元",
+              "brief": "8BitDo Ultimate 2蓝牙手柄正在打折，亚马逊上按颜色不同售价45至48美元，百思买售价52.49美元，低于其69.99美元的常规价格。这款手柄体积小巧，配备TMR摇杆、可调节扳机行程和可自定义背面按键，配置在同价位中相当出色，是The Verge青睐的手柄之一。两个版本均有折扣，适合想以实惠价格升级游戏装备的玩家。",
+              "source_url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T19:00:00-05:00"
+            },
+            {
               "title": "华硕ROG Flow Z13游戏平板笔记本电脑网络星期一降价500美元",
               "brief": "作者对华硕ROG Flow Z13情有独钟。这款被称为“游戏玩家的Surface Pro”的平板与笔记本混合设备，外形厚重，价格昂贵，搭载采用集成显卡的特殊AMD APU运行Windows系统，专为游戏而设计。尽管这一概念听起来荒谬，似乎理应表现糟糕，但实际使用体验却非常有趣。在网络星期一促销期间，该产品降价500美元，作者认为这一 quirky 但出色的设备值得入手，现在是体验这款独特设备的良机。",
               "source_url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
               "source_name": "The Verge",
               "published_at": "2026-11-30T18:10:39-05:00"
-            },
-            {
-              "title": "神秘网络安全论文在AI界引发恐慌",
-              "brief": "周日清晨，Anthropic软件工程师Steve Weis在X上发布了一条神秘消息：“密码学事件审查组”，并附上一个简陋网站链接。该网站列出来自斯坦福、麻省理工和IBM研究等机构的密码学家团体，目标是应对该领域的进展，包括如何披露当今加密方法的重大“突破”。网站上仅有另一条尚未发布声明的占位链接。尽管信息寥寥，该帖影响巨大，整个周末AI评论人士纷纷猜测Anthropic的模型可能破解了基础加密技术，不过真相可能没那么具有威胁性。",
-              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T18:06:28-05:00"
-            },
-            {
-              "title": "目前发现的最佳网络星期一优惠",
-              "brief": "网络星期一为一年中最大的折扣周末画上句号，但仍有省钱的机会。过去几天只有少数最佳优惠到期，多数情况下只是一家零售商不再提供某项优惠，而其他商家仍在继续。这可能是你在假期前购买愿望清单商品的最后省钱机会。文章汇总了迄今发现的最佳网络星期一优惠，涵盖各类科技产品和礼品点子，并介绍了The Verge如何挑选值得分享的优惠，例如迪士尼Plus、Hulu和HBO Max均以超过五折的价格促销。",
-              "source_url": "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T16:58:49-05:00"
-            },
-            {
-              "title": "绿联内置屏幕的240W USB-C数据线网络星期一仅售16美元",
-              "brief": "在亚马逊搜索“带显示屏的USB-C数据线”会得到无数质量参差的结果。这类数据线非常实用，每人都应至少备有一条，以确保充电速度达到宣传标准。绿联的240W Nexode数据线网络星期一期间在亚马逊售价仅16.13美元，降价约7美元，是不错的充电升级选择，无需花费太多。该数据线显示屏的方向可以翻转，方便从多个角度读取信息，性价比很高。",
-              "source_url": "https://www.theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T16:30:00-05:00"
-            },
-            {
-              "title": "网络星期一游戏本促销：最新Nvidia显卡机型价格更划算",
-              "brief": "The Verge整理了2026年网络星期一期间的游戏笔记本电脑促销信息。由于Nvidia自2025年后未发布新显卡，2026年机型主要是CPU升级，但因内存涨价导致整体价格上升。目前从入门级、中端到高端都有不少折扣，价格从约1100美元起，例如MSI Stealth 16这类搭载RTX 5070 Ti显卡的机型也在降价。作者表示虽然折扣未达到令人惊艳的程度，但如果正好想购买游戏本，这些 deal 仍值得考虑。",
-              "source_url": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T15:38:00-05:00"
             }
           ]
         }
@@ -293,6 +293,20 @@
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "R星计划以GTA6为基础加速未来游戏开发，类比PS2时代快速开发周期",
+              "brief": "彭博社记者Jason Schreier在播客节目中透露，他今年秋天走访Rockstar工作室时询问了下一款大作需要多久才会推出，得到的回应出人意料地坦诚。Rockstar表示不会再用八年开发下一款游戏，而是会利用为GTA6构建的一切进行“横向扩展”。这可能指类似《亡灵梦魇》那样的DLC，也可能是借助打造GTA6细腻NPC与世界的技术、创意和系统去开发新游戏，无论是《荒野大镖客》新作、GTA6扩展内容、GTA7还是全新IP尚不可知。Rockstar还将未来愿景比作PS2时代的快速开发周期，当时公司在四年内连续推出GTA3、罪恶都市和圣安地列斯，因为每款游戏都能在前作基础上迭代而无需从零开始。这种方式有望降低成本，也让多个团队可以先开发规模较小的游戏。",
+              "source_url": "https://www.ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle",
+              "source_name": "IGN",
+              "published_at": "2026-12-01T06:46:57+08:00"
+            },
+            {
+              "title": "Valve宣布取消2027年2月Steam新品节以进行改进",
+              "brief": "Valve发布博客宣布取消2027年2月的Steam新品节，理由是近期Steam上发售的游戏数量大幅增加，导致审核流程出现严重延误。Valve表示，参与新品节的游戏增多，必须重新调整活动运作和游戏展示方式，才能为玩家呈现最佳活动，因此新品节并非永久取消，只是暂时休整。这并非Valve首次因平台游戏过多而遇到问题，公司早在2018年就调整商店审核政策，基本允许任何游戏上架，这虽帮助不少独立游戏登陆平台，也导致大量低质甚至AI生成内容几乎每日涌入商店。Valve的应对方案一直依赖推荐算法，但在新品节期间，数千款准入门槛更低的试玩Demo集中发布，上届活动首页就被大量粗制滥造的封面图片填满，问题被进一步放大。",
+              "source_url": "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
+              "source_name": "IGN",
+              "published_at": "2026-12-01T06:22:53+08:00"
+            },
             {
               "title": "GTA 6中玩家击杀狗主人后狗会哀悼死者，玩家反应不一",
               "brief": "据IGN员工验证，在GTA 6中如果玩家杀死遛狗的路人，狗会走到尸体旁开始呜咽，夹起尾巴、垂下耳朵并嗅闻尸体，然后躺在主人身边，仿佛在等待主人醒来。如果玩家靠近被击倒的NPC，狗还会放弃哀悼转而攻击玩家。这一心碎的细节引发玩家分歧，有人开玩笑称在《侠盗猎车手》里开始怀疑自己的道德选择，也有玩家分享击杀虐待狗的主人后狗依然悲伤的经历。这款游戏充满此类细节，例如每件物品的互动都有三种不同动画。",
@@ -313,20 +327,6 @@
               "source_url": "https://www.ign.com/articles/quentin-tarantino-says-hes-reconsidering-his-self-imposed-10-film-cutoff",
               "source_name": "IGN",
               "published_at": "2026-12-01T04:19:29+08:00"
-            },
-            {
-              "title": "小岛秀夫曾考虑在恐怖游戏OD特别版中附赠纸尿裤",
-              "brief": "在东京小岛工作室十周年展览的KOJI10播客现场录制中，小岛秀夫透露，他曾考虑在即将推出的恐怖游戏OD的特别版中附赠纸尿裤，以应对玩家可能被吓得大小便失禁的情况。面对一位表示期待被吓到尿裤子的粉丝，小岛回应称连“二号”也会出来，因此一度考虑随特别版附赠纸尿裤，但动画导演押井守表示自己受不了这种恐怖，小岛也称自己也容易害怕。他还重申OD将加入一套系统，让胆小的玩家也能享受游戏，并希望带来类似美食般的情感释放，而非造成心理创伤。他还谈到在观众已知晓制作者身份的情况下制作恐怖的难度，并以《异形》为例说明未知恐惧的效果。",
-              "source_url": "https://www.ign.com/articles/hideo-kojima-diapers-horror-game-od",
-              "source_name": "IGN",
-              "published_at": "2026-12-01T04:00:01+08:00"
-            },
-            {
-              "title": "窃贼现实作案时冒用GTA6主角杰森·杜瓦尔之名",
-              "brief": "感恩节清晨，华盛顿特区一名21岁男子达奇·阿灵顿·多德尔在实施一连串真实犯罪时，被拦截后谎称自己名为“杰森·杜瓦尔”，即GTA 6的双主角之一。据报道，他当天凌晨先劫车，殴打一名Lyft司机并抢走车辆，随后驾车前往T街西北的一处住宅行窃，屋主及其兄弟当时正在屋内睡觉。屋主被声响惊醒后在卧室发现他，多德尔报出假名后逃跑。警方随后在处理同一街道另一处入室盗窃报案时，将手持绿色啤酒瓶开门的多德尔逮捕，屋内一名女性也指认他闯入卧室。警方还在他身上发现六袋白色粉末，据测呈可卡因阳性。他面临劫车、两项入室盗窃、肇事逃逸、持有管制物品及无证携带手枪等多项指控。",
-              "source_url": "https://www.ign.com/articles/thief-behind-real-life-robberies-uses-name-of-gta-6-protagonist-jason-duval-during-thanksgiving-day-crime-spree",
-              "source_name": "IGN",
-              "published_at": "2026-12-01T03:44:58+08:00"
             }
           ]
         },
@@ -412,39 +412,58 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "IT早报 1201：2026 中国企业 500 强榜单出炉；英伟达扩大出口管制合规计划；韩国“满分状元”作弊全过程曝光",
-              "brief": "英伟达11月30日发布公告，宣布扩大其国家安全和出口管制合规项目，新设首席合规官，加强对技术在全球销售、部署和获取方式的监管。韩国税务师资格考试“满分状元”韩元锡作弊全过程被曝光，他将微型摄像头藏在修正带中带入考场拍摄考题，通过手机传送至家中电脑，由生成式AI解题，衣服上还有微型显示屏看答案。苹果首代折叠屏手机iPhone Duo据供应链消息近期遭遇小幅减产。华为FreeClip系列耳夹耳机自24年开售至今发货量突破1000万台。科技部发布《智能机器人研发伦理指引》，要求机器人亮明非人类身份，并在人类有效监督下运行。",
-              "source_url": "https://www.ithome.com/1/034/767.htm",
+              "title": "深蓝汽车11月全球销量30088辆，连续3个月超3万",
+              "brief": "深蓝汽车公布11月全球销量为30088辆，这是其连续第三个月销量超过3万辆。此前10月全球销量为32602辆，环比增长8.01%。同月26日，深蓝汽车宣布成为华为星驰辅助驾驶系统的首批合作伙伴，深蓝汽车董事长邓承浩透露，全新深蓝S07 AI激光版和全新深蓝L07 AI激光版将是行业首批搭载华为星驰驾驶辅助解决方案的车型。此外，10月下旬深蓝SL03汽车的小蓝灯已持证上岗。",
+              "source_url": "https://www.ithome.com/1/034/803.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-01T07:22:05+08:00"
+              "published_at": "2026-12-01T09:18:54+08:00"
             },
             {
-              "title": "三星 Galaxy S27/S27+ 手机配色抢先看：黑、蓝、粉、白四种",
-              "brief": "根据曝光的贸易记录，型号952U对应美版Galaxy S27标准版，Galaxy S27+预计采用相同配色方案，共四种颜色：黑色、蓝色、粉色和白色。此次曝光的四种颜色较为经典，延续了三星Galaxy S系列一贯的配色风格，预计能够覆盖不同用户的审美偏好。不过，贸易记录没有涵盖三星通过官网独家发售的配色。此前传闻中的勃艮第红并未出现在本次曝光名单中，其或将成为Galaxy S27 Pro或Galaxy S27 Ultra的专属配色，也可能仅在线上渠道销售。",
-              "source_url": "https://www.ithome.com/1/034/766.htm",
+              "title": "小米YU7新增靛石绿车漆，12月上线",
+              "brief": "小米宣布YU7车型将新增靛石绿车漆配色，将于12月上线。设计师在介绍这一配色时表示，它不追求第一眼的夺目，属于那些享受色彩、又偏爱低调内敛的人群。此前小米还曾详解YU7 GT武士黑哑光车漆，称其以纯黑色浆为基底，并通过了耐久和机械性能测试。另据小米汽车当日公布的数据，2026年11月小米汽车交付量超过50000台。",
+              "source_url": "https://www.ithome.com/1/034/802.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-01T07:20:37+08:00"
+              "published_at": "2026-12-01T09:16:03+08:00"
             },
             {
-              "title": "英国首相伯纳姆证实：养老金部门网络攻击由AI助力实施",
-              "brief": "英国首相伯纳姆周一在伦敦议会监督委员会表示，针对养老金部门的网络攻击是一起严重事件，恶意活动的速度与特征表明这次攻击依托AI工具完成。出于防范考虑，相关部门已关停了相关服务。伯纳姆称目前没有证据显示个人数据遭到窃取，常规福利发放仍在正常进行，但新申领业务仍处于中断状态，系统恢复工作仍在推进。此前英国政府网络安全部门曾警示，Artex、Cairn等开源AI工具正暴露网络安全短板，黑客可借其快速利用弱密码等漏洞发起攻击。伯纳姆还表示英国明年担任G20轮值主席国时将把AI安全列为核心议题。",
-              "source_url": "https://www.ithome.com/1/034/765.htm",
+              "title": "前英特尔产品CEO Michelle Holthaus出任戴尔客户端解决方案集团总裁",
+              "brief": "戴尔宣布，前英特尔产品首席执行官Michelle Johnston Holthaus出任戴尔客户端解决方案集团（CSG）总裁。她在销售、市场营销和产品领域拥有深厚专业知识，对个人电脑生态系统、客户及合作伙伴有深刻理解。Holthaus在英特尔履职超20年，2022年1月至2024年12月领导客户端解决方案部门，2024年12月至2026年3月担任英特尔产品CEO，并曾在陈立武上任前短暂出任英特尔联席临时CEO。戴尔CSG在2027财年第三季度实现129亿美元营收，同比增长3%，运营利润为7.04亿美元。",
+              "source_url": "https://www.ithome.com/1/034/801.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-01T07:14:22+08:00"
+              "published_at": "2026-12-01T09:12:06+08:00"
             },
             {
-              "title": "苹果 iOS 27.3 开发者预览版 Beta 3 发布：Siri AI 解锁视频新能力",
-              "brief": "苹果发布iOS 27.3开发者预览版Beta 3，正式版预估本月底发布。本次更新最受关注的是“应用意图”新增视频架构域，应用可在iOS、macOS、tvOS及visionOS上与Siri AI集成，拓展语音助手在视频场景的能力。Apple TV应用新增Apple视频播客功能，用户可观看完整剧集并从上次位置继续播放。实时来电显示查询和NEURL过滤器改进了评估密钥机制。订阅服务迎来“多用户订阅”功能，用户可购买多个席位并邀请他人加入。此外还修复了SwiftUI柔边显示、StoreKit测试挂起等问题。",
-              "source_url": "https://www.ithome.com/1/034/764.htm",
+              "title": "2026年11月汽车销量/交付汇总：小鹏首破6万辆，小米突破5万辆",
+              "brief": "2026年11月各大汽车厂商销量与交付数据陆续公布，该文章汇总相关数据并持续更新。其中小鹏汽车月度销量首次突破6万辆，小米汽车11月交付量突破5万辆，深蓝汽车11月全球销量为30088辆，连续3个月保持在3万辆以上。上汽MG品牌11月全球新能源销量突破8.4万辆。文章同时收录多家车企的月度成绩，并与此前10月及前几个月的销量数据进行对照。",
+              "source_url": "https://www.ithome.com/1/034/800.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-01T07:11:21+08:00"
+              "published_at": "2026-12-01T09:07:38+08:00"
             },
             {
-              "title": "OpenAI ChatGPT 6.2 Astra 检索海量史料，20 分钟破解尘封 200 年素描本作者之谜",
-              "brief": "加拿大威尔弗里德·劳雷尔大学教授汉弗莱斯提前获得ChatGPT 6.2 Astra测试权限，用一批加拿大毛皮贸易时代史料测试模型。面对一本记录1808年五大湖见闻的素描本，模型仅用20分钟推断作者是冷门的法国贵族沙博子爵，关键在于检索到一篇2014年博士论文的脚注。汉弗莱斯查阅档案中的沙博子爵日记，确认他就是素描本创作者。汉弗莱斯表示，AI能在大量互不关联的资料库中交叉检索，能力超出人类历史学家的常规上限，但AI尚无法胜任高阶历史解读工作。他称Astra花20分钟找到线索，自己却用了三个工作日才完成研究整理。",
-              "source_url": "https://www.ithome.com/1/034/763.htm",
+              "title": "上汽MG品牌11月全球新能源销量突破8.4万辆",
+              "brief": "上汽MG品牌公布11月全球新能源销量突破8.4万辆。此前MG已宣布自2027年1月1日起面向中国大陆市场停产燃油车，对既有燃油车用户将继续提供维保服务与全周期零部件供给，保障正常用车与售后权益。品牌事业部总经理陈萃接受采访时表示，MG在中国停产纯燃油车、全面聚焦新能源，不代表停止内燃机研发，因为欧洲市场的混动技术仍需要发动机，发动机做不好混动也卖不好。此前10月MG全球新能源销量突破8.5万辆，其中国内超3.1万辆。",
+              "source_url": "https://www.ithome.com/1/034/799.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-01T07:01:35+08:00"
+              "published_at": "2026-12-01T09:06:53+08:00"
+            }
+          ]
+        },
+        {
+          "name": "蓝点网",
+          "articles": [
+            {
+              "title": "开发者担忧住址被全球公开 谷歌称正寻求降低隐私影响的方法",
+              "brief": "谷歌早前宣布，按欧盟法律要求，从2026年3月1日起在全球范围内展示Google Play开发者的联系信息，包括姓名、电话和家庭住址等，引发开发者强烈担忧。针对社区反馈，谷歌回应称公司重视开发者和用户数据的隐私，但需要遵守适用法律让用户能够联系应用开发者，目前正在探索减少公开展示信息的方法，同时维持用户获取支持的便捷性。许多开发者希望用邮政信箱地址替代家庭住址，否则可能需要租用小型办公室甚至退出欧洲和英国市场。不过谷歌此前已表示不允许使用邮政信箱作为联系地址，且会对开发者登记的地址进行验证，虚假地址无法通过审核。",
+              "source_url": "https://www.landian.news/archives/129057.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-01T09:00:00+08:00"
+            },
+            {
+              "title": "微软官方文档首次提及Windows 11 27H2 该版本将换成大版本更新",
+              "brief": "微软面向OEM制造商发布的技术文档首次提及Windows 11 27H2版，该版本预计于2027年秋季发布，将不再基于24H2版维护分支开发，而是采用新的底层平台。文档主要介绍UEFI安全启动向后量子密码学PQC过渡的硬件和固件要求，微软将27H2定位为设备能力和准备阶段，制造商可选择支持PQC安全启动，该功能初始阶段默认关闭。微软计划在2028年发布周期中为符合条件的新设备默认启用PQC安全启动，但相关UEFI 2.12规范尚未发布，制造商需提前规划固件升级。由于采用新底层平台，27H2可能需要下载2到4GB完整功能更新安装包，无法通过启用包刷新版本号。",
+              "source_url": "https://www.landian.news/archives/129056.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-01T08:30:00+08:00"
             }
           ]
         }
