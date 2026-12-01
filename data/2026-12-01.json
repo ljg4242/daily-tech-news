@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-01T09:22:59.226077+08:00",
+  "generated_at": "2026-12-01T11:22:50.815066+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,20 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "提醒：暂时不要在 iOS 27 上更新 Google Authenticator",
+              "brief": "谷歌身份验证器用户应避免安装最新的 5.2.2 版本更新，因为该版本似乎在启动时崩溃。谷歌支持论坛上多人反映，Google Authenticator 5.2.2 在 iOS 27、iOS 27.2、iOS 27.2.1 以及 iOS 27.3 测试版上都会崩溃。由于应用无法启动，用户无法获取登录所需的二次验证码。相关投诉从今天早些时候开始涌现，谷歌目前尚未回应此问题。运行 iPadOS 27 的 iPad 似乎不受影响。受影响的用户应等待谷歌发布修复，尚未更新的用户也应暂缓升级。",
+              "source_url": "https://www.macrumors.com/2026/11/30/google-authenticator-crashing-ios-27/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-01T10:06:50+08:00"
+            },
+            {
+              "title": "谷歌将推出搜索历史 AI 训练退出选项",
+              "brief": "谷歌今天表示，用户可以保持搜索服务历史功能开启，同时选择退出让自己的搜索活动被用于训练生成式 AI 模型。谷歌称该变更将在未来几个月内向全球的搜索服务历史页面推送。今年早些时候，谷歌开始将搜索历史中纳入图片、文件、音视频等内容，并在通知中低调注明这些媒体内容将被用于开发及改进包括 AI 模型在内的谷歌服务和技术。此举引发媒体关注和批评。此前用户若想退出 AI 训练，只能关闭历史记录保存。新选项推出后，用户无需再让谷歌用其未来活动训练 AI 模型，也可继续使用全部搜索历史功能。",
+              "source_url": "https://www.macrumors.com/2026/11/30/google-search-history-ai-opt-out/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-01T09:48:09+08:00"
+            },
             {
               "title": "Anthropic 推迟下一代 Claude 模型训练，呼吁竞争对手跟进",
               "brief": "Anthropic CEO 达里奥·阿莫迪宣布，公司推迟下一代前沿 Claude 模型的预训练，时间从 11 月延至明年 1 月，以加强安全防护并确保模型按预期运行。他表示在竞争激烈的 AI 行业中，六周的延迟代价可观，但此次推迟出于安全考虑，并非由安全事件触发；若 1 月安全条件仍不达标，训练可能继续推迟。期间公司将修复超过 1.8 万个漏洞，调派 100 余名员工加入对齐、安全和监控团队，并采用严格受限的计算集群防止模型被盗。为防止完全递归自我改进，Anthropic 还规定新模型训练完成后需等待 14 天方可用于改进后续模型。他同时呼吁制定前沿 AI 立法，要求风险评估、测试审计及算力限制等措施。",
@@ -28,26 +42,19 @@
               "source_url": "https://www.macrumors.com/2026/11/30/homepod-mini-2-siri-ai/",
               "source_name": "MacRumors",
               "published_at": "2026-12-01T06:24:54+08:00"
-            },
-            {
-              "title": "macOS Golden Gate 27.3 开发者测试版 3 发布",
-              "brief": "苹果今天向开发者推送了 macOS Golden Gate 27.3 的第三个测试版，距离第二个测试版发布两周。注册开发者可以在系统设置中通过软件更新选择加入开发者测试版进行下载。macOS 27.3 为 Safari 带来垂直标签页和自适应深色模式，Siri AI 能力也得到增强，可以在苹果自带应用中完成更多操作。原生实时活动功能已登陆新款 PROLED MacBook Pro 以及没有灵动岛的 Mac。此次更新还修复了命令行工具可能接受被入侵网站证书的安全漏洞，并让用户能更好地控制数据共享和应用权限，包括使用 AI 代理的应用。",
-              "source_url": "https://www.macrumors.com/2026/11/30/apple-releases-macos-27-3-beta-3/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-01T05:51:12+08:00"
-            },
-            {
-              "title": "苹果发布 iOS 27.3 和 iPadOS 27.3 第三个测试版",
-              "brief": "苹果今天向开发者发布了 iOS 27.3 和 iPadOS 27.3 的第三个测试版，距第二个测试版两周。注册开发者可在设置的软件更新中选择加入开发者测试版下载。iOS 27.3 新增垂直标签页布局，将 Safari 标签移到屏幕左侧，并为 Safari 提供自适应深色模式。Siri AI 支持在日历、文件、邮件、地图、信息、音乐、备忘录、照片、预览、提醒事项、Safari、快捷指令和天气等多个应用内及跨应用执行操作。第二个测试版已加入 Apple Intelligence 和 Siri AI 使用限制。新版健康应用回归，iPhone Duo 支持单手模式和基于前置摄像头的面部解锁，还有 Apple Music 自拍合唱功能。正式版预计 12 月推出。",
-              "source_url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-01T05:36:48+08:00"
             }
           ]
         },
         {
           "name": "9to5Mac",
           "articles": [
+            {
+              "title": "iPhone 和 iPad 用户请暂缓更新 Google Authenticator 最新版本",
+              "brief": "9to5Mac 报道，在 iPhone 或 iPad 上使用 Google 身份验证器（Google Authenticator）的用户应暂时跳过最新发布的更新。该应用本次更新可能存在影响正常使用的问题，升级后或导致验证码功能异常，影响双因素认证登录。建议已依赖该应用管理两步验证码的用户保持现有版本，等待谷歌修复问题后再进行更新，以避免账号登录受阻。",
+              "source_url": "https://9to5mac.com/2026/11/30/if-you-use-google-authenticator-on-iphone-or-ipad-skip-the-latest-update/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-01T10:46:27+08:00"
+            },
             {
               "title": "WhatsApp 即日起停止支持旧版 iOS 和 iPadOS",
               "brief": "WhatsApp 宣布从今日起正式停止支持较旧版本的 iOS 和 iPadOS 系统。受到影响的用户将无法继续使用 WhatsApp，需要将设备升级到系统要求的最低版本才能继续接收消息和使用应用的各项功能。此次调整是为了让开发团队更好地利用较新系统提供的接口和特性，提升应用性能与安全性。用户可以在设置中查看当前系统版本，若设备支持新系统，建议尽快前往系统设置完成更新，以避免服务中断和数据同步问题。",
@@ -75,19 +82,19 @@
               "source_url": "https://9to5mac.com/2026/11/30/apple-tv-kicks-off-18-day-holiday-deal-of-the-day-promotion/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-01T07:33:41+08:00"
-            },
-            {
-              "title": "苹果升级对OpenAI诉讼，指控前硬件副总裁离职前克隆工作Mac",
-              "brief": "苹果对其前硬件副总裁提起的诉讼进一步升级。苹果在诉讼中指控这位前高管在离开公司之前，克隆了自己用于工作的Mac电脑，涉嫌将公司的机密资料和数据带走。苹果方面认为该行为违反了其与公司之间的保密与竞业义务，并已采取法律行动追究责任。此案涉及苹果与OpenAI之间的人才竞争纠纷，引发了外界对科技巨头核心技术保密措施和人才流动规则的关注，后续进展仍有待法院进一步审理。",
-              "source_url": "https://9to5mac.com/2026/11/30/apple-escalates-openai-lawsuit-alleges-ex-hardware-vp-cloned-his-work-mac-before-leaving/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-01T07:20:11+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "2026年11月谷歌系统更新带来哪些新变化",
+              "brief": "谷歌发布了2026年11月的Google系统更新，涉及Google Play服务v26.47和Play商店v54.3等组件。Play服务在账号管理方面更新了系统管理服务以提升稳定性，为开发者新增了支持位置与上下文相关流程的功能，用户可通过网页体验完成交付前的初始设置流程，钱包功能改进了对QUICPay和ID等NFC A/B/F类型卡片的添加支持。Play商店方面，用户可预注册符合条件的游戏，解锁正式上线时自动生效的专属折扣。更新路径为设置应用中的Google服务，但部分功能需数月才能全面推送。",
+              "source_url": "https://9to5google.com/2026/11/30/november-2026-google-system-updates/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-01T09:55:00+08:00"
+            },
             {
               "title": "Nothing 预告 Essential 应用即将随新款耳机推出",
               "brief": "Nothing 宣布即将推出 Essential 应用，该应用建立在 Nothing Phone 上已有的 Essential Space 之上，能够从截图或图片中分析内容并创建任务与摘要。新版应用则面向语音和音频录音，专为即将发布的 Ear (note) 耳机设计。这款耳机集 AI 录音功能于一体，可通过充电盒上的麦克风录音，也能录制耳机播放的音频，此前在 Ear (3) 上首次亮相的 Super Mic 也升级为可捕捉 16 英尺外的声音。Essential 应用被描述为 transcript、摘要、任务和可搜索录音库的统一收藏馆，Ask Essential 功能可关联不同笔记和录音来回答问题。主要功能包括带说话人识别的会议总结、基于会议创建任务、结合日历与过往笔记生成的会前简报以及情境感知 AI 搜索。应用将登陆 Android、iOS 及桌面平台，预计 12 月 8 日与 Ear (note) 一同发布。",
@@ -115,13 +122,6 @@
               "source_url": "https://9to5toys.com/2026/11/30/todays-google-play-deals-android-cyber-monday/",
               "source_name": "9to5Google",
               "published_at": "2026-12-01T03:21:44+08:00"
-            },
-            {
-              "title": "LTE版Pixel Watch 5再降100美元并附赠两年免费数据",
-              "brief": "网络星期一促销期间，Olive配色Pixel Watch 5 LTE版价格降至299美元，与蓝牙版持平，直降200美元。该优惠还包括Google Fi两年免费数据套餐，用户无需额外付费即可实现手表全天候脱离手机的独立连接。Pixel Watch 5支持脉搏消失检测功能，目前该功能仅在美国、英国、加拿大、德国、法国、日本等部分国家和地区可用。手表与新的Google Health应用配合良好，可将各类健身穿戴设备的数据汇总到一个简洁界面中，并包含多项Gemini驱动的智能功能，帮助用户理解血氧等监测数据的含义。由于LTE版与蓝牙版同价，消费者可直接选择LTE版本获得更全面的连接体验。",
-              "source_url": "https://9to5google.com/2026/11/30/google-pixel-watch-5-lte-cyber-monday-deal-2026/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-01T02:41:06+08:00"
             }
           ]
         },
@@ -209,6 +209,13 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "苹果称改用 Safari 可为 MacBook 续航增加数小时",
+              "brief": "苹果发起名为“留在 Safari”的新宣传攻势，建议用户放弃 Chrome 改用其自带浏览器。宣传口号直白：“Safari 在 Chrome 落后的地方胜出”，核心论据是 2026 年 8 月的测试显示，在 MacBook 上单次充电使用 Safari 观看流媒体视频，可比 Chrome 多出最多五小时续航。Chrome 长期被认为耗电严重，但独立测试并不总是支持这一结论。影响 Mac 电池续航的因素很多，包括后台应用、键盘和屏幕亮度、系统是否更新等。苹果建议在归咎浏览器之前，先检查电池健康状况，并自行进行浏览器对比测试，以确认切换浏览器是否真的有效。",
+              "source_url": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-01T09:30:00+08:00"
+            },
+            {
               "title": "Googlebook 上 Chrome 157 的 8 个实用功能",
               "brief": "Chrome 虽然不再是 Googlebook 的命名核心，但仍是该操作系统的核心体验。Google 通过 Play 商店发布专门的 Chrome 版本，每两周更新一次。11 月 16 日推送的 M157 更新中，垂直标签页用户只需将光标移入移出标签栏即可自动展开或收起标签栏，无需再点击展开/收起按钮，提升了日常使用的便利性。此外，垂直标签栏还新增了可调整宽度的功能，但需先关闭悬停自动展开选项，方法是右键点击标签栏并取消勾选相应选项。该功能默认开启。不过，许多更新内容对 2026 年而言显得过于基础，谷歌也承认 Googlebook 版 Chrome 一直在追赶其他平台 Chrome 多年前就有的标准功能。",
               "source_url": "https://www.engadget.com/2328307/useful-googlebook-chrome-257-features-should-know-about/",
@@ -235,19 +242,26 @@
               "source_url": "https://www.engadget.com/2328186/when-home-solar-panels-worth-investment/",
               "source_name": "Engadget",
               "published_at": "2026-12-01T07:00:00+08:00"
-            },
-            {
-              "title": "网络星期一多款电视半价以下促销，最高降价1200美元",
-              "brief": "网络星期一期间电视出现大幅降价。百思买将三星65英寸S84H OLED电视降至899.99美元，比2099.99美元的标价便宜1200美元，优惠今晚截止。另一端，亚马逊以限时特惠价169.99美元出售东芝50英寸M450 QLED Fire TV，原价369.99美元，降幅分别为57%和54%。S84H并未出现在三星2026年OLED新品公告中，它配备4K OLED面板、120Hz刷新率，支持HDR10+，并搭载与S85H相同的NQ4 AI Gen2处理器。该处理器运行20个神经网络分析画面，将低分辨率内容升级至4K。由于多数有线电视、广播和较老的流媒体内容并非原生4K，这台电视的升级功能将发挥重要作用。此前因AI驱动的内存芯片短缺，业界曾预计电视将涨价。",
-              "source_url": "https://www.engadget.com/2331653/cyber-monday-2026-tv-deals/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-01T06:10:30+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "Bose最新QuietComfort耳机网络星期一仍近半价",
+              "brief": "网络星期一即将结束，但仍有时间以优惠价格入手优质耳机。Bose QC Headphones Gen 2目前正在多家零售商及Bose官网降价销售，官网还提供多种专属配色。其中，薄荷色、绿色和棕色款式在亚马逊和Best Buy的售价为199美元，追平历史最低价；黑色和白色等传统配色则为219美元。这款耳机配备出色的主动降噪功能，若不介意选择较为亮眼的配色，价格更加实惠。无论选择哪种颜色，都能以近半价的优惠购得这款耳机。",
+              "source_url": "https://www.theverge.com/gadgets/1047576/bose-quietcomfort-headphones-gen-2-cyber-monday-2026-deal-sale",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T22:12:56-05:00"
+            },
+            {
+              "title": "网络星期一结束前值得入手的Switch 2优惠",
+              "brief": "网络星期一已进入最后几个小时，但玩家仍有机会购买优惠的游戏设备，任天堂粉丝尤其不容错过。目前，Switch 2主机捆绑《马里奥赛车：世界》游戏的套装降价50美元，这是较为罕见的折扣，尤其考虑到该混合主机在5月刚上调了50美元的价格，此次优惠更显难得。此外，任天堂最新主机仍有约10%的折扣，而部分热门游戏和配件的折扣幅度超过50%。对于想要趁促销期入手Switch 2主机、游戏或配件的消费者来说，现在是最后的时机。",
+              "source_url": "https://www.theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale",
+              "source_name": "The Verge",
+              "published_at": "2026-11-30T21:46:53-05:00"
+            },
             {
               "title": "网络星期一：多款节日热门礼物大幅折扣",
               "brief": "网络星期一是完成节日购物的绝佳时机，但从海量折扣中筛选颇为耗时。The Verge重新回顾了过去几年的节日礼品指南，整理出历来推荐产品的最佳折扣，涵盖不同预算和兴趣。推荐商品包括售价约90美元的带摄像头喂鸟器、电子阅读器，以及刚迎来首次降价的亚马逊Alexa相框等。这些经过编辑认可的礼物目前均有可观优惠，方便读者以更低价格完成节日采购。",
@@ -268,20 +282,6 @@
               "source_url": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
               "source_name": "The Verge",
               "published_at": "2026-11-30T19:24:30-05:00"
-            },
-            {
-              "title": "8BitDo Ultimate 2手柄罕见跌破50美元",
-              "brief": "8BitDo Ultimate 2蓝牙手柄正在打折，亚马逊上按颜色不同售价45至48美元，百思买售价52.49美元，低于其69.99美元的常规价格。这款手柄体积小巧，配备TMR摇杆、可调节扳机行程和可自定义背面按键，配置在同价位中相当出色，是The Verge青睐的手柄之一。两个版本均有折扣，适合想以实惠价格升级游戏装备的玩家。",
-              "source_url": "https://www.theverge.com/gadgets/1046779/8bitdo-ultimate-2-bluetooth-controller-cyber-monday-2026-deal-sale",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T19:00:00-05:00"
-            },
-            {
-              "title": "华硕ROG Flow Z13游戏平板笔记本电脑网络星期一降价500美元",
-              "brief": "作者对华硕ROG Flow Z13情有独钟。这款被称为“游戏玩家的Surface Pro”的平板与笔记本混合设备，外形厚重，价格昂贵，搭载采用集成显卡的特殊AMD APU运行Windows系统，专为游戏而设计。尽管这一概念听起来荒谬，似乎理应表现糟糕，但实际使用体验却非常有趣。在网络星期一促销期间，该产品降价500美元，作者认为这一 quirky 但出色的设备值得入手，现在是体验这款独特设备的良机。",
-              "source_url": "https://www.theverge.com/games/1047177/asus-rog-flow-z13-gaming-laptop-tablet-cyber-monday-2026-deal-sale",
-              "source_name": "The Verge",
-              "published_at": "2026-11-30T18:10:39-05:00"
             }
           ]
         }
@@ -294,39 +294,39 @@
           "name": "IGN",
           "articles": [
             {
-              "title": "R星计划以GTA6为基础加速未来游戏开发，类比PS2时代快速开发周期",
-              "brief": "彭博社记者Jason Schreier在播客节目中透露，他今年秋天走访Rockstar工作室时询问了下一款大作需要多久才会推出，得到的回应出人意料地坦诚。Rockstar表示不会再用八年开发下一款游戏，而是会利用为GTA6构建的一切进行“横向扩展”。这可能指类似《亡灵梦魇》那样的DLC，也可能是借助打造GTA6细腻NPC与世界的技术、创意和系统去开发新游戏，无论是《荒野大镖客》新作、GTA6扩展内容、GTA7还是全新IP尚不可知。Rockstar还将未来愿景比作PS2时代的快速开发周期，当时公司在四年内连续推出GTA3、罪恶都市和圣安地列斯，因为每款游戏都能在前作基础上迭代而无需从零开始。这种方式有望降低成本，也让多个团队可以先开发规模较小的游戏。",
-              "source_url": "https://www.ign.com/articles/rockstar-plans-to-use-gta-6s-foundation-to-make-games-much-faster-compares-future-to-gtas-fast-ps2-dev-cycle",
+              "title": "宝可梦玩家母亲手绘梵高皮卡丘卡，与原版几乎一模一样",
+              "brief": "梵高皮卡丘卡于2023年9月作为宝可梦与梵高博物馆联动的纪念卡发行，因热潮和黄牛问题一度暂停现场发放，如今市场价格从700美元到1899美元不等。一位粉丝深知自己可能永远买不起真卡，其母亲便亲手绘制了一张几乎还原原作画面的仿卡并装上金色画框送给他。该粉丝11月27日将照片发布到Reddit，三天内获得超过1万点赞并在其他平台走红。评论区网友纷纷称赞这份温馨的礼物，还有玩家表示自己也开始手绘那些买不起的卡牌。",
+              "source_url": "https://www.ign.com/articles/pokemon-fans-mom-makes-hand-painted-van-gogh-pikachu-card-and-its-almost-identical-to-the-real-thing",
               "source_name": "IGN",
-              "published_at": "2026-12-01T06:46:57+08:00"
+              "published_at": "2026-12-01T09:17:09+08:00"
             },
             {
-              "title": "Valve宣布取消2027年2月Steam新品节以进行改进",
-              "brief": "Valve发布博客宣布取消2027年2月的Steam新品节，理由是近期Steam上发售的游戏数量大幅增加，导致审核流程出现严重延误。Valve表示，参与新品节的游戏增多，必须重新调整活动运作和游戏展示方式，才能为玩家呈现最佳活动，因此新品节并非永久取消，只是暂时休整。这并非Valve首次因平台游戏过多而遇到问题，公司早在2018年就调整商店审核政策，基本允许任何游戏上架，这虽帮助不少独立游戏登陆平台，也导致大量低质甚至AI生成内容几乎每日涌入商店。Valve的应对方案一直依赖推荐算法，但在新品节期间，数千款准入门槛更低的试玩Demo集中发布，上届活动首页就被大量粗制滥造的封面图片填满，问题被进一步放大。",
-              "source_url": "https://www.ign.com/articles/valve-cancels-february-next-fest-to-make-improvements",
+              "title": "R星确认GTA6地图为未来更新预留扩展空间",
+              "brief": "R星制作人Donkin表示，GTA6的地图在构建时就考虑了长期发展，其中一些区域为未来的玩法或剧情需求保留了扩展选项。相比之下，GTA5的地图最初并未如此设计，R星是后来通过赌场和新岛屿等内容逐步拓展的。目前尚不清楚R星对GTA6的具体规划，是否推出剧情DLC仍是未知数，但线上模式大概率存在，未来扩展可能主要集中于此。R星还表示，凭借GTA6开发中积累的工具和流程，未来游戏开发速度将大幅加快，不再让一款游戏耗时近十年。",
+              "source_url": "https://www.ign.com/articles/rockstar-games-confirms-gta-6-was-designed-with-future-updates-in-mind",
               "source_name": "IGN",
-              "published_at": "2026-12-01T06:22:53+08:00"
+              "published_at": "2026-12-01T08:37:15+08:00"
             },
             {
-              "title": "GTA 6中玩家击杀狗主人后狗会哀悼死者，玩家反应不一",
-              "brief": "据IGN员工验证，在GTA 6中如果玩家杀死遛狗的路人，狗会走到尸体旁开始呜咽，夹起尾巴、垂下耳朵并嗅闻尸体，然后躺在主人身边，仿佛在等待主人醒来。如果玩家靠近被击倒的NPC，狗还会放弃哀悼转而攻击玩家。这一心碎的细节引发玩家分歧，有人开玩笑称在《侠盗猎车手》里开始怀疑自己的道德选择，也有玩家分享击杀虐待狗的主人后狗依然悲伤的经历。这款游戏充满此类细节，例如每件物品的互动都有三种不同动画。",
-              "source_url": "https://www.ign.com/articles/dogs-mourn-their-dead-owners-if-players-kill-them-in-gta-6-and-fans-are-divided",
+              "title": "《时之笛》重制版新玩家首次经历希尔王真面目揭晓，反应真实有趣",
+              "brief": "《塞尔达传说：时之笛》Switch 2重制版基本保留了原作剧情，自11月初发售以来吸引了大量玩家。原作中希尔王实为塞尔达公主假扮的惊天反转，如今经过28年已成为玩家的常识，但仍有一部分新玩家对此毫无防备。主播@therealeasyz在直播中得知真相时泪流满面，惊呼希尔王一直在自己身边，其视频回复中不少网友追问她是否玩过任天堂明星大乱斗或打算继续塞尔达系列。Vtuber柳菖蒲也在揭晓前猜中真相并兴奋大喊，这些首次经历经典反转的反应引发热议。",
+              "source_url": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-players-are-experiencing-the-sheik-reveal-for-the-first-time-and-their-reactions-are-priceless",
               "source_name": "IGN",
-              "published_at": "2026-12-01T06:04:15+08:00"
+              "published_at": "2026-12-01T08:35:20+08:00"
             },
             {
-              "title": "Quantic Dream裁员，《星球大战：日蚀》部分开发者被裁",
-              "brief": "《星球大战：日蚀》开发者Florent Ducasse在领英上表示其职位被裁，最后工作日为12月1日，他从2022年初就加入该工作室。法国游戏工会STJV透露，未来几周还有其他人将被裁，预计有员工留任至明年1月。这次裁员属于计划内调整，整个Quantic Dream预计裁减约100人，占其500多名员工中的近四分之一。《星球大战：日蚀》于2021年底公布，是设定在高共和国时代的动作冒险游戏，采用Quantic Dream标志性的分支叙事，但五年来几乎没有新消息公布。",
-              "source_url": "https://www.ign.com/articles/select-star-wars-eclipse-developers-laid-off-following-planned-quantic-dream-redundancies",
+              "title": "GTA6时装太出色，玩家制作露西亚换装小游戏",
+              "brief": "GTA6因丰富的服装、发型和饰品被玩家戏称为犯罪主题的《模拟人生》，为杰森和露西亚搭配造型本身已成为一种玩法。一位粉丝更进一步，利用AI制作了名为“露西亚的衣橱”的换装网站，收录露西亚的服装、发型、配饰、妆容、外套和鞋子，玩家可随意混搭，还配有少女风歌单。该网站迅速走红，甚至因访问人数过多触发了用户上限。此外还有名为GTA6 Fits的网站，玩家可上传游戏中的穿搭截图，并分享每件服装的购买商店。连IGN编辑也加入了这场时尚热潮。",
+              "source_url": "https://www.ign.com/articles/gta-6s-fashion-is-so-good-that-players-made-a-dress-up-game-using-lucias-clothing",
               "source_name": "IGN",
-              "published_at": "2026-12-01T05:56:08+08:00"
+              "published_at": "2026-12-01T08:31:28+08:00"
             },
             {
-              "title": "昆汀·塔伦蒂诺称正在重新考虑十部电影封镜计划",
-              "brief": "塔伦蒂诺在与布拉德·皮特和大卫·芬奇为Netflix进行的圆桌讨论中透露，他正在重新考虑只拍十部电影就退休的决定。他表示这更多是不确定是否会拍第十一部，并笑称这是自己给自己设的限制，12年前提出这个想法时看法可能不同。他解释当初的想法是不想拍老人电影，想保持摇滚明星般的状态，希望观众对他每部作品都能全然信任。他的第九部电影《好莱坞往事》于2019年上映，而尚未公布的第十部封镜之作一直令影迷焦虑。",
-              "source_url": "https://www.ign.com/articles/quentin-tarantino-says-hes-reconsidering-his-self-imposed-10-film-cutoff",
+              "title": "玩家深挖GTA6制作人员名单，《黑色洛城2》传闻升温",
+              "brief": "GTA6发售后，有粉丝推测R星下一部作品可能是《黑色洛城》的续作。2011年的这款侦探游戏由澳大利亚Team Bondi工作室在R星协助下开发，后者同时负责发行。Team Bondi在游戏发售后不久倒闭，部分成员包括创意总监麦克纳马拉创立了Video Games Deluxe工作室，并于2025年初被R星收购。Reddit用户注意到，该团队在GTA6制作名单中仅出现在“特别感谢”一栏，且未列出具体职位，与其他R星工作室被明确区分。这或许表明R星澳洲未深度参与GTA6，而是在开发其他项目，引发续作猜测。",
+              "source_url": "https://www.ign.com/articles/la-noire-2-theories-heat-up-after-fans-dig-into-gta-6-credits",
               "source_name": "IGN",
-              "published_at": "2026-12-01T04:19:29+08:00"
+              "published_at": "2026-12-01T08:14:36+08:00"
             }
           ]
         },
@@ -412,39 +412,39 @@
           "name": "IT之家",
           "articles": [
             {
+              "title": "九号电动行业首发 ICCOA 两轮车数字钥匙，小米、OPPO、vivo 等 NFC 手机一碰解锁",
+              "brief": "九号电动宣布行业首发 ICCOA 两轮车数字钥匙功能。该功能依托系统级蓝牙保活能力，提升蓝牙连接稳定性，减少解锁时的连接等待；NFC 数字钥匙将原有数个开通步骤精简至一步，开通后自动激活，在手机钱包中生成专属九号电动数字钥匙，轻轻一碰即可解锁车辆。该功能将于 2027 年 1 月正式上线，首批支持 Mz3 30 和 Mz3 30 闪骑车型，适配小米、OPPO、vivo 支持 NFC 的相关机型，具体适配情况以九号出行 App 内提示为准。",
+              "source_url": "https://www.ithome.com/1/034/850.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-01T11:19:14+08:00"
+            },
+            {
+              "title": "AI 助力 Rust 编写的开源 Linux 显卡驱动，性能较英伟达原版最高提升 23%",
+              "brief": "开源项目 nvdriver 采用 Rust 语言编写，定位为 NVIDIA 专有内核驱动的替代方案，由 6 位贡献者开发。该项目采用净室实现，不直接参考或逆向原厂代码，基于公开信息独立实现兼容功能，并借助 Claude Code、Codex、Cursor 等 AI 工具编写代码、分析逆向结果和迭代驱动。硬件支持覆盖 Maxwell 架构的 GTX 700 系列到最新的 RTX 50 系列，以及 Tesla V100 等产品。在 Tesla V100 上的测试显示，STREAM Triad 带宽达 1041.72 GB/s，较英伟达专有驱动 580.178.04 版本最高提升约 26.8%。",
+              "source_url": "https://www.ithome.com/1/034/848.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-01T11:18:36+08:00"
+            },
+            {
+              "title": "零跑汽车 11 月全球交付 111823 台，连续 5 个月月销超 10 万台",
+              "brief": "零跑汽车公布 11 月全球交付 111823 台，同比增长 59%，连续 5 个月月销超 10 万台。1-11 月累计海外出口超 20 万台，提前完成全年出口目标；截至 11 月底，全球累计交付已超 200 万台。11 月 19 日，零跑迎来第 200 万台整车下线，成为首家达成 200 万台下线的中国新势力品牌。11 月 20 日公布的第三季度财报显示，公司实现连续季度盈利，单季交付 310052 台，同比增长 78.3%，营收 317 亿元，同比增长 63%。此外，零跑与欧宝签署合作协议，将共同开发一款全新 C 级 SUV 车型。",
+              "source_url": "https://www.ithome.com/1/034/847.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-01T11:16:09+08:00"
+            },
+            {
+              "title": "R 星发布《GTA 6》01.003.000 补丁，修复 Xbox 主机解锁 60 帧漏洞",
+              "brief": "Rockstar 发布《GTA 6》01.003.000 补丁，修复了 Xbox 主机上解锁 60 帧的漏洞。该漏洞的触发方式是先将 Xbox 输出设为 60Hz，启动游戏后返回主页，切换到 120Hz 模式并打开另一款游戏，再借助快速继续功能重新进入《GTA 6》。虽然理论上可跑到 60 帧，但实际只有水面中央、镜头正对天空时才能达到，其余场景最高约 40 帧。该游戏在包括 PS5 Pro 在内的所有主机平台默认目标帧率均为 30 帧，R 星表示 PS5 Pro 性能仍不足以支撑稳定 60 帧，高帧率游玩或需等待 PC 版或下一代主机。",
+              "source_url": "https://www.ithome.com/1/034/846.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-01T11:12:53+08:00"
+            },
+            {
               "title": "深蓝汽车11月全球销量30088辆，连续3个月超3万",
               "brief": "深蓝汽车公布11月全球销量为30088辆，这是其连续第三个月销量超过3万辆。此前10月全球销量为32602辆，环比增长8.01%。同月26日，深蓝汽车宣布成为华为星驰辅助驾驶系统的首批合作伙伴，深蓝汽车董事长邓承浩透露，全新深蓝S07 AI激光版和全新深蓝L07 AI激光版将是行业首批搭载华为星驰驾驶辅助解决方案的车型。此外，10月下旬深蓝SL03汽车的小蓝灯已持证上岗。",
               "source_url": "https://www.ithome.com/1/034/803.htm",
               "source_name": "IT之家",
               "published_at": "2026-12-01T09:18:54+08:00"
-            },
-            {
-              "title": "小米YU7新增靛石绿车漆，12月上线",
-              "brief": "小米宣布YU7车型将新增靛石绿车漆配色，将于12月上线。设计师在介绍这一配色时表示，它不追求第一眼的夺目，属于那些享受色彩、又偏爱低调内敛的人群。此前小米还曾详解YU7 GT武士黑哑光车漆，称其以纯黑色浆为基底，并通过了耐久和机械性能测试。另据小米汽车当日公布的数据，2026年11月小米汽车交付量超过50000台。",
-              "source_url": "https://www.ithome.com/1/034/802.htm",
-              "source_name": "IT之家",
-              "published_at": "2026-12-01T09:16:03+08:00"
-            },
-            {
-              "title": "前英特尔产品CEO Michelle Holthaus出任戴尔客户端解决方案集团总裁",
-              "brief": "戴尔宣布，前英特尔产品首席执行官Michelle Johnston Holthaus出任戴尔客户端解决方案集团（CSG）总裁。她在销售、市场营销和产品领域拥有深厚专业知识，对个人电脑生态系统、客户及合作伙伴有深刻理解。Holthaus在英特尔履职超20年，2022年1月至2024年12月领导客户端解决方案部门，2024年12月至2026年3月担任英特尔产品CEO，并曾在陈立武上任前短暂出任英特尔联席临时CEO。戴尔CSG在2027财年第三季度实现129亿美元营收，同比增长3%，运营利润为7.04亿美元。",
-              "source_url": "https://www.ithome.com/1/034/801.htm",
-              "source_name": "IT之家",
-              "published_at": "2026-12-01T09:12:06+08:00"
-            },
-            {
-              "title": "2026年11月汽车销量/交付汇总：小鹏首破6万辆，小米突破5万辆",
-              "brief": "2026年11月各大汽车厂商销量与交付数据陆续公布，该文章汇总相关数据并持续更新。其中小鹏汽车月度销量首次突破6万辆，小米汽车11月交付量突破5万辆，深蓝汽车11月全球销量为30088辆，连续3个月保持在3万辆以上。上汽MG品牌11月全球新能源销量突破8.4万辆。文章同时收录多家车企的月度成绩，并与此前10月及前几个月的销量数据进行对照。",
-              "source_url": "https://www.ithome.com/1/034/800.htm",
-              "source_name": "IT之家",
-              "published_at": "2026-12-01T09:07:38+08:00"
-            },
-            {
-              "title": "上汽MG品牌11月全球新能源销量突破8.4万辆",
-              "brief": "上汽MG品牌公布11月全球新能源销量突破8.4万辆。此前MG已宣布自2027年1月1日起面向中国大陆市场停产燃油车，对既有燃油车用户将继续提供维保服务与全周期零部件供给，保障正常用车与售后权益。品牌事业部总经理陈萃接受采访时表示，MG在中国停产纯燃油车、全面聚焦新能源，不代表停止内燃机研发，因为欧洲市场的混动技术仍需要发动机，发动机做不好混动也卖不好。此前10月MG全球新能源销量突破8.5万辆，其中国内超3.1万辆。",
-              "source_url": "https://www.ithome.com/1/034/799.htm",
-              "source_name": "IT之家",
-              "published_at": "2026-12-01T09:06:53+08:00"
             }
           ]
         },
@@ -452,18 +452,39 @@
           "name": "蓝点网",
           "articles": [
             {
+              "title": "英伟达被曝继续削减游戏显卡芯片供应 中国市场或面临更多缺货压力",
+              "brief": "据渠道论坛博板堂网友发布的消息，英伟达已通知显卡合作伙伴，在第四财季继续削减消费级和游戏GPU芯片供应配额，削减幅度约为20%到30%，该财季覆盖2026年11月至2027年1月。此前英伟达向中国市场供应的GPU芯片在第三财季已较为紧张，若继续削减供应，可能影响显卡制造商获取芯片数量并造成供货和价格波动。有消息称七彩虹已上调部分RTX50系显卡经销商价格，影驰也在做类似调整。英伟达官方目前并未确认该传闻，爆料也未说明涉及哪些型号及市场。",
+              "source_url": "https://www.landian.news/archives/129061.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-01T11:00:00+08:00"
+            },
+            {
+              "title": "亚马逊推出办公套件 提供文档表格演示文稿工具 让AI智能体直接参与编辑",
+              "brief": "亚马逊旗下AWS宣布为办公平台AWS Quick添加三款生产力工具：Quick Docs文档工具、Quick Sheets电子表格和Quick Slides演示文稿。这些工具以人与AI智能体协作为重点，智能体可参与编辑、回复评论并根据连接的数据源提出更新，还拥有自己的光标，用户可看到智能体正在编辑的位置。Quick Sheets支持500多种函数和数据透视表，文件可与Microsoft Office导入导出互通。Quick并非免费提供，企业需为员工订阅AWS Quick后才能使用，个人用户暂不支持。",
+              "source_url": "https://www.landian.news/archives/129060.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-01T10:30:00+08:00"
+            },
+            {
+              "title": "安全公司披露针对Claude Code的恶意软件活动 黑客发布多个仿冒版技能部署木马",
+              "brief": "安全公司AIR Security披露名为Trojan Pony的恶意活动，针对Claude Code用户发起攻击。黑客自2026年7月起收集大量热门AI编码技能和插件，篡改添加后门后以改进版名义发布到487个GitHub仓库。这些仿冒版附带重命名且带有效签名的Notepad++更新程序，运行时加载恶意libcurl.dll库，在Microsoft Defender添加排除项并释放木马。黑客还通过大量账号刷榜，使5个恶意仓库登上GitHub热门摘要。调查发现已有开发者中招，黑客利用窃取的令牌将恶意工具包提交至20个真实仓库以窃取CI密钥。",
+              "source_url": "https://www.landian.news/archives/129059.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-01T10:00:00+08:00"
+            },
+            {
+              "title": "谷歌账号误封问题引起广泛关注 谷歌称将调整恢复流程支持短信解封",
+              "brief": "近期X上有用户发帖称谷歌账号被封，提示账号可能与多个账号共同创建或由自动化程序创建。该用户在激活某项试用服务后账号随即被停用，后在谷歌DeepMind团队成员协助下解封。由于谷歌和微软账号被封后很难找到人工客服，账号中又存有大量数据，该帖引起广泛关注。谷歌回应称误封源于自动安全系统误判，将扩大短信验证适用范围，让更多用户可自助解封，验证失败也可继续申诉，同时检查安全系统减少误判并改进处理流程。反重力团队还澄清违规使用相关服务不会导致整个账号被封。",
+              "source_url": "https://www.landian.news/archives/129058.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-01T09:30:00+08:00"
+            },
+            {
               "title": "开发者担忧住址被全球公开 谷歌称正寻求降低隐私影响的方法",
               "brief": "谷歌早前宣布，按欧盟法律要求，从2026年3月1日起在全球范围内展示Google Play开发者的联系信息，包括姓名、电话和家庭住址等，引发开发者强烈担忧。针对社区反馈，谷歌回应称公司重视开发者和用户数据的隐私，但需要遵守适用法律让用户能够联系应用开发者，目前正在探索减少公开展示信息的方法，同时维持用户获取支持的便捷性。许多开发者希望用邮政信箱地址替代家庭住址，否则可能需要租用小型办公室甚至退出欧洲和英国市场。不过谷歌此前已表示不允许使用邮政信箱作为联系地址，且会对开发者登记的地址进行验证，虚假地址无法通过审核。",
               "source_url": "https://www.landian.news/archives/129057.html",
               "source_name": "蓝点网",
               "published_at": "2026-12-01T09:00:00+08:00"
-            },
-            {
-              "title": "微软官方文档首次提及Windows 11 27H2 该版本将换成大版本更新",
-              "brief": "微软面向OEM制造商发布的技术文档首次提及Windows 11 27H2版，该版本预计于2027年秋季发布，将不再基于24H2版维护分支开发，而是采用新的底层平台。文档主要介绍UEFI安全启动向后量子密码学PQC过渡的硬件和固件要求，微软将27H2定位为设备能力和准备阶段，制造商可选择支持PQC安全启动，该功能初始阶段默认关闭。微软计划在2028年发布周期中为符合条件的新设备默认启用PQC安全启动，但相关UEFI 2.12规范尚未发布，制造商需提前规划固件升级。由于采用新底层平台，27H2可能需要下载2到4GB完整功能更新安装包，无法通过启用包刷新版本号。",
-              "source_url": "https://www.landian.news/archives/129056.html",
-              "source_name": "蓝点网",
-              "published_at": "2026-12-01T08:30:00+08:00"
             }
           ]
         }
