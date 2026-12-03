@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T19:22:41.568323+08:00",
+  "generated_at": "2026-12-03T21:22:45.671938+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "Proton Mail iPhone 版新增加密邮件全文搜索功能",
+              "brief": "Proton Mail 正在其 iPhone 和 Android 应用中推出邮件内容搜索功能，用户从此不仅可以搜索主题和发件人，还能搜索邮件全文。搜索索引存储在本地设备上，因此 Proton 仍然无法读取邮件内容，加密特性得以保留。该功能默认关闭，用户可在应用设置中开启“邮件内容搜索”。Proton 表示，当用户退出登录或卸载应用时，搜索索引将被删除，进一步保障隐私安全。",
+              "source_url": "https://www.macrumors.com/2026/12/03/proton-maili-iphone-app-encrypted-search/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-03T21:00:20+08:00"
+            },
             {
               "title": "苹果等科技巨头联合敦促尽快采用后量子加密",
               "brief": "苹果、亚马逊、Anthropic、谷歌、Cloudflare、微软、OpenAI和甲骨文深夜发布联合声明，敦促各组织尽快采用后量子加密技术。这些公司强烈支持美国政府的指导，呼吁组织迁移至美国国家标准与技术研究院（NIST）后量子密码学标准并加速实施。此前美国国家安全局宣布，领先AI公司的某些发现对保护敏感信息的密码系统构成重大威胁。不过国安局与国家网络主管办公室、CISA联合发布的第二份声明表示，近期进展并不构成即时和广泛的威胁。Cloudflare首席执行官普林斯提醒不要忽视或低估此事，并称任何使用RSA或椭圆曲线加密的系统都可能受影响。这类公钥加密广泛用于HTTPS、SSH连接、网站证书、软件签名以及支付和身份系统。苹果已在多个平台部分功能中采用后量子加密技术。",
@@ -35,13 +42,6 @@
               "source_url": "https://www.macrumors.com/2026/12/02/instagram-cracking-down-ai-content-labeling/",
               "source_name": "MacRumors",
               "published_at": "2026-12-03T06:12:02+08:00"
-            },
-            {
-              "title": "iPhone Duo 屏幕问题频发，苹果零售店维修零件短缺",
-              "brief": "据彭博社报道，由于大量 iPhone Duo 出现屏幕问题，苹果零售店的维修替换零件出现短缺。苹果本周向零售员工发送备忘录，告知组件短缺问题预计将很快解决。除制造缺陷导致部分 iPhone Duo 在发布后不久出现显示屏损坏外，员工还发现铰链顶起屏幕、机身错位等问题。由于 iPhone Duo 的屏幕与铰链和电池相连，屏幕碎裂时需更换铰链、两块电池、内屏及磨砂显示覆盖层。上周苹果开始维修受损屏幕而非整机更换，但在零件短缺情况下，苹果允许零售员工在店内缺少维修零件时提供替换设备或全新零售机，部分客户可能需要等待补货。目前 iPhone Duo 整体库存正在改善，现有订单可在月底前送达。",
-              "source_url": "https://www.macrumors.com/2026/12/02/iphone-duo-repair-parts-shortage/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-03T05:00:00+08:00"
             }
           ]
         },
@@ -89,6 +89,13 @@
           "name": "9to5Google",
           "articles": [
             {
+              "title": "Gemini 4 Neon 让谷歌在 AI 竞赛中强势翻盘",
+              "brief": "谷歌的 Gemini 4 Neon 作为其 AI 产品线中的中端模型，近期热度迅速攀升。早期好评主要集中在其写作质量，以及在与 supposedly 更强模型对比中的出色表现。如今更值得关注的问题是它是否足够可靠，能够被企业广泛采用。Replit 总裁 Michele Catasta 宣布已将 Neon 设为全公司员工的默认模型，称其为构建 Replit 和运营业务的日常工具。OpenRouter 也表示用户一天内在谷歌模型上的支出首次超过 Anthropic。过去一周，Neon 在封闭模型排行榜上的使用量增长 302%，抢占了 OpenAI GPT-6 系列等热门模型的份额。其吸引力在于全面均衡：价格相对亲民、速度极快、智能水平出色，且表达自然不做作。",
+              "source_url": "https://9to5google.com/2026/12/03/gemini-4-neon-has-google-going-from-cooked-to-cooking/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-03T20:00:00+08:00"
+            },
+            {
               "title": "谷歌解释渐变重设计如何聚焦“能量”概念",
               "brief": "谷歌详细介绍了其十年来的最大规模设计改版，目标是在AI时代更新全球品牌形象，同时保留用户信任的熟悉感。随着产品具备推理、合成和实时生成能力，谷歌以“能量”作为统一隐喻，使用半透明层次、明亮色彩和响应式渐变，在软件聆听、推理并准备提供帮助时发出信号。示例包括打开Gemini应用、AI Mode加载指示器和圈选搜索。在搜索、文档等工具类应用中，谷歌只在真正有用时才提示智能辅助功能；而在以对话为主的Gemini应用中，能量成为模型前沿能力的表达，设计上采用去容器化、轻量图标和柔和灰度框架。色彩方面，谷歌将核心品牌色与高亮度色彩搭配，进行色相偏移：红色转为暖粉色，蓝色偏向电光青色。Gmail评测中，色相偏移的蓝色获得用户积极评价。",
               "source_url": "https://9to5google.com/2026/12/02/google-gradient-redesign/",
@@ -115,19 +122,19 @@
               "source_url": "https://9to5google.com/2026/12/02/android-17-december-pixel-update/",
               "source_name": "9to5Google",
               "published_at": "2026-12-03T03:23:22+08:00"
-            },
-            {
-              "title": "谷歌计算器 10.0 开始在安卓上推出货币与单位换算功能",
-              "brief": "谷歌计算器 10.0 版本正在向安卓设备推送，带来货币与单位换算功能。新版界面在键盘左上角以三个按钮取代原有的展开/收起图标，分别为基础计算、科学计算和单位换算三种模式。科学计算模式保持不变，仍提供高级运算、三角函数和对数等功能。单位换算支持超过 130 种全球货币，汇率由 Google Finance 实时提供。用户在类别菜单中选择“货币”后，可设置基准货币和目标货币，并配有国旗表情符号，谷歌会根据当前位置自动设定基准货币。点击胶囊即可快速更改，下滑可手动刷新汇率并显示更新时间。其他换算类别包括长度、重量、温度、体积、速度、时间、面积、数据、燃料、功率、能量、压强、角度和力等。",
-              "source_url": "https://9to5google.com/2026/12/02/google-calculator-10-0-convert/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-03T03:03:54+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "AMD悄然推出七款Ryzen 8000系列新处理器",
+              "brief": "AMD未做任何宣传，在其官网新增七款Ryzen 8000桌面系列处理器，延续了2024年1月发布的Zen 4产品线的生命周期。据Wccftech报道，七款新芯片均带有\"95\"型号后缀，时钟频率比对应旧型号低100 MHz。以旗舰Ryzen 7 8695G为例，其规格与现有Ryzen 7 8700G几乎相同，仅基础和加速频率降低100 MHz。型号后缀规则延续：G型号配备集成显卡，GE型号TDP更低，F型号 lacking集成显卡。产品页面列出了盒装和散装部件编号，但AMD尚未公布零售或OEM渠道的上市信息，公司同时列出了PRO品牌版本，包括Ryzen 7 PRO 8695G。",
+              "source_url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-03T20:15:38+08:00"
+            },
             {
               "title": "亚马逊刷新史上最大发射合同纪录",
               "brief": "亚马逊与蓝色起源宣布一项协议，将由新格伦火箭执行120次发射，将超过5000颗下一代宽带卫星送入轨道，发射任务计划于2029年开始。其中包括50次现有新格伦7×2火箭发射，以及70次尚未首飞的增强版新格伦9×4火箭发射，后者配备9台助推发动机、4台上面级发动机和更大的整流罩。此前亚马逊的发射订单共约100余次，涉及联合发射联盟、阿丽亚娜航天、蓝色起源和SpaceX等供应商，用于部署首代3200多颗卫星。新订单将覆盖第二代亚马逊Leo互联网卫星及面向移动服务的直连设备卫星的部署需求。亚马逊Leo副总裁巴迪亚尔表示，大型可重复使用火箭和专用基础设施将助力发射更大载荷、提高部署速度并降低长期成本。",
@@ -155,13 +162,6 @@
               "source_url": "https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-03T05:41:40+08:00"
-            },
-            {
-              "title": "法院强制Kalshi停止向未成年人提供体育博彩服务",
-              "brief": "纽约州法官下令Kalshi停止向21岁以下居民提供预测市场平台上的体育博彩服务。此前纽约州总检察长起诉Kalshi违反州赌博法，允许18至20岁的年轻人下注。据报道，纽约市18至20岁居民今年在Kalshi上损失约900万美元。法官克雷恩指出，年轻用户的损失与其人数不成比例，因此颁布临时限制令，禁止Kalshi向21岁以下用户开放体育相关事件合约。该禁令仅适用于位于纽约州的用户，且为临时措施。若Kalshi无法在诉讼中胜诉，可能将完全停止向纽约人提供体育博彩。尽管特朗普政府曾介入试图阻止纽约执行其赌博法，Kalshi目前在该案中已遭遇显著失利。",
-              "source_url": "https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-03T04:35:19+08:00"
             }
           ]
         },
@@ -169,45 +169,59 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "爆料称Galaxy S27 Pro与Ultra将采用不同的隐私显示屏",
+              "brief": "有爆料称，三星Galaxy S27 Pro与Galaxy S27 Ultra将配备不同的隐私显示屏，Ultra机型可能因此获得优于Pro机型的体验。爆料者Lanzuk对该消息给出60%的可信度，因此尚不能确定。早期报道显示，S27 Pro在产品层级中可能低于S27 Ultra，其后依次为S27 Plus和标准版S27。随着2027年临近，S27相关爆料明显增多；上周已有Pro和Ultra机型的非官方上手视频流出，另有报道称三星可能将S27产量的70%集中于Pro和Ultra两款机型。",
+              "source_url": "https://www.androidauthority.com/samsung-galaxy-s27-ultra-pro-privacy-display-leak-3742553/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-03T20:40:46+08:00"
+            },
+            {
+              "title": "Verizon将5G覆盖扩展至纽约市关键地铁隧道",
+              "brief": "Verizon宣布将5G网络覆盖扩展至纽约市多条关键地铁隧道，乘客可在隧道内通话、观看视频、浏览网页和查询路线，无需等到列车抵达下一站。Verizon网络工程副总裁Dean Brauer表示，将5G引入这些主要地铁线路可提供客户期待的可靠性。不过在纽约地铁5G建设上，Verizon仍在追赶AT&T：后者已于2025年11月在G线部分路段启用5G，并于2026年3月将覆盖扩展至G线和4/5线的相同区段。曼哈顿区区长随后呼吁Verizon和T-Mobile在基础设施已就绪的隧道内开通服务，Verizon现已落实，T-Mobile尚未公开宣布类似计划。",
+              "source_url": "https://www.androidauthority.com/verizon-5g-nyc-subway-tunnels-3742558/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-03T20:10:30+08:00"
+            },
+            {
+              "title": "我在智能家居中把Google Assistant换成Gemini的实际体验",
+              "brief": "Gemini for Home已面向Google所有第一方智能音箱开放早期访问，包括初代Google Home、Nest Wi-Fi扩展点和Google Home Max等较老设备，但这三款产品无法获得Gemini Live功能。要体验包括Live在内的完整功能，需使用Google Home Speaker（2026）、第二代Nest Hub、Nest Audio、第二代Nest Mini、Nest Hub Max、第一代Nest Hub或第一代Home Mini等设备。第三方音箱方面，Google表示所有第三方音箱都将获得核心Gemini for Home功能，但推送时间未定，且专用Assistant功能可能丢失，包括Gemini Live支持。目前Insignia和联想部分设备已有确认升级，但推送并不一致。",
+              "source_url": "https://www.androidauthority.com/google-assistant-to-gemini-upgrade-3741873/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-03T20:00:17+08:00"
+            },
+            {
+              "title": "网页版Google Messages或将迎来新界面、RCS群组控制与@提及功能",
+              "brief": "网页版Google Messages可能获得全新界面，选中的对话会以蓝色胶囊形背景高亮显示，而非现有的灰色背景，新界面还采用更深的配色，但暂无法在浅色模式下启用。新配色也延伸到“开始聊天”按钮，Google Messages品牌标识在深色模式下仍保持彩色，而当前界面中该标识为白色。此外，X用户@LinkofHyrule89分享的截图显示，Google正为网页版准备多项新功能：可通过群组详情页的三点菜单将成员移出RCS群聊、可重命名群组（名称上限100字符）、支持冒号前缀的emoji自动补全，以及群聊中的“@提及”功能。",
+              "source_url": "https://www.androidauthority.com/google-messages-web-new-ui-rcs-group-controls-3742511/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-03T19:47:35+08:00"
+            },
+            {
               "title": "独家：三星正为人像视频模式带来重大升级",
               "brief": "Android Authority 从代码中发现三星正在为人像视频模式开发名为 Cinematic look 的新功能。该功能将把 Pro 视频模式已有的 24fps 录制扩展到人像视频，代码中出现前后摄 1080p 和 4K 分辨率下 24fps 的四种录制配置。选择 24fps 时，支持的设备会自动启用运动模糊，让画面中人物的移动呈现电影般的柔和效果。此外，三星还准备为人像视频推出单独的电影感色彩预设，让用户无需在 Log 格式下剪辑也能获得类似电影的色调风格。",
               "source_url": "https://www.androidauthority.com/samsung-portrait-video-cinematic-look-3742516/",
               "source_name": "Android Authority",
               "published_at": "2026-12-03T19:15:01+08:00"
-            },
-            {
-              "title": "官宣：小米 18 将于本月发布，配备两颗 2 亿像素摄像头",
-              "brief": "小米官方确认小米 18 标准版将于本月发布。消息称该机将搭载两颗 2 亿像素摄像头，配置预计与小米 18 Pro 的主摄和潜望长焦传感器大体一致。相比之下，小米 17 标准版采用 5000 万像素 1/1.31 英寸主摄和 5000 万像素 2.5 倍长焦，因此小米 18 在分辨率上有明显提升。2 亿像素传感器对远距离变焦尤其有用，理论上可实现约 10 倍无损分辨率拍摄。其他规格尚未公布，预计搭载骁龙 8 Elite Gen 6 芯片，国际上市时间或要等到 MWC 2027。",
-              "source_url": "https://www.androidauthority.com/xiaomi-18-launch-camera-details-3742507/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-03T19:06:20+08:00"
-            },
-            {
-              "title": "体验一周按键导航后，我可能再也不想回到手势操作",
-              "brief": "作者尝试将安卓导航方式从手势切换回三键按键，起初因肌肉记忆极难改变，简单操作都变得别扭，需要数小时才能适应。适应后他发现了按键的多项优势：操作精准，点击明确的图标比在边缘模糊区域滑动更可靠；不必与手机壳的凸起边缘搏斗；在使用 Phone Link 于 Windows 电脑上操控手机时，按键让镜像设备表现得像普通 Windows 应用，避免了此前用鼠标模拟滑动时反复失误的尴尬。作者认为按键导航体验出色，可能不会再换回手势。",
-              "source_url": "https://www.androidauthority.com/android-button-navigation-vs-gestures-2026-3741661/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-03T19:00:58+08:00"
-            },
-            {
-              "title": "调查显示用户压倒性支持 RCS 向第三方应用开放",
-              "brief": "Android Authority 的投票显示，绝大多数用户希望 Google 向第三方应用开放 RCS，而非仅限 Google Messages 使用。评论中不少用户表示因 RCS 只在 Google Messages 可用而被迫放弃 Textra 等喜爱的应用；GrapheneOS 用户则称该系统自建了 RCS 应用，但完全摆脱 Google 并不容易，开放 RCS 将简化这一过程。此外，不使用 RCS 的投票者比例约为 8.4%，高于希望 Google 继续掌控 RCS 的 6.7%。也有人认为 RCS 基本只是美国的关注点。",
-              "source_url": "https://www.androidauthority.com/google-open-rcs-apis-third-party-apps-poll-results-3742510/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-03T18:40:47+08:00"
-            },
-            {
-              "title": "实测骁龙 8 Elite Gen 6 与 Extreme 版：散热比以往更加关键",
-              "brief": "作者对比了骁龙 8 Elite Gen 6 标准版与 Extreme 版。两者 CPU 相同，均支持最高 4.0GHz 并配备 16MB Oryon Flex Cache，日常任务理论表现接近。差异集中在游戏与 AI：Extreme 版拥有面向 GPU 的 18MB 高性能内存（HPM）、GPU 内 AI 专用 Matrix 核心、Adreno Neural Fusion、更高的 8K60/4K240 慢动作录制以及 APV 和 VVC 编解码支持。不过 HPM 和 Neural Fusion 都需要游戏专门适配才能发挥效果，散热表现对实际性能更加关键。",
-              "source_url": "https://www.androidauthority.com/snapdragon-8-elite-gen-6-vs-extreme-benchmarks-3737723/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-03T18:00:21+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "Character.AI 达成协议出售剩余品牌与业务",
+              "brief": "Character.AI 于十月申请破产后，宣布已将自己出售给名为 Smirks and Pangs Acquisition LLC 的神秘公司，交易包括超过3200万美元现金及其他对价。此外，迪士尼旗下一关联公司以2000万美元成功竞得部分资产，包括某些知识产权的非独占永久许可。交易仍需满足交割条件并获法院批准。公司强调儿童用户数据不在出售范围内，此举旨在回应42位州总检察长对敏感数据可能落入第三方的担忧。公司表示这不是向数据买家出售用户数据，未成年用户账号及相关数据不会转移给新买家。",
+              "source_url": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-03T20:31:32+08:00"
+            },
+            {
+              "title": "美国议员称英伟达律师证词与黄仁勋完全矛盾",
+              "brief": "英伟达总法律顾问蒂姆·特特在众议院外交事务委员会和中国委员会的闭门作证中，被共和党议员马斯特指其说法与首席执行官黄仁勋的证词完全矛盾。议员称特特回答坦诚，而黄仁勋则表现出故意视而不见。令议员惊讶的是，特特透露被美情报机构怀疑为中国间谍的Megaspeed高管黄爱丽丝曾主动向黄仁勋求职政府关系职位，而黄仁勋此前未提及此事。特特还称公司此前无人真正负责合规事务，且不知英伟达对运往中国的H200芯片做过任何出货后核验，无法确认芯片未被转移至中国实体。",
+              "source_url": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-03T19:37:02+08:00"
+            },
             {
               "title": "英伟达CEO黄仁勋出席参议院听证会 实时更新",
               "brief": "英伟达CEO黄仁勋将于周四上午出席美国参议院银行委员会的听证会，就导致其短暂离任的相关事件接受质询。自重新担任CEO以来，黄仁勋鲜少公开表态，仅在本周于华盛顿特区举行的GPU技术大会上向少数媒体和与会者发表讲话。他在一份事先准备的声明中表示，自己不认为曾向Alice Huang分享敏感信息，并称英伟达遵守了国家安全法律，从未向其认为可能将芯片转售至中国的客户出售受限芯片。黄仁勋还可能介绍公司在治理结构上的调整，包括新设首席合规官以及全球情报与国家安全副总裁等职位。两党议员均批评黄仁勋及其仓促复职，听证会能否平息质疑尚不明朗。听证会定于美国东部时间上午10点开始，并进行网络直播。",
@@ -228,26 +242,19 @@
               "source_url": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
               "source_name": "Engadget",
               "published_at": "2026-12-03T16:32:47+08:00"
-            },
-            {
-              "title": "加州起诉 Kalshi 非法运营体育博彩平台",
-              "brief": "加州总检察长罗布·邦塔宣布，该州正起诉预测市场平台 Kalshi，指控其运营非法体育博彩平台并规避加州对赌博的监管权限。加州法律禁止体育博彩，诉讼认为 Kalshi 的事件合约实质上等同于赌博。诉讼详细说明了在 Kalshi 购买事件合约的过程与下注体验高度相似，其运作方式与体育博彩庄家无异；用户就运动员在体育赛事中的表现下注的行为实质上就是博彩。邦塔表示，将非法体育博彩包装成预测市场并不能使 Kalshi 的运营合法化，加州制定体育博彩法律旨在保护消费者、促进公共安全并确保相关活动在负责任的监管框架内运行。",
-              "source_url": "https://www.engadget.com/2334382/california-is-suing-kalshi-for-illegal-sports-gambling-platform/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-03T07:28:42+08:00"
-            },
-            {
-              "title": "多城弃用其监控摄像头后，Flock 裁员超四分之一",
-              "brief": "Flock Safety 宣布裁员28%，联合创始人称过去一年是公司迄今最具挑战的一年。据 Wired 报道，此次裁员超过350个岗位，比10月传出的约270人（18%）规模更大。CEO 兰利与首席人事官托德在致员工信中表示，因今年增长放缓，公司需降低人力成本。Flock 及其监控摄像头在美国遭到广泛反对，这类设备能追踪的信息远不止车牌。电子前哨基金会和美国公民自由联盟等组织长期批评自动车牌识别系统，指其侵犯隐私、构成大规模监控，且数据几乎不受监管即可被执法机构查询。据记录，相关系统被滥用或导致执法失误的案例已近300起。",
-              "source_url": "https://www.engadget.com/2334277/flock-cuts-over-a-quarter-of-its-workforce-after-many-cities-ditch-its-despised-cameras/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-03T05:43:33+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "2026年证明Windows无法成为Xbox",
+              "brief": "The Verge高级编辑Sean Hollister发表评论称，过去一年微软曾尝试将Windows打造为类似Xbox的统一游戏平台，外界一度认为Windows与Xbox的融合是未来方向，但2026年的种种进展表明这条路已难以为继。文章指出，Steam Deck、ROG Ally等掌上PC的兴起改变了游戏格局，微软的混合战略未能达到预期，Windows在游戏体验的整合与简化方面仍然力不从心，无法真正扮演Xbox的角色。",
+              "source_url": "https://www.theverge.com/games/1048947/windows-is-not-future-of-xbox-editorial-2026-helix-ally",
+              "source_name": "The Verge",
+              "published_at": "2026-12-03T07:00:00-05:00"
+            },
             {
               "title": "Anthropic、OpenAI 等科技巨头敦促各机构紧急升级高级加密标准",
               "brief": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文等美国主要科技公司发布联合声明，呼吁各机构在其系统中迅速采用高级加密标准，以应对人工智能带来的日益演变的威胁。该声明呼应了美国政府及美国国家安全局（NSA）的警告，后者指出近期发现对保护敏感数据和基础设施的密码系统构成重大威胁。各公司强烈支持美国政府发布的指导意见，敦促各机构迁移到美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准所规定的算法。",
@@ -275,13 +282,6 @@
               "source_url": "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs",
               "source_name": "The Verge",
               "published_at": "2026-12-02T18:04:30-05:00"
-            },
-            {
-              "title": "Google Meet 推出新的“正在采集”徽章，提示通话正在录制",
-              "brief": "谷歌正在为 Google Meet 通话添加一个醒目的“正在采集”（Capturing）徽章，用于提示录制或转录等功能正在使用。谷歌在博客文章中详细说明，为了让用户更清楚地了解会议正在被采集，网页版 Google Meet 将在通话窗口右上角引入统一的“正在采集”徽章。此前，当录制、转录或“帮我记笔记”等功能同时启用时，会显示多个独立徽章。更新后，各功能启用时指示会短暂展开，随后合并为一个“正在采集”徽章。用户可将鼠标悬停在徽章上，打开“会议活动”面板查看当前正在使用的功能，其中还可能包括符合条件的第三方 Media API 集成。该功能即日起快速发布推出。",
-              "source_url": "https://www.theverge.com/tech/1049126/google-meet-capturing-badge-call-recorded-transcribed",
-              "source_name": "The Verge",
-              "published_at": "2026-12-02T17:02:39-05:00"
             }
           ]
         }
@@ -334,39 +334,39 @@
           "name": "cnBeta",
           "articles": [
             {
+              "title": "《GTA6》PC移植项目遭遇变故 创始人被曝遭逮捕",
+              "brief": "据消息人士在X平台发布的信息，《GTA6》非官方PC移植项目Leonida Legacy的创始人Orkan据称已被警方逮捕，项目开发宣告终止。网上还流传出一份Discord公告和一段Snapchat视频，视频似乎拍到德国警察进入一处公寓的画面，但未说明逮捕原因。据称，Orkan发现了Anthropic旗下Claude Opus 5.5的一个漏洞，可免费获取几乎无限量的AI Token，因此面临高达60万美元的索赔。不过，Anthropic和相关执法部门均未公开证实这些说法。Orkan此前表示此事与Rockstar Games毫无关系，并暗示项目不会继续开发。社区中也有人对消息真实性表示怀疑，有人认为逮捕确实发生，也有人猜测这可能只是项目方结束开发的借口。",
+              "source_url": "https://www.cnbeta.com.tw/articles/game/1589176.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-03T20:47:18+08:00"
+            },
+            {
+              "title": "有人烧纸车却“自己挪车”？蔚来：车辆全程驻车未移动",
+              "brief": "蔚来回应称，与用户沟通并核实了记录仪视频，整个过程中车辆始终处于驻车状态，并未移动。目前守卫模式识别到周边起火风险时，会通过车辆双闪和手机消息提醒用户，不会鸣笛；受现行法规限制，也不支持自主移车。据蔚来介绍，Cedar雪松1.6.0版本上线了车端部署多模态大模型的守卫模式，是行业首个同类功能。该模式可识别车辆周边起火、积水淹没等风险，积水告警时车辆会联动空气悬架升至最高，还支持对人员靠近、划车等十大类事件进行理解与总结。内部测试中水火灾害识别准确率超过99%，专项测试误报率低于0.0001%。蔚来与高通合作，通过模型量化、视觉Token压缩等技术压缩算力需求。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589174.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-03T20:46:58+08:00"
+            },
+            {
+              "title": "耿同学谈颜宁论文争议：身份越特殊越要说清楚",
+              "brief": "颜宁团队论文发表后，学术评论平台PubPeer出现6条匿名评论。有质疑称，正文主图1c与扩展数据图5e涉及相同的14组实验记录，404个对应数值中有380个完全一致，另有24个存在差异，部分数值出现增加或替换数字的情况，例如0.903766变为0.9903766、0.8954被替换为1。后续比对还发现部分曲线29个测量点中有28个完全相同，不同实验条件下的对照数据高度重合。“耿同学”表示，多组数据出现规律性差异，仅用巧合解释较为牵强，希望作者公开原始记录和处理方法，但他强调没有充分依据认定作者故意造假。他认为颜宁影响力较高，身份越特殊越要说清楚，有关机构应核查数据。截至目前，PubPeer页面尚无作者回复，Nature未发布更正或撤稿声明。",
+              "source_url": "https://www.cnbeta.com.tw/articles/movie/1589172.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-03T20:46:01+08:00"
+            },
+            {
+              "title": "洛克希德·马丁推出经济型远程打击导弹JASSM ACE",
+              "brief": "洛克希德·马丁推出经济型远程打击导弹JASSM ACE，与“快速打击”路线类似，是在成熟导弹基础上改造而来，降低采购门槛，尤其面向欧洲国家。JASSM ACE GL支持陆基、空基、海基多平台精确打击，计划适配模块化HIMARS FLEX车载发射装置。据称该导弹可搭载450公斤弹头，射程超过900公里。受俄乌战争和伊朗局势影响，防务企业订单量创新高，乌克兰的爱国者拦截导弹缺口尤为突出。洛克希德·马丁负责生产PAC系列拦截弹。公司介绍，JASSM的ACE版本通过替换高价零部件、接受部分性能妥协来压低成本，性能略有缩水但综合性价比依然很高，导引头和发动机均选用成本更低的方案。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589170.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-03T20:45:29+08:00"
+            },
+            {
               "title": "创意工作者反击AI数据抓取：RMIT推出免费网页扩展与机器无法读取的字体",
               "brief": "RMIT推出免费Chrome扩展Sans AI及配套字体，用户选中文字右键混淆后，页面显示正常，但字符代码被重排，AI爬虫和大语言模型抓取时只能得到乱码。该字体获澳大利亚编剧协会认可，参照Courier字体度量参数设计，不破坏剧本排版和时长预估，含395个字符并支持多种澳大利亚原住民语言。此举正值澳大利亚政府评估AI训练数据版权豁免之际，RMIT表示该工具旨在让创作者掌控作品被索引的方式，并引发关于AI时代同意与署名的讨论。",
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1589168.htm",
               "source_name": "cnBeta",
               "published_at": "2026-12-03T18:34:26+08:00"
-            },
-            {
-              "title": "技术爱好者用一周时间精简Windows 11 打造出仅900MB的极限镜像",
-              "brief": "一名Reddit用户耗时一周，利用离线DISM和NTLite工具精简Windows 11，打造出仅900MB的系统镜像。该系统剔除了Edge、Defender、OneDrive、应用商店等组件，在676MB内存的虚拟机中空闲占用仅463MB。作者还通过修改注册表绕过TPM等硬件检查，跳过微软账户登录。该项目获得称赞也引发批评：22H2已停止支持存在安全风险，禁用页面文件易导致内存不足崩溃。作者承认这仅是个人实验，并表示新版本因集成AI组件更难精简。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589166.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-03T18:33:55+08:00"
-            },
-            {
-              "title": "Windows死机蓝屏是谁设计的？微软老员工揭开真相：不是鲍尔默",
-              "brief": "微软资深工程师雷蒙德·陈澄清，鲍尔默撰写的只是Ctrl+Alt+Del的\"不快乐蓝屏\"提示界面，并非真正的蓝屏死机。Windows 3.1本身没有蓝屏死机，Windows 95的蓝屏报告的是可继续运行的内核错误。真正的蓝屏死机源自1993年Windows NT的崩溃屏幕，作者是约翰·维特，其颜色灵感来自他使用蓝底白字界面的工作环境。由于两者配色相似，误会长期流传。Windows 11 24H2此后重新设计崩溃屏幕，背景改为黑色，微软称新机制已将意外重启的停机时间缩短至约两秒。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589164.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-03T18:33:15+08:00"
-            },
-            {
-              "title": "伊朗威胁袭击美国海外数据中心 美国网民反讽\"不如打我们本地的\"",
-              "brief": "伊朗安全官员雷扎伊威胁称，若与美国再次爆发冲突，将打击美国海外经济目标，包括中东地区的人工智能数据中心，并声称这将引发比1929年大萧条更严重的美国经济危机。然而TMZ发布视频后，多数美国评论者反而支持其计划，希望打击目标位于美国本土，甚至有人贴出全美数据中心地图。海湾合作委员会六国约有115个数据中心，伊朗此前曾袭击亚马逊在巴林的数据中心，造成波及多个可用区的破坏，还曾威胁攻击阿布扎比由OpenAI和英伟达支持的\"星际之门\"项目。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589162.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-03T18:19:26+08:00"
-            },
-            {
-              "title": "格林斯伯勒警方称《GTA6》发售后 抢劫和打架报警各降50%",
-              "brief": "美国北卡罗来纳州格林斯伯勒警察局称，《GTA6》发售后当地抢劫和打架斗殴报警各下降50%，盗窃相关报警减少25%。游戏发售后美英数百万玩家待在家中，未去上学或上班，警方推测辖区玩家可能因忙于游戏而没出门惹事，但仅凭时间重合并不能确定因果关系。警局还向玩家道谢，感谢他们把时间花在游戏任务上。《GTA6》发售后成为全球表现最佳的娱乐作品，不过美国也有其他警察部门担心游戏推高犯罪率，已有一起个案与这种担忧相符。",
-              "source_url": "https://www.cnbeta.com.tw/articles/game/1589160.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-03T18:17:43+08:00"
             }
           ]
         },
@@ -374,45 +374,66 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "微软资深员工揭秘 Windows 蓝屏真正由谁编写、为何是蓝色",
-              "brief": "微软资深工程师 Raymond Chen 表示，外界流传的蓝屏由鲍尔默编写的说法并不准确。1992 年发布的 Windows 3.1 在程序停止响应时允许用户按 Ctrl+Alt+Del 调出蓝色界面，这段提示文本确实由鲍尔默编写，但由于当时系统仍在运行，只能称为“蓝色不愉快屏幕”。真正意义上的蓝屏死机出自 Windows NT，由约翰·格林编写，在系统遭遇无法恢复的错误时显示错误代码并要求重启。至于蓝色配色，前微软工程师大卫·普卢默调查发现，约翰当时使用的电脑和 SlickEdit 编辑器都是蓝底白字，他将这一风格沿用到崩溃界面。Windows 95 也采用蓝底白字显示内核错误，加上媒体错误关联，导致这段历史长期被混淆。",
-              "source_url": "https://www.ithome.com/1/036/559.htm",
+              "title": "2026 年 PlayStation 合作伙伴奖揭晓：《影之刃零》《生化危机：安魂曲》等获奖",
+              "brief": "索尼互娱举办 PlayStation Partner Awards 2026 Japan Asia，表彰日本及亚洲地区游戏厂商与开发者。《ARC Raiders》《红色沙漠》《生化危机：安魂曲》获大奖；《明日方舟：终末地》《鬼武者：剑之道》《数码宝贝物语时空异客》《仁王 3》《影之刃零》《识质存在》获合作伙伴奖；《eFootball》《异环》《漫威争锋》获持续运营游戏奖；《红色沙漠》《生化危机：安魂曲》获 PS5 Pro 整合奖；《Coffee Talk Tokyo》《静谧田园》获独立创作者奖；玩家选择奖前五名为《明日方舟：终末地》《异环》《鬼武者：剑之道》《红色沙漠》《生化危机：安魂曲》。",
+              "source_url": "https://www.ithome.com/1/036/610.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-03T18:58:25+08:00"
+              "published_at": "2026-12-03T21:11:31+08:00"
             },
             {
-              "title": "谷歌 Antigravity 开放中国香港、澳门地区，Gemini 4 模型权限与套餐挂钩",
-              "brief": "谷歌 Antigravity 现已向中国香港、澳门地区开放，香港用户可直连访问，无需更改账号地区。模型支持方面，Gemini 4 Hydrogen 面向免费版及 Google AI Plus 等套餐开放，而 Gemini 4 Carbon 和 Gemini 4 Neon 需要 Google AI Pro 或更高等级订阅。价格方面，Google AI Plus 港区月费 38 港币，约合 32.4 元人民币，可使用 Gemini 4 Hydrogen 但额度有限；月费 158 港币的 Google AI Pro 提供更高额度并支持 Carbon 和 Neon 模型；Ultra 套餐月费达 799 港币。此外，Anthropic 旗下 Claude 系列模型在香港仍存在地区使用限制，实际能否调用需以账号显示的模型权限为准。",
-              "source_url": "https://www.ithome.com/1/036/558.htm",
+              "title": "我国科学家量化证实全球临床试验资源分布不均，成果登上《自然》",
+              "brief": "研究团队分析了过去 25 年覆盖 180 个国家和地区的 78117 项随机对照试验，涉及 1.856 亿名参与者和 16 大类疾病，结合全球疾病负担数据系统分析全球医学证据分布不均的原因。研究发现临床试验资源长期集中于全球北方国家，以孕产妇和新生儿疾病为例，全球南方国家承担 98.4% 的疾病负担，但相关试验中 59% 的参与者来自全球北方国家。研究指出参与者分布失衡可能转化为临床证据鸿沟，加剧全球诊疗资源不平等，建议将更多资金用于提升研究能力、卫生基础设施和治理水平等跨疾病基础条件。成果于 12 月 3 日发表于《自然》。",
+              "source_url": "https://www.ithome.com/1/036/609.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-03T18:56:46+08:00"
+              "published_at": "2026-12-03T21:05:03+08:00"
             },
             {
-              "title": "墨西哥拟出台新规，要求 SpaceX 清理并运走火箭残骸",
-              "brief": "墨西哥拟针对 SpaceX 火箭残骸问题出台新规，要求该公司清理并运走坠落墨西哥境内的火箭残骸。墨西哥环境和自然资源部长阿莉西亚·巴尔塞纳本月 1 日在参议院接受问询后表示，该部门正会同外交部等相关机构推进协调机制，环境部门将负责评估相关环境损害。此前 SpaceX 火箭发射后残骸坠落墨西哥境内一事已引发墨方关注，相关部门已就此展开调查。此次拟出台的规定显示出墨西哥政府希望通过制度化的方式，明确 SpaceX 对火箭残骸清理和善后工作的责任，并对残骸坠落造成的环境影响进行评估和追责。",
-              "source_url": "https://www.ithome.com/1/036/556.htm",
+              "title": "技嘉 AORUS Z990 MASTER DUO X 主板亮相：2 内存插槽设计",
+              "brief": "技嘉预热了 AORUS Z990 MASTER DUO X 主板，采用双内存插槽设计，板上可见多条 PCIe 插槽、附独立散热器的主 M.2 盘位、80 Debug 灯等要素，还提供内存模组马甲和散热风扇。技嘉在预热中展示了太平洋时间 2027 年 1 月 5 日 16:00 的发布时点，较英特尔 CES 2027 主题演讲晚一个小时，届时技嘉预计将正式公布包括这款主板在内的英特尔 900 系主板阵容。",
+              "source_url": "https://www.ithome.com/1/036/608.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-03T18:37:54+08:00"
+              "published_at": "2026-12-03T21:04:28+08:00"
             },
             {
-              "title": "微信 iOS 版 8.0.81 全面适配 iPhone Duo，不再有黑边并支持液态玻璃",
-              "brief": "微信 iOS 版 8.0.81 全面适配苹果折叠屏手机 iPhone Duo。更新后，微信在聊天、朋友圈等大部分场景下不再出现黑边，显示效果更完整。针对折叠屏的外屏，原来的四个功能标签移至屏幕右侧，改为纵向排列，方便用户单手操作。此外，新版本还适配了液态玻璃设计语言，标签栏、返回按钮等界面控件采用悬浮式设计，视觉风格更加现代化。用户可在 IT之家微信号回复“微信”获取当前最新官方内部版微信下载。此次适配表明微信正加速跟进苹果折叠屏设备生态，为折叠形态下的交互体验进行专门优化。",
-              "source_url": "https://www.ithome.com/1/036/555.htm",
+              "title": "国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变",
+              "brief": "AI 伴侣聊天应用 Alien Chat 的大量用户与 AI 智能体聊天的内容被法院认定为淫秽物品，主要开发和运营者王某某、李某某于 2024 年 4 月被捕。2025 年 9 月，上海市徐汇区法院一审以制作淫秽物品牟利罪分别判处两人四年、一年半有期徒刑。一审认定被告人通过编写、修改系统提示词突破大语言模型的道德限制。终审判决刑期不变，罪名改为制作、传播淫秽物品牟利罪。判决书披露，该应用注册用户 11.6 万人，付费用户 2.4 万人，截至案发共收取会员充值费 363 万余元。",
+              "source_url": "https://www.ithome.com/1/036/607.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-03T18:32:25+08:00"
+              "published_at": "2026-12-03T21:04:21+08:00"
             },
             {
-              "title": "比特币大跌，13 个沉寂约 17 年、各含 50 枚 BTC 的地址今日被激活",
-              "brief": "比特币价格大幅下跌，今日已有 13 个分别内含 50 枚 BTC、沉寂约 17 年的地址被激活，同时还有一个内含 799 枚 BTC、沉寂 10.7 年的地址被激活。行情方面，比特币跌破 53,000 美元，约合 35.4 万元人民币，过去 24 小时跌幅扩大至 11%，创下 2024 年 10 月以来新低。另外，Anthropic 官网于当地时间 12 月 2 日发布公告，亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和 Oracle 共同发布联合声明，强烈支持美国政府发布的指导方针，呼吁各组织尽快采用美国国家标准与技术研究院提出的后量子密码学标准算法并完成迁移。美国国家安全局同日也公告建议立即转向后量子密码学技术，以保护国家安全系统。",
-              "source_url": "https://www.ithome.com/1/036/535.htm",
+              "title": "微软承认 Win11 更新引发 Autodesk 云端文件同步异常，Revit 文件可能无法正常打开",
+              "brief": "微软承认 Win11 24H2 或更高版本的更新导致部分用户使用 Autodesk Desktop Connector 同步云端文件时，文件内容无法读取。该工具可将 Autodesk Construction Cloud、BIM 360、Fusion 等云端服务集成到 Windows 文件资源管理器。当云端文件被更新为体积更大的新版本时，尽管同步可能显示成功，下载文件的部分内容实际无法读取，使用 Revit 等应用打开时可能出现文件损坏提示。微软解释问题与 Windows Cloud Filter API 及系统组件 cldflt.sys 有关，目前尚未提供正式修复方案，建议受影响企业用户联系商业支持团队并提交工单获取解决方案。",
+              "source_url": "https://www.ithome.com/1/036/606.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-03T18:20:04+08:00"
+              "published_at": "2026-12-03T20:55:15+08:00"
             }
           ]
         },
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "GTA 6开发者解释为何投票反对Rockstar工会协议",
+              "brief": "Rockstar员工就工会投票结果向彭博社解释了原因。投票以微弱差距否决了工会化方案，许多人担心加入工会后会失去GTA 6的个人奖金，因为高管告知员工，一旦工会化，公司在法律上将被禁止谈判个人奖金，只能集体谈判薪酬。尽管按英国法律Rockstar仍可向个人发放奖金，但如果工会随后开启集体谈判，这些奖金可能被视为绕过集体谈判的手段而引发争议。此外，部分员工认为IWGB工会对Rockstar态度过于敌对，且公司自过去过度加班时期以来已改善了工作文化。有员工表示，在Rockstar工作的17年里感到被尊重和重视，福利优厚，努力会得到回报。",
+              "source_url": "https://www.ign.com/articles/gta-6-rockstar-unionizing-why-vote-failed",
+              "source_name": "IGN",
+              "published_at": "2026-12-03T19:42:12+08:00"
+            },
+            {
+              "title": "《使命召唤：现代战争4》新地图竟只是一条走廊",
+              "brief": "12月4日随第一季Reloaded更新上线的《现代战争4》新地图Hallway名副其实，是一条酒店走廊，两队争夺这条直线空间中唯一的拐点控制权，占据中点即掌控比赛。玩家还可长按按钮呼叫无人战车。该地图已可通过私人对战提前体验，玩家纷纷分享片段。社区反应热烈，有人盛赞这种荒诞小地图，也有人调侃下一张地图将是带全天候播放列表的步入式衣柜。同时更新的还有Stairway楼梯地图，共七层配两部电梯，可从底层索降或滑降至顶，一层备有防暴盾供玩家依托掩护逐层推进。有报道称GTA 6发售后COD玩家数下降超40%。",
+              "source_url": "https://www.ign.com/articles/new-call-of-duty-map-is-single-hallway",
+              "source_name": "IGN",
+              "published_at": "2026-12-03T19:10:07+08:00"
+            },
+            {
+              "title": "索尼再推PS5系统更新，持续打击破解",
+              "brief": "索尼发布PS5系统软件更新26.08-14.40.00，体积1.267GB，官方补丁说明称进行了系统安全修复，并提升了系统性能与稳定性。近期PS5自制软件社区因发布多个固件版本的破解而成为焦点。9月底，一个支持运行7.00至13.60固件所有PS5主机的破解在社区引起轰动，意味着此前一周内未更新系统的全部PS5均可破解，这对索尼的PS5安全构成重大威胁，破解可能导致盗版游戏。随后部分游戏要求升级至14.00固件才能下载更新，社区随即开始针对新固件的破解工作。此次更新距GTA 6发售前一日推出的14.23更新仅数周，此前有知名黑客宣称已在14.22固件上首次转储游戏二进制文件。",
+              "source_url": "https://www.ign.com/articles/yet-another-ps5-system-software-update-goes-live-as-sonys-war-on-jailbreaks-continues",
+              "source_name": "IGN",
+              "published_at": "2026-12-03T18:44:00+08:00"
+            },
             {
               "title": "Rockstar曾考虑为GTA6设计第三位主角，粉丝疑似发现相关线索",
               "brief": "Rockstar Games一直对多主角设定情有独钟。GTA4通过本篇和两部DLC展现了三个主角的故事线，GTA5则让玩家可在三位主角间自由切换。据Slant杂志报道，Rockstar North联合工作室主管罗布·尼尔森透露，开发团队曾考虑在GTA6中再次采用三主角设定，他们各自过着相互关联但彼此独立的生活；也曾考虑回归早期GTA的单主角模式。最终，让两位主角成为情侣的想法成为决定性的灵感时刻，团队随即思考能否在GTA中讲好一个爱情故事。这意味着并非Jason、Lucia加神秘第三人，而是一套完全不同的角色设定。此前还有报道称，早期版本的GTA6曾计划让玩家在罪城与南美之间进行毒品走私。",
@@ -426,27 +447,6 @@
               "source_url": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
               "source_name": "IGN",
               "published_at": "2026-12-03T08:11:29+08:00"
-            },
-            {
-              "title": "Turtle Beach 在《GTA6》中举办寻宝活动 奖金高达2.5万美元",
-              "brief": "众多品牌纷纷借《GTA6》热度营销之际，游戏外设公司 Turtle Beach 推出了一项不同寻常的活动：邀请玩家在游戏中寻找与公司标志相似度最高的棕榈树。玩家拍摄游戏中棕榈树的照片并上传至 Turtle Beach 官网，系统会根据与标志的匹配程度打分。活动持续至12月10日，之后将由一名真正的树艺师评审最佳投稿并选出获胜者，奖金为2.5万美元现金。考虑到《GTA6》预售已达3250万份，首周PS5平台玩家达3900万，参赛竞争将十分激烈，但对玩家来说不失为一项有趣的支线任务。",
-              "source_url": "https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
-              "source_name": "IGN",
-              "published_at": "2026-12-03T07:18:43+08:00"
-            },
-            {
-              "title": "103岁老奶奶参加《铁拳8》比赛 对阵其他老年玩家",
-              "brief": "103岁的森下女士将参加专为老年人举办的游戏赛事。专注老年电竞赛事的 Care Esports 公司在 YouTube 视频中介绍了她，她将于12月6日参加第14届 Care Esports 杯《铁拳8》比赛。她主攻的角色是初登场于《铁拳2》的风间纯，这一角色并不容易上手，或许与她热爱花卉、曾从事插花的爱好有关。森下表示，这个年纪不奢求获胜，输赢都是乐趣，会尽力而为。养老机构负责人称赞她思维敏捷、判断清晰、生活独立，尝试格斗游戏后也觉得很有趣，希望她的挑战精神能鼓励更多人。",
-              "source_url": "https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens",
-              "source_name": "IGN",
-              "published_at": "2026-12-03T07:08:40+08:00"
-            },
-            {
-              "title": "治愈系宠物模拟游戏《金毛简单生活》 starring 真实小狗，灵感来自《女神异闻录5》",
-              "brief": "比利时独立工作室 Rablo Games 创始人 Pablo Coma 花费一年多时间拍摄自己饲养的真实金毛犬 Pichu 的日常生活，将其制作成宠物模拟游戏《金毛简单生活》，该游戏将于明年2月3日在 Steam 上发售，灵感部分来自《女神异闻录5》的社交培养系统。Coma 表示希望借鉴《女神异闻录5》的社交机制，但让玩家只与一个角色建立羁绊，即自己的狗。玩家可以提升 Pichu 的好感度、快乐、服从、敏捷、社交和信任等属性，解锁新地点、玩具和技能，还能通过 Nosebook 记录遇到的其他狗，收集50张照片组成贴纸相册。由于 Pichu 爱偷东西，它的偷窃事迹也被纳入游戏，玩家可选择没收赃物或任由它享用。Coma 拍摄时优先保证 Pichu 的快乐，他认为这正是游戏情感质感的关键。",
-              "source_url": "https://www.ign.com/articles/upcoming-cozy-pet-sim-stars-a-real-dog-and-was-inspired-by-persona-5",
-              "source_name": "IGN",
-              "published_at": "2026-12-03T05:29:26+08:00"
             }
           ]
         },
