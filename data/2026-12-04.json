@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T03:23:08.689725+08:00",
+  "generated_at": "2026-12-04T05:22:20.628176+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "部分 M5 Mac 存在 Studio Display XDR 问题",
+              "brief": "部分 M5 Pro、M5 Max 和 M5 Ultra Mac 用户发现，Apple Studio Display XDR 及其他 120Hz 以上显示器存在持续存在的 bug。当显示器设置为 120Hz 或更高刷新率时，在应用中滚动会出现轻微卡顿或不流畅现象。MacRumors 论坛用户自 8 月底以来一直在记录此问题，该问题也出现在 mini-LED 和 PROLED MacBook Pro、Mac mini 及 Mac Studio 上。部分用户还反映视频播放掉帧、窗口动画缓慢、光标移动延迟等问题。内置 MacBook Pro 显示屏滚动和动画正常，表明这可能是驱动或固件问题。有读者用 Xcode Instruments 测试发现 120Hz 下约 30% 的帧被丢弃，推测是激进的 GPU 电源管理设置所致，并制作了保持 GPU 活跃的工具作为解决方法。将刷新率设为 60Hz 时卡顿也会停止。Apple 已知悉该问题，正在调查能否修复。macOS 27、27.2 和 27.3 beta 更新均未解决此问题，问题根源尚不清楚。遇到问题的用户应通过 Feedback Assistant 向 Apple 提交报告。",
+              "source_url": "https://www.macrumors.com/2026/12/03/m5-mac-studio-display-xdr-issue/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-04T03:30:33+08:00"
+            },
             {
               "title": "网络周 iPhone 优惠：T-Mobile 可免费获赠 iPhone Duo",
               "brief": "T-Mobile 在网络周期间延续多项黑色星期五 iPhone 优惠，涵盖新推出的 iPhone 18 Pro、iPhone 18 Pro Max 和 iPhone Duo，这些优惠来自其全新改版的 T-Mix 无限流量套餐。在新套餐结构下，256GB 的 iPhone Duo 和 iPhone 18 Pro 均可免费获得，但前提是选择价格最高的 T-Mix 套餐并使用最多的 Picks 抵扣额度。此外还有其他选择：iPhone Duo 通过使用三个 Picks 并以旧换新，可获得最高 1200 美元的月度账单抵扣；使用一个 Picks 可获最高 830 美元抵扣。iPhone 18 Pro 和 Pro Max 在符合条件的 T-Mix 套餐上使用三个 Picks 可获得最高 1200 美元抵扣，需满足信用审核、任意状况旧机换购及新增语音线路，优惠以月度账单抵扣形式发放。老款机型方面，256GB iPhone 17e 有四款可免费获得，需在 T-Mix Standard 套餐上新增四条线路，每条线路每月 25 美元。",
@@ -42,6 +49,20 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "苹果指控爆料人Jon Prosser隐瞒证据，后者寻求推迟庭审一年",
+              "brief": "苹果就iOS 26液态玻璃设计提前泄露一事起诉Jon Prosser。据称Michael Ramacciotti在苹果员工Ethan Lipnik家中趁其不在，通过FaceTime向Prosser展示了未发布的iOS功能，Prosser录制后制作视频。诉讼期间Prosser未正式回应诉状，于2025年10月被登记缺席，后经协商于2026年6月撤销，他同意提交文件并接受质询。苹果在联合状态报告中指控Prosser隐瞒证据，Prosser一方则寻求将庭审推迟一年，并质疑相关信息已进入公共领域、不再属于商业秘密。",
+              "source_url": "https://9to5mac.com/2026/12/03/apple-accuses-jon-prosser-of-withholding-evidence-as-leaker-seeks-one-year-trial-delay/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-04T04:43:30+08:00"
+            },
+            {
+              "title": "iOS 27日历自然语言识别功能并非人人适用，关闭方法如下",
+              "brief": "iOS 27为苹果日历引入自然语言事件创建功能，用户只需用文字描述活动，应用即可自动识别并填写时间、地点、联系人等元数据，也可通过修改描述快速调整日程。不过这一AI功能并非适合所有人：启用时输入的标题会依据内容动态更新，识别出的细节以灰色高亮提示添加；若偏好传统方式，可在设置中前往应用、日历，关闭“识别事件详情”开关，此后标题保持原样，所有信息需手动填写。第三方应用Fantastical多年来一直提供更强大的同类功能。",
+              "source_url": "https://9to5mac.com/2026/12/03/apple-calendars-tentpole-ios-27-feature-isnt-for-everyone-heres-how-to-disable-it/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-04T04:05:05+08:00"
+            },
+            {
               "title": "iPhone 18：三大新升级即将到来",
               "brief": "据传闻，iPhone 18 将带来三项新升级。其一是续航提升：电池容量将从 iPhone 17 的 3692mAh 增至 4430mAh，加上更高效的 2 纳米 A20 芯片，电池表现有望再度跃升。其二是 A20 芯片：标准版 iPhone 18 将首次搭载非 Pro 版 A20 芯片，性能弱于 Pro 版，但相比 A19 仍有明显性能与能效提升，不过可能缺少双 16 核神经网络引擎，内存也更小。其三是 9GB 运行内存：比 iPhone 17 的 8GB 略有增加，或可支持 iPhone 17 无法运行的 iOS 27 高级功能。由于内存价格高涨，苹果可能因此放弃了 12GB 内存的计划。",
               "source_url": "https://9to5mac.com/2026/12/03/iphone-18-three-new-upgrades-coming-soon/",
@@ -61,26 +82,19 @@
               "source_url": "https://9to5mac.com/2026/12/03/daily-december-3-2026/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-04T01:43:34+08:00"
-            },
-            {
-              "title": "Sonos 为 iPhone 应用推出主屏幕小组件",
-              "brief": "Sonos 在其 iPhone 应用中推出了主屏幕小组件，提供三种类型：最近播放、Sonos 收藏夹和预设，每种均有小、中、大三种尺寸。最近播放组件可快速访问最近听过的内容，在最近使用的房间或固定房间按当前音量播放；收藏夹组件显示收藏列表顶部的内容，一键即可开始播放；预设组件则直接访问保存的预设，最多可显示 8 个项目，并按预设中的房间和音量播放。添加方法是在主屏幕长按空白处进入编辑模式，点按添加小组件并搜索 Sonos，选择样式后拖动放置即可。小组件还支持智能叠放，并可自定义固定到特定房间或包含分组房间。",
-              "source_url": "https://9to5mac.com/2026/12/03/sonos-brings-home-screen-widgets-to-its-iphone-app-heres-how-they-work/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-04T00:35:59+08:00"
-            },
-            {
-              "title": "优惠汇总：PROLED MacBook Pro 降价 1000 美元、iPad Pro 降 350 美元等",
-              "brief": "亚马逊重新上架了 PROLED XDR MacBook Pro 的大额优惠，16 英寸 M5 Max 版本配备 36GB 内存和 2TB 固态硬盘，原价 4799 美元，现价 3799 美元，直降 1000 美元。同时，多款 M5 MacBook Air 仍可享受 400 美元折扣：13 英寸 16GB/1TB 版本 1199 美元，24GB/1TB 版本 1399 美元，15 英寸 16GB/1TB 版本起价 1399 美元。iPad Pro 方面也有深度折扣，最便宜的机型降价 200 美元，13 英寸机型降价 350 美元。此外，OLED iPad mini 回到历史最低价，官方 Apple 运动表带最低仅售 12 美元。",
-              "source_url": "https://9to5mac.com/2026/12/03/deals-proled-macbook-pro-ipad-pro-macbook-air/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-04T00:22:31+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "传音Tecno新相机概念有望让未来手机更轻薄、影像更强",
+              "brief": "传音旗下品牌Tecno展示了多项全新手机影像技术概念。其一是One-Sensor全焦段架构系统，在旋转相机模组后方放置一颗1/1.56英寸2亿像素大传感器，通过转动即可搭配三颗不同镜头使用，既降低成本和模组体积，又能凭借更大的传感器提升进光量，效果可能优于荣耀Magic 9 Pro等采用多颗2亿像素传感器的机型。其二是单镜头全景系统，可在机身背部小凸起内实现类似Insta360的360度全景拍摄。其三是三重折叠长焦扩展器，利用多组反射镜将长焦镜头高度缩减66%，同时减轻镜头结构重量，让未来手机不再头重脚轻。目前Tecno尚未宣布搭载这些技术的量产机型。",
+              "source_url": "https://9to5google.com/2026/12/03/tecnos-new-camera-concepts-could-make-future-phones-lighter-thinner-and-more-powerful/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-04T05:19:03+08:00"
+            },
             {
               "title": "Googlebook 12月更新推送：新增48项功能与修复，指纹解锁体验提升",
               "brief": "Google开始推送Googlebook 12月更新，包含安全补丁、新功能和稳定性修复共48项。新功能包括：任务栏新增可折叠虚拟桌面切换器，支持实时桌面跟踪和编号命名；游戏控制器支持Game Controls映射，方便在Chromebook上玩触屏Android游戏；支持高质量AAC蓝牙音频串流。文本应用重新设计，加入工具栏和底部状态栏。文件应用可固定文件夹到侧边栏并连接SMB网络共享。所有指纹传感器固件更新，提升识别准确率、解锁速度和录入体验。除联想机型外，触控板减少打字时顶部边缘误触。版本CL3B.260622.301.R2搭载2026年12月安全补丁，现已推送。",
@@ -108,19 +122,33 @@
               "source_url": "https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/",
               "source_name": "9to5Google",
               "published_at": "2026-12-04T01:27:39+08:00"
-            },
-            {
-              "title": "Pixel Camera 11.3推送：快捷访问滑块重新设计，新增启动模式",
-              "brief": "Google正通过Play商店逐步推送Pixel Camera 11.3更新，面向旧款Pixel手机。本次最大变化是“快捷访问控制”重新设计：不再是简单的开关，新菜单允许用户将白平衡、曝光和阴影滑块安排在取景器左侧或右侧，界面也加入了数值显示，实现更精确的控制。偏好设置中的“快速访问”下新增“启动模式”，可选择点击主屏图标或双击电源键快捷方式时启动拍照或录像模式。此外，相机设置中的常规选项现显示“内容凭证”状态，自动为照片和视频添加内容凭证，标明是否为原创或经AI及非AI工具编辑。该功能此前首先在Pixel 10系列上推出。",
-              "source_url": "https://9to5google.com/2026/12/03/pixel-camera-11-3/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-04T01:25:02+08:00"
             }
           ]
         },
         {
           "name": "Android Authority",
           "articles": [
+            {
+              "title": "Googlebook 12月更新让 Glowbar Disco 动画整夜持续播放",
+              "brief": "Googlebook 12月更新（版本号 CL3B.260622.301.R2）带来多项改进。Linux 终端新增硬件 GPU 加速支持，但需要用户手动开启。系统文件应用增加了多项新功能，包括可将文件夹固定到侧边栏、支持浏览 SMB 网络共享，以及新增文件压缩选项。系统文本编辑器也获得关注，采用了全面改版的界面，新增启动行为、扩展的语法支持和整体大纲概览视图。最大的亮点是 Glowbar Disco 彩蛋，现在即使 Disco 应用不在前台运行，也能让自定义 Glowbar 动画持续播放。更新将在未来几天内逐步推送，用户可在设置中搜索更新并按提示安装，完整修复列表可查看谷歌发布的更新说明。",
+              "source_url": "https://www.androidauthority.com/googlebook-december-update-3742799/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-04T04:37:27+08:00"
+            },
+            {
+              "title": "Backbone 推出免费 PC Remote Play 应用，可将游戏串流至安卓和电视",
+              "brief": "Backbone 推出免费的 PC Remote Play 应用，支持将 PC 游戏串流到安卓手机、iOS 设备和电视上。移动端兼容性较广，可支持早在2014年发布的设备；电视端要求 tvOS 17.4 及以上版本，2015年的 Apple TV HD 也能使用；手机端则需 Android 11 或 iOS 17 及以上。使用时需在 Windows 电脑和电视或移动设备上分别下载应用，通过二维码或 PIN 码配对。应用可自动检测主流 PC 游戏平台，包括 Steam、Xbox 应用、Epic 商店、GOG、EA 和 Ubisoft Connect。该应用兼容 Backbone 手柄，也支持大多数蓝牙或有线手柄，甚至可将手机触摸屏变为控制器。缺点是 Windows 端需要 NVIDIA 或 AMD 显卡，Intel 显卡用户无法使用。",
+              "source_url": "https://www.androidauthority.com/backbone-pc-remote-play-app-launch-3742773/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-04T03:56:55+08:00"
+            },
+            {
+              "title": "Verizon 下调预付费套餐价格，推出45美元新无限套餐",
+              "brief": "Verizon 调整预付费套餐价格并推出新的45美元无限套餐。新套餐包含一定量的高速移动热点数据、墨西哥和加拿大境内无限通话短信和数据、面向200个国家的国际短信、Verizon 来电过滤功能以及三年价格保障。携号转网用户开启自动扣费可享每月30美元。现有 Unlimited 套餐自动扣费价降至每月50美元，提供无限高级数据、高速热点数据翻倍至10GB，以及500GB 云存储。Unlimited Plus 套餐降至每月60美元，提供最高10Mbps 的无限热点、墨西哥和加拿大无限通话短信和高级数据、10GB 国际高速数据和300分钟漫游，以及无限国际短信和国际通话选项。两个套餐均含三年价格锁定。此外，每月35美元套餐提供15GB 数据、无限通话短信、200国国际短信及墨西哥加拿大漫游。所有新套餐于12月3日周四起生效。",
+              "source_url": "https://www.androidauthority.com/verizon-new-unlimited-value-prepaid-plan-3742774/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-04T03:55:09+08:00"
+            },
             {
               "title": "Snapseed 正在开发收藏、五星评分和新搜索筛选功能",
               "brief": "Snapseed 正在开发心形收藏和星级评分功能，目前尚未上线。从现有进展看，用户未来可通过屏幕顶部新增的星形图标访问这些选项，点击后可为照片标记收藏或评一到五星。设置完成后，用户可在图库视图中查看收藏状态和星级。此外应用还将带来新的筛选选项，目前 Snapseed 筛选下拉菜单只有全部、相机和编辑三个选项，新系统上线后将新增底部筛选界面，允许只查看收藏照片或特定星级的照片。小于和大于选项意味着不仅可筛选最佳照片，也可筛选低星级照片。目前该界面仍需打磨，但功能思路值得期待。",
@@ -134,33 +162,19 @@
               "source_url": "https://www.androidauthority.com/meta-open-to-phone-like-device-muse-3742776/",
               "source_name": "Android Authority",
               "published_at": "2026-12-04T02:44:33+08:00"
-            },
-            {
-              "title": "Pixel 11 Pro 在亚马逊保持黑色星期五低价 749 美元",
-              "brief": "Google Pixel 11 Pro 在亚马逊延续黑色星期五促销价，售价 749 美元，维持在近期最低价位。Pixel 11 Pro 的新相机 Look 功能会在拍摄时将预设风格直接融入每张照片，而苹果 iPhone 18 Pro 的摄影风格则可在拍摄后更改，两者在照片风格使用方式上存在明显差异。目前 Android Authority 的读者投票正在就拍摄照片时更看重哪些方面征求意见，选项包括详细手动模式、即用预设、兼具预设与完整控制的方案，以及偏好 RAW 格式手动后期等，已有超过 840 人参与投票。",
-              "source_url": "https://www.androidauthority.com/pixel-11-pro-deal-2-3742649/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-04T01:49:37+08:00"
-            },
-            {
-              "title": "谷歌正在重新设计圈选搜索的截图处理方式",
-              "brief": "在 Google 应用 17.78.14.sa.arm64 版本中，安卓权威团队发现了圈选搜索界面新增专用截图按钮的线索。新按钮将取代底部工具栏中现有的歌曲识别快捷方式，翻译快捷方式保持不变。点击该按钮会立即截取整页截图并调出分享面板。与旧实现相比，旧版允许截取屏幕特定区域，新版则只能整页截图，这是一处退步，尤其系统原生截取整页截图本就很方便。但新版可直接进入分享面板，且不会在相册中留下截图副本，适合以分享为目的的截图场景。该功能仍在测试中，尚未大范围推送。",
-              "source_url": "https://www.androidauthority.com/circle-to-search-screenshot-shortcut-3742707/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-04T01:40:34+08:00"
-            },
-            {
-              "title": "YouTube TV 基础套餐涨价至每月 89.99 美元",
-              "brief": "YouTube TV 再次上调其基础套餐价格，月费涨至 89.99 美元。尽管主套餐涨价，其题材类套餐价格保持不变：新闻加娱乐、体育加新闻等捆绑套餐未受影响。其中体育加新闻捆绑套餐仍为每月 71.99 美元，新闻加娱乐捆绑套餐则保持在每月 62.99 美元。虽然价格持续上涨，YouTube TV 仍具备一定价值。作为流媒体直播电视服务，其基础套餐价格仍低于 Hulu Plus Live TV 的 99.99 美元月费，在同类直播电视服务中保持一定的价格优势，性价比尚存。",
-              "source_url": "https://www.androidauthority.com/youtube-tv-base-plan-price-hike-3742750/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-04T01:40:04+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "黄仁勋出席参议院银行委员会听证会的六大要点",
+              "brief": "英伟达CEO黄仁勋周四上午出席美国参议院银行、住房与城市事务委员会听证会，就他是否知情并允许受限AI芯片绕过美国出口管制流入中国接受质询。听证持续逾三小时，两党议员就其与中国疑似间谍Alice Huang的关系、对维吾尔种族灭绝的立场等几乎无所不问。多位参议员引用他2025年11月接受彭博社采访时称公司芯片“未被转移”至中国的说法，参议员沃伦反复提醒其已宣誓作证，并称他“向公众和投资者撒谎”。黄仁勋未直接回答是非，仅称“我的陈述是真实的”。",
+              "source_url": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-04T04:22:20+08:00"
+            },
             {
               "title": "Meta 不排除为 Muse AI 推出类手机设备",
               "brief": "Meta 首席技术官安德鲁·博斯沃思在彭博播客访谈中被问及公司是否会打造更大的带屏矩形设备时表示“我会考虑”。虽然这只是对假设问题的回答，但 Meta 内部战略转向更为显著：公司日益将 Muse AI 智能体视为一组设备生态的中心。除现有眼镜系列和新推出的 Muse Charm 外，该生态还可能包括智能手表、Portal 式智能显示屏，甚至类手机设备。博斯沃思称用户应以方便的方式与 Muse 互动，而非局限于单一产品。Reality Labs 首席设计官艾伦·戴也强调要打造多样化产品线，因佩戴设备时风格、时尚与选择变得十分重要。值得注意的是，多设备也意味着更多摄像头、麦克风等传感器。",
@@ -188,6 +202,20 @@
           "name": "The Verge",
           "articles": [
             {
+              "title": "OpenAI因气候污染问题被向联合国人权理事会投诉",
+              "brief": "一份提交给联合国人权理事会的最新投诉指控称，OpenAI未能防止其高耗能AI数据中心对气候变化造成的影响所引发的“人权损害”。投诉指出，OpenAI“未能采取充分行动来预防或减轻其活动和服务通过气候变化所导致的人权伤害”。投诉还提到，OpenAI计划在2030年前扩大数据中心容量，此举产生的气候污染量将相当于爱尔兰和挪威两国一年的总和，加剧气候灾害。该投诉虽不具法律约束力，但倡导者希望它能为未来针对AI公司的法律诉讼提供助力。",
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+              "source_name": "The Verge",
+              "published_at": "2026-12-03T15:22:46-05:00"
+            },
+            {
+              "title": "索尼开售翻新版PS5预订，两款机型12月18日上市",
+              "brief": "眼下想购买一台PlayStation 5作为节日礼物或体验《GTA VI》并不容易，第三方卖家往往抬高价格。索尼目前正接受翻新版PlayStation 5 slim主机的预订，提供数字版和光驱版两种机型。数字版售价499美元，附带红色手柄；支持光盘的版本售价549美元，附带黑色手柄。两款主机定于12月18日“发售”。对于一直抢不到PS5、又想省些钱的买家来说，这是一次难得的机会，建议尽早预订以免售罄。",
+              "source_url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+              "source_name": "The Verge",
+              "published_at": "2026-12-03T15:13:23-05:00"
+            },
+            {
               "title": "亚马逊和百思买推出“买二送一”视频游戏促销活动",
               "brief": "黑色星期五和网络星期一期间，游戏主机促销很少见，任天堂Switch 2只有50美元的优惠，索尼PS5和Xbox Series S/X基本没有折扣。不过，许多游戏在过去几天降到了新低价，部分仍在打折中。网络星期一过后，亚马逊和百思买正在开展竞争性的“买二送一”游戏促销活动，涵盖索尼、微软和任天堂主机的游戏，值得消费者关注。不过遗憾的是，两家零售商的促销中都不包含《GTA VI》。",
               "source_url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
@@ -207,20 +235,6 @@
               "source_url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
               "source_name": "The Verge",
               "published_at": "2026-12-03T12:42:52-05:00"
-            },
-            {
-              "title": "领英上仍存在大量AI生成的帖子",
-              "brief": "据彭博社报道，AI内容检测公司GPTZero的数据显示，其检测到的完全由AI撰写的领英帖子比例从3月的约30%跃升至7月的42%。这一增长发生在领英于5月宣布限制AI垃圾内容传播的政策之后。领英将该类内容定义为“表面听起来精美，但缺乏任何真正独特视角或实质内容的低努力AI生成内容”，并限制了此类帖子、评论和回复的可见度。领英强调，其关注重点不是内容的创作方式，而是内容是否有价值：反映真人视角的AI辅助内容是受欢迎的。",
-              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-              "source_name": "The Verge",
-              "published_at": "2026-12-03T12:30:05-05:00"
-            },
-            {
-              "title": "Aura最佳数码相框降价至历史新低，适合假日送礼",
-              "brief": "假日临近，如果还在纠结送父母什么礼物，Aura Carver数码相框是一个不错的选择。这款10.1英寸数码相框支持多人远程上传照片和视频，方便与远方的亲人分享生活点滴，且无需订阅费用。目前亚马逊上的白色版本售价119美元，优惠30美元，创历史新低。其他款式也在打折，包括黑白衬垫版本，采用纸质边框设计，外观更像传统相框，售价139美元，优惠40美元。兄弟姐妹可以共同出资购买这款礼物。",
-              "source_url": "https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale",
-              "source_name": "The Verge",
-              "published_at": "2026-12-03T12:30:00-05:00"
             }
           ]
         },
@@ -228,18 +242,39 @@
           "name": "Ars Technica",
           "articles": [
             {
-              "title": "共和党参议员叫停克鲁斯为FCC增补共和党人的计划",
-              "brief": "北卡罗来纳州共和党参议员托姆·蒂利斯对联邦通信委员会（FCC）提名人丹妮尔·图曼的确认程序提出搁置，使其无法被纳入参议院多数党领袖图恩正在筹备的100多名提名人打包快速确认方案，需另行单独投票。此前参议院商务委员会主席克鲁斯于11月18日以15票对0票通过图曼提名，民主党议员则抵制该投票，认为不应在跛脚鸭会期确认她，而应与填补FCC空缺席位的民主党提名人一同审议。参议院历来在委员会有多个空缺席位时同时批准两党提名人，以确保总统所属党保持3比2的多数席位。蒂利斯认同民主党立场，认为参议院应延续这一传统，并呼吁展现善意。此举可能阻止共和党在1月民主党接掌参议院前扩大其在FCC的多数优势。",
-              "source_url": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+              "title": "危地马拉丛林中发现两座完好无损的玛雅王室墓葬",
+              "brief": "考古学家在危地马拉丛林中发现两座距今约1650年的玛雅王室墓葬，有望解决玛雅历史上关键时期的一个长期争议。尽管20世纪70至90年代盗墓者曾肆虐该地区，这两座墓葬却未受扰动，考古队得以取出多件文化珍宝。争议焦点是公元378年前后发生的事件：来自特奥蒂瓦坎的军队攻击了古玛雅城市拉翁拉德兹，并扶植听命于特奥蒂瓦坎的新统治者。一派学者认为此后双方关系以贸易和外交为主，相对和平；另一派以考古学家埃斯特拉达-贝利为代表，认为特奥蒂瓦坎人反复残暴镇压玛雅人以强加其文化。新发现或为后者提供新证据。",
+              "source_url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
               "source_name": "Ars Technica",
-              "published_at": "2026-12-04T03:17:46+08:00"
+              "published_at": "2026-12-04T04:35:00+08:00"
             },
             {
-              "title": "不堪数据中心全天候噪音扰民，多户家庭起诉微软",
-              "brief": "新泽西州多户家庭起诉微软及其合作伙伴，称距住宅不足一英里的DataOne数据中心持续发出噪音，严重影响生活。居民埃尔南德斯称，自数据中心建成后，来自62台燃气发电机、排气系统和冷却风扇的24小时噪音震动摇晃墙壁和女儿的床，声音混合尖锐啸叫、引擎轰鸣、低频隆隆声和嗡鸣。他曾向县卫生部门投诉，但被告知无法处理；他尝试为女儿卧室隔音也未奏效。另一位原告艾尔住得更近，她的女儿有特殊需求，噪音让她无法再坐在门廊休息，连社区狗也受到惊扰。原告弗里曼说，她的狗不再在院子玩耍，只在室内来回踱步。居民们希望通过法院迫使企业解决噪音污染问题或停止运营。",
-              "source_url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+              "title": "藏身《洛奇》电影50年的阿波罗11号纪念品",
+              "brief": "在史泰龙1976年经典电影《洛奇》上映50周年之际，一位太空爱好者在重温影片时发现了一个长期被忽视的阿波罗11号纪念品细节。这一场景出现在电影约55分钟处：拳击手洛奇·巴尔博亚来到赛事推广人的办公室，得知自己获得挑战拳王阿波罗·克里德的机会。在他与前台女秘书寒暄时，秘书的办公桌上摆放着一件与首次登月相关的红白蓝配色太空计划纪念品。发现者克里斯塔尔在拥有约7.77万名成员的太空爱好者Facebook小组分享了这一细节，称这可能是本周最冷门的太空计划冷知识，若非经历过那个年代或资深航天纪念品收藏者，很难在银幕上察觉。",
+              "source_url": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
               "source_name": "Ars Technica",
-              "published_at": "2026-12-04T02:39:06+08:00"
+              "published_at": "2026-12-04T04:22:32+08:00"
+            },
+            {
+              "title": "谷歌Googlebook OS十二月大更新：文件管理与虚拟桌面获改进",
+              "brief": "Googlebooks于10月发布，将Android打造成真正的桌面操作系统，但与成熟系统相比仍有不少欠缺。谷歌12月推出的首次重大更新未能完全弥补差距，但包含多项值得关注的改进，涵盖键盘映射、文件管理、媒体与游戏以及虚拟桌面。文件应用新增两项呼声极高的功能：固定文件夹和网络共享。用户可将任意本地或云端文件夹固定到侧边栏，与下载、截图等预设链接并列访问；添加网络共享则需在系统设置的存储选项中手动输入SMB地址，不支持网络扫描。虚拟桌面在初版中功能简陋，此次更新加入了可折叠的桌面切换组件，使其更接近成熟桌面系统的体验。",
+              "source_url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-04T04:01:42+08:00"
+            },
+            {
+              "title": "乌克兰机器人任务数量与俄军伤亡均创历史新高",
+              "brief": "据乌克兰国防部数据，2026年乌克兰以地面无人车执行的战场机器人任务大幅增加，无人地面车辆承担的补给与伤员后送任务从1月的约7500次猛增至10月的超过31000次。这类地面机器人通常可携带数百公斤物资或伤员，也可加装机枪或作为携带炸药的自杀式装置使用。大多数机器人在前线附近执行补给和伤员后送任务，尤其在敌方无人机密布、士兵活动极度危险的区域。俄罗斯也在部署地面机器人，但乌克兰人力相对紧缺，更有动力尽量用机器人替代士兵，以减少人员伤亡；与此同时俄军月度伤亡创历史新高。",
+              "source_url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-04T03:50:34+08:00"
+            },
+            {
+              "title": "美国国家安全局建议立即向后量子密码过渡",
+              "brief": "美国国家安全局周三发布声明，建议立即加速向后量子密码（PQC）过渡。业界数十年前就已知，量子计算机一旦达到一定成熟度，将能破解RSA和椭圆曲线密码系统，而这些正是当今大多数安全机制的基石。量子计算机突破现有加密的时刻被称为Q-day，其到来时间长期存在争议，有人认为还需数十年，也有人警告已迫在眉睫。NSA此次声明是Q-day可能比预期更早到来的又一信号，但声明缺乏细节，难以判断确切情况。该建议针对国家安全系统的所有者、运营者和供应商，涵盖情报活动、军事指挥控制、武器系统运行及涉密国防任务等用途的计算机系统。",
+              "source_url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-04T03:28:02+08:00"
             }
           ]
         }
@@ -325,6 +360,27 @@
           "name": "cnBeta",
           "articles": [
             {
+              "title": "黄仁勋称供应链“泄漏”导致芯片走私",
+              "brief": "黄仁勋在美国参议院听证会上表示，英伟达并未向被认为会将芯片转运至中国的客户出售受限芯片，但参议员沃伦援引有关Megaspeed购买46亿美元英伟达芯片的报道提出质疑。黄仁勋辩称供应链庞大复杂，公司难以追踪芯片的最终流向，路径上存在“泄漏源”。他同时透露，英伟达已设立安全与治理新高管职位，并将强制所有非美国云计算客户使用开源监控程序Fleet Intelligence，以追踪GPU部署后的活动。他承认单靠一家公司无法阻止走私，需要行业与政府合作。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589214.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-04T04:12:24+08:00"
+            },
+            {
+              "title": "YouTube TV基础套餐月费上调7美元",
+              "brief": "YouTube TV宣布基础套餐月费上调7美元，这是这家隶属于Google的公司两年内再次涨价，此前价格已从72.99美元涨至82.99美元。此次涨价不影响近期推出的按内容类型划分的低价套餐，例如体育加新闻套餐每月71.99美元，以娱乐为主的套餐每月54.99美元。基础套餐涨价后，这些低成本组合可能变得更具吸引力，公司建议用户切换到更符合自身观看习惯、价格更低的套餐。",
+              "source_url": "https://www.cnbeta.com.tw/articles/movie/1589212.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-04T03:36:19+08:00"
+            },
+            {
+              "title": "英伟达CEO黄仁勋国会作证 遭两党轮番炮轰",
+              "brief": "黄仁勋在参议院听证会上遭两党议员轮番质询。沃伦质问他是否在出口许可申请中欺骗美国政府，并指责其明知芯片被走私至中国却作虚假陈述。黄仁勋否认违反出口管制法律。他还首次公开谈及与新加坡Megaspeed前高管黄乐的婚外情，承认2024年已知晓美国商务部对该公司的调查，但关系仍持续到2025年底或2026年初。他证实自己持有安全许可但未披露该关系。特朗普发文嘲讽沃伦并支持黄仁勋。参议院银行委员会还授权必要时向商务部长卢特尼克发出传票，并考虑传唤英伟达董事会，调查仍将继续推进。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589210.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-04T03:35:43+08:00"
+            },
+            {
               "title": "亚马逊与微软云服务或将被欧盟列为DMA“守门人”",
               "brief": "欧盟即将把亚马逊与微软的云服务认定为《数字市场法案》（DMA）下的“守门人”，两家公司在欧洲市场将面临更严格约束。被认定为守门人后，企业不得从事不公平商业行为，须确保数据可移植性和互操作性，违规最高可被处以全球年营收10%的罚款。两家公司虽未达到自动认定的量化门槛，但欧盟认为其在欧洲云市场具有显著影响力，AWS以28%全球市场份额居首，微软Azure以21%位列第二。此次认定还将附带超出传统DMA规则的额外要求。三方均拒绝对此置评。",
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1589208.htm",
@@ -337,27 +393,6 @@
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1589206.htm",
               "source_name": "cnBeta",
               "published_at": "2026-12-04T03:05:42+08:00"
-            },
-            {
-              "title": "《堡垒之夜》Linux版开启测试 Steam Deck暂不支持",
-              "brief": "《堡垒之夜》正式开启Linux版测试，官方已对Bazzite、CachyOS、Fedora、Nobara、Omarchy和Ubuntu等系统进行测试并提供支持，理论上满足最低安全要求的系统均可运行。但Valve的Steam Deck和Steam Machine目前尚不支持，原因是这些设备缺少Easy Anti-Cheat v2所依赖的安全启动功能。Epic表示，若Steam设备在BIOS中支持安全启动并签署SteamOS，或提供替代的Linux反作弊方案，游戏将支持这些设备，并直言“球在Valve脚下”。由于部分功能涉及BIOS层面，即便安装符合要求的系统也无法让游戏正常运行。",
-              "source_url": "https://www.cnbeta.com.tw/articles/game/1589204.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-04T03:04:02+08:00"
-            },
-            {
-              "title": "Google推出Pillowfort 几分钟内即可创作可玩的2D和3D游戏",
-              "brief": "Google实验室正式发布Pillowfort，这是一款由Gemini 4模型驱动的实验性网页端游戏创作画布，用户可在几分钟内将小创意或手绘草图变成可玩的2D或3D游戏。用户通过回答引导性问题描述游戏概念、机制与视觉风格，也可上传草图和自定义素材，Google确认这些素材不会被用于训练AI模型。用户可暂停游戏在屏幕上圈画标注，或用自然语言提出修改，并在游玩与编辑之间实时切换。完成后一键即可发布，项目还能导出为ZIP文件。该工具即日起面向美国18岁及以上用户开放。",
-              "source_url": "https://www.cnbeta.com.tw/articles/game/1589202.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-04T02:04:35+08:00"
-            },
-            {
-              "title": "苹果是巴菲特最成功的投资之一 解析这笔投资的独到之处",
-              "brief": "美国银行证券研报称，巴菲特对苹果的投资是有史以来最出色的重大投资案例之一。2016年投资苹果是十足的逆向操作，当时华尔街几乎集体抛弃苹果，远期市盈率压缩至约12倍，接近二十年最低估值水平，如今约为39倍。2017年末至今，苹果仅靠股价上涨的年化回报率就达27%，优于Meta、奈飞等公司。2026年苹果年内上涨约30%，是“七巨头”中表现最好的。巴菲特视苹果为伯克希尔第三大核心业务，并称赞其商业模式出众。巴菲特本周去世后，库克发文缅怀：“当别人不看好苹果的时候，是巴菲特选择相信我们。”",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589200.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-04T01:45:06+08:00"
             }
           ]
         }
