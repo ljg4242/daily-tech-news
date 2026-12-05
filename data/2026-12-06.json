@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-06T03:21:34.466737+08:00",
+  "generated_at": "2026-12-06T05:21:59.648681+08:00",
   "sections": [
     {
       "category": "主要",
@@ -35,6 +35,13 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "HomeView 表现不错，但小组件仍有改进空间",
+              "brief": "作者认为 HomeView 目前更适合作为氛围显示屏、数码相框、偶尔的视频通话设备和智能音箱使用，即使不当作智能家居中枢也能良好运行，但产品在细节上显得考虑不够周全。HomeView 提供模块化表盘，本意是让用户在壁挂或放置桌面时被动查看信息，但存在明显缺陷：一次最多只能显示四个小组件，且仅支持相当于 iPhone 小尺寸的组件，不支持中等尺寸，网格布局本可容纳更多。苹果自家的 Home 模块化表盘最多支持九个小组件，却仅限家庭应用。此外，由于 HomeView 依赖 iPhone，一旦设备无法连接，所有第三方小组件便会失效，考虑到产品配备 64GB 存储空间，这一问题尤为令人遗憾。作者表示产品尚处早期，苹果未来可能改进，但鉴于传闻中的漫长开发周期，目前的表现仍让人有些失望。",
+              "source_url": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-06T04:06:09+08:00"
+            },
+            {
               "title": "苹果2026年新品盘点：明年年初这些产品即将发布",
               "brief": "苹果在2026年完成了密集的产品发布，而2027年头几个月还有更多新品在路上。首先是MacBook Neo 2，预计明年二三月登场，外观基本不变但可能推出新配色，芯片将从A18 Pro升级到A19 Pro，统一内存有望从8GB增至12GB，对苹果最便宜的笔记本来说是不小的提升。其次是第二代iPhone Air，因苹果推迟发布以加入超广角摄像头，距离初代约18个月，预计明年四五月推出。新机将配备均热板改善发热问题，电池容量传闻约3500mAh，较初代提升约11%，配合更高效的A20 Pro芯片，续航将有明显改善。此外，入门款iPad也将更新，改用A19芯片并配备8GB内存，从而支持Siri AI等Apple智能功能。",
               "source_url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
@@ -61,45 +68,66 @@
           "name": "Engadget",
           "articles": [
             {
-              "title": "选购运动耳机时应注意什么",
-              "brief": "运动耳机是健身房里的好伙伴，但日常使用的耳机未必适合锻炼。选购时应关注几个关键特性：首先是佩戴稳固性，运动耳机与普通耳机的最大区别在于剧烈运动时能否保持贴合，可选带翼鳍的无线耳机，如 Beats Powerbeats Fit 的短翼鳍可塞入耳廓内侧；不喜欢翼鳍触感的用户也有其他选择。其次是防护等级，较强的 IP 等级可防汗防尘。此外还要根据运动类型考虑续航等因素。需要的功能越多，价格通常越高。无论头戴式还是入耳式，头戴款最好选可更换耳罩的产品以便调节贴合度。",
-              "source_url": "https://www.engadget.com/2331684/workout-headphones-buying-guide/",
+              "title": "调整辅助功能设置，避免误触发Siri",
+              "brief": "苹果研究团队曾公布Siri容易误判的日常用语，如“are you serious?”和“seriously”，在iPhone附近说出这些词可能意外唤醒Siri。自iOS 17起，用户只需说“Siri”即可唤醒，苹果工程师承认这一更短唤醒词在语音上更具挑战性，导致误触发增多。用户可在“设置>辅助功能>Siri”和“设置>Siri>请求”中调整两个开关来减少误唤醒，最简单有效的办法是重新要求说出“Hey Siri”。2025年1月，苹果同意以9500万美元和解一项集体诉讼，该诉讼指控Siri意外激活并录下私人对话，但苹果否认存在不当行为。",
+              "source_url": "https://www.engadget.com/2332136/reduce-siri-accidental-triggers-accessibility-settings/",
               "source_name": "Engadget",
-              "published_at": "2026-12-06T03:00:00+08:00"
+              "published_at": "2026-12-06T05:00:00+08:00"
             },
             {
-              "title": "微软2026年停产的六款产品与服务",
-              "brief": "2026年，微软裁撤了多款产品：包括存在三十多年的排版软件 Publisher、面向课堂的 Windows 11 SE、一次性付费的 Office 2021、轻量邮件应用 Outlook Lite、扫描应用 Lens，以及 2TB 版 Xbox Series X。Windows 11 SE 是微软对标 ChromeOS 的尝试，曾让 Surface 售价低至249美元，多家厂商为其推出教育笔记本，微软在2025年年中悄然放弃。Lens 停用后替代品仅支持扫描到云端。受内存成本飙升影响，2TB 版 Xbox Series X 被砍，最便宜 Xbox 现约需500美元。依赖旧产品的学校和个人用户将不得不购买新设备。",
-              "source_url": "https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/",
+              "title": "树莓派5售价为何涨至发布价三倍",
+              "brief": "16GB版树莓派5的零售价已从2025年1月发布时的120美元涨至385美元，涨幅超过三倍，而主板本身并未改变。主要原因是板载LPDDR4X内存价格一年内上涨七倍，内存制造商将产能转向AI数据中心，迫使树莓派公司自2025年12月起四次提价，包括2026年11月2日上涨80美元，公司将最新涨价归因于16GB内存芯片供应商短缺。其他型号涨幅较小：1GB版维持在45美元左右，2GB版从50美元涨至77.50美元，4GB版从60美元涨至110美元，8GB版从80美元涨至175美元。内存越大的型号价格涨幅越快，16GB版现为发布价的3.2倍，8GB版为2.2倍。",
+              "source_url": "https://www.engadget.com/2332116/raspberry-pi-5-price-increase/",
               "source_name": "Engadget",
-              "published_at": "2026-12-06T02:45:00+08:00"
+              "published_at": "2026-12-06T04:45:00+08:00"
             },
             {
-              "title": "如何在 Windows 电脑上设置 X-Mouse Button Control",
-              "brief": "X-Mouse Button Control 是一款第三方工具，可自定义鼠标按键功能。从开发者网站下载安装后，默认配置文件适用于整个 Windows 系统。打开应用后点击鼠标任意按键，右侧面板会高亮显示对应按键，方便找到要修改的项。每个按键旁有下拉菜单可更改其功能，例如把侧键分别设为复制和粘贴。按键还可设为启动应用：在下拉菜单中选择 Run Application，输入程序路径或通过浏览选择，设置后需点击 Apply 才能生效。这些设置全局有效，也可在左侧面板点击 Add 为特定程序创建独立配置文件，实现按程序自定义鼠标操作。",
-              "source_url": "https://www.engadget.com/2331680/how-to-set-up-x-mouse-button-controls-windows-pc/",
+              "title": "iPhone 18 Pro Max旅行中实用的五项功能",
+              "brief": "iPhone 18 Pro系列外观与前代几乎相同，但内部升级明显。A20 Pro芯片基于2纳米工艺，配备双16核神经引擎，AI性能翻倍，可原生运行主机级游戏。据iFixit数据，18 Pro电池为4288mAh，18 Pro Max为5567mAh，后者更大的电池特别适合长途旅行。评测显示，较小的18 Pro续航与更大的iPhone 17 Pro Max相当。除续航外，新旗舰还具备多功能相机系统、使用Siri的新方式等旅行便利功能，其中部分功能为新iPhone独有，另一些旧机型也可使用。文章重点介绍五项功能，首项是利用可变光圈和Pro控制拍摄更好的照片，这是苹果首次引入可变光圈技术。",
+              "source_url": "https://www.engadget.com/2331687/travel-handy-features-iphone-18-pro-max/",
               "source_name": "Engadget",
-              "published_at": "2026-12-06T02:30:00+08:00"
+              "published_at": "2026-12-06T04:30:00+08:00"
             },
             {
-              "title": "手机电池80-20充电法则是什么？",
-              "brief": "80-20 法则指尽量将电池电量保持在20%到80%之间，有助于延长锂电池寿命。其原理在于锂电池化学特性：充电时锂离子从正极移动到负极，接近100%时负极剩余空间变小，电池需更费力地填充，过量的锂离子还可能变成金属锂沉积（析锂），在电池内部堆积，降低容量甚至造成物理损伤。另一方面，过度放电会从正极移走过多离子，导致电池内部结构变形，使离子难以返回。虽然充满电偶尔一次不会立即造成明显损害，但长期避免满充和深放能让电池更耐用，这一法则值得关注。",
-              "source_url": "https://www.engadget.com/2331678/phone-battery-80-20-charging-rule-meaning/",
+              "title": "VRM不是VRAM，但两者对电脑都至关重要",
+              "brief": "VRAM和VRM只差一个字母，含义却截然不同。VRAM指视频随机存取存储器，是显卡使用的内存，玩游戏时负责处理纹理、着色器和其他视觉数据，功能类似主板系统内存但速度更快，专为显卡设计。VRAM不足时，任务会被转移到主板内存。VRM则是电压调节模块，由多个组件协同工作，调节输送到CPU、GPU、芯片组和内存等部件的电力，确保电压不超过组件承受范围，主板上和所有现代显卡上都有VRM。显卡的VRAM容量是选购时最重要的规格之一，容量越大游戏体验越好，视频编辑时也能处理更高分辨率文件并更流畅地使用后期效果。高端和工作站GPU可达32GB以上，但8至16GB通常已足够。",
+              "source_url": "https://www.engadget.com/2332068/vrm-vs-vram-crucial-computer-parts/",
               "source_name": "Engadget",
-              "published_at": "2026-12-06T02:15:00+08:00"
+              "published_at": "2026-12-06T04:15:00+08:00"
             },
             {
-              "title": "用 Fitbit 代替全功能智能手表的利与弊",
-              "brief": "Fitbit 最新追踪器在智能手表之外提供了有力选择：售价99美元的无屏幕 Fitbit Air 续航更长；179.99美元的 Fitbit Edge 增加了屏幕、基础通知和音乐控制，但在待办清单等能力上不及249美元起的 Apple Watch SE 3。尽管功能精简，Fitbit 抓住了核心需求：Edge 可监测步数、睡眠质量、心率与血压趋势，Google Health 应用能生成报告和健身计划，还有 AI 健康教练记录饮食、指导锻炼。续航是最大优势，Edge 单次充电可用七天，Air 亦可，而 Pixel Watch 5 和 Galaxy Watch 9 重度使用难以超过两天。远离通知轰炸也使其成为更实惠的替代方案。",
-              "source_url": "https://www.engadget.com/2331676/pros-and-cons-using-fitbit-instead-of-full-smartwatch/",
+              "title": "亚马逊Echo Time与产品线其他设备有何不同",
+              "brief": "Echo Time是亚马逊围绕Alexa+打造的新款智能闹钟，专为卧室设计，重点在睡眠和起床。它配备3.2英寸圆形触摸屏，可选数百种表盘，没有摄像头。其主打功能是可选智能闹钟，利用亚马逊Omnisense传感器技术（包括超声波）读取呼吸模式，判断用户进入浅睡眠阶段，在设定时间前后10至60分钟内唤醒用户，其他Echo设备均无此功能。Echo Time售价199.99美元（目前折扣至99.99美元），另有儿童版含一年Amazon Kids+订阅。硬件上它与最新Echo Dot相似，内置智能家居中枢，但增加了床边传感器，缺少Dot的eero Wi-Fi扩展器。两者均可作为Thread边界路由器并连接Zigbee和Matter设备，扬声器同为1.73英寸，Echo Time向后发声，Echo Dot向前发声。主要区别在于屏幕和价格。",
+              "source_url": "https://www.engadget.com/2332037/what-makes-amazon-echo-time-different/",
               "source_name": "Engadget",
-              "published_at": "2026-12-06T02:00:00+08:00"
+              "published_at": "2026-12-06T04:00:00+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "史上最无厘头的应用之一 Yo 回归",
+              "brief": "曾于2014年上线的社交应用 Yo 正式回归，它唯一的用途就是向好友发送一个“yo”，对方可以再回一个。该应用在上线约两年后因难以维持而关闭。如今其极简到荒诞的功能反而显得清新有趣，被视为互联网更单纯时代的产物。新版 Yo 还加入了对 Apple Watch、CarPlay 和小组件等现代功能的支持，并且开源，同时借助 Signal 协议提供端到端加密。",
+              "source_url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+              "source_name": "The Verge",
+              "published_at": "2026-12-05T15:55:57-05:00"
+            },
+            {
+              "title": "《堡垒之夜》推出“新时代”新玩法",
+              "brief": "Epic Games 再次重启《堡垒之夜》，新阶段名为“Fortnite Infinite”，带来重大玩法变化：玩家赢得一场大逃杀比赛后，可以携带上一局的装备空降另一场进行中的比赛，登场时会有冲击波宣告其到来，同时会出现强力新武器。这是 Epic 在游戏接近2027年十周年之际为保持新鲜感所作的大改。此前 Epic CEO Tim Sweeney 曾表示2025年起玩家参与度下滑是3月裁员的部分原因。此外，Infinite 还新增第一人称模式。",
+              "source_url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+              "source_name": "The Verge",
+              "published_at": "2026-12-05T15:33:04-05:00"
+            },
+            {
+              "title": "OpenAI 与 Anthropic 称发现互联网密码学“弱点”",
+              "brief": "OpenAI 与 Anthropic 发布联合声明，称两家公司在测试未发布模型时，各自独立发现了保护互联网安全的部分密码学中存在的弱点，这些弱点源于现有密码学体系的底层数学，一直存在。两家公司表示已立即向美国政府披露这些弱点，并确认自己就是12月2日美国国家安全局（NSA）公告中所指的“前沿AI公司”。NSA 在该公告中建议加快向后量子密码学标准过渡，两家公司对此表示支持。",
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+              "source_name": "The Verge",
+              "published_at": "2026-12-05T14:49:32-05:00"
+            },
             {
               "title": "Telepathic Instruments 联合创始人查尔·劳布舍尔坦言对谷歌依赖过深“令人作呕”",
               "brief": "The Verge 刊登对 Telepathic Instruments 联合创始人查尔·劳布舍尔的访谈。他是近期走红的 Orchid 合成器背后的核心人物之一。在访谈中，劳布舍尔坦言自己非常依赖谷歌，并对这种依赖感到“令人作呕”。他还分享了职业生涯中收到的最佳建议，以及自己最喜爱的电子游戏。该访谈由 The Verge 周末编辑特伦斯·奥布莱恩撰写，展示了这位音乐科技创业者在产品之外的另一面思考。",
@@ -113,6 +141,18 @@
               "source_url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
               "source_name": "The Verge",
               "published_at": "2026-12-05T10:58:00-05:00"
+            }
+          ]
+        },
+        {
+          "name": "Ars Technica",
+          "articles": [
+            {
+              "title": "美国官员：中国测试了别国未有的新型太空武器",
+              "brief": "美国太平洋司令部司令帕帕罗在里根国防论坛上证实，中国此前进行了一次前所未有的天基导弹防御测试。据路透社援引三名知情人士报道，中国名为实验-33的卫星于10月从近地轨道发射武器，拦截了一枚地面发射的、处于中段飞行状态的导弹。帕帕罗表示，他并不意外中国的相关能力，但对其公然使用感到惊讶，称这是有史以来首次从太空使用武器实施综合防空反导作战。他透露，中国同时进行了一次地对空发射以掩盖此次天基测试。美国官员认为此举标志着太空军事化进入新阶段，是对各方的挑战。一颗商业卫星曾于11月拍摄到实验-33的图像。",
+              "source_url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-06T04:24:32+08:00"
             }
           ]
         }
@@ -158,25 +198,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "天问二号探测器首次成功开展小行星采样",
-              "brief": "天问二号探测器于2026年7月1日与小行星交会后，在不同高度开展科学探测，获取了高分辨率影像、光谱、热辐射等数据。任务团队据此得到了小行星的轨道、转动特性、形状大小、形貌特征和表面特性，国际上首次抵近小行星2016HO3开展探测，弥补了地基和空间望远镜观测精度不足的局限。2016HO3转动特性复杂，是国际采样目标中最小的天体，难度和风险极大。任务团队坚持边飞边探边设计边决策，持续监测小行星转动特性、优化采样策略并进行地面仿真验证，为首次采样奠定技术基础。后续任务计划在2027年4月返回地球前继续实施采样和科学探测。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1589486.htm",
+              "title": "GeForce RTX 5090显卡在美亚平台明显降价 部分型号降14.9%",
+              "brief": "GeForce RTX 5090显卡此前在美国亚马逊平台售价普遍超过8000美元甚至9000美元，目前价格已逐步回落至7000美元区间。最便宜的华硕TUF Gaming RTX 5090售价7199美元；华硕ROG Astral RTX 5090从8499美元降至7299美元；降幅最大的是华硕ROG Astral RTX 5090 OC白色版，从9400美元降至7999美元，降幅达14.9%。报道认为，此前定价过高导致销售放缓、供应状况改善可能是降价原因。与之相反，AMD Radeon RX 9060 XT 16GB价格持续上涨，部分型号已突破800美元。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589496.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-06T03:16:13+08:00"
+              "published_at": "2026-12-06T03:37:56+08:00"
             },
             {
-              "title": "英特尔下一代Core Ultra Series 4“Nova Lake”处理器徽标曝光",
-              "brief": "泄露的徽标显示，英特尔可能正在为Nova Lake世代进行较明显的品牌视觉更新。信息中出现了Core Ultra 5、7、8以及Core Ultra X5、X7、X9两类命名，推测英特尔或延续Panther Lake的做法，将带X标识的型号用于区分集成显卡更强的产品，使标准版面向主流用户，X系列强调图形性能或高端移动体验。此前爆料称Nova Lake-S可能有最高28核的4970K BFC型号、22核108MB缓存游戏型号，以及PL2功耗达474瓦的52核超频版本。上述均未经官方证实，英特尔是否在CES公布完整命名与上市时间仍有待观察。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589484.htm",
+              "title": "科学家首次实现光的“时间反射” 红外光在材料突变中折返",
+              "brief": "科学家首次在实验中实现光的“时间反射”，即当材料性质在极短时间内发生突变时，穿过其中的光波会分成两部分，一部分继续前进，另一部分沿原路返回，仿佛时间被倒放。这一概念最早见于1958年论文。研究团队使用氧化镉薄膜，先用红外光穿过薄膜，再以极短激光脉冲照射使其折射率瞬间改变，从而触发时间反射。反射光比例仅约千万分之一，但延长激光脉冲信号即消失，缩短后复现，证实了该现象。团队更大目标是制造能放大光的“光子时间晶体”，下一步需尝试恢复速度更快的材料。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1589494.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-05T23:56:22+08:00"
+              "published_at": "2026-12-06T03:35:28+08:00"
             },
             {
-              "title": "英特尔确认超线程技术多代处理器存在缺陷且无修复计划",
-              "brief": "英特尔在文档中确认，超线程开启时，同一物理核心上的一个逻辑线程可能在另一线程执行长延迟指令的特定微架构条件下出现指令执行延迟，可能导致系统软件未能按预期运行，但未说明受影响负载、发生频率或性能损失程度。受影响产品覆盖从8性能核加16能效核的桌面芯片到2性能核加8能效核的移动端产品，全部标注为“无修复方案”，不会通过硅片设计变更解决。厂商或可通过BIOS微代码更新缓解，关闭超线程理论上可规避。新的Arrow Lake已移除超线程，英特尔计划在2028年Coral Rapids至强中重新引入该技术。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589482.htm",
+              "title": "美光证实已不再生产移动NAND存储器",
+              "brief": "美光证实已不再生产面向手机和平板电脑的移动NAND闪存，但将继续生产内存产品。美光长期是苹果的重要内存供应商，如今已不在苹果存储芯片供应商之列。此次退出并非突然决定：2025年年中该公司开始缩减移动及嵌入式闪存工程团队，同年12月又退出Crucial品牌消费级业务，产能被重新分配给服务器和数据中心客户，转向生产AI应用所需3D NAND。分析认为，供应商减少可能加剧存储芯片稀缺并推高价格，苹果短期因长期协议冲击有限，但行业供应紧张或持续较长时间。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589492.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-05T23:55:43+08:00"
+              "published_at": "2026-12-06T03:34:31+08:00"
+            },
+            {
+              "title": "加州将要求大型企业为消费者提供“人工客服权”",
+              "brief": "加州新法律规定，年营收至少5亿美元的大型企业须在消费者要求时快速安排真人客服，不得声称聊天机器人是真人，并须明确告知其为AI生成。该法由州议员兹布尔提出、州长纽森于9月下旬签署，将于2027年生效。企业首次违规可被罚最高5000美元，此后每次违规最高1万美元，地方检察官拥有执法权。法案曾遭科技游说团体和商业组织反对。兹布尔表示其动因源于人们难以联系到真人客服的经历。缅因州和犹他州已有披露要求，但加州进一步规定了真人客服接入时限。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589490.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-06T03:30:32+08:00"
+            },
+            {
+              "title": "比特币未被攻破 但因密码学担忧市价已暴跌65%",
+              "brief": "尽管无人成功入侵比特币，其市价仍因密码学担忧大幅下跌。此前有论文冲击了后量子密码标准ML-KEM和ML-DSA所依赖的格数学，美国国家安全局等机构随后要求加快向后量子密码迁移，谷歌、微软、苹果等八家公司也联合敦促尽快升级。分析认为，市场定价的并非比特币已被攻破，而是其升级难度：比特币没有中心维护者，任何协议变更都需广泛共识，九位核心开发者已将后量子签名列为最高优先事项，但现有草案尚未纳入相关方案。周五比特币单日下跌超11%，累计跌幅已达65%。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1589488.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-06T03:28:25+08:00"
             }
           ]
         },
@@ -209,6 +263,13 @@
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "《堡垒之夜》公布 Infinite Everything：时空尽头活动、新地图与更新日志",
+              "brief": "Epic 通过“时空尽头”大型活动揭晓了《堡垒之夜》多项重磅内容。活动中，神秘角色X船长的身份揭晓，正是歌手德雷克，他随后在游戏中举办现场演唱会，演唱了《Shabang》《Hotline Bling》等歌曲。玩家打开巨型宝箱后获得金币、宝石及太空主题场景。活动还展示了巨型Geno摧毁骷髅岛，玩家借助时间旅行的精灵之力与基金会协助穿越混乱场面。此次活动推动游戏同时在线人数达到1940万的峰值，远超2024年的1430万纪录。此外，Epic 还在博客中公布了《堡垒之夜 Infinite》的新地图和完整更新日志等详情。",
+              "source_url": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
+              "source_name": "IGN",
+              "published_at": "2026-12-06T04:10:13+08:00"
+            },
             {
               "title": "《堡垒之夜：无限》发布预告片，重大玩法变革开启新时代",
               "brief": "《堡垒之夜：无限》在“超时”终章活动前发布启动预告片，混合了过场动画与实机画面。最大变化是玩家赢得大逃杀后可带着获胜装备直接进入另一场对局，即“胜利只是开始”。预告还展示了全新地图、新武器，以及第三人称和限时模式下的第一人称视角，玩家可边冲刺边射击。此外还有“风暴战斧”与雷神、镭射眼技能、可攀墙跳跃的机械臂装备等《复仇者联盟：末日》联动内容。",
