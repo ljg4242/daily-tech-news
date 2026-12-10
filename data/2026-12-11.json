@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T05:22:37.425725+08:00",
+  "generated_at": "2026-12-11T07:22:42.846749+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,20 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "苹果委托打造灵感来自 Apple TV 剧集的迷你冬季村庄",
+              "brief": "苹果近期委托 David Miniatures Studios 打造了一个迷你冬季村庄，其中融入了 30 部 Apple TV 剧集和电影的细节元素。该微缩景观上周末在洛杉矶的 Apple The Grove 门店展出。村庄中包含《寡妇湾》的建筑物、灯塔和诡异的滚动迷雾，还有代表《末日地堡》的地下入口舱口和《普鲁布斯》中 Carol 居住的小区死路。此外，景观还呈现了《玛戈的钱财烦恼》中的饿鬼场景、《足球教练》中的酒吧、《杀戮人机》的小人偶、《帝王怪兽：怪物遗产》中的怪兽、《人生切割术》的办公室以及《早间新闻》的角色场景等多个 Apple TV 剧集元素。",
+              "source_url": "https://www.macrumors.com/2026/12/10/apple-miniature-winter-village/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-11T06:02:52+08:00"
+            },
+            {
+              "title": "Discord 推出重写版应用 性能更快",
+              "brief": "Discord 今天宣布以抢先体验形式推出 Project Phoenix，这是重写后的应用版本，承诺提供更快性能和更低内存占用。此次重构采用 Rust 编程语言，在 Mac 上取代 Electron，在 iPhone 上取代 React Native。未来几天，Phoenix 将向 Discord Nitro 订阅用户开放，可在设置的 Phoenix 选项中启用。Discord 正在收集用户反馈和错误报告，为后续更大范围的正式发布做准备。",
+              "source_url": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-11T05:44:52+08:00"
+            },
             {
               "title": "iPhone Duo 折叠测试突破100万次仍可正常使用",
               "brief": "CNET近一个多月以来通过直播用机器对iPhone Duo的铰链进行折叠压力测试，目前折叠次数已突破100万次，屏幕仍未失效。测试进行到约40万次时，铰链开始出现磨损，开合时的清脆手感消失，机身也不再能完全闭合，但设备仍能正常运行。CNET设定的失败条件包括断电、传感器无法正确识别屏幕以及屏幕黑屏。CNET搭建的折叠机每天折叠约2万次。苹果官方未公布预计折叠寿命或内部测试结果。按每天折叠100次计算，测试结果表明iPhone Duo的屏幕可持续使用超过二十年；以铰链开始磨损的40万次计算，则可使用十年以上。",
@@ -28,20 +42,6 @@
               "source_url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
               "source_name": "MacRumors",
               "published_at": "2026-12-11T02:43:02+08:00"
-            },
-            {
-              "title": "苹果发布 HomeView 27.3 软件更新",
-              "brief": "苹果今天发布了 HomeView 27.3 新软件，距离 27.2.2 版本发布仅一周。设备端没有提及此次更新内容的说明，苹果的 HomeView 软件支持文档也尚未更新。用户可以通过设备上的设置应用或家庭应用下载 HomeView 更新。此次更新距上一版本时间很短，苹果尚未公布具体更新细节。相关内容可参考苹果 HomeView 购买指南，用户也可在 HomePod、HomeView、CarPlay 相关论坛参与讨论。",
-              "source_url": "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-11T02:18:41+08:00"
-            },
-            {
-              "title": "谷歌为 Chrome 中的 Gemini 新增对话式技能创建功能",
-              "brief": "谷歌今天增强了 Chrome 中 Gemini 的功能，推出新的技能创建和自动化特性。Chrome 用户现在可以将文件与指令一起附加到技能中，Gemini 在运行技能时会使用文件中的上下文，用户无需在每次请求时输入冗长的提示词，示例包括风格指南、清单和写作样本。用户还可通过与 Gemini 文字对话的方式构建技能，用自然语言描述需求，使功能更易上手。技能支持以 SKILL.md 格式导入导出，并会进行病毒扫描，检查提示词注入、恶意软件和钓鱼网站。当技能符合当前页面和用户操作时，Gemini 可自动应用已保存的技能，例如用户要求起草邮件时自动启用写作样本技能。自动应用可按技能单独关闭，用户也可手动运行，发送邮件等敏感操作前 Gemini 会先请求许可。新功能即日起面向桌面版 Chrome 推出。",
-              "source_url": "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-11T02:00:06+08:00"
             }
           ]
         },
@@ -49,45 +49,52 @@
           "name": "9to5Mac",
           "articles": [
             {
-              "title": "Meta Muse 登顶欧盟 27 国 App Store 免费榜",
-              "brief": "Meta 确认 Muse 应用已面向欧盟 18 岁以上用户开放，覆盖 iOS、Android 和网页端。上线仅三天后，该应用已登顶欧盟全部 27 个成员国 App Store 免费 iPhone 应用榜首，包括奥地利、比利时、保加利亚、克罗地亚、塞浦路斯、捷克、丹麦、爱沙尼亚、芬兰、法国、德国、希腊、匈牙利、爱尔兰、意大利、拉脱维亚、立陶宛、卢森堡、马耳他、荷兰、波兰、葡萄牙、罗马尼亚、斯洛伐克、斯洛文尼亚、西班牙和瑞典。据 9to5Mac 追踪，周二早上 Muse 已在 26 国登顶，丹麦此前排名第二，今日也升至首位。欧盟扩展凸显了 Meta 对数据隐私合规的重视，公司详细说明了用户对数据访问、存储和用途的控制。自 9 月在美国发布以来，Muse 一直稳居美国免费榜前列。此外，Meta 近期还在美国推出由前苹果界面设计主管 Alan Dye 团队开发的 299 美元硬件设备 Muse Charm，并为 iPhone 应用增加了 CarPlay 支持，Muse 也已登陆 HomeView。",
-              "source_url": "https://9to5mac.com/2026/12/10/metas-muse-is-now-the-top-free-app-store-app-in-all-27-eu-countries/",
+              "title": "苹果发布Apple TV假日视频，埋入30部剧集与电影彩蛋",
+              "brief": "苹果延续委托独立艺术家制作宣传视频的传统，发布了名为“Apple TV冬日村庄”的假日主题视频。苹果邀请David Miniatures Studios与团队合作，以1:64比例设计并搭建了一个微缩冬日村庄，雪景街道中包含至少30部Apple TV剧集和电影的 recognizable 地点、车辆、道具等彩蛋，涵盖《足球教练》《人生切割术》《工作室》《晨间新闻》《日益壮大》《末日地堡》等作品。该村庄还曾在12月5日至6日作为实体假日装置亮相洛杉矶The Grove苹果店。Apple TV订阅价为每月14.99美元，或包含在Apple One套餐中。",
+              "source_url": "https://9to5mac.com/2026/12/10/new-apple-tv-holiday-video-is-packed-with-easter-eggs-from-30-shows-and-movies/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-11T05:01:41+08:00"
+              "published_at": "2026-12-11T06:58:55+08:00"
             },
             {
-              "title": "Grok Bot 登陆 Apple Watch",
-              "brief": "Grok Bot 现已推出 Apple Watch 应用，用户可直接在手表上与机器人对话。该应用包含通话按钮、设置项以及以文字形式显示机器人回复的界面，用户还可以在手表上直接静音麦克风或结束通话。Grok Bot 加入了 watchOS 上不断增长的 AI 应用行列，其中包括 Claude 和 Meta 的 Muse 等应用。用户只需将 Grok Bot 手机应用更新至最新版本即可体验。此外，CarPlay 可能是下一个支持平台，届时用户将能在车上与机器人对话。此前 Grok Bot 已有多项更新，包括在最新版本中集成 Apple 健康，Mac 版支持 Apple 邮件、信息、备忘录等应用，以及获得专属电子邮件地址功能。该应用由 SpaceXAI 与 Cursor 推出的全新 iPhone 和 Mac 应用。",
-              "source_url": "https://9to5mac.com/2026/12/10/apple-watch-keeps-getting-smarter-as-grok-bot-arrives/",
+              "title": "YouTube向Android和iPhone用户推出全新应用图标",
+              "brief": "YouTube开始向高级订阅用户推出应用图标更换功能，入口位于设置的“高级应用图标”选项中。共有八种图标可选，包括标准的红白图标及其几款质感变体、两款黑色图标，以及两款怀旧款式：一款是YouTube iPhone应用曾使用的旧电视图标，另一款则复刻了2010年代的旧版标志。YouTube首席执行官Neal Mohan分享了各图标的特写。这些图标会应用于Android和iPhone的系统全局，但应用本身并无变化，用户需重启应用才能看到所选新图标。目前已可在Android上实时体验，iPhone端可能因服务器端推送而稍晚出现。",
+              "source_url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-11T05:01:33+08:00"
+              "published_at": "2026-12-11T06:26:50+08:00"
             },
             {
-              "title": "iPhone 20 爆料引发苹果产品线重大疑问",
-              "brief": "据 ETNews 报道，苹果计划在 2027 年秋季推出四款 iPhone 20 Pro 机型，这可能成为 iPhone 产品线迄今最大的变革。近年来苹果产品线已出现明显变化：2025 年首款 iPhone Air 打破了以往每年秋季发布四款新 iPhone（基础款大小两种尺寸加 Pro 两款）的模式；同年苹果开始每年推出 e 系列，继 iPhone 16e、17e 之后，iPhone 18e 预计于 2027 年初发布；今年秋季 iPhone Duo 与 iPhone 18 Pro 和 Pro Max 一同到来，但没有新款 iPhone 18 或 iPhone Air 继任者。传闻显示苹果正计划推出 20 周年特别版 iPhone，最新消息称 iPhone 20 Pro 将采用四曲面无边界显示屏，尺寸比现有机型更大，采用受 iPhone Air 启发的钛金属设计。同时还将有两款沿用现有设计的机型。若消息属实，苹果产品线的命名和布局将面临重大调整，包括是否每年推出四款 Pro 机型、是否保留基础款，以及 iPhone Air 和 e 系列的未来走向。",
-              "source_url": "https://9to5mac.com/2026/12/10/new-iphone-20-leak-raises-a-very-big-question-about-apples-lineup/",
+              "title": "观点：苹果应将iPhone Duo的真实体验带入iPhone镜像功能",
+              "brief": "作者分享了在日常工作中使用iPhone镜像功能（iPhone Mirroring）的体验。由于MacBook Pro同时运行Photoshop等多款占用内存的应用，作者借助iPhone镜像访问相关服务，处理验证码、订餐等事务，还能让实体iPhone远离手边，有助于保持专注。macOS 27起，iPhone镜像支持多种宽高比，并会记住每个应用上次使用的窗口大小，打开应用时窗口自动切换到预设尺寸。不过作者感到遗憾的是，虽然应用获得了更多屏幕空间，但呈现的往往像是被拉伸的iPhone横屏布局，而非开发者专为iPhone Duo设计的精美界面，希望苹果提供相关选项。",
+              "source_url": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-11T04:49:22+08:00"
+              "published_at": "2026-12-11T06:20:48+08:00"
             },
             {
-              "title": "新 Soundscapes 应用随 HomeView 27.3 上线",
-              "brief": "苹果的 HomeView 在 27.3 软件更新中迎来了首款全新应用：Soundscapes。该应用面向运行 HomeView 27.3 和 iOS 27.3 RC 的用户开放，可直接在 HomeView 主屏幕上找到。打开 Soundscapes 后，用户可以从七个选项中选择：壁炉、森林、夜晚、海洋、雨声、溪流和柔和噪音。应用操作简单直观，点按即可选择一个声景并开始播放，同时配有抽象视觉效果。Soundscapes 实际上是苹果音乐长期提供的环境音的更名升级版，如今通过专属的 HomeView 应用变得更加易用。",
-              "source_url": "https://9to5mac.com/2026/12/10/new-soundscapes-app-now-available-with-homeview-27-3/",
+              "title": "Bitrig新功能：用笔记本编码，让台式Mac负责构建与测试",
+              "brief": "编程工具Bitrig推出新功能，允许用户在笔记本上工作，而由另一台Mac负责存储项目、运行编码代理、构建和测试应用，工作方式与iPhone和iPad上的Bitrig Remote相同，笔记本上仍可使用完整的Mac版界面。连接的Mac显示在侧边栏顶部，悬停名称可查看其代理、构建和模拟器占用的CPU、内存和存储。更新还增加了通过设置的设备配对功能，连接采用端到端加密与后量子密码技术，密钥存储于各设备的Secure Enclave。新的压缩技术使长对话传输体积缩小约十倍。iPhone和iPad版Bitrig Remote同步获得升级，老用户更新后需重新配对。",
+              "source_url": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-11T03:00:20+08:00"
+              "published_at": "2026-12-11T05:37:35+08:00"
             },
             {
-              "title": "HomeView 更新新增 ChatGPT、Claude、Gemini 应用",
-              "brief": "HomeView 27.3 软件更新为第三方 AI 聊天机器人应用提供了支持。HomeView 采用独特的第三方应用支持方式：它没有自己的应用商店，而是自动从 iPhone 添加受支持的应用，但应用必须属于特定的 CarPlay 类别。此前只有音频和视频类应用会自动加入，现在 27.3 新增了对话类应用，包括 ChatGPT、Gemini、Claude 等。只要更新到 HomeView 27.3 并将 iPhone 升级到 iOS 27.3，兼容的 AI 应用就会自动出现在主屏幕上。这些 AI 应用功能较为基础，本质上是针对 HomeView 重新调整尺寸的 CarPlay 应用，但至少能让用户通过苹果最新智能家居产品与自己喜欢的第三方 AI 聊天机器人交互。",
-              "source_url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+              "title": "9to5Mac Happy Hour第620期：macOS 27.3隐私指示器与Apple新配件传闻",
+              "brief": "本期9to5Mac Happy Hour播客讨论多个话题，包括macOS 27.3对新的隐私实时活动指示器作出更多改动，外界认为部分调整可能过度；HomeView或将新增Soundscapes应用；Mark Gurman质疑iOS是否已为AI时代做好准备；苹果据报正在开发一种新的仿皮革材料以取代TechWoven。此外，Chance在Happy Hour Plus会员节目中聊到自己的新车。节目由Chance Miller和Benjamin Mayo主持，用户可通过Apple Podcasts、Overcast和Spotify收听订阅。Happy Hour Plus会员可收听无广告版本及前后花絮内容，节日折扣码有效期至1月1日。",
+              "source_url": "https://9to5mac.com/2026/12/10/happy-hour-620/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-11T02:44:27+08:00"
+              "published_at": "2026-12-11T05:33:20+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "今日安卓应用优惠与限免：《星球大战：旧共和国武士》1和2、《洛克人X》、《逆转裁判》等",
+              "brief": "今日Google Play商店推出多款安卓应用及游戏的优惠和限免活动，包括经典角色扮演游戏《星球大战：旧共和国武士》第一代和第二代、《洛克人X》以及《逆转裁判》系列等知名作品。这些游戏限时降价或免费领取，涵盖动作、角色扮演和冒险解谜等多种类型，适合不同喜好的玩家。感兴趣的用户可前往Google Play商店查看具体折扣信息，并在活动结束前完成购买或领取，以免错过优惠机会。",
+              "source_url": "https://9to5toys.com/2026/12/10/todays-highlight-google-play-deals-60/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-11T06:09:13+08:00"
+            },
             {
               "title": "摩托罗拉 Signature 27 评测：一款我们无缘见到的“一加 16”级旗舰",
               "brief": "摩托罗拉推出售价 1600 美元的 Signature 27，标志着其重返高端市场。该机搭载高通骁龙 8 Elite Extreme Gen 6 处理器，目前在北美仅 Redmagic 12 Pro 同样配备。相比三星、谷歌或苹果的手机，它拥有更大容量、更快充电的电池，相机规格也令几乎所有北美手机相形见绌，还配备全球最亮且更护眼的智能手机屏幕，采用 DC 调光和 2160Hz PWM 调光。此外还有出色的震动马达以及摩托罗拉承诺的七年系统更新。评测认为其人体工学设计、续航和充电表现突出，是 2026 年旗舰中的佼佼者，但部分缺点和售价可能让一些用户犹豫。",
@@ -115,19 +122,19 @@
               "source_url": "https://9to5google.com/2026/12/10/fitbit-edge-discount-coupon/",
               "source_name": "9to5Google",
               "published_at": "2026-12-11T02:58:16+08:00"
-            },
-            {
-              "title": "Xreal人气XR眼镜降价至254美元，重回黑五价格",
-              "brief": "Xreal xbx a01+ XR眼镜现售价254美元，降价45美元，仅比黑色星期五价格贵5美元。该眼镜在全亮度范围采用3840Hz PWM调光，不易引起头痛，并获TÜV眼部舒适认证。重量仅62克，是同类产品中最轻的款式之一。它还具备图像防抖功能，微OLED显示屏亮度高达1600尼特，支持来自手机、笔记本或游戏掌机的HDR10输入，兼容USB-C显示输出设备，附带编织收纳盒。前框可拆卸更换，用户可自行3D打印个性化样式。Xreal其他眼镜也在促销中。",
-              "source_url": "https://9to5google.com/2026/12/10/my-favorite-xreal-xr-glasses-are-back-down-to-their-254-black-friday-price/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-11T02:46:00+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "NIH院长称“哈瓦那综合征”研究遭操纵且不道德",
+              "brief": "美国国家卫生研究院（NIH）院长贾伊·巴塔查里亚表示，针对所谓“哈瓦那综合征”的联邦研究被美国情报部门部分人员操纵，旨在质疑病例的真实性并淡化其严重程度。他在Politico周三晚刊出的采访中称，这一操纵是“NIH历史上最黑暗的时刻之一”，并向受害者道歉。哈瓦那综合征又称异常健康事件，表现为美国政府员工出现致残性脑损伤，有猜测认为源于外国对手发动的神秘攻击。首批病例于2016年报告，出现在古巴哈瓦那的外交官中，当时部分使馆人员报告听到怪异声响并随后出现头晕等多种症状。他宣布将由NIH以外的研究人员对此展开新的调查。",
+              "source_url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-11T06:31:22+08:00"
+            },
             {
               "title": "严重 Windows 漏洞遭大规模利用，众多黑客一拥而上",
               "brief": "编号为 CVE-2026-142748、代号 NemesIIS 的严重漏洞影响微软 IIS ASP.NET 框架，严重性评分高达 9.8 分（满分 10 分）。该漏洞源于一系列逻辑缺陷，攻击者可借此向 ASP.NET 生成的源代码中注入恶意 Visual Basic 代码。微软已在周二月度更新中修复该漏洞。但补丁发布数小时内，已有黑客利用攻击型 AI 框架 Artex 自动化执行多种攻击链；约八小时后，公开概念验证代码和扫描模板发布，引发更大范围攻击。目前已有数千个存在漏洞的组织遭到数十个攻击集群的打击，攻击者成功入侵云基础设施、窃取凭证并安装挖矿程序等恶意软件。安全专家建议将未打补丁的系统视为已被入侵。",
@@ -155,13 +162,6 @@
               "source_url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-11T02:41:42+08:00"
-            },
-            {
-              "title": "Gemini Notebook升级号称减少93%幻觉",
-              "brief": "谷歌将Gemini Notebook（前身为NotebookLM）迁移至最新的Gemini 4模型，声称此举将大幅提升对话的有用性和准确性。Gemini 4系列模型于今年秋季开始发布，使谷歌AI产品重新具备与领先AI实验室竞争的实力。据谷歌介绍，在其内部NotebookBench测试中，迁移至Gemini 4后总幻觉减少了93%，引用准确率提升21%，并称相比Gemini 3，重大事实错误减少100%。谷歌还表示，测试者近90%的情况下更偏好基于Gemini 4的输出。即使源资料库规模庞大（此次更新后最多支持600个条目），Gemini Notebook也能输出更优质的答案。",
-              "source_url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-11T01:25:57+08:00"
             }
           ]
         },
@@ -169,45 +169,66 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "Claude Duet 取消等待名单，用户可立即使用",
+              "brief": "Anthropic 的 Claude Duet 已取消等待名单，用户现在可以直接使用这款智能代理应用。用户可以更频繁地收到 Duet 的提醒，同时也能明确指定它在执行操作前何时需要征询许可。对于购物或删除数据等敏感操作，Duet 被设置为必须先询问用户。用户还可以随时接管控制权，在任务执行中途打断它，改为手动完成。想要体验的用户可以从 Play 商店下载 Claude Duet 应用，该应用也支持 iOS 平台和网络版本使用。",
+              "source_url": "https://www.androidauthority.com/claude-duet-waitlist-3745442/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-11T06:48:32+08:00"
+            },
+            {
+              "title": "Google AI 检测工具升级，可更准确识别图片来源",
+              "brief": "Google 对其 AI 检测工具 SynthID Detector 进行了升级，使其能更好地展示图片的来源信息。此次更新后，该工具能够识别经过校准的检测分数以及 C2PA 内容凭证（Content Credentials），并执行真实性检查。C2PA 是一项内容来源验证标准，可在图片中嵌入来源元数据，帮助用户判断内容是否由 AI 生成或经过编辑。通过结合 SynthID 水印检测与 C2PA 凭证读取能力，用户在使用该工具时可以获得更全面的图片溯源信息，从而更有效地辨别内容的真实性。",
+              "source_url": "https://www.androidauthority.com/google-synthid-detector-c2pa-update-3745435/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-11T06:14:49+08:00"
+            },
+            {
+              "title": "Fitbit Air 新增 12 种运动追踪，包括足球和板球",
+              "brief": "Google 为 Fitbit Air 推出更新，新增 12 种运动模式的追踪功能，包括橄榄球、足球和板球等，方便用户无论在何种运动场地都能记录锻炼数据。此前 Fitbit Air 已支持游泳追踪，但无法在水中监测心率，此次更新解决了这一问题，游泳后的心率数据会显示在 Google Health 应用的锻炼摘要中。Google 还优化了核心健身算法，使用户的卡路里消耗估算更贴近实际情况，步数统计更一致，并提升了与 Google Health 应用的同步稳定性，这可能是针对此前 iOS 用户遇到的同步问题的修复。该更新将在未来几周内推送。",
+              "source_url": "https://www.androidauthority.com/fitbit-air-update-12-new-sports-better-accuracy-3745411/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-11T05:36:37+08:00"
+            },
+            {
+              "title": "YouTube 推出图书专区，包含免费有声书",
+              "brief": "YouTube 推出专门的图书专区，整合与书籍相关的内容，其中包括免费有声书。YouTube 在公告中引用了其九月发布的文化与趋势报告的数据：过去一年，美国 69% 的 14 至 44 岁网络用户观看过 BookTube 等图书社区的视频。YouTube 也强调了作家在吸引读者方面的作用，指出越来越多作家通过长视频、直播、播客和 Shorts 分享写作进展、举办共读活动并与读者互动。作为回报，YouTube 将符合条件的作者和创作者接入 YouTube Shopping，方便他们在视频中链接自己的书籍等产品。YouTube 表示这只是 YouTube 图书业务的“第一章”，明年还将推出更多新功能。",
+              "source_url": "https://www.androidauthority.com/youtube-books-hub-3745387/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-11T05:28:45+08:00"
+            },
+            {
               "title": "谷歌新一代转写模型开始登陆 YouTube、Chrome 和 Gemini",
               "brief": "谷歌发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款转写模型，在流式和预录音频基准测试中均取得显著进步，词错误率和实体准确率表现出色。新模型在嘈杂环境、不同口音和专业术语识别方面更强，还支持最多 1000 个自定义词条。多说话人识别能力增强，15 分钟内的会议录音可区分最多 8 位说话人，处理速度比上一代快约 30%。新模型正在 Gemini 应用、YouTube 和 Chrome 中推出，可为 YouTube 视频和 Shorts 提供更准确的自动字幕，并改进 Chrome 的语音输入和实时字幕等无障碍功能，同时登陆 Gemini API、Google AI Studio 等平台。",
               "source_url": "https://www.androidauthority.com/google-gemini-transcribe-live-1-transcribe-1-3745377/",
               "source_name": "Android Authority",
               "published_at": "2026-12-11T05:16:46+08:00"
-            },
-            {
-              "title": "ChatGPT 从用户混乱的消息中发现小中风迹象",
-              "brief": "一名用户原本只是因为电脑技术问题向 ChatGPT 求助，尽管对话语境完全不同，AI 仍能从中识别出小中风的警示信号，并引导对话转向相关方向。虽然 AI 目前远不能替代人类医生，但这一案例表明，AI 擅长建立远距离关联的能力，或许能越来越多地在人们应当就医时发出提醒，帮助用户及时寻求医生的帮助。文章还展望，未来也许用户与 AI 分享一张自拍，它就能指出脖子上的痣相比几个月前是否有变大的趋势。",
-              "source_url": "https://www.androidauthority.com/chatgpt-stroke-3745395/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-11T05:11:15+08:00"
-            },
-            {
-              "title": "谷歌 Drive 新增原生 HTML 查看，Sites 支持编辑",
-              "brief": "谷歌宣布在 Google Drive 中加入原生 HTML 文件查看功能，并在 Google Sites 中支持对 HTML 进行编辑。同时，谷歌还大幅提升了共享云端硬盘的项目数量上限，从此前的 50 万个项目翻倍至 100 万个项目，该上限涵盖文件、文件夹、快捷方式以及共享云端硬盘回收站中的项目。这一变更将逐步向 Business、Enterprise 和 Education 客户推出。此外，谷歌还发布了面向 Gemini 的新版关联应用，并为这款聊天机器人引入基于主题的插件功能。",
-              "source_url": "https://www.androidauthority.com/google-drive-html-viewing-and-editing-3745382/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-11T05:09:33+08:00"
-            },
-            {
-              "title": "200 美元以下最佳科技礼品优惠精选",
-              "brief": "本文汇总了多款 200 美元以下的科技礼品优惠：Bose QuietComfort 头戴式降噪耳机在亚马逊售价 167 美元，较原价优惠 192 美元，折扣达 53%，并附赠便携收纳盒；三星 Galaxy Tab A11 Plus 平板售价 199.99 美元，直降 100 美元，为 90 天内最低价，配备 11 英寸 90Hz 屏幕、四扬声器、6GB 内存和 128GB 可扩展存储；谷歌 Pixel Buds Pro 2 耳机售价 167.99 美元，优惠 61 美元，搭载 Tensor A1 芯片，支持 Gemini 语音交互；三星 Odyssey G5 27 英寸 QHD 电竞显示器售价 139.99 美元，直降 110 美元。",
-              "source_url": "https://www.androidauthority.com/tech-gift-deals-under-200-3745318/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-11T03:59:37+08:00"
-            },
-            {
-              "title": "谷歌电话应用抢先看：紧凑型通话卡与 Nano Banana Remix",
-              "brief": "谷歌电话应用正在测试两项新功能。Nano Banana Remix 功能上线时会向用户发送简短提示，用户可在自己的通话卡上看到 Remix photo 按钮，输入描述或选择建议提示词即可用 AI 生成新的通话卡图片，可选择接受、还原或继续调整，体验与 Google Messages 中的 Remix 功能基本一致。另一项紧凑型通话卡功能则进展有限，目前看仅会以彩色背景显示联系人首字母，似乎只有四种预设配色可选，无法自定义颜色，谷歌是否会正式推出该模式尚存疑问，而 Remix 功能开发较为完整，有望近期上线。",
-              "source_url": "https://www.androidauthority.com/calling-card-nano-banana-remix-3745325/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-11T03:35:24+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "Meta 将在美国及多数国家封禁竞品 AI 助手 Instinct 使用 WhatsApp",
+              "brief": "Meta 创始人 Noah Shinn 称，Meta 将从 12 月 14 日起限制个人助理类应用使用 WhatsApp，竞争对手 AI 代理 Instinct 将在美国及大多数国家被封禁，仅在欧洲、巴西和土耳其继续可用。Meta 发言人表示，公司不允许 Instinct 这类通用 AI 助手使用 WhatsApp Business API。此举正值 Meta 大力推广自家 AI 代理 Muse，已将其整合进 Facebook、Messenger、Instagram 和 WhatsApp。Meta 的做法正面临监管审查：欧盟委员会今年早些时候已下令 Meta 允许第三方 AI 聊天机器人接入 WhatsApp，英国反垄断机构也于近日宣布调查 Meta 封禁竞争对手是否违反竞争法。Instinct 是今年初上线的个人助理 AI，一度走红，自称拥有数百万活跃用户，此前主要依赖 iMessage、Telegram 和 WhatsApp 等聊天应用，最近才推出首款安卓独立应用。",
+              "source_url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-11T06:50:58+08:00"
+            },
+            {
+              "title": "黄仁勋向美国议员说明英伟达防止芯片流入中国的措施",
+              "brief": "英伟达 CEO 黄仁勋在向美国众议院情报委员会闭门作证前提交声明，说明公司将采取措施防止芯片被转售给未经授权的买家。该调查与其婚外情风波相关，据称涉事的新加坡公司 Megaspeed 高管一直在向中国未经授权的买家出售英伟达芯片。根据彭博社公布的声明，英伟达将为区域云计算服务商采用新的服务框架：公司保留此前售予这些客户的整机系统的所有权，使其无法转售；同时启用名为 Fleet Intelligence 的系统验证每块 GPU 的位置和身份，并定期进行实地检查。黄仁勋表示，若该模式早已实施，Megaspeed 引发的芯片转移问题本可避免——云服务商无法转售不属于自己的系统，检查与追踪能确定每台系统的位置，最终用户披露和许可制度则能明确使用者身份。",
+              "source_url": "https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-11T05:52:47+08:00"
+            },
+            {
+              "title": "开发者用 Playdate 摇杆曲柄刷 Bluesky 和 Mastodon 信息流",
+              "brief": "开发者 Rico Becker 为 Panic 的小型掌机 Playdate 打造了一款社交客户端 Cranksy，让用户通过转动机身侧面的曲柄来滚动浏览 Bluesky 和 Mastodon 的帖子，售价 3 至 10 欧元不等。应用需侧载安装并登录账号，转动曲柄即可将帖子逐一显示在屏幕上。由于 Playdate 屏幕的限制，照片会被转换为 1 位黑白图像显示，视频无法播放，仅显示占位符。用户可用方向键查看对话或返回主信息流，按 A 键调出操作菜单，可以点赞和转发，但目前无法回复。在 Bluesky 上，应用暂时只能浏览默认的 Following 时间线，无法访问自定义信息流。虽然功能远不如手机应用强大，但作者认为用曲柄刷帖的体验颇为有趣，也展现了开发者在趣味硬件上的创意玩法。",
+              "source_url": "https://www.engadget.com/2342798/the-playdate-crank-is-the-absurd-new-way-to-scroll-through-your-bluesky-and-mastodon-feeds/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-11T05:23:25+08:00"
+            },
             {
               "title": "安卓快速分享可将照片自动备份到 Windows 电脑",
               "brief": "谷歌正在通过快速分享（Quick Share）推出新的安卓手机与 Windows 电脑同步方式。此前快速分享自2023年起就已登陆 Windows，用户需手动选择文件并指定接收设备才能无线高速传输。根据11月谷歌 Play 服务更新的系统发布说明，新功能支持使用快速分享将安卓设备上的照片和视频自动备份到 Windows。与谷歌相册等云端备份不同，该本地备份直接将媒体文件保存到电脑硬盘，无需云订阅或 USB 线。设置时需在 Windows 端快速分享应用中启动流程，两台设备登录同一谷歌账号并选择要备份的媒体。启用后，只要两台设备开机、彼此靠近且连接同一 Wi-Fi，就会每天自动备份，也可随时手动触发。由于文件仅保存在本地，用户仍需自行整理和备份电脑中的文件夹。此外，三星 Galaxy 手机可能无法使用这一新功能。",
@@ -221,27 +242,6 @@
               "source_url": "https://www.engadget.com/2342657/apples-managed-financing-will-let-lenders-restrict-your-phone-if-you-miss-payments/",
               "source_name": "Engadget",
               "published_at": "2026-12-11T04:04:46+08:00"
-            },
-            {
-              "title": "Adobe 宣布集成 Meta 的 Muse AI 智能体",
-              "brief": "Adobe 推出了面向 Muse 的 Adobe 集成，将其创意套件中的四款工具接入这一 AI 智能体。首发支持 Express、Photoshop、Lightroom 和 Acrobat 四项服务。通过该连接器，用户可在 Muse 中直接让智能体处理图片和 PDF 相关任务，无需切换到 Adobe 软件操作。用户可在聊天窗口中要求 Muse 智能体连接 Adobe，也可在 Muse 设置菜单中手动关联账户。目前该功能仅面向美国用户，后续将扩展至更多市场。此外，Adobe 还宣布为微软 Copilot Cowork 推出连接器，该面向企业客户的方案可访问更全面的 Adobe 创意云软件，仅限 Copilot 企业用户使用。Adobe 一直在与多家 AI 公司广泛合作，今年持续增强与 ChatGPT 和 Claude 的连接器功能，此次还更新了 Claude 连接器，可在 Anthropic 聊天机器人中实现更精准可控的图像编辑。",
-              "source_url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-11T03:45:22+08:00"
-            },
-            {
-              "title": "美国至少17个州失业保险网站遭大规模网络攻击",
-              "brief": "据《华盛顿邮报》报道，美国至少17个州的失业保险系统遭到大规模网络攻击，威胁到劳动者申请失业保险的能力。其中至少七个州已完全关闭在线系统，包括得克萨斯、新泽西、堪萨斯、威斯康星、马里兰、密苏里和宾夕法尼亚，美国劳工部的数据证实了这一情况。马里兰州州长韦斯·摩尔承认系统出现故障，称州政府正采取一切预防措施保障系统安全，州政府已于周二晚间下线系统并展开调查。得州和威斯康星州也确认遭到攻击，表示正在应对并继续处理申请。劳工部监察长办公室已展开正式调查，另有许多州尚未公开承认此事。",
-              "source_url": "https://www.engadget.com/2342533/unemployment-websites-in-at-least-17-states-have-been-hit-by-major-cyberattacks/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-11T03:11:08+08:00"
-            },
-            {
-              "title": "柯达重新推出缩微胶片，将其作为抵御网络攻击的手段",
-              "brief": "柯达本周宣布重新推出缩微胶片产品，作为机构在数据泄露和网络攻击激增背景下离线存储信息的方式，其中许多攻击由生成式AI助长。柯达表示，新配方的全套缩微胶片产品可为政府机构、大学和图书馆等提供安全保存关键记录数百年途径。上一家主要缩微胶片供应商已于两年前退出市场。柯达计划明年起在全球范围内提供摄影负片、复制胶片和文档存档胶片，由缩微与数字化公司Genus负责分销。柯达强调，缩微胶片可补充数字存储，无需迁移新格式或持续耗电，妥善保存可使用500年，适合保存无需即时访问的记录。",
-              "source_url": "https://www.engadget.com/2342480/kodak-is-bringing-back-microfilm-pitching-it-as-a-defense-against-cyberattacks/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-11T02:40:18+08:00"
             }
           ]
         },
@@ -249,39 +249,39 @@
           "name": "The Verge",
           "articles": [
             {
+              "title": "《奥德赛》4K蓝光碟的暗淡画质是有意为之",
+              "brief": "克里斯托弗·诺兰影片的4K蓝光碟发行引发家庭影院爱好者不满。与多数利用高动态范围和广色域的4K HDR影片不同，《奥德赛》的HDR版本画面阴暗、色调压抑，火把等明亮场景也未能展现HDR优势。不过该片调色师向The Verge表示，这种黑暗压抑的视觉效果是刻意的创作选择，而非技术失误。诺兰的影片此前也曾因发行决策受到批评，如《信条》的对白混音过低、《黑暗骑士崛起》中贝恩面具导致台词难懂等。",
+              "source_url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
+              "source_name": "The Verge",
+              "published_at": "2026-12-10T17:01:48-05:00"
+            },
+            {
+              "title": "HomeView首次重大更新支持与ChatGPT、Claude等AI助手对话",
+              "brief": "苹果发布智能显示屏HomeView的首个重大软件更新HomeView Software Version 27.3。更新后，用户可以与ChatGPT、Gemini、Claude等第三方AI聊天机器人对话。据9to5Mac报道，连接运行iOS 27.3或更高版本的iPhone时，受支持的第三方语音对话应用会自动出现在HomeView上，用户点击应用即可开始对话，但应用需安装在手机上才会显示。苹果还新增了主屏幕Siri专用图标，作为进入其AI聊天机器人对话的另一途径。此外，更新还带来Soundscapes应用的舒缓音效功能。",
+              "source_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+              "source_name": "The Verge",
+              "published_at": "2026-12-10T16:59:56-05:00"
+            },
+            {
+              "title": "PlayStation 5重新补货，预计售罄时间很短",
+              "brief": "索尼PlayStation 5本季度一直很难买到现货，原因包括内存涨价导致的3月主机涨价，以及《侠盗猎车手VI》持续火爆、超出玩家预期的热度。目前PS5补货已上线，标准版PS5在亚马逊和PlayStation Direct售价599.99美元。不过与以往补货活动类似，库存可能在很短时间内售罄，消费者需要尽快下单。索尼的薄版PS5有两种型号：一种带可拆卸光驱，另一种不带光驱，两者均配备双前置USB接口。",
+              "source_url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+              "source_name": "The Verge",
+              "published_at": "2026-12-10T16:57:50-05:00"
+            },
+            {
+              "title": "黄仁勋称英伟达将保留AI云系统所有权以打击芯片走私",
+              "brief": "英伟达CEO黄仁勋表示，针对芯片走私担忧，公司将采用新的合规政策。在美国众议院情报委员会闭门听证会的书面证词中，黄仁勋称英伟达将保留其供应给区域云提供商的计算机系统的所有权。他表示，若此前已有该模式，针对Megaspeed的转移担忧本可避免，因为云提供商无法转售自己不拥有的系统。据称，新框架将让英伟达掌握每个系统的位置和使用者信息，还将包括对物理设备的检查。此外，英伟达还将限制对新Vera Rubin芯片的访问。",
+              "source_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+              "source_name": "The Verge",
+              "published_at": "2026-12-10T16:28:16-05:00"
+            },
+            {
               "title": "FCC未能阻止Xtra在美国销售其翻版DJI相机",
               "brief": "Xtra公司以近乎原样翻版DJI硬件闻名，尽管其新相机Muse 2 Pro没有进口、销售所需的FCC认证ID，但该公司似乎仍在美国进口、推广和销售这款产品。今年7月，在FCC启动调查后，Xtra曾突然取消其改装版DJI Pocket 4P的全部预订。然而FCC的威胁似乎缺乏实际约束力，记者实际购买了一台Muse 2 Pro并成功寄到家中，证实该产品仍在正常销售。",
               "source_url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
               "source_name": "The Verge",
               "published_at": "2026-12-10T15:00:01-05:00"
-            },
-            {
-              "title": "谷歌发布内置Gemini应用的新转录模型",
-              "brief": "谷歌推出两款用于语音转录的AI模型Gemini Transcribe Live 1和Gemini Transcribe 1，可直接在Gemini应用内使用。据谷歌介绍，这两款模型准确性更高，并支持添加多达1000个自定义词汇。Transcribe Live 1面向实时流式语音代理和8kHz电话通话等实时场景，对嘈杂环境下简短语音及字母数字的识别更强；Transcribe 1支持最长8小时的音频批量转录，可提供词级时间戳，对15分钟以内的录音最多能识别8位说话人，处理预录音频的速度比此前的Gemini 3.5 Transcribe快约30%。",
-              "source_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-              "source_name": "The Verge",
-              "published_at": "2026-12-10T14:29:32-05:00"
-            },
-            {
-              "title": "The Verge 发布 2026 年母亲假日礼物指南",
-              "brief": "为感谢生活中的母亲角色，The Verge 推出 2026 年假日母亲礼物指南，精心整理了超过 30 件有趣且富有创意的礼物。推荐清单涵盖多种品类，包括戒指表、豪华便携游戏掌机、性能更好的扫地机器人，以及能把自然带到家门口的 AI 智能鸟类喂食器等。文章旨在帮助读者从琳琅满目的选择中找到能表达心意的礼物，向母亲表达感激之情。",
-              "source_url": "https://www.theverge.com/gadgets/1021621/best-gifts-for-mom-2026",
-              "source_name": "The Verge",
-              "published_at": "2026-12-10T13:00:00-05:00"
-            },
-            {
-              "title": "微软 25 周年纪念版 Xbox Series X 再次开放邀请购买",
-              "brief": "为庆祝 Xbox 诞生 25 周年，微软推出了致敬初代 Xbox 的半透明绿色限定主机 X25 Xbox Series X，全球仅生产 25000 台。现在亚马逊和百思买再次开放购买机会，玩家需提交申请邀请，获选后可以 899.99 美元的价格购入，套装内包含一支同配色 Xbox 无线手柄和一份《光环：战役进化》游戏，让幸运玩家重温怀旧情怀。",
-              "source_url": "https://www.theverge.com/gadgets/1053737/xbox-series-x-x25-25th-anniversary-translucent-console-invite-restock-availability",
-              "source_name": "The Verge",
-              "published_at": "2026-12-10T12:55:08-05:00"
-            },
-            {
-              "title": "普通人也能懂的密码学入门",
-              "brief": "上周，美国政府表示 AI 公司在某些保护互联网的密码学技术中发现了弱点，但细节尚不明朗。面对接连不断的政府公告、新闻报导和社交媒体上的猜测，人们难免对 AI 可能破解加密感到焦虑。文章作者 Yael Grauer 因此撰写了一篇高层次的速成入门，介绍密钥、策略和威胁等基本术语，帮助读者在缺乏专业背景的情况下，理解深耕多年的密码学家们的讨论内容。",
-              "source_url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-              "source_name": "The Verge",
-              "published_at": "2026-12-10T12:37:01-05:00"
             }
           ]
         }
@@ -293,6 +293,27 @@
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "《复仇者联盟：毁灭日》片段曝光，粉丝称 MCU 或将首次呈现出色的真人版镭射眼",
+              "brief": "IGN 报道，《复仇者联盟：毁灭日》的相关片段近日流出，其中出现了由詹姆斯·马斯登回归饰演的 X 战警角色镭射眼。粉丝在观看片段后纷纷表示，这可能是漫威电影宇宙首次真正塑造出一位优秀的真人版镭射眼。此前在福克斯的 X 战警系列电影中，这一角色的塑造长期被认为不够出彩，戏份和深度都较为有限。此次《毁灭日》将多个宇宙的 X 战警角色引入 MCU，镭射眼的表现备受期待，观众希望新片能赋予这一经典角色应有的地位与魅力。",
+              "source_url": "https://www.ign.com/articles/avengers-doomsday-clips-reveal-the-mcu-may-finally-give-us-a-great-live-action-cyclops-fans-say",
+              "source_name": "IGN",
+              "published_at": "2026-12-11T05:34:13+08:00"
+            },
+            {
+              "title": "导演安东尼·罗素称《复仇者联盟：毁灭日》约一周半前已制作完成",
+              "brief": "IGN 报道，导演安东尼·罗素在接受采访时透露，《复仇者联盟：毁灭日》已经完成制作，他表示影片大约在一周半之前刚刚收尾。这一消息意味着这部备受瞩目的漫威大片已进入最终阶段，后续将进入宣传与发行流程。作为漫威电影宇宙下一阶段的核心影片，《毁灭日》汇集了复仇者联盟与 X 战警等众多角色，由罗素兄弟执导。影片制作完成的消息令影迷振奋，大家期待正片预告与更多官方信息的陆续公布，影片定于院线上映。",
+              "source_url": "https://www.ign.com/articles/avengers-doomsday-was-finished-maybe-a-week-and-a-half-ago-director-anthony-russo-says",
+              "source_name": "IGN",
+              "published_at": "2026-12-11T03:51:06+08:00"
+            },
+            {
+              "title": "乐高博物馆新展览将首次展出来自档案库的未公开资料",
+              "brief": "IGN 报道，乐高即将推出一场全新的博物馆展览，展览将展出从未对外公开的档案资料。这些珍贵材料来自乐高的内部档案库，涵盖公司多年来的历史记录、设计稿与产品开发资料等。此次展览旨在回顾乐高品牌的发展历程，向公众展示这家丹麦玩具公司数十年来的创作脉络与设计演变。对于乐高爱好者和收藏者而言，能够近距离接触这些首次亮相的稀有藏品是难得的机会。展览将在博物馆内举办，具体的开放时间和展出细节由官方后续公布。",
+              "source_url": "https://www.ign.com/articles/new-lego-museum-exhibition-will-feature-never-before-seen-archived-materials",
+              "source_name": "IGN",
+              "published_at": "2026-12-11T03:47:34+08:00"
+            },
             {
               "title": "Embracer CEO：证明公司有能力主导《指环王》IP“需要时间”",
               "brief": "Embracer集团在经历约两年的“重置模式”后，正在重塑自身业务结构。公司此前通过收购获得了大量IP资产，其中包括与《指环王》相关的版权。CEO表示，集团要向外界证明自己有能力主导这一全球知名IP的开发与运营，不会一蹴而就，而是需要相当长的时间来兑现承诺。他坦言过去两年的调整期充满挑战，包括裁员、剥离工作室和取消项目等重组措施，但公司目前正逐步走出低谷，未来将围绕核心IP稳步推进长期战略。",
@@ -306,27 +327,6 @@
               "source_url": "https://www.ign.com/articles/columbia-star-wars-cassian-andor-collection-where-to-buy",
               "source_name": "IGN",
               "published_at": "2026-12-11T03:10:42+08:00"
-            },
-            {
-              "title": "《生化奇兵：遗产合集》突袭更新：新增拓展世界观收藏品与成就",
-              "brief": "《生化奇兵：遗产合集》推出了一次突袭式更新，无需提前预告便直接上线。此次更新为游戏添加了多种新内容，包括能够拓展原作世界观与剧情背景的全新收藏品，玩家可以在探索过程中收集这些物品，进一步了解游戏宇宙的设定细节。此外，更新还加入了全新的成就供玩家解锁，并对游戏的其他内容进行了补充和优化。该合集此前收录了《生化奇兵》系列的多部经典作品，此次更新为老玩家提供了重返游戏的新理由。",
-              "source_url": "https://www.ign.com/articles/bioshock-legacy-collection-update-shadow-drops-adds-lore-expanding-collectibles-new-achievements-and-more",
-              "source_name": "IGN",
-              "published_at": "2026-12-11T02:33:19+08:00"
-            },
-            {
-              "title": "独立游戏《醉酒女神回流》为防AI克隆取消试玩版后销量突破百万",
-              "brief": "独立游戏《醉酒女神回流》（Drunken Goddess Reflux）宣布销量突破一百万份。值得注意的是，该游戏开发商此前为防止其内容被用于AI克隆和模仿，主动取消了试玩版的发布计划。这一做法引发了业界对AI技术对独立游戏开发影响的广泛讨论。开发商担心试玩版素材被用于训练AI模型，从而生成模仿作品，损害原创团队的权益。在取消试玩版后，游戏依然取得了出色的销售成绩，证明了玩家对原创独立作品的支持，也展示了开发者在应对AI挑战时的策略选择。",
-              "source_url": "https://www.ign.com/articles/indie-game-sells-a-million-copies-drunken-goddess-reflux",
-              "source_name": "IGN",
-              "published_at": "2026-12-11T01:49:04+08:00"
-            },
-            {
-              "title": "真人版《驯龙高手2》首曝预告：凯特·布兰切特饰演小嗝嗝母亲",
-              "brief": "真人版电影《驯龙高手2》发布了首支预告片，同时确认凯特·布兰切特将出演小嗝嗝的母亲沃尔卡。这部影片是真人版《驯龙高手》的续集，将继续讲述小嗝嗝与无牙仔之间的冒险故事。首支预告片展示了影片的视觉风格以及人与龙之间的互动场景，并首次揭示了布兰切特所饰演角色的形象。沃尔卡这一角色在原动画系列中是重要的剧情人物，其与儿子的重逢是故事的关键转折点。影片延续了前作的制作团队，旨在再现动画版经典故事情节。",
-              "source_url": "https://www.ign.com/articles/live-action-how-to-train-your-dragon-2-movie-gets-first-trailer-reveals-cate-blanchett-as-hiccups-mother",
-              "source_name": "IGN",
-              "published_at": "2026-12-11T00:59:20+08:00"
             }
           ]
         },
@@ -393,39 +393,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "Google为Chrome浏览器中的Gemini增添对话式技能构建功能",
-              "brief": "Google为桌面版Chrome中的Gemini推出对话式技能构建功能，用户可用日常语言与Gemini文字对话来创建技能，无需依赖范例，也可继续在技能库中自定义。技能支持以SKILL.md格式导入导出，系统会进行病毒扫描，检测提示词注入、恶意软件和钓鱼网站等风险。当已保存技能与当前网页及用户操作匹配时，Gemini可自动应用该技能，例如起草邮件时自动激活写作范例技能。用户可针对单个技能关闭自动应用并手动运行，执行发送邮件等敏感操作前Gemini会先征得用户许可。新功能即日起面向桌面版Chrome逐步推送。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590288.htm",
+              "title": "内存订单满足率仅六成 现货价格下跌难改供应紧张",
+              "brief": "据TrendForce报告，内存制造商目前只能满足约六成的客户订单，NAND和DRAM供应持续紧张。尽管NAND晶圆现货价格自10月以来持续下跌，512Gb TLC晶圆报价在10月中旬至11月底期间下跌约32%，但这主要反映分销商和贸易商抛售已有库存，并不会提高晶圆厂的实际产量。内存制造商还受长期协议约束，部分协议甚至延续到2030年之后，导致留给消费者的NAND和DRAM更少。TrendForce预计NAND合约价格将在2027年开始下跌，DRAM合约价格则将在2027年下半年趋于平稳。内存制造商还初步计划明年削减PC DRAM供应，以优先满足人工智能需求。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590312.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-11T05:15:14+08:00"
+              "published_at": "2026-12-11T07:20:42+08:00"
             },
             {
-              "title": "Google智能眼镜正式开售 起售价395美元",
-              "brief": "Google智能眼镜正式开售，通过Warby Parker以395美元起售，产品线涵盖九种镜框设计共30种款式，支持加配处方镜片。硬件搭载高通骁龙AR1 Gen 1处理器、64GB存储和1200万像素摄像头，支持以30帧录制3K视频，拍摄时指示灯亮起，用户也可完全关闭摄像头、麦克风和Gemini功能。眼镜配开放式扬声器，充电盒约30分钟可充至60%，满电续航最长九小时，全部功能需在智能手机蓝牙连接范围内使用。兼容Pixel 7系列及更新机型、三星Galaxy S或Z系列以及iPhone 13及以上机型。用户可听有声书、查看Uber订单或开始冥想课程，与WearOS手表配对后还能手势控制。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590286.htm",
+              "title": "黄仁勋：NVIDIA将保留AI云系统所有权以遏制芯片走私",
+              "brief": "黄仁勋在国会听证会上宣布新合规框架，英伟达将向区域性云服务商提供完整集成计算机系统，并在系统整个使用寿命内保留所有权，以遏制芯片流向中国。新框架包括定期实地检查、部署Fleet Intelligence技术核实GPU身份和位置，云服务商须披露最终用户并取得美国商务部许可证。英伟达将仅向区域性云服务商提供已量产的最新一代Vera Rubin芯片，并与美国政府协调实施。黄仁勋承认近期报道证实英伟达芯片确实被转移到中国，表示芯片转移危及美国国家安全，并就此前与黄乐的婚外情道歉，称这是严重的个人错误和安全判断失误。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590310.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-11T05:14:22+08:00"
+              "published_at": "2026-12-11T07:19:59+08:00"
             },
             {
-              "title": "美国空军限制旗舰软件交付平台 因发现源自中国的代码",
-              "brief": "据路透社报道，美国空军在其旗舰软件交付平台Platform One的代码库中发现源自中国的代码后，限制了该平台的访问。此举与网络安全相关且属计划之外，这是两个月内空军第二次因网络安全担忧限制重大IT项目，上月承载Platform One的云计算平台Cloud One在遭遇入侵后被封锁。国防部表示正在进行有计划、高度协调的升级，以现代化并强化非机密信息网络，称部分系统的临时停机不影响关键任务能力和机密通信网络。封锁前发现中国代码一事此前未被报道，该限制最早由前空军首席软件官运营的新闻站点披露。夏兰对军方将其描述为例行维护感到愤怒。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590284.htm",
+              "title": "微软宣布取消Xbox游戏概念审批 将开放零售主机完整开发资源",
+              "brief": "微软宣布取消Xbox游戏发行的概念审批环节，并允许开发者将零售版Xbox Series X|S主机用作开发机，使用完整开发资源。这一调整降低了独立开发者的入门门槛，开发者无需先申请购买昂贵的官方开发机即可开工，省去等待审批一两个月的时间。多位开发者对此表示欢迎，认为新命令行工具等改进能加快操作，Xbox商店政策正变得更贴近PC的发行环境。但也有开发者担心门槛放开后，会有大量游戏甚至粗制滥造的AI内容涌入平台，就像Steam和移动平台那样。有评论称Xbox首席执行官的这些调整让人想起Xbox 360时代的开放氛围。",
+              "source_url": "https://www.cnbeta.com.tw/articles/game/1590308.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-11T05:13:56+08:00"
+              "published_at": "2026-12-11T07:18:12+08:00"
             },
             {
-              "title": "BepiColombo抵达水星并完成分离 人类首次实现双航天器同时环绕探测",
-              "brief": "欧洲空间局与日本宇宙航空研究开发机构的BepiColombo任务完成关键节点，MPO与Mio探测器于12月9日在距水星表面8847公里处成功分离，使BepiColombo成为首个同时以两个航天器环绕水星的任务。分离后双方经历紧张等待，先后确认接收到两个探测器的信号，遥测数据证实各自位置正常。此前11月21日入轨时软件故障导致点火提前结束，团队迅速规划新轨道方案，12月7日完成最后一次点火。MPO预计2027年3月进入科学轨道，将绘制水星表面地图、研究物质组成并寻找极区水冰；Mio则重点研究水星磁场、逃逸气体和行星际尘埃，双方科学观测将于2027年4月开始。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1590282.htm",
+              "title": "据报道《GTA6》在法国一所养老院走红 82岁居民成热心玩家",
+              "brief": "据路透社报道，《GTA6》在法国一所养老院走红。82岁的住户Jacqueline Bogais在丈夫去世八个月后，通过养老院组织的电子游戏活动迷上了这款游戏。她说没想到玩这个虚拟游戏能让她忘掉难过的时刻，觉得游戏做得像一部电影，自己从一开始就被完全吸引住。孙辈们看到她比以前开心多了，完全支持她的新爱好。活动协调员Karine Gomes表示，Bogais玩《GTA6》已成大家一起参与的活动，其他住户会围观甚至亲自上手，工作人员认为用PS5手柄有助于锻炼住户手部灵活性。住户们还都表示喜欢游戏角色Jason。",
+              "source_url": "https://www.cnbeta.com.tw/articles/game/1590306.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-11T05:00:08+08:00"
+              "published_at": "2026-12-11T07:18:06+08:00"
             },
             {
-              "title": "内存末日烧到二手卡 RTX 3090报价9000元四小时秒出",
-              "brief": "全球存储芯片短缺引发的涨价潮已波及二手显卡市场。英国二手零售商CeX对RTX 3090同款或类似型号的标价已达600英镑，较此前涨了约3倍。有玩家以1350美元卖掉使用6年的RTX 3090，接近其1499美元的原价，发布几分钟内收到25条询价，4小时即成交，北美eBay上该卡售价甚至常达1600美元左右。高需求主要源于其24GB显存对本地AI运行的实际价值，且支持NVLink双卡实现48GB显存。RTX 4070 Ti Super在英国CeX涨至900英镑，RTX 5080也从约1100欧元涨到2300欧元。不过二手老卡还涉及散热老化、维修记录等问题，入手需谨慎。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590280.htm",
+              "title": "Azealia Banks因辱骂梁杰财遭网易云音乐和QQ音乐下架 随后以中文发帖讥讽抵制",
+              "brief": "美国歌手Azealia Banks于12月8日在X平台接连发文，用歧视性字眼辱骂遇害的梁杰财，并在无证据情况下声称其靠吸毒撑着每天工作13小时，还把案件与人口贩运和洗钱犯罪扯在一起。言论传开后，大批中国网民涌入音乐平台抵制。12月9日，网易云音乐和QQ音乐搜索结果显示其歌曲已下架，主页和作品均被屏蔽，两家平台官方微博分别发文称“不能接受，不可原谅，不可饶恕”和“坚守正义”。Banks随后转发封杀消息并用简体中文发帖讥讽，相关言论再次激起中国网民愤怒。纽约警方已证实梁杰财系无辜遇袭，涉案3名青少年被起诉。",
+              "source_url": "https://www.cnbeta.com.tw/articles/music/1590304.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-11T04:54:43+08:00"
+              "published_at": "2026-12-11T07:17:43+08:00"
             }
           ]
         },
@@ -433,39 +433,39 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "曝华为 Pura X Max 全球版搭载麒麟 9030 Pro 芯片",
-              "brief": "据 Notebookcheck 报道，华为 Pura X Max 阔折叠手机全球版同样搭载麒麟 9030 Pro 处理器。相比麒麟 9020，其 CPU 性能提升 25%、GPU 性能提升 40%、NPU 性能提升 70%。该机内屏为 7.7 英寸，分辨率 1828×2584，外屏 5.4 英寸，分辨率 1264×1848，均支持 120Hz 高刷。影像方面配备 5000 万像素光学防抖主摄、5000 万像素 3.5 倍潜望长焦和 1250 万像素超广角镜头。全球版内置 5300mAh 电池，支持 66W 有线快充和 50W 无线充电，具备 IP58/IP59 防尘防水，搭载 EMUI 16 系统，提供四种配色。",
-              "source_url": "https://www.ithome.com/1/040/197.htm",
+              "title": "谷歌为 Fitbit Air 无屏健身手环推送更新：新增 12 种运动模式、引入游泳心率监测",
+              "brief": "谷歌面向 Fitbit Air 无屏健身手环推送软件更新，新增 12 种运动模式，并提升运动追踪准确性，改善步数统计一致性，让每日运动数据更贴近用户实际情况。针对游泳用户，此前 Fitbit Air 虽支持记录游泳运动，但无法在水下监测心率，更新后设备可在游泳过程中记录心率数据，用户结束运动后可在 Google Health 应用的运动摘要中查看相关信息。目前该更新正分阶段向用户推送，预计未来几周内覆盖更多设备，谷歌建议用户及时检查设备更新以尽早体验新功能。",
+              "source_url": "https://www.ithome.com/1/040/210.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-10T23:56:04+08:00"
+              "published_at": "2026-12-11T07:10:10+08:00"
             },
             {
-              "title": "宇树王兴兴：个人非常看好太空算力",
-              "brief": "宇树科技 CEO 王兴兴表示个人非常看好太空算力的发展前景。他设想未来可以发射一台纯粹用于算力的火箭或飞船，飞出太阳系乃至银河系之外，人类的肉体也许出不去，但在某种意义上，人类文明在未来几年变成星际文明的概率非常大。他此前曾在第九届中国企业论坛上表示，随着 AI 能力不断增强，未来最重要的是数据和算力，算力上下游产业链将成为前景最好的产业，涵盖半导体、算力公司及机器人终端算力应用等领域。他还指出当前芯片产能远远不够，未来需求将增长数十倍至数百倍。",
-              "source_url": "https://www.ithome.com/1/040/196.htm",
+              "title": "谷歌家居 AI 学会“记事”：记住宠物长相，随时调录像帮你寻宠",
+              "brief": "Google Home Premium 订阅用户可让 Gemini 记住宠物名字、应急手电筒存放位置、家中 Wi-Fi 密码等细节，之后以语音口令询问，助手即可准确回忆。高级套餐用户还能将保存的信息用于安防摄像头检索，例如询问“你看到 Fido 了吗”，助手会按记忆中的特征搜寻画面；若提前告知车辆品牌与颜色，还可判断爱车是否停在车道上。用户可在 Google Home 应用“已保存信息”板块查看和删除被记住的内容，订阅结束后信息保留 12 个月。非付费用户也可让 Gemini 记住昵称、回复偏好等设置。此外，Gemini for Home 早期体验将于本月晚些时候扩展至巴西、印度和韩国等国家。",
+              "source_url": "https://www.ithome.com/1/040/209.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-10T23:48:32+08:00"
+              "published_at": "2026-12-11T07:06:47+08:00"
             },
             {
-              "title": "华为小艺输入法安装量突破 1 亿次",
-              "brief": "华为小艺输入法安装量突破 1 亿次，成为首款安装量破亿的鸿蒙应用。该输入法全面支持 26 键、9 键、笔画、双拼、五笔输入；语音转文字识别准确率高达 98%；手写输入支持自由写、多字叠写、多字连写；拍摄输入可通过拍照识别文字快速输入；拼音云输入可从云端匹配候选词。另据此前报道，余承东曾表示鸿蒙要走向世界，成为源自中国的全球性操作系统生态。最新数据显示，鸿蒙生态物联网设备规模已突破 14.8 亿，搭载 HarmonyOS 5/6/7 的设备数量突破 1.03 亿。",
-              "source_url": "https://www.ithome.com/1/040/195.htm",
+              "title": "Discord 用 Rust 重写的新版客户端面向 Nitro 会员开启测试",
+              "brief": "Discord 用 Rust 重写的新版客户端现已面向 Nitro 会员开启测试，后续将向所有用户开放。从测试情况看，新版客户端与现有版本区别不大，整体布局没有明显变化，Discord 似乎希望在不重新设计界面的情况下直接替换底层客户端运行架构，用户目前只能通过版本信息区分两个客户端。日常使用体验方面，新版 Rust 客户端表现不错，在搭载骁龙 870 处理器的小米 10S 上，操作响应明显更加迅速，测试期间内存占用根据当前页面不同维持在 440MB 至 550MB 之间。",
+              "source_url": "https://www.ithome.com/1/040/208.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-10T23:44:38+08:00"
+              "published_at": "2026-12-11T07:05:39+08:00"
             },
             {
-              "title": "InkLeaf 推出双 10.3 英寸可折叠墨水屏平板",
-              "brief": "InkLeaf 推出一款可折叠墨水屏平板，配备双 10.3 英寸屏幕，采用 EInk Carta 屏，拥有 4GB 内存和 64GB 存储空间，支持 Wi-Fi、蓝牙和 4G 网络，内置 4300mAh 电池，随附支持 4096 级压感的触控笔，兼容 PDF、EPUB 和 DOCX 等 23 种文件格式。不过有体验文章指出，该产品没有配备背光灯，搭载定制 Android 8.1 系统，不支持 Google Play 商店，且界面响应迟缓、文档传输困难。该产品计划 2027 年 1 月 26 日在 Kickstarter 众筹，早期支持者支付 9.99 美元可退定金后能以 689 美元购买。",
-              "source_url": "https://www.ithome.com/1/040/194.htm",
+              "title": "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音，为每个词添加时间戳",
+              "brief": "谷歌发布 Live 1 和 Transcribe 1 两款 Gemini Audio 转录模型，是首批启用新命名的 Gemini Audio 模型。Live 1 主打实时场景，应对电话客服、语音助手等边听边转的需求，即使音质差、背景嘈杂也能识别内容；Transcribe 1 负责批量处理，一次可转写长达八小时的录音，速度较上一代提升约 30%，能为每个词标注时间点，十五分钟内录音最多可分辨八位说话人。第三方评测中，Live 1 在 Voice Arena 流式转写榜单排名第一，Transcribe 1 非流式词错误率降至 2.2%。两款模型分别支持 88 种和 93 种语言，并可自动识别语种。目前 Live 1 已接入 Gemini 应用，Transcribe 1 已用于 YouTube 自动字幕。",
+              "source_url": "https://www.ithome.com/1/040/207.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-10T23:40:16+08:00"
+              "published_at": "2026-12-11T06:59:03+08:00"
             },
             {
-              "title": "华为 MatePad Pro Max 推鸿蒙 7“130”补丁，新增三分屏功能",
-              "brief": "华为 MatePad Pro Max 平板推送鸿蒙 7“130”补丁升级，新增三分屏窗口功能，可在屏幕上同时打开三个应用进行多任务处理。据官方描述，三分屏窗口功能可通过分屏方式开启或通过唤醒小艺开启。进入三分屏窗口后，可实现全屏窗口、替换窗口、切换全景多窗、调节窗口比例、保存组合、调整窗口位置、关闭窗口等操作，并支持在应用之间拖拽图片、文字或文档，进一步提升大屏设备的 multitasking 生产力体验。",
-              "source_url": "https://www.ithome.com/1/040/193.htm",
+              "title": "苹果打造冬季主题微缩村庄模型，汇集 Apple TV 30 部影视经典场景",
+              "brief": "苹果携手 David Miniatures Studios 打造冬季主题微缩村庄模型，汇集 Apple TV 平台约 30 部影视作品的经典场景，其中包括《羊毛战记》中的地下入口舱门、《Pluribus》中女主角 Carol 居住的尽头路住宅区、《足球教练》中的酒吧、《杀手机器人》的小型人偶、《人生切割术》的办公室以及《早间新闻》中的角色场景等。目前 David Miniatures Studios 已在官网公布更多现场照片，展示各个场景的设计细节。相应微缩模型已于上周末在美国洛杉矶的 Apple The Grove 零售店展出，当地民众可前往线下参观。",
+              "source_url": "https://www.ithome.com/1/040/206.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-10T23:38:51+08:00"
+              "published_at": "2026-12-11T06:55:57+08:00"
             }
           ]
         }
