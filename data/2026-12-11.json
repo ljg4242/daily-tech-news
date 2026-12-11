@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated_at": "2026-12-11T07:22:42.846749+08:00",
+  "generated_at": "2026-12-11T09:21:50.267807+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "苹果发布 Safari 技术预览版 258，修复多项漏洞并提升性能",
+              "brief": "苹果于12月10日发布 Safari 技术预览版258更新，该实验性浏览器最早于2016年3月推出，旨在让用户提前测试未来 Safari 版本中计划加入的功能。此次更新涵盖辅助功能、动画、CSS、Canvas、表单、HTML、JavaScript、媒体、网络、性能、渲染、SVG、安全、存储、Web API、Web 扩展、Web 检查器、WebAssembly、WebDriver、WebGPU 和 WebRTC 等方面的修复与改进。新版兼容运行 macOS Tahoe 及 macOS Golden Gate 的设备。已下载该浏览器的用户可通过系统设置中的软件更新机制获取更新，完整更新说明可在 Safari 技术预览版官网查阅。该浏览器可与现有 Safari 并行运行，无需开发者账号即可下载使用，苹果借此收集开发者和用户对浏览器开发的反馈。",
+              "source_url": "https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-11T07:41:05+08:00"
+            },
             {
               "title": "苹果委托打造灵感来自 Apple TV 剧集的迷你冬季村庄",
               "brief": "苹果近期委托 David Miniatures Studios 打造了一个迷你冬季村庄，其中融入了 30 部 Apple TV 剧集和电影的细节元素。该微缩景观上周末在洛杉矶的 Apple The Grove 门店展出。村庄中包含《寡妇湾》的建筑物、灯塔和诡异的滚动迷雾，还有代表《末日地堡》的地下入口舱口和《普鲁布斯》中 Carol 居住的小区死路。此外，景观还呈现了《玛戈的钱财烦恼》中的饿鬼场景、《足球教练》中的酒吧、《杀戮人机》的小人偶、《帝王怪兽：怪物遗产》中的怪兽、《人生切割术》的办公室以及《早间新闻》的角色场景等多个 Apple TV 剧集元素。",
@@ -35,19 +42,26 @@
               "source_url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
               "source_name": "MacRumors",
               "published_at": "2026-12-11T02:54:41+08:00"
-            },
-            {
-              "title": "iPhone 新受限模式：未按时付款可能被限制应用使用",
-              "brief": "苹果本周详细介绍了新的受管融资选项，目前已在部分国家的参与零售商推出，首先在南非上线。若客户购买采用受管融资的 iPhone 后未按时付款，贷款方可能将设备置于受限模式，限制部分应用和功能的使用。受限模式下，主屏幕上的应用图标会变暗，屏幕可能出现应用不允许使用的提示。此时用户仍可使用电话、信息、设置、App Store、苹果支持、时钟、健康、家庭、放大器、密码和钱包等应用。用户可联系贷款方申请访问更多应用或临时获得完全访问权限，但贷款方只有在付款恢复正常后才会完全解除受限模式。受管融资目前仅限南非的参与零售商提供，未来将扩展到更多国家和地区。苹果不直接提供该服务，适用于运行 iOS 27.2 或更高版本的 iPhone 15 及后续机型。",
-              "source_url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-11T02:43:02+08:00"
             }
           ]
         },
         {
           "name": "9to5Mac",
           "articles": [
+            {
+              "title": "无论你是否知晓，你也即将开始“氛围编程”",
+              "brief": "随着AI辅助开发的底层流程被进一步抽象化，氛围编程（vibe coding）将很快成为手机的一项普通功能。近期，随着微软待办事项应用将于2027年6月30日停止服务，众多任务管理应用纷纷争抢其用户。作者认为，这正是普通用户尝试氛围编程的好机会：人们早已清楚微软待办中哪些功能好用、哪些不好用、希望如何改进，以此为起点构建定制应用再合适不过。作者本人虽多次学编程失败，但过去几个月已用AI构建了多个满足特定需求的小应用。文章指出，前沿AI实验室在过去一年尤其是近几个月大幅简化了搭建个人智能助手和开发可用应用的流程。",
+              "source_url": "https://9to5mac.com/2026/12/10/youll-soon-be-vibe-coding-too-whether-you-know-it-or-not/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-11T07:59:31+08:00"
+            },
+            {
+              "title": "HomeView 27.3 新增重大安全功能的进一步证据",
+              "brief": "苹果发布HomeView Software 27.3，除Siri改进和漏洞修复外，还引入全新Soundscapes应用、支持第三方AI聊天机器人，并允许用户从主屏幕移除应用。据开发者pdfu发现，该版本延续了27.2中首次出现的底层改动，似乎旨在让设备兼作HomeKit安全摄像头使用。27.3为七个地区的设置界面添加了本地化文本，包括澳大利亚英语、拉美和美式西班牙语、加拿大法语、日语、韩语和巴西葡萄牙语。此前27.2中已发现四种摄像头模式：关闭、检测活动、串流、串流并允许录制，以及多项隐私保护措施。虽然27.3没有带来面向用户的摄像头功能变化，但新增翻译表明苹果仍在积极开发，可能在未来更新中启用。",
+              "source_url": "https://9to5mac.com/2026/12/10/homeview-27-3-adds-fresh-evidence-of-a-major-security-feature/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-11T07:50:57+08:00"
+            },
             {
               "title": "苹果发布Apple TV假日视频，埋入30部剧集与电影彩蛋",
               "brief": "苹果延续委托独立艺术家制作宣传视频的传统，发布了名为“Apple TV冬日村庄”的假日主题视频。苹果邀请David Miniatures Studios与团队合作，以1:64比例设计并搭建了一个微缩冬日村庄，雪景街道中包含至少30部Apple TV剧集和电影的 recognizable 地点、车辆、道具等彩蛋，涵盖《足球教练》《人生切割术》《工作室》《晨间新闻》《日益壮大》《末日地堡》等作品。该村庄还曾在12月5日至6日作为实体假日装置亮相洛杉矶The Grove苹果店。Apple TV订阅价为每月14.99美元，或包含在Apple One套餐中。",
@@ -68,26 +82,26 @@
               "source_url": "https://9to5mac.com/2026/12/10/apple-should-bring-the-actual-iphone-duo-experience-to-iphone-mirroring/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-11T06:20:48+08:00"
-            },
-            {
-              "title": "Bitrig新功能：用笔记本编码，让台式Mac负责构建与测试",
-              "brief": "编程工具Bitrig推出新功能，允许用户在笔记本上工作，而由另一台Mac负责存储项目、运行编码代理、构建和测试应用，工作方式与iPhone和iPad上的Bitrig Remote相同，笔记本上仍可使用完整的Mac版界面。连接的Mac显示在侧边栏顶部，悬停名称可查看其代理、构建和模拟器占用的CPU、内存和存储。更新还增加了通过设置的设备配对功能，连接采用端到端加密与后量子密码技术，密钥存储于各设备的Secure Enclave。新的压缩技术使长对话传输体积缩小约十倍。iPhone和iPad版Bitrig Remote同步获得升级，老用户更新后需重新配对。",
-              "source_url": "https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-11T05:37:35+08:00"
-            },
-            {
-              "title": "9to5Mac Happy Hour第620期：macOS 27.3隐私指示器与Apple新配件传闻",
-              "brief": "本期9to5Mac Happy Hour播客讨论多个话题，包括macOS 27.3对新的隐私实时活动指示器作出更多改动，外界认为部分调整可能过度；HomeView或将新增Soundscapes应用；Mark Gurman质疑iOS是否已为AI时代做好准备；苹果据报正在开发一种新的仿皮革材料以取代TechWoven。此外，Chance在Happy Hour Plus会员节目中聊到自己的新车。节目由Chance Miller和Benjamin Mayo主持，用户可通过Apple Podcasts、Overcast和Spotify收听订阅。Happy Hour Plus会员可收听无广告版本及前后花絮内容，节日折扣码有效期至1月1日。",
-              "source_url": "https://9to5mac.com/2026/12/10/happy-hour-620/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-11T05:33:20+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "谷歌向 Pixel 推送 Android 17 QPR3 Beta 5.1",
+              "brief": "谷歌开始面向 Pixel 设备推送 Android 17 QPR3 Beta 5.1，版本号为 DP11.261109.008.A1。此次更新主要带来提升整体性能的一般性稳定性修复，官方未公布具体修复内容。适用机型涵盖 Pixel 6a 至 Pixel 11 Pro Fold 等多款设备以及 Android 模拟器。用户可通过 Android Beta 计划加入以获得设备端 OTA 更新；若已处于 QPR3 Beta 5 且未升级到 Android 18 Beta 1，未来几天内也应收到 OTA，最快方式是手动刷入 OTA 镜像。问题可通过 Pixel 上的 Android Beta Feedback 应用上报。",
+              "source_url": "https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-11T07:30:40+08:00"
+            },
+            {
+              "title": "YouTube 在安卓和 iPhone 上推出新应用图标",
+              "brief": "YouTube 开始在安卓和 iPhone 端推出可更换的应用图标，Premium 订阅用户可在设置的“Premium 应用图标”选项中更换。共有八种图标可选，包括标准红白图标及其纹理变体、两款黑色图标和两款复古图标：一是 YouTube 早期 iPhone 应用使用的旧电视图标，二是复刻 2010 年代风格的旧版标志。更换后的图标会应用在系统全局，但应用本身界面不变，需重启应用才能生效。目前该功能已在安卓端 Pixel 11 Pro XL 上实测可用，iPhone 端尚未出现，可能为服务器端逐步推送。",
+              "source_url": "https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-11T06:25:00+08:00"
+            },
             {
               "title": "今日安卓应用优惠与限免：《星球大战：旧共和国武士》1和2、《洛克人X》、《逆转裁判》等",
               "brief": "今日Google Play商店推出多款安卓应用及游戏的优惠和限免活动，包括经典角色扮演游戏《星球大战：旧共和国武士》第一代和第二代、《洛克人X》以及《逆转裁判》系列等知名作品。这些游戏限时降价或免费领取，涵盖动作、角色扮演和冒险解谜等多种类型，适合不同喜好的玩家。感兴趣的用户可前往Google Play商店查看具体折扣信息，并在活动结束前完成购买或领取，以免错过优惠机会。",
@@ -108,20 +122,6 @@
               "source_url": "https://9to5google.com/2026/12/10/google-nest-doorbell-extreme-temperature-bug/",
               "source_name": "9to5Google",
               "published_at": "2026-12-11T03:59:24+08:00"
-            },
-            {
-              "title": "Fitbit Air 迎来 2026 年 12 月更新：数据统计更精准，新增包括匹克球在内的多种运动",
-              "brief": "最新 Fitbit Air 更新现已通过 Google Health 应用推出。本次更新改进了整体数据统计：卡路里计算在运动期间和运动后总结中提供更符合实际的燃烧总量，步数统计在更多类型活动中更加一致。运动模式方面，Fitbit Air 新增 12 种运动类型的专属追踪模式，包括羽毛球、棒球、篮球、拳击、板球、曲棍球、美式橄榄球、山地骑行、板式网球、匹克球、橄榄球和足球。此外，游泳锻炼现在也显示心率数据。谷歌本周早些时候还为 Fitbit Edge 推出了游泳功能改进。用户可在 Google Health 应用中查看“有可用更新”卡片进行安装。",
-              "source_url": "https://9to5google.com/2026/12/10/fitbit-air-december-2026-update-workouts-pickleball/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-11T03:55:00+08:00"
-            },
-            {
-              "title": "谷歌健康推出30美元Fitbit Edge优惠券，宝可梦Fitbit Air同步降价",
-              "brief": "谷歌健康部门今日向美国注册用户发送邮件，提供谷歌商店专属优惠券。这张30美元优惠券使带屏幕的Fitbit Edge手环价格降至149.99美元，有效期至12月16日。使用方法是将Fitbit Edge加入购物车，在结账时输入促销代码，每笔订单限用一个代码。此外，以旧换新符合条件的Fitbit Charge 6可获得25美元返现，与黑色星期五促销类似。同时，Fitbit Air特别版宝可梦睡眠款降价30美元至99.99美元，优惠持续至12月26日，Target商店也提供同样折扣。",
-              "source_url": "https://9to5google.com/2026/12/10/fitbit-edge-discount-coupon/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-11T02:58:16+08:00"
             }
           ]
         },
@@ -249,6 +249,13 @@
           "name": "The Verge",
           "articles": [
             {
+              "title": "TGA 2026：重磅新闻与预告片汇总",
+              "brief": "The Game Awards 2026 于12月10日晚8点（美东时间）举行，由 Geoff Keighley 主持的年度盛典既是回顾过去一年游戏佳作的机会，也带来大量新游戏公布与预告片。今年《控制：共鸣》《塞尔达传说：时之笛》以及《侠盗猎车手VI》等重磅作品表现出色。观众还可以期待《巫师4》的新内容、《最终幻想7》重制三部曲的完结篇，以及据传将亮相的《星球大战：旧共和国武士》重制版。此外现场或许还有布偶和长笛演奏者的助兴。The Verge 将持续汇总本次典礼最重要的发布与获奖情况。",
+              "source_url": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
+              "source_name": "The Verge",
+              "published_at": "2026-12-10T19:30:00-05:00"
+            },
+            {
               "title": "《奥德赛》4K蓝光碟的暗淡画质是有意为之",
               "brief": "克里斯托弗·诺兰影片的4K蓝光碟发行引发家庭影院爱好者不满。与多数利用高动态范围和广色域的4K HDR影片不同，《奥德赛》的HDR版本画面阴暗、色调压抑，火把等明亮场景也未能展现HDR优势。不过该片调色师向The Verge表示，这种黑暗压抑的视觉效果是刻意的创作选择，而非技术失误。诺兰的影片此前也曾因发行决策受到批评，如《信条》的对白混音过低、《黑暗骑士崛起》中贝恩面具导致台词难懂等。",
               "source_url": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
@@ -275,13 +282,6 @@
               "source_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
               "source_name": "The Verge",
               "published_at": "2026-12-10T16:28:16-05:00"
-            },
-            {
-              "title": "FCC未能阻止Xtra在美国销售其翻版DJI相机",
-              "brief": "Xtra公司以近乎原样翻版DJI硬件闻名，尽管其新相机Muse 2 Pro没有进口、销售所需的FCC认证ID，但该公司似乎仍在美国进口、推广和销售这款产品。今年7月，在FCC启动调查后，Xtra曾突然取消其改装版DJI Pocket 4P的全部预订。然而FCC的威胁似乎缺乏实际约束力，记者实际购买了一台Muse 2 Pro并成功寄到家中，证实该产品仍在正常销售。",
-              "source_url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban",
-              "source_name": "The Verge",
-              "published_at": "2026-12-10T15:00:01-05:00"
             }
           ]
         }
@@ -294,39 +294,39 @@
           "name": "IGN",
           "articles": [
             {
+              "title": "拯救《质量效应》行动登上TGA：移动广告牌在洛杉矶巡游",
+              "brief": "粉丝发起的“拯救《质量效应》”宣传活动现身游戏大奖（The Game Awards），一辆搭载移动广告牌的车辆在洛杉矶街头巡游，呼吁开发商与发行商重启或续作这一经典科幻RPG系列。广告牌上展示了相关口号与视觉内容，希望借助TGA的高关注度扩大声量，吸引更多玩家加入支持行列，并向业界传达粉丝对《质量效应》系列未来发展的强烈期待与诉求。",
+              "source_url": "https://www.ign.com/articles/save-mass-effect-campaign-comes-to-the-game-awards-with-a-mobile-billboard-driving-around-la",
+              "source_name": "IGN",
+              "published_at": "2026-12-11T07:30:54+08:00"
+            },
+            {
+              "title": "汉堡王将送出10万个史努比毛绒帽回应粉丝不满",
+              "brief": "此前汉堡王与《花生漫画》联名的史努比收藏玩偶迅速售罄，引发大量粉丝不满与抱怨。为回应舆论，汉堡王宣布将再送出10万个史努比毛绒帽，让更多消费者能够获得这一热门联名周边。此次赠品活动旨在安抚未能买到限量收藏品的粉丝情绪，同时借助史努比的高人气进一步提升品牌关注度与门店客流。活动细节与领取方式已由官方对外公布。",
+              "source_url": "https://www.ign.com/articles/burger-king-is-giving-away-100000-snoopy-beanies-after-fan-outcry-over-sold-out-peanuts-collectible",
+              "source_name": "IGN",
+              "published_at": "2026-12-11T06:38:15+08:00"
+            },
+            {
+              "title": "《复仇者联盟：毁灭日》导演暗示片中不止一处MF DOOM彩蛋",
+              "brief": "《复仇者联盟：毁灭日》的导演罗素兄弟透露，影片中将包含不止一处致敬传奇说唱歌手MF DOOM的元素。由于反派毁灭博士（Doctor Doom）与MF DOOM这一以毁灭博士为原型打造面具形象的歌手存在深厚渊源，影迷一直猜测影片会加入相关致敬。导演的表态进一步印证了这一猜测，引发粉丝对具体彩蛋形式的广泛讨论与期待。",
+              "source_url": "https://www.ign.com/articles/avengers-doomsday-directors-tease-more-than-one-mf-doom-reference-in-the-film",
+              "source_name": "IGN",
+              "published_at": "2026-12-11T06:22:46+08:00"
+            },
+            {
+              "title": "2026游戏大奖：现场公布的所有内容汇总",
+              "brief": "2026年游戏大奖（The Game Awards）颁奖典礼举行，本文实时汇总当晚公布的全部内容，包括各项年度大奖的归属、新游戏的首曝预告片、既有作品的最新演示与发售日期，以及诸多合作与授权消息。作为一年一度的游戏行业盛事，TGA向来是新作发布与重磅情报的重要舞台。玩家可通过本文一站式了解本届典礼的所有重要新闻与亮点内容。",
+              "source_url": "https://www.ign.com/articles/the-game-awards-2026-live",
+              "source_name": "IGN",
+              "published_at": "2026-12-11T06:19:19+08:00"
+            },
+            {
               "title": "《复仇者联盟：毁灭日》片段曝光，粉丝称 MCU 或将首次呈现出色的真人版镭射眼",
               "brief": "IGN 报道，《复仇者联盟：毁灭日》的相关片段近日流出，其中出现了由詹姆斯·马斯登回归饰演的 X 战警角色镭射眼。粉丝在观看片段后纷纷表示，这可能是漫威电影宇宙首次真正塑造出一位优秀的真人版镭射眼。此前在福克斯的 X 战警系列电影中，这一角色的塑造长期被认为不够出彩，戏份和深度都较为有限。此次《毁灭日》将多个宇宙的 X 战警角色引入 MCU，镭射眼的表现备受期待，观众希望新片能赋予这一经典角色应有的地位与魅力。",
               "source_url": "https://www.ign.com/articles/avengers-doomsday-clips-reveal-the-mcu-may-finally-give-us-a-great-live-action-cyclops-fans-say",
               "source_name": "IGN",
               "published_at": "2026-12-11T05:34:13+08:00"
-            },
-            {
-              "title": "导演安东尼·罗素称《复仇者联盟：毁灭日》约一周半前已制作完成",
-              "brief": "IGN 报道，导演安东尼·罗素在接受采访时透露，《复仇者联盟：毁灭日》已经完成制作，他表示影片大约在一周半之前刚刚收尾。这一消息意味着这部备受瞩目的漫威大片已进入最终阶段，后续将进入宣传与发行流程。作为漫威电影宇宙下一阶段的核心影片，《毁灭日》汇集了复仇者联盟与 X 战警等众多角色，由罗素兄弟执导。影片制作完成的消息令影迷振奋，大家期待正片预告与更多官方信息的陆续公布，影片定于院线上映。",
-              "source_url": "https://www.ign.com/articles/avengers-doomsday-was-finished-maybe-a-week-and-a-half-ago-director-anthony-russo-says",
-              "source_name": "IGN",
-              "published_at": "2026-12-11T03:51:06+08:00"
-            },
-            {
-              "title": "乐高博物馆新展览将首次展出来自档案库的未公开资料",
-              "brief": "IGN 报道，乐高即将推出一场全新的博物馆展览，展览将展出从未对外公开的档案资料。这些珍贵材料来自乐高的内部档案库，涵盖公司多年来的历史记录、设计稿与产品开发资料等。此次展览旨在回顾乐高品牌的发展历程，向公众展示这家丹麦玩具公司数十年来的创作脉络与设计演变。对于乐高爱好者和收藏者而言，能够近距离接触这些首次亮相的稀有藏品是难得的机会。展览将在博物馆内举办，具体的开放时间和展出细节由官方后续公布。",
-              "source_url": "https://www.ign.com/articles/new-lego-museum-exhibition-will-feature-never-before-seen-archived-materials",
-              "source_name": "IGN",
-              "published_at": "2026-12-11T03:47:34+08:00"
-            },
-            {
-              "title": "Embracer CEO：证明公司有能力主导《指环王》IP“需要时间”",
-              "brief": "Embracer集团在经历约两年的“重置模式”后，正在重塑自身业务结构。公司此前通过收购获得了大量IP资产，其中包括与《指环王》相关的版权。CEO表示，集团要向外界证明自己有能力主导这一全球知名IP的开发与运营，不会一蹴而就，而是需要相当长的时间来兑现承诺。他坦言过去两年的调整期充满挑战，包括裁员、剥离工作室和取消项目等重组措施，但公司目前正逐步走出低谷，未来将围绕核心IP稳步推进长期战略。",
-              "source_url": "https://www.ign.com/articles/embracer-ceo-says-proving-company-can-lead-lord-of-the-rings-is-going-to-take-time-after-it-went-through-2-years-of-reset-mode",
-              "source_name": "IGN",
-              "published_at": "2026-12-11T03:32:03+08:00"
-            },
-            {
-              "title": "哥伦比亚户外品牌推出《星球大战》卡西安·安多联名系列",
-              "brief": "户外品牌哥伦比亚宣布与《星球大战》展开合作，推出以剧中角色卡西安·安多为主题的联名服装系列。该系列涵盖冲锋衣、抓绒衣等多款户外服饰，设计上融入了《安多》剧集和星战系列的经典视觉元素，兼顾功能性与粉丝情怀。相关产品已在品牌官方渠道及指定零售商处上架发售，粉丝可以根据自身尺码和喜好选购。此次联名延续了哥伦比亚与《星球大战》IP此前的多次合作，为剧迷和户外爱好者提供了兼具实用与收藏价值的新选择。",
-              "source_url": "https://www.ign.com/articles/columbia-star-wars-cassian-andor-collection-where-to-buy",
-              "source_name": "IGN",
-              "published_at": "2026-12-11T03:10:42+08:00"
             }
           ]
         },
@@ -433,39 +433,58 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "谷歌为 Fitbit Air 无屏健身手环推送更新：新增 12 种运动模式、引入游泳心率监测",
-              "brief": "谷歌面向 Fitbit Air 无屏健身手环推送软件更新，新增 12 种运动模式，并提升运动追踪准确性，改善步数统计一致性，让每日运动数据更贴近用户实际情况。针对游泳用户，此前 Fitbit Air 虽支持记录游泳运动，但无法在水下监测心率，更新后设备可在游泳过程中记录心率数据，用户结束运动后可在 Google Health 应用的运动摘要中查看相关信息。目前该更新正分阶段向用户推送，预计未来几周内覆盖更多设备，谷歌建议用户及时检查设备更新以尽早体验新功能。",
-              "source_url": "https://www.ithome.com/1/040/210.htm",
+              "title": "每月 4.99 美元：Meta 计划为视频编辑应用 Edits 推出付费订阅计划",
+              "brief": "Meta 计划为视频编辑应用 Edits 推出每月 4.99 美元的付费订阅计划，订阅用户可获得更多 AI 功能使用额度以及更大的存储空间，而免费的 Edits Cloud 层级仅提供 10GB 存储空间。Meta 表示，新方案旨在解决创作者的存储空间问题，让他们释放手机空间，同时备份项目，并可在 iOS 和 Android 等移动设备上访问。Meta 还在努力让创作者通过移动设备和桌面设备访问和处理项目。Edits 目前仅提供 iOS、Android、macOS 版本。",
+              "source_url": "https://www.ithome.com/1/040/248.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-11T07:10:10+08:00"
+              "published_at": "2026-12-11T09:11:56+08:00"
             },
             {
-              "title": "谷歌家居 AI 学会“记事”：记住宠物长相，随时调录像帮你寻宠",
-              "brief": "Google Home Premium 订阅用户可让 Gemini 记住宠物名字、应急手电筒存放位置、家中 Wi-Fi 密码等细节，之后以语音口令询问，助手即可准确回忆。高级套餐用户还能将保存的信息用于安防摄像头检索，例如询问“你看到 Fido 了吗”，助手会按记忆中的特征搜寻画面；若提前告知车辆品牌与颜色，还可判断爱车是否停在车道上。用户可在 Google Home 应用“已保存信息”板块查看和删除被记住的内容，订阅结束后信息保留 12 个月。非付费用户也可让 Gemini 记住昵称、回复偏好等设置。此外，Gemini for Home 早期体验将于本月晚些时候扩展至巴西、印度和韩国等国家。",
-              "source_url": "https://www.ithome.com/1/040/209.htm",
+              "title": "Stellantis 任命前法拉利高管恩里科·加列拉担任玛莎拉蒂 CEO",
+              "brief": "Stellantis 宣布任命前法拉利高管恩里科·加列拉担任玛莎拉蒂首席执行官，向集团首席运营官埃马努埃莱·卡佩拉诺汇报工作。他将接替桑托·菲奇利，后者将继续担任阿尔法·罗密欧品牌首席执行官并全力投入该品牌。加列拉在豪华汽车品牌及快消品行业拥有丰富经验，2010 年至 2026 年在法拉利担任首席营销与商务官，此前曾在意大利百味来任职二十年，担任过多个领导职务，并拥有帕尔马大学经济学与政治学学位。",
+              "source_url": "https://www.ithome.com/1/040/247.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-11T07:06:47+08:00"
+              "published_at": "2026-12-11T09:08:21+08:00"
             },
             {
-              "title": "Discord 用 Rust 重写的新版客户端面向 Nitro 会员开启测试",
-              "brief": "Discord 用 Rust 重写的新版客户端现已面向 Nitro 会员开启测试，后续将向所有用户开放。从测试情况看，新版客户端与现有版本区别不大，整体布局没有明显变化，Discord 似乎希望在不重新设计界面的情况下直接替换底层客户端运行架构，用户目前只能通过版本信息区分两个客户端。日常使用体验方面，新版 Rust 客户端表现不错，在搭载骁龙 870 处理器的小米 10S 上，操作响应明显更加迅速，测试期间内存占用根据当前页面不同维持在 440MB 至 550MB 之间。",
-              "source_url": "https://www.ithome.com/1/040/208.htm",
+              "title": "《巫师 3》获 TGA 2026 最佳持续运营游戏奖，《小小梦魇 VR》获最佳 VR/AR 游戏奖",
+              "brief": "在 TGA 2026 颁奖典礼上，《巫师 3：狂猎》获得最佳持续运营游戏奖。该作自 2015 年发售以来，推出了《石之心》与《血与酒》两部高水准资料片，并持续进行技术迭代，包括次世代画面更新、跨平台存档互通、官方中文配音及 REDkit 模组编辑工具发布，成为长线运营的行业典范。《小小梦魇 VR》获得最佳 VR/AR 游戏奖，该作将系列压抑氛围升级为第一人称沉浸体验，借助空间定位与手势追踪技术重新定义潜行与解谜交互。此外，一款采用赛璐珞动画美学的双人合作解谜独立游戏获得最佳独立游戏首秀奖。",
+              "source_url": "https://www.ithome.com/1/040/246.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-11T07:05:39+08:00"
+              "published_at": "2026-12-11T09:05:25+08:00"
             },
             {
-              "title": "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音，为每个词添加时间戳",
-              "brief": "谷歌发布 Live 1 和 Transcribe 1 两款 Gemini Audio 转录模型，是首批启用新命名的 Gemini Audio 模型。Live 1 主打实时场景，应对电话客服、语音助手等边听边转的需求，即使音质差、背景嘈杂也能识别内容；Transcribe 1 负责批量处理，一次可转写长达八小时的录音，速度较上一代提升约 30%，能为每个词标注时间点，十五分钟内录音最多可分辨八位说话人。第三方评测中，Live 1 在 Voice Arena 流式转写榜单排名第一，Transcribe 1 非流式词错误率降至 2.2%。两款模型分别支持 88 种和 93 种语言，并可自动识别语种。目前 Live 1 已接入 Gemini 应用，Transcribe 1 已用于 YouTube 自动字幕。",
-              "source_url": "https://www.ithome.com/1/040/207.htm",
+              "title": "TGA 2026 神秘新作《C2135》公布：科幻冒险，主角准备弒神",
+              "brief": "在 TGA 2026 颁奖典礼上，神秘科幻冒险新作《C2135》正式公布。游戏背景设定在 2135 年的地中海，玩家在一座偏远岛屿上醒来，失去记忆，面前是一座本不该存在的高塔，任务为 KILL GOD 17。官方将整体基调描述为黑暗、忧郁，场景是一座由梦境塑造的巨构，坍塌的城市与巨型石柱交错，营造压抑而宏大的末世景观。预告中出现主角拥抱骸骨的画面，玩家将操控一名身穿科幻服装的女性角色，展现飞檐走壁和抓钩摆荡等高机动动作能力。",
+              "source_url": "https://www.ithome.com/1/040/245.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-11T06:59:03+08:00"
+              "published_at": "2026-12-11T09:04:52+08:00"
             },
             {
-              "title": "苹果打造冬季主题微缩村庄模型，汇集 Apple TV 30 部影视经典场景",
-              "brief": "苹果携手 David Miniatures Studios 打造冬季主题微缩村庄模型，汇集 Apple TV 平台约 30 部影视作品的经典场景，其中包括《羊毛战记》中的地下入口舱门、《Pluribus》中女主角 Carol 居住的尽头路住宅区、《足球教练》中的酒吧、《杀手机器人》的小型人偶、《人生切割术》的办公室以及《早间新闻》中的角色场景等。目前 David Miniatures Studios 已在官网公布更多现场照片，展示各个场景的设计细节。相应微缩模型已于上周末在美国洛杉矶的 Apple The Grove 零售店展出，当地民众可前往线下参观。",
-              "source_url": "https://www.ithome.com/1/040/206.htm",
+              "title": "复古派对主题：AYANEO 预热 Pocket ACE 掌机 B.Duck 小黄鸭联名款",
+              "brief": "AYANEO 预热 Pocket ACE 游戏掌机 B.Duck 小黄鸭联名款，宣布该产品即将上市。联名款采用复古派对主题设计，将复古元素与 B.Duck 小黄鸭标志性的萌趣元素融合，拥有黄橙色的活力与复古灰的经典韵味。规格方面，该机正面配备 4.5 英寸 IPS 原彩屏，搭载第二代骁龙 G3x 游戏平台，使用霍尔摇杆与霍尔扳机，并配备 6000mAh 电池。该联名款在保留掌机原有性能配置的基础上，通过外观设计带来差异化体验。",
+              "source_url": "https://www.ithome.com/1/040/243.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-11T06:55:57+08:00"
+              "published_at": "2026-12-11T09:00:39+08:00"
+            }
+          ]
+        },
+        {
+          "name": "蓝点网",
+          "articles": [
+            {
+              "title": "苹果宣布2027年3月15日起屏蔽ECDSA P-256证书",
+              "brief": "苹果日前发布公告宣布调整根证书项目要求，从2027年3月15日起将屏蔽当前根证书计划中使用P-256密钥的CA证书，包括根证书和中间证书。此前谷歌已宣布Chrome将从同一天起停止信任P-256根证书和中间证书。根据苹果公布的时间表，即日起所有证书颁发机构不得再签发使用P-256密钥的下级CA证书，包括交叉签名证书；2027年1月15日起不得使用P-256密钥签发终端用户证书或预证书。尽管网站仍允许使用P-256叶证书，但如果根证书或中间证书不受信任，叶证书验证也会出问题。行业建议网站暂时改用RSA算法证书或P-384证书，部分CA如谷歌GTS已暂停签发P-256证书。",
+              "source_url": "https://www.landian.news/archives/155660.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-11T09:00:00+08:00"
+            },
+            {
+              "title": "新加坡樟宜机场遭黑客攻击，约170万名旅客护照信息泄露",
+              "brief": "新加坡樟宜机场集团于12月10日晚间发布安全公告，称公司某个云计算环境遭到未经授权访问，该云环境用于承载机场支持系统。初步调查确认，与航班预订有关的个人数据已被窃取，其中包含约170万名旅客的护照信息。事件于2026年12月6日被发现，发现异常后机场集团隔离了受影响系统并向有关部门通报，目前内部网络安全团队正在外部专家协助下开展调查。机场集团未公布攻击者入侵方式、受影响旅客的具体范围以及泄露信息包含的字段。机场提醒旅客警惕身份冒用和网络钓鱼，收到航班变更、退款或身份核验通知时应通过官方网站核实，避免点击不明链接。机场运营未受影响。",
+              "source_url": "https://www.landian.news/archives/155659.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-11T08:30:00+08:00"
             }
           ]
         }
