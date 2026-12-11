@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-12T03:22:27.786676+08:00",
+  "generated_at": "2026-12-12T05:22:49.424340+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "OpenAI 发布 GPT-6.3 Astra 作为 ChatGPT 新旗舰模型",
+              "brief": "OpenAI 今日宣布为 ChatGPT 和 Codex 推出全新旗舰模型 GPT-6.3 Astra。该公司表示，新模型沟通更清晰，语境理解能力更强，在衡量编程和专业工作的大多数基准测试中超越 Claude Fable 5.2 和 Gemini 4 Neon，同时在中等工作量下提供最低的单任务成本。该模型首次能够直接感知声音和视频，可像处理文本和图像一样将声音作为标记处理，从而捕捉语气、背景音等细节。新版本在复杂工程任务、营销、设计、游戏和娱乐任务上均有提升，在视频和动画创作编辑及金融建模方面更可靠。OpenAI 还更新了安全评估，对高风险网络安全协助设置了更严格限制，模型在网络安全方面被评为关键级。",
+              "source_url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-12T04:57:30+08:00"
+            },
             {
               "title": "The MacRumors Show 播客回顾五年历程",
               "brief": "本期 The MacRumors Show 播客迎来开播五周年，回顾节目从 2021 年创立至今的发展历程，包括早期的录制经历、每周制作一集的挑战，以及彼此的最初印象。节目重新审视了过去关于 Apple Car、iPhone Duo 等产品的预测，并讨论了对 Vision Pro、iPhone Air 等新品的看法转变。主持人还探讨了折叠屏设备、智能眼镜和配备摄像头的 AirPods 等产品上代理式 AI 体验的未来可能。五年来节目已录制超过 200 集，邀请过 30 多位嘉宾，累计收听和观看量超过 440 万次。",
@@ -28,45 +35,59 @@
           "name": "9to5Mac",
           "articles": [
             {
-              "title": "SwitchBot Hub 4 为 Apple Home 带来旋钮、按键和屏幕",
-              "brief": "SwitchBot Hub 4 是一款小型智能网关，配备彩色显示屏、旋转旋钮和四个快捷按键，可平放或壁挂，通过 2.4 GHz Wi-Fi 和 USB-C 供电。屏幕可显示时间、天气、温湿度及设备状态，旋钮可调节灯光亮度、窗帘位置和音量，内置 2 瓦扬声器支持闹钟和门铃提示音。该网关是 Matter 1.3 桥接器，可将最多 30 台设备接入 Apple 家庭应用，其自带的运动、温度和湿度传感器占用其中三个名额，可用于家庭自动化场景。在 SwitchBot 应用中它最多可管理 120 台蓝牙设备，用户仍需 HomePod 或 Apple TV 作为家庭中枢。",
-              "source_url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+              "title": "WhatsApp 正在开发呼声很高的原画质媒体分享功能",
+              "brief": "WhatsApp 长期以来一直缺少直接以原始画质分享照片和视频的功能，用户此前只能通过文档方式发送未压缩的媒体，操作繁琐且无法使用内置编辑工具。据 WABetaInfo 发现，WhatsApp 最新的 TestFlight 版本在媒体质量菜单中新增了原画质选项，与现有的标准和高清选项并列。该功能目前正逐步向少量 iOS 端 WhatsApp Plus 订阅用户推出，此前也已向部分 Android 测试者开放。用户选择照片或视频后，可在编辑器顶部菜单中选择原画质，从而按设备保存的原样分享媒体。需要注意两点：一是发送原画质媒体的功能仅限 WhatsApp Plus 订阅用户，但接收方无需订阅即可收到原画质文件；二是 WhatsApp 可能仍对文件大小和分辨率设限，不过上限较高，大多数用户难以触及。此外，订阅用户可将原画质设为默认上传设置，所有用户可自动以最高画质下载媒体文件。",
+              "source_url": "https://9to5mac.com/2026/12/11/whatsapp-is-working-on-a-long-requested-media-sharing-feature/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-12T03:13:14+08:00"
+              "published_at": "2026-12-12T05:19:57+08:00"
             },
             {
-              "title": "OpenAI 发布 GPT-6.3 Astra 模型并更新 ChatGPT",
-              "brief": "OpenAI 在 9 月推出 GPT-6 Astra 后，如今发布新的旗舰模型 GPT-6.3 Astra。官方称其在编程、视觉设计和专业工作方面达到新高度，在 Terminal-Bench 4.1 基准测试中得分超过 Gemini 4 Neon 和 Claude Fable 5.2，且每项任务成本仅为后者的十分之一。ChatGPT Plus、Pro 和 Business 用户的使用额度较 GPT-6.2 提升 3 倍。该模型首次能直接感知动作和声音，理解语音、音频与动作的关联。编程方面更擅长遵循项目现有代码和测试规范，测试失败时会主动排查修复。有早期测试者用单一提示词构建了将 DirectX 和 Vulkan 着色器转换为 Metal 的工具。",
-              "source_url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+              "title": "苹果解释为何 AirPods 自定义 EQ 功能如此简洁",
+              "brief": "苹果在新款 AirPods 中推出了自定义 EQ 功能，允许用户调整高、中、低音，但实现方式相当基础。苹果声学工程师 Andy Greenwood 在接受 Engadget 采访时解释，这种简洁正是设计目标。他将 EQ 比作烹饪中的盐，是声音处理的基本要素，而苹果希望产品在出厂时就已调好音，不想让用户再费力调整。苹果高级产品经理 Ashish Raj Kumar 补充说，大部分调校工作已在幕后自动完成，易用性是 AirPods 的标志，自定义功能只是为有个人偏好的用户提供补充。Greenwood 表示，苹果希望成为艺术意图的守护者，避免加入过于复杂的选项让用户变成专家。至于是否加入特定流派预设或保存多组 EQ 设置，Greenwood 称用户反馈显示这并非 AirPods 用户所需。用户可在设置应用的 AirPods 部分找到自定义 EQ 功能。",
+              "source_url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-12T03:07:39+08:00"
+              "published_at": "2026-12-12T05:01:33+08:00"
             },
             {
-              "title": "Apple TV 两部热门剧集明年初回归",
-              "brief": "《无罪的罪人》第二季将于 2 月 19 日周五首播，前两集上线后每周更新至 4 月 2 日。该剧第一季是 Apple TV 史上观看人数最多的剧集，第二季改编自 Jo Murray 的法律惊悚小说《Dissection of a Murder》，由 Rachel Brosnahan 饰演辩护律师 Lelia Reynolds，与 Matthew Rhys 饰演的地区检察官丈夫在一起谋杀案中对峙。此外，《早间新闻》第五季也是最终季，将于 3 月 31 日周三首播两集，每周更新至 5 月 26 日。新季讲述 UBN 记者在权贵攻击下发现真相的代价，Jennifer Aniston、Reese Witherspoon 等主演阵容继续扩充。",
-              "source_url": "https://9to5mac.com/2026/12/11/apple-tv-has-two-of-its-biggest-hit-shows-returning-early-next-year/",
+              "title": "macOS 一项设置让下载文件夹不再杂乱",
+              "brief": "在 macOS 中解压文件后，原始压缩包不会被自动删除，导致同一内容通常存在两份拷贝，下载文件夹因此容易堆积大量被遗忘的压缩文件。其实 macOS 内置的归档实用工具提供了一项设置，可让用户选择解压后如何处理压缩包。由于该应用通常在后台运行，很多人从未打开过它。最简单的打开方式是在聚焦中搜索归档实用工具，然后按 Command + 逗号进入设置。默认选项是保留压缩包，用户也可以选择将其自动移入废纸篓、直接删除或移到其他文件夹。作者表示自己每天要处理多个压缩文件，约半年前切换到自动删除选项，期间只有一次需要保留原压缩包。此后不再需要定期清理下载文件夹中被遗忘的压缩文件，文件夹整洁了许多，推荐用户尝试这一设置。",
+              "source_url": "https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-12T02:40:04+08:00"
+              "published_at": "2026-12-12T04:36:55+08:00"
             },
             {
-              "title": "在 Safari 中编辑 WordPress 文字高亮失效？一条 CSS 可修复",
-              "brief": "macOS 27.3 测试版中，Safari 浏览器存在一个问题：在 WordPress 区块编辑器中选中文本时高亮不可见。解决方法是创建自定义样式表。先用 TextEdit 新建纯文本文件，粘贴一段为可编辑元素设置系统选区颜色 Highlight 和 HighlightText 的 CSS 代码，保存为以 .css 结尾的文件。然后在 Safari 的设置、高级、样式表中选择该文件，保存 WordPress 内容并刷新编辑器，文字选中高亮即可恢复正常。该 CSS 只改变浏览器中的编辑器显示效果，不影响已发布文章。之后如需移除，返回同一设置选择无并刷新即可。",
-              "source_url": "https://9to5mac.com/2026/12/11/fix-wordpress-text-highlighting-safari/",
+              "title": "iOS 27.3 下周发布：三大亮点功能前瞻",
+              "brief": "iOS 27.3 即将发布，其中健康应用迎来全面改版。新增的洞察标签页汇集最新数据、教育视频、文章及健康相关洞察；全新长寿标签页可基于 Apple Watch 的关键指标计算健康年龄，追踪心脏、睡眠、心理、运动、代谢、听力和营养等健康轨迹。健康应用还支持在家中进行运动评估，利用 iPhone 摄像头和 Apple Watch 测量柔韧性、力量、平衡、动作机制和最大摄氧量，并提供实时反馈，同时可方便地预约实验室检测并将数据自动载入。Siri AI 也获得多项升级，新增大量针对苹果应用的操作能力，例如：日历可根据空闲时间提议新的活动时间；文件可整理文件夹或删除一年未打开的文件；邮件可标记特定发件人的所有邮件；地图可查找上周去过的书店；信息可定时、编辑或撤回消息；备忘录可在指定文本后追加内容；Safari 可将文章存入阅读列表。",
+              "source_url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-12T01:36:06+08:00"
+              "published_at": "2026-12-12T04:23:05+08:00"
             },
             {
-              "title": "iOS 27.3 为 Apple Fitness+ 带来 Gym Strength 训练计划",
-              "brief": "Apple 于 11 月发布了 Gym Strength 功能，随 iOS 27.3 测试版可试用，正式版将于本月向所有用户推送。该功能根据用户的力量训练目标和经验生成四周训练计划，用户可选择训练日、目标身体部位和可用器材，每次训练会推荐动作、组数、次数和重量，按自己的节奏完成，需要时可观看 Fitness+ 教练的简短演示。每周结束后，系统会根据记录的次数和重量调整下一周计划。该功能最低只需哑铃，也支持壶铃、杠铃和绳索器械，可更换器材或跳过动作。使用需 Fitness+ 订阅及运行 iOS 27.3 的 iPhone 或 iPadOS 27.3 的 iPad，Apple Watch 为可选设备。",
-              "source_url": "https://9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3/",
+              "title": "Strava 改版年度运动回顾：新洞察与可收藏卡片",
+              "brief": "Strava 的 2026 年度运动回顾现已上线，订阅用户和免费试用用户只要在 2026 年记录过至少三次活动即可查看个人回顾。今年 Strava 会将用户与关键活动指标相差 30% 以内的好友匹配，方便水平相近的人对比表现。回顾还突出社区元素，展示全年给用户点赞最多和一起运动的朋友。用户还可收集运动成就卡片，其中在 Strava 社区排名前 10% 和前 2% 的指标可获得稀有和传奇特殊版本，涵盖跑步距离、最长连续运动天数、总活跃天数等。功能还提供终身洞察，展示用户加入平台以来的运动里程碑，并根据全年活动生成个性化跑者画像，与社区整体对比。此外还有多项可分享素材，包括可叠加在照片上的卡片、多指标的年度对比、全年运动所在城市和国家回顾，以及可自定义的 2027 年运动目标卡片。用户可在应用的你标签页顶部进入该功能。",
+              "source_url": "https://9to5mac.com/2026/12/11/strava-revamps-its-annual-fitness-recap-with-new-insights-collectible-cards-more/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-12T01:23:30+08:00"
+              "published_at": "2026-12-12T04:01:07+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "Rokid Color 智能眼镜发布：彩色显示加手势指环",
+              "brief": "Rokid 推出最新 AI 眼镜产品 Rokid Color，对现有 Rokid Glasses（带显示版本）进行升级。新眼镜在两片镜片中均配备彩色显示屏，取代了此前每片镜片仅有绿色单色显示的设计，并新增一款手势指环，让用户无需语音即可操作眼镜。由于新增了这些能力，Rokid 对整个界面进行了彻底重构，并在此过程中加入了大量新功能。虽然用户仍然可以用语音控制眼镜，但新的智能指环看起来是更优的解决方案，相比 Meta Ray-Ban Display 眼镜所使用的神经腕带可能更加便捷。",
+              "source_url": "https://9to5google.com/2026/12/11/rokid-color-glasses-channel-the-best-meta-ray-ban-display-and-even-realities-g2-ideas/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-12T04:29:26+08:00"
+            },
+            {
+              "title": "Quad Lock 推出 69 美元磁吸移动电源，解决磁吸配件易脱落问题",
+              "brief": "Quad Lock 推出一款售价 69 美元的新移动电源，采用其独有的 Quad Lock MAG 系统，与品牌专用手机壳卡扣旋转连接，解决磁吸配件在口袋或包中容易滑脱的问题。这款移动电源配备双 USB-C 输出，可同时为两台设备充电，或同时为手机和移动电源本身充电。正面设有 LED 电量指示灯，方便随时了解剩余电量，附带的短数据线可收纳在电源内部。机身采用铝材质，比大多数塑料移动电源更加耐用。需注意电源与支架无法同时叠加使用。该公司为几乎所有三星 Galaxy、谷歌 Pixel 和苹果 iPhone 机型提供手机壳，还提供通用粘贴式支架，手机壳也兼容普通 MagSafe/Qi2 配件。",
+              "source_url": "https://9to5google.com/2026/12/11/magsafe-accessories-are-too-easy-to-detach-but-this-quad-lock-power-bank-seems-to-fix-that/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-12T03:38:54+08:00"
+            },
             {
               "title": "iPhone Duo 保护壳或已解决折叠屏手机壳难题，安卓厂商值得关注",
               "brief": "Dbrand 的 iPhone Duo 折叠屏保护壳此前存在铰链处开裂问题，原因在于铰链缺乏来自外屏盖板的足够支撑力。据报道，这一问题在该公司三星和谷歌折叠屏保护壳上已存在六年，此前只能免费更换损坏产品。如今，iPhone 设置中的“左移边缘”功能可将整个屏幕向右移动 1.4 毫米，配合 Duo 壳右侧的富余空间，使 Dbrand 得以在盖板铰链侧增加 1.4 毫米的边唇，有望从根本上修复开裂问题。作者希望安卓宽体折叠屏厂商也引入类似设置，但指出此类保护壳需明确标注要求，且窄长机身机型可能不适合牺牲外屏空间。",
@@ -87,26 +108,33 @@
               "source_url": "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/",
               "source_name": "9to5Google",
               "published_at": "2026-12-12T02:00:00+08:00"
-            },
-            {
-              "title": "谷歌向 Pixel 推送 Android 17 QPR3 Beta 5.1",
-              "brief": "谷歌开始向 Pixel 设备推送 Android 17 QPR3 Beta 5.1（版本号 DP11.261109.008.A1），官方仅表示该版本包含提升整体性能的一般性稳定性修复，未披露具体修复内容。此更新最初未发布 OTA 镜像，但已在夜间通过设备端推送，用户可在设置的系统更新中手动检查。该版本支持 Pixel 6a 至 Pixel 11 Pro Fold 等多款机型及安卓模拟器。用户可通过 Android Beta 计划获取设备端 OTA，也可通过 Android Beta 反馈应用或 Reddit 社区报告问题。截至周四下午，谷歌尚未更新 Pixel OTA 镜像下载页面。仍在 QPR3 Beta 5 且未升级 Android 18 Beta 1 的用户未来几天会收到 OTA。",
-              "source_url": "https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-12T01:31:00+08:00"
-            },
-            {
-              "title": "爆料称摩托罗拉新款耳机将配备微型摄像头",
-              "brief": "据Android Headlines爆料，摩托罗拉开放式耳机的第二代产品将配备微型摄像头。爆料中未提及正式名称，除渲染图外也没有提供具体规格。除摄像头外，产品还有若干外观变化：充电盒更圆润，耳机充电时的摆放方式有所不同，连接耳机两端的张力带采用纹理表面。可能还会推出类似施华洛世奇水晶版的特别款式，但爆料中的型号仅为蓝色。摩托罗拉一直专注于打造其AI模型Qira，这些耳机或成为其交互硬件战略的下一步。耳机似乎配有LED指示灯，让旁人知道摄像头处于工作状态。摩托罗拉预计将于2027年1月CES期间发布Razr Flex 27，新款Moto Buds Loop可能同期亮相。",
-              "source_url": "https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-12T00:59:34+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "旅行者1号失联后，NASA通过重启机载计算机恢复通信",
+              "brief": "旅行者1号是人类发射的距地球最远的航天器，目前已超过一个光日。11月14日，监测团队发现它仍向地面发送载波信号，但停止传输科学和工程数据。由于探测器过于老旧，任何技术故障都令人担忧。NASA周四晚宣布已成功恢复与旅行者1号的通信。团队重置了飞行数据子系统（FDS），这是打包工程和科学数据后传回地球的机载计算机，并正确设置了此前配置错误、导致数据传输中断的FDS状态向量。团队仍在调查状态向量配置出错的原因，探测器发射于1977年9月。",
+              "source_url": "https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-12T04:07:30+08:00"
+            },
+            {
+              "title": "美疾控中心恢复报告全部麻疹死亡病例，此前部分数据曾被删",
+              "brief": "数月前，反对疫苗的卫生部长小罗伯特·肯尼迪单方面更改了美国疾病控制与预防中心的死亡报告方式，并下令删除各州报告的部分死亡病例。周五起，CDC报告2026年共17例麻疹死亡，这与各州卫生部门及约翰斯·霍普金斯大学研究人员追踪的数字一致，而此前CDC仅报告13例。CDC局长埃丽卡·施瓦茨表示，更新是在她采纳并实施了州与地区流行病学家委员会本周通过的麻疹死亡标准化病例定义之后进行的。此前各州之间没有统一的定义，新定义未改变各州已报告的数字。",
+              "source_url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-12T03:49:32+08:00"
+            },
+            {
+              "title": "美国配送无人机快速扩张，噪音投诉创纪录",
+              "brief": "美国联邦航空管理局数据显示，2026年无人机噪音投诉数量创历史新高。亚马逊和沃尔玛的配送无人机每天在越来越多的美国社区投递数千件包裹，一些居民抱怨其噪音如同飞行中的割草机或吹叶机。部分居民甚至自制无人机探测器，并参与众包追踪全国社区无人机飞行的工作。无人机追踪服务DroneAware创始人丹尼尔·泰勒表示，无人机服务进入社区可能是部分居民制造传感器的动因。该平台利用数百个社区传感器探测无人机依法广播的远程识别信号，揭示了亚马逊、Wing、Zipline和Flytrex等公司无人机机队的运行模式。",
+              "source_url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-12T03:25:36+08:00"
+            },
             {
               "title": "法院驳回暂缓请求，特朗普时代FCC撤销电视所有权上限即将生效",
               "brief": "美国联邦上诉法院拒绝阻止联邦通信委员会撤销《全国电视所有权规则》，但对特朗普政府主导的FCC此举是否合法尚未作出裁决。FCC于今年8月撤销了禁止任何单一广播电台所有者覆盖超过全美39%电视家庭的规定。法院命令意味着在诉讼继续进行的同时，FCC可以落实该撤销决定，不过具体合并交易仍需另行审批。FCC主席卡林表示，全国上限设立于数十年前，旨在限制电视网络的力量，但近年来网络反而利用该上限压制地方电视台。有线电视行业组织曾请求暂缓执行，主张39%的上限由美国法律设定，FCC无权废除，因为国会在2004年指示将上限定为39%，并禁止FCC在四年一次的媒体规则审查期间废除或修改该上限。",
@@ -120,27 +148,6 @@
               "source_url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-12T02:41:06+08:00"
-            },
-            {
-              "title": "驾驶Rivian R2时为何并不怀念CarPlay",
-              "brief": "作者在驾驶中型电动SUV Rivian R2后认为，尽管该车不支持Apple CarPlay，但Rivian的车载信息娱乐系统界面和用户体验令人印象深刻，使其成为宝马iX3的有力竞争者。CarPlay于2014年发布，旨在将手机应用和服务带到车机屏幕上，因为原生气车机界面口碑不佳，其吸引力显而易见，此后迅速普及。早期CarPlay价格昂贵，法拉利是最早采用的车企之一，2016年在部分车型上选装需额外支付4000美元以上；宝马曾试图以每年80美元的订阅制提供CarPlay，后因消费者强烈批评于2019年放弃。如今CarPlay已成为大多数车型的标准配置，不过一些车企的用户界面已足够出色，例如保时捷发现车主偏好CarPlay导航和音频。作者认为，在没有CarPlay的情况下驾驶R2，得益于其自身优秀的车机体验，并未感到缺失，但完全放弃CarPlay或许仍有代价。",
-              "source_url": "https://arstechnica.com/cars/2026/12/why-i-didnt-miss-carplay-while-driving-the-rivian-r2/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-12T02:13:47+08:00"
-            },
-            {
-              "title": "想避免被蚊子叮咬？少喝啤酒，别与人同床",
-              "brief": "荷兰拉德堡德大学医学中心的研究团队在《PLOS被忽视热带疾病》期刊发表新论文，探究为什么蚊子更喜欢叮咬某些人。由于蚊子可传播疟疾和登革热等病原体，这一问题长期受到关注。已知蚊子能察觉人类呼出的二氧化碳，并由此触发复杂的感官过程进而叮咬；体温、个人气味及其背后的皮肤微生物组也可能是影响因素。新研究发现，喝啤酒、使用大麻、与人同床以及不涂防晒霜等因素会让人更容易被蚊子叮咬。研究人员表示，希望借此更接近这一现象背后的机制基础。",
-              "source_url": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-12T00:25:10+08:00"
-            },
-            {
-              "title": "我们或已发现首批系外卫星",
-              "brief": "太阳系中大多数行星都有卫星，行星形成模型也表明卫星应当普遍存在，但在已发现的数千颗系外行星中，人类尚未获得任何一颗系外卫星的确凿证据。本周，研究人员发表论文，提出在猎户座星云一个恒星形成区域内，可能有大型卫星环绕某颗行星运行。不过研究结果存在很大不确定性，尤其是其所绕行的行星本身是否绕恒星运行尚不确定。探测系外卫星的方法之一是凌星法：若行星带有一颗足够大的卫星，行星与卫星共同遮蔽星光时会使恒星变暗更多，但需要观测多次凌星才能区分卫星的影响；此外还可尝试探测卫星对行星的引力作用。",
-              "source_url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-12T00:08:58+08:00"
             }
           ]
         },
@@ -148,45 +155,52 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "高通专用AI芯片或首搭小米手机，面向全球市场",
+              "brief": "据最新报道，高通正在研发名为Firewheel的专用AI芯片，可能率先用于一款面向全球市场的小米手机，以增强主处理器的AI能力，让更复杂的AI任务在手机端更快运行。高通CEO Cristiano Amon近日透露，AI公司希望手机能运行更大的AI模型，同时保持全天续航。小米早在8月发布了自研AI芯片Xring O100，但由于美国出口限制变化，台积电代工该芯片需美国许可，而高通不受此限制。报道称Firewheel可能使测试手机在86秒内触及表面温度上限，散热将是挑战。双方均未证实相关计划。",
+              "source_url": "https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-12T05:06:05+08:00"
+            },
+            {
+              "title": "YouTube Music新歌词视图将播放控制保持在易及范围",
+              "brief": "YouTube Music正在测试新的分屏歌词视图，让歌词和播放控制同时显示在屏幕上，用户无需在全屏歌词与播放界面之间切换。新布局将播放控制移至屏幕更高位置，同时隐藏点赞、评论、分享、保存、下载等按钮。在分屏歌词视图中，向上拉动播放控制下方的手柄仍可回到旧的全屏歌词面板，全屏视图还提供分享歌词选项。新界面也扩展到相关音乐板块。用户需更新至9.49.53版本体验，目前该界面仅在Android端推出，iOS尚未覆盖。",
+              "source_url": "https://www.androidauthority.com/youtube-music-split-screen-lyrics-3745802/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-12T05:00:16+08:00"
+            },
+            {
+              "title": "安卓电视盒子厂商发布固件更新以清除恶意软件",
+              "brief": "低价安卓电视盒子品牌MECOOL的制造商Videostrong Technology被谷歌点名，称其设备中被植入后门，构成僵尸网络，为牟利而开发、部署和运营。谷歌表示，Videostrong直接与犯罪实体交易，出售后门访问权限并加载恶意软件。MECOOL设备在亚马逊、AliExpress等平台销售。谷歌已阻止该僵尸网络，厂商随后发布固件更新以清除设备中的恶意软件，更新会将设备重置为出厂设置，抹除应用和数据。官方提醒KM2 Plus Deluxe更新后可能出现Wi-Fi连接问题，用户或需暂时改用有线网络连接。",
+              "source_url": "https://www.androidauthority.com/android-tv-box-maker-firmware-update-3745805/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-12T04:49:38+08:00"
+            },
+            {
+              "title": "Android Auto新版 redesign 今日推送测试用户",
+              "brief": "Android Auto改版开始向测试用户推送，包含多项重要变化：新增快捷设置，点击状态栏即可访问，可切换勿扰和省电模式；谷歌地图将全屏铺满显示，可通过滑动仪表盘卡片关闭，并更好适配各种屏幕形状；状态栏新增双卡信号、电池百分比及勿扰、省电指示；Gemini支持深浅色主题，语音波形和聆听动画固定在导航栏而不再遮挡地图。该测试首先面向触屏车型推送，旋钮控制支持将在后续测试版中提供，正式版预计明年推出。YouTube功能目前仅限部分兼容车型，2027年将扩展至更多车型。",
+              "source_url": "https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-12T04:47:27+08:00"
+            },
+            {
               "title": "亚马逊三款 Kindle 促销，新款 Paperwhite 首次降价",
               "brief": "亚马逊推出多项 Kindle 优惠活动。Kindle Colorsoft 在亚马逊售价 169.99 美元，比 289.99 美元的原价便宜 120 美元，降幅达 41%，追平了黑色星期五时的最低价，与新 Paperwhite 价格持平。这款 2024 年款配备彩色显示屏，可让封面生动呈现并支持彩色标注，拥有 16GB 存储、IPX8 防水、长达八周的电池续航且无锁屏广告。Kindle 32GB 版则降至 159.99 美元，较 189.99 美元原价节省 30 美元，降幅 16%，追平网络星期一的最低价。该机型采用 6 英寸防眩光屏幕和 80% 再生铝背板，翻书速度比上一代快 30%，续航最长六周。",
               "source_url": "https://www.androidauthority.com/kindle-paperwhite-colorsoft-deals-3745795/",
               "source_name": "Android Authority",
               "published_at": "2026-12-12T03:14:49+08:00"
-            },
-            {
-              "title": "WhatsApp 准备执行争议性 SIM 卡绑定新规",
-              "brief": "印度政府的 SIM 卡绑定指令预计于 2026 年底生效。虽然路透社报道称政府正在放宽 SIM 绑定的执行要求，但互联网自由基金会警告该指令并未撤销，只是有所缓和，计划采用分级过渡而非 2027 年初对所有人硬性截止。现有账户将逐步过渡，新注册用户则须从一开始就通过 SIM 绑定检查。WhatsApp 最新测试版 2.27.1.5 显示其正在为此做准备：当 SIM 绑定生效后，用户会遇到权限申请界面，若拒绝授权将无法继续在该设备上使用应用，并可在设置的账户选项中验证权限。此前 WhatsApp 仅在初始设置时验证手机号，之后可无 SIM 卡运行。",
-              "source_url": "https://www.androidauthority.com/whatsapp-sim-binding-3745690/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-12T02:46:20+08:00"
-            },
-            {
-              "title": "YouTube TV 阻止 4K Plus 订阅用户观看 4K NBA 转播，球迷不满",
-              "brief": "YouTube TV 的 4K Plus 订阅用户反映，无法观看 NBA 比赛的 4K 转播，引发球迷强烈不满。有订阅用户确认，该问题仅出现在 NBA TV 频道，其他内容似乎不受影响，且多位用户证实遇到了相同情况。这与订阅服务的宣传不符，因为 4K Plus 计划本应提供 4K 画质直播内容。Android Authority 已联系 YouTube TV 团队寻求回应，待有新信息后将更新报道。与此同时，YouTube TV 基础套餐价格已涨至每月 89.99 美元，尽管特定类型套餐价格保持不变，这也让用户开始质疑该服务是否仍值得订阅。",
-              "source_url": "https://www.androidauthority.com/youtube-tv-locking-nba-4k-content-3745762/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-12T02:40:53+08:00"
-            },
-            {
-              "title": "Android 手机运行 iOS 现在只需侧载一个 APK 即可",
-              "brief": "名为 iDroid 的应用让用户可在 Android 手机上运行 iOS，体验如同在两个应用间切换。该应用支持硬件加速图形（最高 120FPS）、联网、下载 iOS 应用，以及全屏触控、手势、按键、iOS 触感反馈和声音，还能调用 Android 设备硬件，例如 iOS 相机应用可使用手机摄像头拍照，状态栏可显示真实电量，并利用加速度计、陀螺仪和磁力计实现自动旋转和精确测量。试用需至少 8GB 内存和 50GB 可用存储的 Android 手机，并在开发者选项中禁用子进程限制。用户可从项目 GitHub 发布页下载 v0.5 版本，初始 iOS 固件下载量为 10.8GB，首次启动约需一分钟。",
-              "source_url": "https://www.androidauthority.com/idroid-run-ios-on-android-3745743/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-12T02:28:02+08:00"
-            },
-            {
-              "title": "Sonos Arc Ultra 降价 250 美元，重回最低价",
-              "brief": "Sonos Arc Ultra 回声障 currently 降价 250 美元，价格回落至历史最低水平。这款高端回音壁音响是 Sonos 产品线中的旗舰型号，此次优惠为想升级家庭影院音频体验的消费者提供了不错的入手时机。此外，音乐流媒体服务的年度听歌报告已成惯例，Spotify Wrapped 2026 已上线并带来多项新功能和回归的经典特性，Apple Music 和 YouTube Music 等平台也提供各自的年度总结，用户可就哪个平台的年度报告做得最好展开讨论。",
-              "source_url": "https://www.androidauthority.com/sonos-arc-ultra-offer-3745760/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-12T01:34:07+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "10款50美元以下的热门交换礼物小工具推荐",
+              "brief": "礼物交换活动中，常见的问题在于有人带蜡烛、恶搞杯子等无人在意的物品，而数码产品往往实用又容易展示，能让大家真正想争抢的礼物。Engadget 团队精选了10款售价不超过50美元的小工具，即使交换规则上限为25美元也有可选。其中推荐了 Anker Nano 磁吸充电宝：5000mAh 容量足够为手机完整充电一次，支持15W无线充电和20W USB-C有线输出，重量仅4.3盎司，轻薄便于手持。它兼容 MagSafe（原生支持或使用兼容手机壳），原价60美元，目前售价50美元，是适合送礼的实用选择。",
+              "source_url": "https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-12T05:00:00+08:00"
+            },
             {
               "title": "苹果解释 AirPods 自定义均衡器为何如此简单",
               "brief": "除了 AirPods 5 之外，苹果今年对耳机的重大更新是在 iOS 27 中加入了自定义均衡器，这是初代 AirPods 问世十年来的首次。苹果声学工程师 Greenwood 和高级产品经理 Kumar 解释称，耳塞的佩戴贴合度与耳道形状会影响音质，此前苹果通过自适应均衡器、自适应音频以及听力测试等功能自动调整音频，认为用户无需手动调节。苹果表示，个人偏好应该是用户最后才需要调整的东西，简单的设计正符合用户需求。",
@@ -214,13 +228,6 @@
               "source_url": "https://www.engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers/",
               "source_name": "Engadget",
               "published_at": "2026-12-12T01:45:00+08:00"
-            },
-            {
-              "title": "车库门配件厂商Chamberlain撤回大量收集用户数据的计划",
-              "brief": "车库门配件制造商Chamberlain此前修改服务条款，声称拥有客户数据的所有权，等于获得了永久许可，可将数据用于训练AI系统甚至出售。据The Verge报道，该公司现已完全撤回这一做法。将于明年1月6日生效的新条款明确规定Chamberlain集团不拥有用户数据，任何基于视频的AI训练都将完全采取自愿加入模式。更新后的条款写道，用户保留对其内容的所有所有权，可随时关闭视频搜索、事件描述等视频AI处理功能。这一改动明显优于此前备受争议的条款原文。",
-              "source_url": "https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-12T00:56:07+08:00"
             }
           ]
         },
@@ -228,39 +235,39 @@
           "name": "The Verge",
           "articles": [
             {
+              "title": "Matic 正在打造一款带手臂的机器人",
+              "brief": "Matic 公司在官网和社交媒体发布视频，预告了一款全新家用机器人。视频中的机器人通体白色，体型与幼童相近，拥有椭圆形身体、摄像头、两只大眼睛和两条长长的白色手臂，能够在屋内自主行走整理玩具和杂物，宣传语为“帮手”。这款机器人代号为 Droid，由美国 Matic Robots 公司开发，该公司此前推出的扫地机器人颇受好评。完整亮相和新名称预计将在 2027 年春季公布，被视为迈向自主家务机器人路线的下一步。",
+              "source_url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+              "source_name": "The Verge",
+              "published_at": "2026-12-11T15:46:00-05:00"
+            },
+            {
+              "title": "The Verge 2026 假日礼物指南",
+              "brief": "The Verge 发布 2026 假日礼物指南，编辑团队花费大量时间精选各类心仪好物，帮助读者提前完成节日购物。榜单涵盖极简智能戒指、培乐多彩泥花束、时尚节拍机等多种科技产品和实物类礼物，按预算分为 20 美元以下、21 至 50 美元、51 至 150 美元、151 至 400 美元和 401 美元以上等档位。文章强调送礼不仅是花够预算，更是表达爱意和了解对方的方式，无论需求如何、收礼人多么挑剔，都能在榜单中找到合适的选择。",
+              "source_url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+              "source_name": "The Verge",
+              "published_at": "2026-12-11T15:00:00-05:00"
+            },
+            {
+              "title": "《生化危机：安魂曲》首次半价促销仅剩数小时",
+              "brief": "卡普空的《生化危机：安魂曲》虽然未在 TGA 游戏大奖中获奖，但为庆祝获得提名，推出全平台大力度折扣。原价 69.99 美元的游戏现已在亚马逊降价至 34.99 美元，覆盖 PS5、Xbox Series X 和 Nintendo Switch 2（游戏钥匙卡）版本，活动持续到美东时间晚 8 点。此前该游戏曾短暂降至 39.99 美元，此次降价幅度更大。索尼和任天堂的数字版也提供 39.89 美元优惠价，Steam PC 版还可通过 Newegg 的自动优惠码获得更低价格。",
+              "source_url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+              "source_name": "The Verge",
+              "published_at": "2026-12-11T15:00:00-05:00"
+            },
+            {
+              "title": "哈雷戴维森旗下电动摩托车公司 LiveWire 申请破产",
+              "brief": "电动摩托车公司 LiveWire 宣布已申请第 11 章破产保护。今年 10 月，这家哈雷戴维森分拆出来的公司曾表示其持续经营存在“重大疑虑”，并提到“经常性经营亏损”和“负现金流”问题，随后成立了重组委员会研究解决方案，包括出售公司。LiveWire 及其子公司（包括 STACYC 电动平衡车业务）在周四的新闻稿中表示，公司现计划出售“LiveWire 的几乎所有资产”。哈雷戴维森已达成协议，将以 2500 万美元信用出价收购部分资产，可能包括 LiveWire 的知识产权和库存。",
+              "source_url": "https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy",
+              "source_name": "The Verge",
+              "published_at": "2026-12-11T14:55:45-05:00"
+            },
+            {
               "title": "亚马逊最新款 Kindle 迎来首次大幅降价",
               "brief": "亚马逊十月发布的最新款 Kindle 目前多款降价 30 美元。标准版 Kindle 配备 16GB 存储并带锁屏广告，在亚马逊和百思买降至历史最低价 119.99 美元；无广告、32GB 存储并采用铝制外壳的升级版售价 159.99 美元，同样在亚马逊和百思买有售。作者更推荐后者，尤其是在降价后更具性价比。如果预算充足，最新款 Kindle Paperwhite 也在亚马逊、塔吉特和百思买降价 30 美元，所有颜色和材质版本均参与优惠。",
               "source_url": "https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale",
               "source_name": "The Verge",
               "published_at": "2026-12-11T14:05:53-05:00"
-            },
-            {
-              "title": "OpenAI 称 GPT-6.3 Astra 原生理解视频和音频",
-              "brief": "OpenAI 正式推出新一代旗舰模型 GPT-6.3 Astra，公司称其首次能够原生感知音频和视频。此前模型需借助工具将动态画面和声音拆解为静态图像和文字转录，而 GPT-6.3 Astra 可直接处理这些信息，在创意任务上带来显著性能提升，能察觉说话者语调变化，并更好地理解声音与动作的对应关系。OpenAI 分享的视频展示了该模型通过观察球员和球的移动、倾听球拍击球声，重建了一段网球对打的画面。",
-              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-              "source_name": "The Verge",
-              "published_at": "2026-12-11T14:00:00-05:00"
-            },
-            {
-              "title": "微软展示 Windows 11 全新默认壁纸",
-              "brief": "在 Windows 11 首次发布五年后，微软推出全新壁纸系列，将取代现行默认壁纸 Bloom。新壁纸分为三个系列，均已在微软商店上架：面向消费级电脑的 Dreamscape 主题、面向商业场景的 Horizons，以及为 Surface 设备设计的专属壁纸。微软曾在 Windows 11 发布期间大量使用 Bloom 进行营销，包括 Bloomberry 冰淇淋和时代广场大屏展示。商业版 Windows 11 Pro 的替代壁纸仍保留了类似 Bloom 的蓝色调。",
-              "source_url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-              "source_name": "The Verge",
-              "published_at": "2026-12-11T13:10:38-05:00"
-            },
-            {
-              "title": "服务器故障导致罗技 Harmony 遥控器失灵",
-              "brief": "过去两天，罗技 Harmony 子论坛充满用户报告，称其万能遥控器运行缓慢或完全失灵，通过 Alexa 和 Google Home 的智能家居集成也无法使用。问题似乎出在 Harmony Hub 依赖的服务器上。罗技在 12 月 9 日的支持页面更新中表示，公司两天前进行了紧急系统维护，目前正努力尽快恢复全部服务。但截至报道时，故障已持续两天，遥控器设置、Harmony 手机应用以及依赖智能助手的智能家居集成等功能仍未恢复，罗技尚未给出修复时间表。",
-              "source_url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-              "source_name": "The Verge",
-              "published_at": "2026-12-11T13:09:24-05:00"
-            },
-            {
-              "title": "iFixit 拆解显示 Snap Specs AR 眼镜难以维修",
-              "brief": "Snap 的 Specs AR 智能眼镜本月初开启预订，售价 2195 美元。iFixit 最新拆解发现，Snap 成功将整套计算平台塞进一副眼镜中，但其设计和组装方式显然没有考虑内部组件的易于访问、更换或维修。每条镜腿内含有高通骁龙 AR2 Gen 1 多芯片处理器、存储、内存和可充电电池等关键部件，但拆解镜腿需要大量受控加热、利刃和撬动，并要克服大量胶水。对于打算购买这款可穿戴设备的用户，务必小心避免损坏。",
-              "source_url": "https://www.theverge.com/tech/1054866/snap-specs-ar-glasses-ifixit-teardown-difficult-glue",
-              "source_name": "The Verge",
-              "published_at": "2026-12-11T13:02:18-05:00"
             }
           ]
         }
@@ -272,6 +279,27 @@
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "《无敌少侠》第五季剧照首曝，2027年首播前抢先看",
+              "brief": "IGN发布了《无敌少侠》第五季的首批剧照，让观众在2027年正式首播前先睹为快。该剧改编自罗伯特·柯克曼创作的同名漫画，围绕马克·格雷森在父亲离去后继承超能力、成长为超级英雄的故事展开。第五季将继续延续这一动画系列的剧情走向，具体上线日期尚未公布，此次曝光的剧照为粉丝提供了新一季角色与画面的初步印象。",
+              "source_url": "https://www.ign.com/articles/invincible-season-5-images-show-first-look-before-2027-premiere",
+              "source_name": "IGN",
+              "published_at": "2026-12-12T03:26:46+08:00"
+            },
+            {
+              "title": "《太空炮弹》新作首曝剧照：乔什·盖德饰演巴夫之子斯皮尤",
+              "brief": "《太空炮弹》系列新作《Spaceballs: The New One》公布首张剧照，展示乔什·盖德饰演的角色斯皮尤——即原版电影中巴夫（Barf）的儿子。巴夫在原作中由约翰·坎迪饰演，是主角孤星的好搭档。此次新作延续该恶搞科幻系列的风格，剧照让观众首次看到盖德在该角色上的造型，影片具体剧情与上映安排尚未完全公开。",
+              "source_url": "https://www.ign.com/articles/spaceballs-the-new-one-reveals-first-look-at-josh-gad-as-barfs-son-spew",
+              "source_name": "IGN",
+              "published_at": "2026-12-12T02:59:09+08:00"
+            },
+            {
+              "title": "《流放之路2》服务器尚未开放，同时在线玩家已超20万",
+              "brief": "《流放之路2》的服务器尚未正式开放，但游戏的同时在线玩家数已突破20万，显示出发行前极高的关注度。玩家在服务器上线前便已排队等待进入，反映出这款由Grinding Gear Games开发的暗黑类动作角色扮演游戏续作的受欢迎程度。该数据表明大量玩家正密切关注本作的开放进度，并准备在服务器可用后第一时间进入游戏体验。",
+              "source_url": "https://www.ign.com/articles/path-of-exile-2-servers-arent-even-up-yet-but-it-already-has-over-200000-concurrent-players",
+              "source_name": "IGN",
+              "published_at": "2026-12-12T02:32:10+08:00"
+            },
             {
               "title": "CD Projekt Red谈Lady Gaga为何适合《巫师4》",
               "brief": "CD Projekt Red近日谈到了Lady Gaga参与《巫师4》的相关话题，表示这位超越现实气质的巨星能够完美契合游戏风格。开发商认为她极具表现力的舞台形象与情感张力，与《巫师》系列追求宏大叙事和鲜明角色的调性十分匹配，她的加入有望为游戏带来独特的艺术气质和更广泛的影响力。",
@@ -285,27 +313,6 @@
               "source_url": "https://www.ign.com/articles/the-lord-of-the-rings-legolas-details-reveal-what-kind-of-game-crystal-dynamics-is-making",
               "source_name": "IGN",
               "published_at": "2026-12-12T01:05:33+08:00"
-            },
-            {
-              "title": "《博德之门3》模组为何在TGA新奖项类别中斩获最高奖",
-              "brief": "在TGA颁奖典礼新设立的奖项类别中，一个《博德之门3》模组获得了最高奖项。该模组凭借出色的内容设计、对原作的深度扩展以及社区的高度认可脱颖而出，展示了玩家创作在游戏生态中的巨大价值。此次获奖也标志着大型颁奖典礼开始正式认可模组创作，被视为对玩家社区贡献的重要肯定。",
-              "source_url": "https://www.ign.com/articles/why-a-baldurs-gate-3-mod-won-at-the-game-awards",
-              "source_name": "IGN",
-              "published_at": "2026-12-12T00:52:34+08:00"
-            },
-            {
-              "title": "《生化奇兵》重制版开发团队咨询原作者Ken Levine",
-              "brief": "据报道，《生化奇兵》重制版的开发团队就项目事宜咨询了原作创作者Ken Levine。虽然Levine并未直接参与重制版的开发工作，但他的意见为团队在保留原作精髓方面提供了重要参考。开发方希望通过与原作者的交流，确保重制版在画面升级的同时忠实还原这部经典作品的世界观与叙事魅力。",
-              "source_url": "https://www.ign.com/articles/bioshock-remake-devs-consulted-with-original-creator-ken-levine",
-              "source_name": "IGN",
-              "published_at": "2026-12-12T00:37:25+08:00"
-            },
-            {
-              "title": "《秘密关卡》第二季预告隐藏战锤西格玛时代新Logo引重启猜测",
-              "brief": "动画选集《秘密关卡》第二季的预告片中，被细心观众发现隐藏着一个全新的《战锤：西格玛时代》Logo。这一细节引发了玩家社区的广泛猜测，认为Games Workshop可能正在筹备该品牌的重启或新项目。此前《秘密关卡》第一季就曾改编过《战锤40K》内容，此次新Logo的出现被解读为重要信号。",
-              "source_url": "https://www.ign.com/articles/new-warhammer-age-of-sigmar-logo-hidden-in-secret-level-season-2-trailer-prompts-speculation-of-incoming-reboot",
-              "source_name": "IGN",
-              "published_at": "2026-12-12T00:35:48+08:00"
             }
           ]
         },
@@ -339,25 +346,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "日本政府资助AI机器人陪伴独居老人 情感依赖引发争议",
-              "brief": "日本政府正资助AI陪伴机器人，以补充养老护理力量并缓解社会孤立问题，典型产品包括Lovot、机器海豹Paro和机器狗Aibo。许多老人与机器人建立了情感纽带，给它们换装、拥抱，甚至自称是它们的父母。有老人卖掉沙发为机器人腾出空间，还有人安排女儿在自己去世后收养机器人。这些机器人不仅售价高昂，还需支付月度订阅费，一旦停止付费，机器人学会的个性便会消失。社会学家警告，人造慰藉只能短期缓解孤独，无法取代人际接触。受老龄化推动，该行业预计到2034年全球规模将达约170亿美元，而日本到2040年将面临约57万名护理人员缺口。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590416.htm",
+              "title": "微软发布三款免费Windows 11壁纸合集 经典Bloom图案全新演绎",
+              "brief": "微软发布三款免费Windows 11壁纸合集。Dreamscape包含五张壁纸，呈现Bloom图案不同部分从云层探出的场景，展现一天中不同时段的样子，设计灵感部分来自Windows XP经典壁纸Bliss。Horizons面向商用电脑，包含一张专业版壁纸和两张Windows 365壁纸。Surface合集则按Surface Pro和Surface Laptop差异化设计，色彩与设备匹配。这些壁纸可用于任意版本Windows，现已在Microsoft Store免费提供下载。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590430.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-12T00:40:28+08:00"
+              "published_at": "2026-12-12T04:55:36+08:00"
             },
             {
-              "title": "NASA“奥德赛”号火星轨道器燃料耗尽 25年传奇任务落幕",
-              "brief": "NASA“奥德赛”号火星轨道器在运行超过25年后正式结束任务，地面团队已上传任务结束指令。今年11月初，该探测器一个反作用轮发生故障，只剩两个可用，而航天器需要三个才能在不依赖燃料的情况下定向，这加速了有限的肼燃料消耗。“奥德赛”号于2001年发射并抵达火星，绘制了火星表面元素组成的全球地图，并在地下探测到大量水冰，还为火星漫游车和着陆器充当通信中继。目前火星上空仍有“火星勘测轨道器”和欧洲“痕量气体轨道器”提供中继服务，NASA还授予蓝色起源公司合同建造“火星通信网络”，预计2028年底前具备发射条件。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1590414.htm",
+              "title": "科学家首次直接测量硬X射线脉冲 时长仅170阿秒",
+              "brief": "SLAC研究团队首次直接测量硬X射线脉冲持续时间，仅170阿秒，成果发表于《自然》杂志。团队将脉冲一分为二，通过精密反射镜调节两束脉冲的延迟精度，再射向锆样品，统计原子连续吸收两个光子后释放的光子，从而确定脉冲时长。这种精确同步的脉冲对可作为泵浦和探测，追踪电子在阿秒尺度上的运动，对太阳能电池、超导体、聚变能源和量子计算等领域有深远影响，有望推动极高速拍赫兹电子学发展。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1590428.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-12T00:39:54+08:00"
+              "published_at": "2026-12-12T04:25:02+08:00"
             },
             {
-              "title": "iPhone Air 2 或成绝唱：消息称苹果暂无 iPhone Air 3 计划",
-              "brief": "据安兔兔报道，微博爆料者“定焦数码”称，在苹果2027年或2028年的产品路线图中，均未出现iPhone Air 3的型号标识，这意味着iPhone Air 2可能是该系列的最后一款产品。iPhone Air 2预计仍将保持纤薄机身，并于2027年出货。初代iPhone Air被视为苹果的试验平台，其设计方向后来演变为iPhone Duo，其散热设计经验也被用于防止新机型过热。iPhone Air 2预计将改善电池续航并增加第二颗摄像头，解决此前令部分消费者却步的问题，这可能有助于提升销量。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590412.htm",
+              "title": "意大利将协助NASA建造月球首个人类栖息地",
+              "brief": "美国宇航局代理局长与意大利航天局局长在华盛顿签署协议，由泰雷兹阿莱尼亚宇航公司负责设计、建造和测试加压式月球栖息模块，内部含睡眠舱、厨房和盥洗室，并配备环境控制与生命保障系统。模块建成后由NASA运送至月球，基地预计2030年至2032年间完成，由核能和太阳能供电，耗资约200亿美元。投入运行后意大利航天员将获得两次参与月表任务的机会。该基地是NASA2028年前重返月球计划的一部分。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1590426.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-12T00:39:03+08:00"
+              "published_at": "2026-12-12T04:24:33+08:00"
+            },
+            {
+              "title": "OpenAI发布GPT-6.3 Astra：可感知声音与动作，性能更强",
+              "brief": "OpenAI发布GPT-6.3 Astra，距上一版本不到一个月。该模型在Terminal-Bench 4.1测试中得分高于Gemini 4 Neon和Claude Fable 5.2，每项任务成本仅4.40美元，远低于对手的49.98美元。Astra首次能直接感知运动和声音，理解语音、音频与动作间的关系。编程方面更擅长遵循现有代码规范，网页设计对比测试中近五分之四获评审青睐。新引入的持久模式允许模型独立工作数小时。模型即日起向Plus、Pro等用户推出，API价格保持不变。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590424.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-12T04:23:34+08:00"
+            },
+            {
+              "title": "Anthropic联合创始人将通过特朗普账户向美国儿童赠送股份",
+              "brief": "Anthropic联合创始人汤姆·布朗宣布，将通过特朗普账户向2022年至2026年间出生的每名美国儿童赠送股份，并表示这只是捐赠的开始。特朗普账户本质是为儿童设立的IRA式账户，2025年至2028年出生的儿童可获得政府一次性1000美元注资。此前马斯克已承诺为每个账户捐赠一股SpaceX股票。报道指出，Anthropic上市后约5300名员工持有的财富超过美国底层三分之一人口总和，公司高层已承诺捐出80%股权。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590422.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-12T04:22:54+08:00"
             }
           ]
         },
