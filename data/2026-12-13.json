@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T03:21:31.916582+08:00",
+  "generated_at": "2026-12-13T05:21:13.348434+08:00",
   "sections": [
     {
       "category": "主要",
@@ -21,6 +21,20 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "独立应用聚焦：Tunelapse 为通勤打造时长精准的歌单",
+              "brief": "Tunelapse 是一款免费 iPhone 和 CarPlay 应用，由开发者 Steve Triglii 打造，旨在解决歌单时长与通勤时间不匹配的问题。用户设置通勤起点和终点，选择出行方式（汽车、自行车、公交、火车或步行），应用会借助苹果地图计算行程时长，也可手动调整。用户可自由调节音乐与播客的比例，包括纯音乐、纯播客或均衡模式（各占四至六成），既可自行挑选内容，也可让应用根据偏好类型通过 Apple Music 推荐合适的歌曲。驾驶时还支持 CarPlay，可直接在车机屏幕上调整播放队列并查看通勤信息。",
+              "source_url": "https://9to5mac.com/2026/12/12/indie-app-spotlight-tunelapse-creates-perfectly-tuned-playlists-for-your-commute/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-13T04:30:00+08:00"
+            },
+            {
+              "title": "硬件强大却难成游戏平台：Apple TV 游戏受限的原因",
+              "brief": "Apple TV 4K 搭载与 iPhone、iPad 相同级别的芯片，最新第四代配备 A19 芯片、8GB 内存和 128GB 存储，但游戏生态始终不及 iOS 和 macOS。原因主要在于 tvOS 的软件限制：其一，Apple TV 上单个应用最多只能使用 2GB 内存，这一限制在仅 3GB 内存的 A10X 时代尚可理解，如今已不合理。其二，应用二进制文件上传上限为 4GB，与 iOS 相同，但过去 tvOS 的按需资源框架允许系统随时清除应用下载的额外内容，导致大型游戏资源不可靠；iOS 则可将下载内容持久保存。虽然新版 tvOS 的 Background Assets 功能改善了这一问题，但 2GB 内存上限仍是主要瓶颈。",
+              "source_url": "https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-13T04:01:40+08:00"
+            },
+            {
               "title": "无需增加厚度：PopSocket Low-Pro 巧解 iPhone Duo 支架难题",
               "brief": "作者认为官方支架昂贵、单薄且会挡住外屏，MagSafe 卡包式支架又太高，第三方保护壳选择也少。最终他找到了 PopSocket Low-Pro，一款低-profile 的 MagSafe PopSockets 配件，翻出金属环即可当支架使用，且适用于所有 iPhone。它足够稳固，可在桌面支撑展开状态的 iPhone Duo；厚度不影响 MagSafe 充电；附加磁力还能让手机在 MagSafe 支架上保持稳定不下滑。作者经多款支架实测，滑动问题均明显改善，且无需额外装壳增加厚度。",
               "source_url": "https://9to5mac.com/2026/12/12/iphone-duo-kickstand-solution-with-magsafe/",
@@ -40,20 +54,6 @@
               "source_url": "https://9to5mac.com/2026/12/12/matic-home-robot-spring-2027/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-13T00:33:49+08:00"
-            },
-            {
-              "title": "12 月三款新应用让 Apple Watch 更智能",
-              "brief": "Anthropic 于 12 月初推出首款 Apple Watch 版 Claude 应用，用户可在手表上继续 Mac 上的对话，或通过表盘复杂功能发起新的语音聊天，免费用户也可使用。Life360 于 12 月 8 日推出面向没有手机的儿童的 Apple Watch 应用，家长用 iPhone 扫描二维码即可将孩子的手表加入家庭圈，在地图上查看其位置，孩子也可查看家长位置并发送快捷留言。该功能目前仅面向美国部分用户，需要具备独立号码和有效套餐的蜂窝版 Apple Watch。此外 Grok Bot 也登陆 Apple Watch，支持语音通话并以文字显示回复，需 watchOS 26 及以上系统。",
-              "source_url": "https://9to5mac.com/2026/12/12/new-apple-watch-apps-december-2026/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-13T00:02:49+08:00"
-            },
-            {
-              "title": "CarPlay 平台现已有两款不同的 Claude 应用",
-              "brief": "继 9 月原版 Claude 应用支持 CarPlay 后，Anthropic 的工作场景 AI 代理 Claude Duet 也于本周上线 CarPlay。Claude Duet 可检查邮件和日历中的任务，并在用户关闭应用后继续在云端处理。Anthropic 本周向 150 多个国家的 Pro、Max、Ultra 和 Team 订阅用户开放了该服务，取消了等待名单。得益于 CarPlay 支持，Claude Duet 应该也能在苹果的 HomeView 上使用：随着 HomeView 27.3 更新发布，iPhone 运行 iOS 27.3 时，“对话类应用”分类下的 CarPlay 应用会自动出现在 HomeView 主屏幕上。此外，Claude Duet 也同步登陆 Mac 平台。",
-              "source_url": "https://9to5mac.com/2026/12/12/carplay-now-has-two-different-claude-apps/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-12T23:27:06+08:00"
             }
           ]
         },
@@ -87,39 +87,39 @@
           "name": "Engadget",
           "articles": [
             {
-              "title": "如何找到并启动 Googlebook 隐藏的 Glowbar Disco 应用",
-              "brief": "Googlebook 是谷歌继 Chromebook Pixel 和 Pixelbook 之后重启的高端笔记本产品线，采用更接近 MacBook 的设计，运行 Android 系统，并内置大量 Gemini 功能。机身上的 Glowbar 灯条可通过隐藏应用 Glowbar Disco 自定义。用户需进入设置的“应用”页面，选择“查看所有应用”，在右上角三点菜单中选择“显示系统”，找到 Glowbar Disco 并点击打开。应用分为三部分：主题可选七种纯色或渐变色；预设动画有 Firebird、Fire、Rainbow、Vibe Code、Strobe 和 Pong 六种模式；音乐同步功能支持 VU Meter、Spectrum 和 Disco 三种模式，但目前仍属实验性。谷歌 12 月更新修复了应用失焦或设备休眠时灯效停止的问题，现在可后台运行。",
-              "source_url": "https://www.engadget.com/2337999/how-to-find-and-launch-googlebooks-hidden-glowbar-disco-app/",
+              "title": "新装机选DDR4还是DDR5？内存选择利弊分析",
+              "brief": "面对内存价格暴涨，装机和购买整机时DDR4重新受到关注。目前32GB DDR5内存可能花费500美元以上，而同等容量的DDR4只需约260美元，若需64GB或更多容量，节省的费用足以升级更好的CPU或显卡。DDR4诞生于2014年，市面上存量充足，旧电脑的内存还能直接回收利用。不过DDR4在带宽和未来兼容性上不及DDR5，且一旦选定平台难以回头。近期DDR4热度高到英特尔甚至为老主板插槽推出新CPU。选购时需综合考虑用途、预算和其他配件搭配，在开局前就要谨慎决定。",
+              "source_url": "https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/",
               "source_name": "Engadget",
-              "published_at": "2026-12-13T03:15:00+08:00"
+              "published_at": "2026-12-13T05:15:00+08:00"
             },
             {
-              "title": "显卡上的拨动开关有什么用？",
-              "brief": "较高端、较新的显卡侧面常有一个神秘的拨动开关，有时标为 BIOS、S/B 或 P/Q 模式。它实际上是在两套不同固件配置的 BIOS 之间切换：P/Q 切换性能（Performance）与安静（Quiet）模式，S/B 切换静音（Silent）与加速（Boost）模式。性能或加速模式会释放显卡全部功率，代价是噪音更大、温度更高、耗电更多；安静或静音模式则牺牲部分性能，换取更低的风扇转速，更安静、更凉爽、更省电。用户可在 MSI Afterburner 或 NVIDIA App 等软件中查看切换后的全局设置变化并做进一步调整。对高级用户而言，这个开关还能在固件更新失败时帮助显卡恢复，是安全的预设起点。",
-              "source_url": "https://www.engadget.com/2337970/what-gpu-toggle-switch-do-gpu/",
+              "title": "智能家居设备会增加电费吗？",
+              "brief": "智能家居设备带来便利，可通过自动化操作简化日常流程，并具备一定的节能潜力，例如智能灯泡可按需调节亮度。但由于智能设备需要全天候供电以接收Wi-Fi、Thread或Zigbee等协议的指令，即便通过软件关闭，设备也只是进入待机状态，持续监听数据并保持处理器和传感器运行，形成所谓“幽灵负载”或“吸血鬼电力”。待机功耗因设备类型而异：智能灯泡可能仅耗电0.2瓦，而智能音箱或智能显示屏则可能达到1.7瓦甚至更高；Wi-Fi连接通常比Thread或Zigbee更耗电。文章解释了电费上涨的原因，并提供了让智能家居更省电的实用建议。",
+              "source_url": "https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/",
               "source_name": "Engadget",
-              "published_at": "2026-12-13T03:00:00+08:00"
+              "published_at": "2026-12-13T05:00:00+08:00"
             },
             {
-              "title": "别误读 Apple Watch 的准备度评分：它到底意味着什么",
-              "brief": "Apple Watch 在追赶 Oura、Garmin 和 WHOOP 等竞品后，终于在最新机型中加入了准备度评分功能。Apple Watch Series 12 和 Ultra 4 用户可在“准备度”应用中查看这一关键指标。苹果称该功能旨在“帮助你了解何时可以挑战自己，何时应该休息”，以预防受伤或过度训练。评分综合考虑睡眠评分数据、活动水平以及心率、血氧等生命体征。使用前需在“健身”应用的健康详情中填入身高、体重和年龄，并设置活动、生命体征（过夜数据）和睡眠三项评分；且需连续佩戴手表至少七晚，前一晚睡觉时也要佩戴。评分范围为 0 到 10，分为四级：0 到 1 为恢复，2 到 4 为放慢节奏，5 到 7 为就绪，8 到 10 为可以全力冲刺。",
-              "source_url": "https://www.engadget.com/2337968/apple-watch-readiness-feature-explained/",
+              "title": "什么样的显卡算中端显卡？",
+              "brief": "显卡选购对许多人来说颇为棘手，型号众多、规格繁杂。若不打算购买RTX 5090这样的旗舰卡，多数玩家会选择AMD RX 9070和9070 XT等中端显卡。虽然常被归入“预算显卡”，其中一些产品的表现却超出其价位。中端GPU位于旗舰之下，性价比最高：只要CPU不构成瓶颈且内存充足，通常可保证在中等或高画质下以60帧运行1080p乃至1440p分辨率的游戏。显卡负责渲染屏幕画面并处理游戏中的大量多边形与复杂特效，而不同价格档次的显卡实现效果取决于内部硬件规格。判断显卡定位还需参考其与现代游戏主机的对比等因素，选购前了解中端显卡的界定标准很有必要。",
+              "source_url": "https://www.engadget.com/2338369/mid-range-graphics-card-traits/",
               "source_name": "Engadget",
-              "published_at": "2026-12-13T02:45:00+08:00"
+              "published_at": "2026-12-13T04:45:00+08:00"
             },
             {
-              "title": "硬盘短缺背后有一个你意想不到的物质原因",
-              "brief": "继内存、SSD 和 GPU 之后，硬盘也出现短缺。AI 数据中心是主要推手，但氦气短缺加剧了局面。据 PCPartPicker 数据，4TB 3.5 英寸 SATA 硬盘均价一年内几乎翻倍；一款 WD Elements 20TB 外置硬盘 2024 年 7 月售价 324 美元，如今促销价已达 700 美元。AI 和云公司在硬盘投产前就大量预订，希捷和西数未来数年的产出大多已售出，西数消费产品收入占比仅剩 5%。现代大容量硬盘（通常 10TB 及以上）内部充填氦气而非空气，氦气密度约为空气的七分之一，盘片旋转阻力更小，可容纳更多盘片。短缺的原因在于霍尔木兹海峡因美伊战争关闭，切断了全球三分之一的氦气供应，伊朗还打击了卡塔尔的氦气生产设施。",
-              "source_url": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
+              "title": "iPhone可配合CarPlay记录停车位置，操作方法介绍",
+              "brief": "CarPlay导航通常直接引导至目的地，忽略了停车问题，这在市中心尤其麻烦，因为许多建筑没有停车场或收费高昂。好在iPhone配合CarPlay可以自动记住停车位置，免去拍照或手动标记的麻烦。部分导航应用能检测到与CarPlay或车载蓝牙断开连接，据此推断车辆已停放，并利用GPS数据标记位置。不过民用GPS有时会有数米偏差，尤其是在高楼林立地区信号反射的情况下，因此不要因应用显示的位置与实际略有出入而慌张。文章重点介绍了北美三大导航应用Apple Maps、Google Maps和Waze的停车记录功能，其中两个可自动记录，另一个则需调整相关设置。",
+              "source_url": "https://www.engadget.com/2338306/how-iphone-works-with-carplay-track-parking/",
               "source_name": "Engadget",
-              "published_at": "2026-12-13T02:30:00+08:00"
+              "published_at": "2026-12-13T04:30:00+08:00"
             },
             {
-              "title": "夜间应该把便携太阳能板从电站断开吗？",
-              "brief": "太阳能板只能在白天发电，因此有人认为夜间应将便携太阳能板从储能电站断开。一些用户担心夜间光伏板不发电时会发生“反向电流”：由于光伏板与电池之间存在电压差，板的电压可能降至电池放电的水平，导致白天收集的电量回流流失。这一现象确实存在，但现代太阳能板无需担心。太阳能充电控制器是任何太阳能系统的必备部件，负责调节从光伏板到电站的电流，维持系统电压正常，既防止光伏板发电过剩时电池过充，也能在夜间阻止电池电量倒流进光伏板。因此，养成每晚断开光伏板的习惯反而可能弊大于利，让设备自行管理即可，除非遇到特殊情况才有必要手动断开。",
-              "source_url": "https://www.engadget.com/2337960/disconnect-portable-solar-panels-power-station-overnight/",
+              "title": "Windows隐藏的“上帝模式”可在桌面开启",
+              "brief": "从Windows 8开始，设置应用逐渐取代控制面板，但两者切换并不流畅，某些设置仍会跳回旧版控制面板页面。Windows有一个未正式命名的隐藏功能，俗称“上帝模式”（God Mode），可将数百个控制面板菜单集中到一个文件夹中，方便统一管理电脑设置。开启方法很简单：在桌面空白处右键新建文件夹，命名为GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}并回车，文件夹图标会变成控制面板样式。双击打开即可看到按“用户账户”“电源选项”等类别分类的长列表。用户还可在文件资源管理器中用Ctrl+F快速搜索特定设置，或浏览整个列表发现一些此前不知道的选项。",
+              "source_url": "https://www.engadget.com/2338151/windows-god-mode-how-to-access-from-desktop/",
               "source_name": "Engadget",
-              "published_at": "2026-12-13T02:15:00+08:00"
+              "published_at": "2026-12-13T04:15:00+08:00"
             }
           ]
         },
@@ -288,6 +288,25 @@
               "source_url": "https://www.ithome.com/1/041/054.htm",
               "source_name": "IT之家",
               "published_at": "2026-12-12T23:23:23+08:00"
+            }
+          ]
+        },
+        {
+          "name": "IGN",
+          "articles": [
+            {
+              "title": "查理·考克斯称漫威可能会重选夜魔侠扮演者，但他并不担心",
+              "brief": "据IGN报道，饰演夜魔侠的演员查理·考克斯在接受采访时表示，他知道漫威未来完全可能为夜魔侠一角重新选角，换其他演员来出演这个角色。不过他坦言，这种可能性并不会让他感到担忧或不安。考克斯认为，超级英雄角色属于整个故事世界，任何演员都可以诠释夜魔侠，他对自己曾参与塑造这一角色感到满意，并以平和的心态看待未来可能发生的变化。",
+              "source_url": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
+              "source_name": "IGN",
+              "published_at": "2026-12-13T03:15:56+08:00"
+            },
+            {
+              "title": "《虎胆龙威》《致命武器》武术明星梁挺（Al Leong）去世，享年74岁",
+              "brief": "据IGN报道，知名武术演员梁挺（Al Leong）去世，享年74岁。他曾因在多部好莱坞经典动作电影中出演标志性角色而广为人知，代表作包括《虎胆龙威》和《致命武器》。凭借出色的武术功底和辨识度极高的银幕形象，他被誉为动作片中令人难忘的“御用反派”之一，其长发、胡须的独特造型与利落的功夫招式深入人心。他的离世令影迷和动作电影界深感惋惜。",
+              "source_url": "https://www.ign.com/articles/al-leong-martial-arts-movie-star-from-die-hard-and-lethal-weapon-dead-at-74",
+              "source_name": "IGN",
+              "published_at": "2026-12-13T02:03:21+08:00"
             }
           ]
         }
