@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T05:22:21.811655+08:00",
+  "generated_at": "2026-12-15T07:22:29.760802+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,27 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "Claude 现可为 iPhone 和 iPad 打造自定义主屏幕小组件",
+              "brief": "Anthropic 的 Claude 现已支持通过自然语言请求为 iPhone 或 iPad 主屏幕构建自定义小组件。用户可以告诉 Claude 想看到什么内容以及外观要求，Claude 可从已连接的应用中获取信息，并将生成的小组件显示在主屏幕上。例如可创建显示下一个会议详情和加入按钮的小组件、发布倒计时小组件或复古记分牌小组件。小组件访问应用或信息前会先征得用户许可，通常在应用关闭后每 15 到 60 分钟更新一次，若七天未打开应用则会停止更新。部分功能类型不受支持，创建和使用小组件计入套餐用量限制，每个小组件每天每设备最多调用 Claude 30 次。该功能目前以测试版形式向 Pro、Max 和 Ultra 套餐用户开放，需 iOS 26.4 和 iPadOS 26.4。",
+              "source_url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-15T07:17:49+08:00"
+            },
+            {
+              "title": "iOS 27.3 的 Safari 可告知网站勿出售你的数据",
+              "brief": "苹果在 iOS 27.3、iPadOS 27.3、macOS 27.3 和 visionOS 27.3 的 Safari 中新增了全局隐私控制（Global Privacy Control）选项。开启该设置后，Safari 会告知用户访问的每个网站不要出售或共享其数据，免去逐个网站手动选择退出的麻烦。苹果提醒，各网站对如何响应此偏好设置负责，在某些国家和地区有法律要求特定企业遵守该设置，例如在加州，该设置等同于《加州消费者隐私法》下的禁止出售请求。部分网站在开启此功能后可能无法正常工作，此时可在 Safari 设置中关闭。关闭时 Safari 会询问是否删除网站数据，因为有些网站将偏好保存在 Cookie 等数据中。该功能默认关闭，可在 Safari 设置的高级部分开启。",
+              "source_url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-15T06:50:55+08:00"
+            },
+            {
+              "title": "iPhone 版 Gemini 推出可购物、致电商家的智能代理",
+              "brief": "谷歌今日为 Gemini iOS 应用加入代理功能，推出一款号称个人化、主动且强大的智能代理，类似于 OpenAI Dots、Claude Duet 和 Meta 的 Muse。该代理通过单一对话工作，在硬件隔离的虚拟机中后台完成任务。每天早上，它会读取 Gmail 和日历等应用，创建优先事项清单并标记日程冲突，对未付账单和紧急邮件等时效性事项发送提醒。在获得用户许可后，它可通过谷歌密码管理器安全登录第三方网站，并在美国使用 Google Pay 完成购买，还可在部分国家致电商家获取报价或预约。用户可通过应用中的 Agent 标签页查看其活动。该代理目前免费，在美国、加拿大、澳大利亚和韩国开放，升级版 Gemini Live 正在全球推出（英国和欧洲经济区除外）。",
+              "source_url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-15T05:55:28+08:00"
+            },
             {
               "title": "iOS 键盘应用 Nintype 2 发布，每分钟最多可输入 200 个单词",
               "brief": "十年前颇受欢迎的 iPhone 键盘应用 Nintype 推出续作 Nintype 2，现已登陆 iOS。该键盘结合点按、快速滑动和快捷操作，采用双拇指滑动输入方式，减少抬指次数以提高 iPhone 和 iPad 的打字速度。应用提供多种输入模式：Conventional（滑动选词后自动加空格）、Classic（打字短暂停顿时自动加空格）、Manual（无自动空格）和 Taps Only（关闭滑动）。输入的词语显示在顶栏，可通过轻扫切换选择其他词语，另有紧凑模式可从空格键轻扫选词。Nintype 2 可学习姓名、俚语等新词，支持收藏或禁用特定词语，还可从 X 键下滑将词语转为表情符号。iPad 版提供分离式和压缩式键盘布局。老用户可导入词库和设置。应用内置教程和练习场。开发者 Yose Widjaja 称自己每分钟最多可输入 200 个单词，日常使用 120 词左右更为现实。应用不收集分析数据，输入数据不会离开设备，完全访问权限仅用于声音、同步设置和导入主题。",
@@ -21,33 +42,26 @@
               "source_url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
               "source_name": "MacRumors",
               "published_at": "2026-12-15T03:29:22+08:00"
-            },
-            {
-              "title": "苹果宣布超过50万款应用已适配iPhone Duo",
-              "brief": "苹果在iOS 27.3发布公告中公布的最新数据显示，目前已有超过50万款应用和游戏针对iPhone Duo的显示屏进行了优化，较本月早些时候的40万款有所增长。苹果将使用iOS 27.1 SDK开发并充分利用内外屏宽度的应用视为优化应用，此类应用还采用状态栏纵向控制，并大多支持各种使用姿态。不过，许多日常常用应用仍未适配，银行、金融、购物和智能家居类应用依然存在兼容问题。iOS 27.3还带来多项新功能，包括前置摄像头解锁、合盖自动锁定，以及双击屏幕即可将一侧内容移至另一侧的单手模式。",
-              "source_url": "https://www.macrumors.com/2026/12/14/500k-apps-optimized-iphone-duo/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-15T03:14:47+08:00"
-            },
-            {
-              "title": "因隐私争议，Apple Watch的Siri摘要与实时回放功能推迟发布",
-              "brief": "苹果原本在watchOS 27.3测试版中测试了Siri摘要和实时回放两项音频智能新功能，但正式版watchOS 27.3并未包含这些功能。苹果表示，推迟发布是为了回应客户反馈并进一步完善。实时回放可在双按数码表冠时提供最近15秒对话的文字记录，Siri摘要则在后台持续监听全天对话并生成带标题和要点的总结。用户对常驻监听模式提出隐私担忧，至少一名州总检察长正在评估这些功能是否违反州法律中关于同意和录音的规定。苹果强调这些功能需用户主动开启，音频录制不会存储在S11芯片的硬件隔离区域中，任何应用、系统或苹果均无法访问，功能也不会识别说话者身份。",
-              "source_url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-15T03:10:00+08:00"
-            },
-            {
-              "title": "苹果发布macOS Golden Gate 27.3：新增实况活动、Safari纵向标签页与AI隐私控制",
-              "brief": "苹果今日发布macOS Golden Gate 27.3更新，距9月发布的macOS 27.3和上月27.2版本约一个多月。新版Safari新增纵向标签页和自适应深色模式，前者将标签移至左侧以扩展显示空间，后者可自动为未适配深色模式的浅色网页加深显示。Siri AI可完成苹果应用内操作，开发者也能通过新的Siri API接入相关功能。苹果还引入Siri AI与Apple Intelligence用量限制，扩展用量与iCloud+订阅绑定。无灵动岛加持的Mac可在菜单栏使用原生实况活动。此外，系统加强了完全磁盘访问警告，用户可选择只授权应用访问特定文件夹而非整个系统，Siri AI还可一次处理大量邮件、信息、照片和文件。",
-              "source_url": "https://www.macrumors.com/2026/12/14/apple-releases-macos-27-3/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-15T02:20:46+08:00"
             }
           ]
         },
         {
           "name": "9to5Mac",
           "articles": [
+            {
+              "title": "Apple TV 宣布伊德里斯·艾尔巴主演并执导的新心理惊悚片",
+              "brief": "Apple TV 宣布与伊德里斯·艾尔巴再度合作推出心理惊悚片《Bola》，艾尔巴将担任主演、导演兼制片人。双方于 2020 年签署优先合作协议，此前曾合作出热门剧集《劫机七小时》，该剧今年早些时候已回归第二季。《Bola》改编自尼尔·拉布特的戏剧《This Is How It Goes》，将于 2027 年 2 月 19 日在美国部分影院上映，2 月 26 日登陆 Apple TV 并在英国部分影院上映。剧情讲述出身富贵的博拉为平静家庭生活放弃部分自我，丈夫科迪拼命守护这份安逸，而神秘老同学费米突然归来并进入他们的生活，埋藏的情感复苏，婚姻平衡被打破，一场涉及秘密的危险游戏就此展开，威胁着这个看似完美的家庭。",
+              "source_url": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-15T06:49:57+08:00"
+            },
+            {
+              "title": "苹果向最高法院提交答复书，称 Epic 禁令从未禁止其收取 27% 佣金",
+              "brief": "苹果与 Epic Games 的法律纠纷可追溯至 2020 年。Epic 在《堡垒之夜》中远程启用绕过苹果内购系统的支付方式后，苹果将其下架，Epic 随后起诉苹果违反反垄断法。2021 年法院要求苹果允许开发者引导用户使用应用外支付方式。苹果随后对外部支付链接交易收取最高 27% 佣金，并限制按钮设计，Epic 认为这违反了禁令，法院于 2025 年 4 月裁定苹果民事藐视法庭。苹果主张藐视裁定应基于行为是否被命令明确禁止，而非是否意图规避命令目的。上诉法院维持藐视裁定后，苹果向最高法院申请推翻该裁定，最高法院已于 6 月同意受理。苹果近日提交答复书，美国司法部、多州总检察长及微软、Spotify 等公司均已表态。",
+              "source_url": "https://9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-15T06:29:32+08:00"
+            },
             {
               "title": "iOS 27.3 为 iPhone Duo 带来三项新功能",
               "brief": "iOS 27.3 为 iPhone Duo 引入三项新功能。其一是面部解锁，虽非完整 Face ID，不支持 Apple Pay 等功能，但可通过前摄像头快速解锁手机，识别数据不会离开设备；闲置超过 45 分钟后需改用触控 ID 或密码。同时新增注意力感知功能，可自动降低闹钟音量、防止屏幕变暗。其二是单手模式，与其它机型的垂直下移不同，iPhone Duo 的内容会横向移向拇指一侧，便于单手操作，可随时关闭。其三是合上折叠屏时的自动锁定设置，满足用户的不同偏好。",
@@ -68,26 +82,19 @@
               "source_url": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-15T04:41:29+08:00"
-            },
-            {
-              "title": "iOS 27.3 为快捷指令应用带来多项更新",
-              "brief": "iOS 27.3 更新了快捷指令应用的多项功能。操作方面，“设置方向锁定”现在可锁定 iPhone Duo 的内屏、外屏或两者，“打开应用”支持在内屏分屏显示打开，“获取快捷指令详细信息”可查询创建日期。编辑器方面，用户可通过向 Siri 描述需求来创建快捷指令，例如“每天早上用快捷指令总结我的邮件”。该功能与 Siri AI 的大幅升级相关，包括支持更多 Apple 应用操作、扩展新语言、一次处理多个智能家居请求等。虽然完整更新说明未提及，但 Siri 现在似乎可根据语音或文字提示直接创建快捷指令。",
-              "source_url": "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-15T04:36:13+08:00"
-            },
-            {
-              "title": "WhatsApp 将在 iOS 上新增实用的日历集成功能",
-              "brief": "继安卓版之后，WhatsApp 正向 iOS 测试者推送 Google 日历和 Microsoft Outlook 集成功能。用户安装插件后，可直接从日历活动中生成 WhatsApp 通话链接，即使受邀者没有 WhatsApp 账号，也能通过网页浏览器加入通话，类似于 Google Meet、Zoom 和 Teams 的日历集成。目前测试版设置较复杂，需扫描二维码并输入验证码授权日历平台生成通话链接。日历应用无法查看用户在 WhatsApp 中的消息，仅能为其计划的活动创建通话链接。该功能目前仅支持两家日历，未来可能扩展至其他平台，包括 iCloud 日历。",
-              "source_url": "https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-15T04:06:02+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "《Lumines Arise》在 Quest 上令作者深深着迷，Camouflaj 的努力才刚刚开始",
+              "brief": "Camouflaj 推出的《Lumines Arise》现已登陆 Meta Quest 平台，这款益智游戏凭借标志性的方块消除玩法和出色的沉浸式设计，让作者在体验后深深着迷。游戏在 VR 中呈现出绚丽的视觉效果，音乐与方块消散的节奏紧密配合，带来独特的沉浸感。作者认为这款作品充分展现了 Camouflaj 在 VR 游戏开发上的实力，而这也只是该工作室在 Quest 平台发展的开端，未来还将有更多值得期待的作品推出。",
+              "source_url": "https://9to5google.com/2026/12/14/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-15T06:00:09+08:00"
+            },
             {
               "title": "Statik推出伪装成信用卡的Android Find Hub钱包追踪器",
               "brief": "Statik推出SmartCard Incognito钱包追踪器，外观与普通信用卡几乎无异，售价29.99美元。卡片正面仅有按钮指示灯，背面有充电图标，不易引起注意，旨在让窃贼误以为已避开追踪。支持Android Find Hub与Apple Find My，电池续航11个月并支持Qi无线充电。配对Pixel手机迅速，支持遗留提醒和铃声调节等功能，但不支持UWB。",
@@ -115,19 +122,26 @@
               "source_url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
               "source_name": "9to5Google",
               "published_at": "2026-12-15T01:01:00+08:00"
-            },
-            {
-              "title": "Gemini 应用推出持续主动聊天的 Gemini 代理",
-              "brief": "谷歌在 Gemini 应用侧边栏新增 Agent 标签页，带来持续、主动的对话体验，类似消息线程，无需在聊天与任务模式间切换。谷歌称其如同与真人私人助理发短信或交谈，支持 Gemini Live，并能提供类似短信的快速回复，用户可连续发送指令而无需等待。界面顶部的 3D 星形动画会随所用工具变形为日历、Gmail、搜索、地图、表格等图标，其灵感来自谷歌涂鸦和皮克斯台灯。点开可查看任务列表与计划安排，重要操作如发送消息或付款需一键或语音确认。后台由谷歌云代理计算引擎的硬件隔离虚拟机运行，早晨会收到包含优先事项、日程冲突和邮件日历更新的简报，还会推送逾期账单、日程重复等紧急提醒。",
-              "source_url": "https://9to5google.com/2026/12/14/gemini-app-agent/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-15T01:00:00+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "最严重Windows漏洞之一持续遭受攻击",
+              "brief": "研究人员报告称，周末针对一个严重Windows漏洞的新一轮攻击涌现，黑客可能借助强大的AI辅助框架，入侵了数十个美国政府网站和数百个第三方系统。该漏洞名为NemesIIS，编号CVE-2026-142748，允许攻击者在Windows自带的IIS网页服务器上执行恶意代码，严重性评分高达9.8分（满分10分）。微软周二在月度更新中发布补丁后数小时内攻击即开始。截至周四，Huntress研究人员表示，2724个客户组织中已有超过3000台服务器受影响。防御者称，未在补丁发布最初几小时内安装更新的服务器都应视作已被入侵。周五起，黑客利用该漏洞向多达90个.gov网站植入Webshell，获取持久管理权限，另有近600个Webshell被发现于商业、教育、政府和医疗基础设施中。",
+              "source_url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-15T05:38:06+08:00"
+            },
+            {
+              "title": "SpaceX下一次星舰飞行将提前1秒关闭主发动机",
+              "brief": "SpaceX周一宣布，下一次星舰发射（第16次试飞）最早将于12月20日周日进行，尚待监管部门批准。任务流程与一个多月前大体成功的第15次飞行相似。该任务首次成功捕获星ship上级，但唯一重大问题是超重型助推器回收失败，其转向墨西哥湾并被有意销毁，未能被发射塔捕获。SpaceX在官网声明中表示，第15次飞行中超重型的返回点火因燃料质量过低而提前结束，导致滑行段自动中止并安全转移到海上着陆点。即将进行的飞行将实施多项操作修正，利用过去几次飞行的数据改进任务设计工具，并增加为返回点火和着陆点火预留的推进剂。最显著的变化是载荷：24颗Starlink V3卫星，比上次减少两颗。",
+              "source_url": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-15T05:28:02+08:00"
+            },
             {
               "title": "苹果执行对俄制裁混乱殃及已离开俄罗斯的开发者",
               "brief": "欧盟针对俄罗斯和白俄罗斯加密资产服务实体的新制裁生效后，苹果于9月暂停了大批开发者的App Store账户，其中不仅包括俄白本地开发者，还波及早已移居他国并取得永久居留权的开发者。苹果声称可通过14天合规审查快速纠错，但至少三名开发者证实，他们提交的实际居住证明根本无法获得审核，也得不到账户被停的具体原因，电话支持也已取消。阿根廷、印尼等地的开发者反映，联系人工客服后陷入“无限升级”流程，有人等待69天无人回应，其应用带来的收入和情感价值均受影响。",
@@ -148,20 +162,6 @@
               "source_url": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-15T04:12:41+08:00"
-            },
-            {
-              "title": "宣布“红色警报”一个月后微软再遭长时间云服务中断",
-              "brief": "微软披露，其Azure云服务于12月13日17:20 UTC开始出现故障，持续超过11小时，至14日04:30 UTC才恢复，还导致印度数百个航班取消。受影响客户遭遇存储操作失败、延迟升高和间歇性不可用，依赖存储基础设施的虚拟机和数据库服务也受到干扰。故障源于管理Azure存储服务器的RDAgent软件出现内存损坏迹象，导致其意外终止或无法启动，故障在存储集群间蔓延。微软于19:20 UTC暂停标准部署系统活动，防止故障扩散，并确定手动恢复流程，内存损坏的根本原因仍在调查中。",
-              "source_url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-15T03:47:27+08:00"
-            },
-            {
-              "title": "改装件是否符合加州排放标准？记者探访SEMA排放实验室",
-              "brief": "专业设备市场协会（SEMA）以拉斯维加斯大型展会闻名，但作为非营利组织，其余时间主要为汽车售后市场的小型企业提供支持，涵盖维修保养到改装等领域。十多年来，排放合规成为其重要业务，SEMA在加州钻石吧总部的排放实验室帮助企业确保非原厂零件符合加州空气资源委员会（CARB）和EPA《清洁空气法》的要求，即任何改装件不得增加车辆原厂认证的排放水平，实验室甚至对改装电动车进行测试，确保其续航不会大幅缩水。记者参观后对该实验室帮助企业和净化空气的工作印象深刻。",
-              "source_url": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-15T03:42:07+08:00"
             }
           ]
         },
@@ -169,45 +169,59 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "FCC 新规将改变亚马逊等零售商明年上架无线设备的方式",
+              "brief": "美国联邦通信委员会（FCC）出台新规，要求电商平台在商品页面展示设备的 FCC 认证标识，消费者可凭该唯一识别码在 FCC 数据库中查询设备的授权信息。新规旨在防止未经授权的设备流入亚马逊、Temu 和 AliExpress 等平台，并明确平台即使对第三方卖家的违规行为不知情，也可能要为销售此类设备承担责任。不过新规也有重要豁免：二手设备和规模较小的第三方卖家可免于此要求，规则生效前上架且未做实质性更新的listing同样豁免，例如仅改价格不算更新，但更换产品照片则需遵守新规。",
+              "source_url": "https://www.androidauthority.com/marketplaces-fcc-id-rules-for-gadgets-3746376/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-15T06:14:17+08:00"
+            },
+            {
+              "title": "Claude 现在可以为你的安卓主屏幕制作小部件",
+              "brief": "Anthropic 推出安卓小部件生成功能，用户只需用文字描述需求，例如制作复古记分牌小部件来记录匹克球胜负，Claude 即可生成相应的主屏幕小部件。据 Anthropic 介绍，小部件支持滚动、输入文字以及匹配壁纸样式；需要访问应用或信息时，Claude 会先征求用户许可。每个小部件可使用一个已连接的应用或可信网站，并在 Claude 应用关闭后继续运行，每 15 至 60 分钟刷新一次。该功能目前为测试版，首次生成可能不准确；若应用七天未打开，更新将暂停；创建小部件及其请求会占用使用额度。该功能需订阅 Pro、Max 或 Ultra 套餐。",
+              "source_url": "https://www.androidauthority.com/claude-widget-generator-3746353/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-15T06:10:15+08:00"
+            },
+            {
+              "title": "Google 日历现已支持临时切换时区",
+              "brief": "Google 日历推出了临时时区切换功能，方便用户在旅行或跨时区协作时查看日程。用户可以临时将日历切换到另一个时区显示，只需重新加载或关闭标签页，日历就会恢复到常用时区。在月视图、日程、年视图或搜索等没有时区列的界面中，页面会显示一条横幅，标明当前的显示时区，并提供返回主时区的按钮。该功能于 12 月 11 日开始向所有个人 Google 账户用户以及全部 Workspace 用户推出，Google 表示可能还需要两周左右时间才能覆盖所有用户。",
+              "source_url": "https://www.androidauthority.com/google-calendar-temporary-time-zone-switching-3746329/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-15T05:37:37+08:00"
+            },
+            {
+              "title": "Google Messages 或将自动提升低分辨率照片的画质",
+              "brief": "据披露的信息，Google Messages 正在开发照片超分辨率功能，可将收到的低分辨率照片进行放大增强。该功能预计将采用 Google 自家的 Media Enhancement API，在设备端本地处理而非云端处理，这对隐私有利，但也意味着并非所有设备都能使用，具体取决于安卓版本和硬件条件。动态 GIF 等内容不支持该功能；由于 Messages 已支持用于追踪编辑历史的 C2PA 内容凭证，带有此类元数据的照片会被自动跳过，此外还将有分辨率限制。目前来看该功能可能仅适用于 RCS 聊天，用户似乎可以自行选择是否启用，而非默认自动处理。",
+              "source_url": "https://www.androidauthority.com/google-messages-upscaling-3746313/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-15T05:32:01+08:00"
+            },
+            {
               "title": "谷歌消息应用安全检查功能首次曝光",
               "brief": "Android Authority 在 Google Messages 应用特定版本中成功启用了可能即将推出的安全检查功能界面。该功能位于对话的附件菜单中，首次点击时会出现功能介绍页面。与普通安全检查会通知所有紧急联系人不同，谷歌消息的实现方式可能仅与发起对话的联系人共享位置。用户需指定发起原因和持续时间，预设原因包括独自行走、跑步、乘坐交通工具和徒步等，也可自定义；预设时长有15分钟、30分钟、1小时和8小时等选项。目前最终的发送按钮尚无功能，接收端的具体表现也未知。该功能本质上是明确实时位置共享与完全不共享位置之间的折中方案。由于只能手动启用界面而无法使用实际功能，谷歌仍在开发中。此为基于开发中代码的APK拆解报告，功能可能不会最终发布。",
               "source_url": "https://www.androidauthority.com/google-messages-safety-check-first-look-3746316/",
               "source_name": "Android Authority",
               "published_at": "2026-12-15T05:16:33+08:00"
-            },
-            {
-              "title": "Android 18 或可在屏幕录制中分离语音与设备音频",
-              "brief": "目前安卓系统的屏幕录制功能虽可分别开关设备音频和麦克风录音，但若同时录制两者，两种音频会被混合成单一音轨，事后难以调整。Android Authority 在 Android 18 Beta 1 中发现了谷歌正在开发将麦克风音频保存为独立音轨的功能的代码线索，并在运行该测试版的 Pixel 9 上成功实现。分析生成的 MP4 文件确认其中包含两条独立音轨：设备音频和麦克风。用户可以借此降低游戏音量，或重新剪辑自己的解说。录制教程或反应视频时，还可对麦克风音频单独降噪而不影响设备声音。此外，分离音轨也让字幕软件更容易准确转录语音。即使该功能进入正式版，录制界面也不会有明显变化，音频分离将在保存文件时自动完成。",
-              "source_url": "https://www.androidauthority.com/android-18-beta-1-audio-tracks-screen-recordings-apk-teardown-3746323/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-15T04:54:46+08:00"
-            },
-            {
-              "title": "XREAL AURA 更新解决过热、手部追踪等问题",
-              "brief": "XREAL AURA 于2026年12月14日开始推送软件更新，带来多项改进。首先是散热管理改善，减少了过热警告的出现。用户现在可以通过 Chrome 将兼容网站（如流媒体服务和音乐播放器）以渐进式网页应用形式直接安装到 AURA 主屏幕。有线镜像和 DP-in 功能的渲染质量显著提升，镜像外部设备时画面更清晰、文字更易读、保真度更高，同时进行了功耗优化，可在不出现过热警告的情况下支持更长时间的使用。手部追踪也得到增强，减少了与现实物体交互时的误识别。此外，用户可以通过全新设计的 Photos XR 画廊浏览谷歌相册中的照片库，获得空间画廊体验。此次更新为逐步推送，用户可能不会立即收到，需耐心等待更新抵达。",
-              "source_url": "https://www.androidauthority.com/xreal-aura-software-update-3746298/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-15T04:16:35+08:00"
-            },
-            {
-              "title": "LineageOS 为 Odin 3 Portal 和 Retroid Pocket Duo 带来 Android 17",
-              "brief": "对于不再获得厂商系统升级的游戏掌机而言，LineageOS 提供了替代方案。当硬件仍能流畅运行喜爱的游戏，但较新的模拟器和其他游戏应用需要更新的 Android 版本时，第三方系统便能派上用场。玩家无需仅仅因为软件跟不上而淘汰性能尚可的掌机。不过安装 LineageOS 并不简单：需要刷入正确的官方固件，安装过程中会清除设备数据，部分应用或厂商特定功能可能无法正常工作，包括 Play 商店在内的谷歌应用也需单独安装。用户在刷机前应备份珍贵的游戏存档，并查阅针对具体设备的安装指南。即使目前对掌机自带的系统十分满意，知道未来还有其他选择也令人安心。",
-              "source_url": "https://www.androidauthority.com/lineageos-24-android-17-odin-3-portal-retroid-pocket-duo-3746290/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-15T04:00:05+08:00"
-            },
-            {
-              "title": "谷歌推出免费 Gemini Agent，对标 ChatGPT 与 Claude",
-              "brief": "谷歌推出免费的 Gemini Agent，可主动发起对话，清晨为用户提供定制化日程概览，自动安排当天优先事项、处理日程冲突，并汇总收件箱和日历的关键更新。全天其余时间 Gemini 保持安静，只在值得提醒时才会通知，例如发票逾期前提醒付款、发现重复预约、提示需回复的紧急邮件或未完成的待办事项。用户也可用自然语言让它调整关注重点。Gemini Agent 的核心优势在于接入个人智能，可打通 Gmail、日历、Drive、相册等原生应用的信息。借助 Google 密码管理器可在用户确认后登录网站，结合 Google Pay 还能监控商品折扣并代为下单购买。",
-              "source_url": "https://www.androidauthority.com/google-gemini-agent-launch-3746276/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-15T03:12:40+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "SSD 通常能用多久？",
+              "brief": "固态硬盘没有确切的寿命期限，但大多数消费级 SSD 在不停电长期存放的情况下可以使用五到十年，甚至比所装的电脑更耐用。金士顿估计 SSD 寿命约为机械硬盘的两倍，SATA 与 M.2 之间寿命差异不大。SSD 一旦损坏，数据几乎无法恢复。数据中心等高强度使用场景会加速损耗，而普通用户即使用大文件或玩游戏、剪视频也难以触及硬盘极限。想让 SSD 更长寿，应注意设备散热通风，必要时可加装散热片和导热垫，同时让固件负责垃圾回收和数据重分配。",
+              "source_url": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-15T07:00:00+08:00"
+            },
+            {
+              "title": "Claude 可为 iOS 和 Android 设备生成小组件",
+              "brief": "Anthropic 为其聊天机器人 Claude 推出新功能，可根据自然语言提示在手机主屏幕生成定期更新的个性化小组件。该功能目前处于测试阶段，仅向 Pro、Max 和 Ultra 等最高档订阅用户开放。设备需运行 iOS 26.4 以上或 Android 12 以上系统。示例小组件包括会议详情与加入链接、工作截止日期倒计时与任务清单、业余体育赛事比分等。小组件即使关闭 Claude 也会每 15 至 60 分钟刷新一次，但一周未打开应用则暂停更新。创建小组件及其周期性请求都计入账户用量限额，因此使用频率取决于订阅计划。谷歌也已在 Android 17 上推出类似工具。",
+              "source_url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-15T05:21:53+08:00"
+            },
             {
               "title": "Roku频道去哪了？改名而非下线，你需要知道这些",
               "brief": "Roku自2017年起通过Roku Channel提供免费广告支持的影视内容，2021年收购Quibi内容库后还进军原创节目。近日该应用在Google TV、Android和iOS等平台上悄然消失。实际上，Roku并未放弃流媒体业务，而是将应用改名为Roku App，界面与Roku电视棒体验类似，用户仍可观看免费影视和500多个直播频道，登录账号后还能访问通过平台订阅的其他流媒体服务。旧移动应用将被改造为Roku Remote遥控器，其他智能电视平台将在未来几个月陆续获得新体验。",
@@ -228,26 +242,19 @@
               "source_url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
               "source_name": "Engadget",
               "published_at": "2026-12-15T03:51:45+08:00"
-            },
-            {
-              "title": "路由器断网时为何不要按重置键而应拔电源",
-              "brief": "路由器背面通常有电源键和重置键，两者功能截然不同：电源键安全，而重置键通常是内凹小孔，一旦按下可能清除所有设置，需要重新配置整个网络。Wi-Fi出问题时，正确的做法是完全不碰按钮，而是拔掉电源插头，等待整整30秒再插回。这样做既能避免误按重置键，也能彻底排空设备内部残留电力，让主板清空内存。重新通电后，路由器会从存储中加载已保存的设置，并以完整网络配置重新连接。注意拔网线并不能达到同样效果；如果调制解调器和路由器是分开的，两者都应断电，并先接通调制解调器。",
-              "source_url": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-15T03:30:00+08:00"
-            },
-            {
-              "title": "苹果重新设计的健康应用随iOS 27.3正式上线",
-              "brief": "苹果已发布iOS 27.3和iPadOS 27.3更新，其中包含重新设计的健康应用。新应用增加了Insights标签页，利用Apple Intelligence生成摘要并全天更新，涵盖心脏、睡眠、准备度、健身、生命体征和经期追踪等数据，并提供个性化推荐和相关文章。新增长寿标签页可基于iPhone、Apple Watch、AirPods、临床健康记录及第三方设备数据，深入分析睡眠、心理健康、运动、代谢、听力和营养等长期健康指标。健康年龄功能借助Apple Watch数据评估用户指标与实际年龄的对比情况，用户还可用手机摄像头和手表进行柔韧性、力量、平衡、动作机制和最大摄氧量测试，全部在设备端处理，不录制或分享视频。用户还可添加常规体检的化验结果，并可在全美约2000家Quest Diagnostics机构以119美元订购筛查。该应用需设备支持Apple Intelligence，部分功能限18岁以上用户。",
-              "source_url": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-15T03:00:11+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "Kodiak在得州启动每日无人驾驶货运服务",
+              "brief": "自动驾驶卡车初创公司Kodiak AI正式取消长途半挂卡车上的安全驾驶员，在达拉斯与休斯敦之间为宜家开展每日无人驾驶货运业务。首趟运输于12月5日完成，标志着该公司经过四年监管测试的成果，累计行驶里程达80万英里，与宜家合作完成近1400次货物运输。Kodiak目前投入五辆无人驾驶卡车，每晚各运行一个班次。此举旨在缩小与Aurora、Gatik等资金更雄厚的竞争对手在自动驾驶卡车领域的差距。",
+              "source_url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+              "source_name": "The Verge",
+              "published_at": "2026-12-14T17:00:00-05:00"
+            },
             {
               "title": "美国环保署即将关闭运行30年的环境记录档案库",
               "brief": "美国环境保护署（EPA）准备在12月31日关闭其可搜索的网络档案库，研究人员和公共卫生倡导者警告称，数万份历史记录可能因此面临风险。该档案库收录了大量污染记录和气候研究资料，一旦关闭，公众查找相关信息的难度将大幅增加。早在2022年拜登政府时期，环保署就曾计划为节省开支而停用该档案库，但因遭遇类似反对声音而一直保留至今。对于为何选择在此时关闭档案库，环保署未回应The Verge的提问。",
@@ -275,13 +282,6 @@
               "source_url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
               "source_name": "The Verge",
               "published_at": "2026-12-14T13:32:19-05:00"
-            },
-            {
-              "title": "防汗 Beats 360 头戴式耳机回归最低价",
-              "brief": "如果你正在为健身目标做准备，但比起耳塞更喜欢佩戴头戴式耳机锻炼，Beats 360 头戴式耳机目前在亚马逊、百思买和沃尔玛回归历史最低价 249 美元（优惠 101 美元）。与大多数头戴式耳机不同，Beats 360 专为应对出汗的锻炼或雨天户外跑步而设计，具备 IPX4 防水等级，并配有吸湿排汗的针织耳罩。耳罩易于拆卸和清洁，用户还可以通过多种不同配色定制耳机外观，或另行购买更柔软的皮革耳罩进行更换。此外，最新款 Apple Watch SE 也已回归最低价格。",
-              "source_url": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
-              "source_name": "The Verge",
-              "published_at": "2026-12-14T13:17:55-05:00"
             }
           ]
         }
@@ -332,45 +332,66 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "日产将投资14亿美元扩建美国工厂 生产下一代SUV和混动车",
-              "brief": "日产宣布将投资14亿美元扩建其美国工厂，用于生产下一代SUV和混合动力车型。日产高管克里斯蒂安·默尼耶表示，这些投资代表了日产对美国未来的重大承诺，公司正把更多客户想要的车辆带到更接近所服务市场的地方，同时投资于员工、制造能力和美国就业岗位。此举有助于日产提升本地化生产水平，更好满足北美市场对SUV和混动车型的需求。同期美国还公布小汽车消费税调整等政策，汽车市场格局持续受到关注。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590772.htm",
+              "title": "自称Anthropic员工发辞职信痛斥公司虚伪 Anthropic辟谣：查无此人",
+              "brief": "近日，一名自称Anthropic前员工罗德莫耶的用户在X平台发布辞职信，指控公司窃取集体创作成果、代笔高管观点文章并试图通过监管俘获巩固垄断地位，称这种虚伪令人窒息。该帖获得450万次浏览和大量转发点赞，部分网友视其为揭露AI行业内幕的吹哨人。但也有人质疑帖子带有讽刺或标题党性质，身份疑似冒充。Anthropic发言人回应称此人既非公司前员工也非现任员工，说法虚假。帖子下方的社区注释也指出，此人从未在Anthropic工作过，这则帖子很可能是博取关注的炒作。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590786.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-15T00:56:28+08:00"
+              "published_at": "2026-12-15T06:46:29+08:00"
             },
             {
-              "title": "GE9X发动机修复方案测试失败 波音777X再遇挫折",
-              "brief": "GE航空航天专为波音777X研发的GE9X发动机，其修复方案在测试中失败，令这款机型再受打击。777X是777的升级版本，因生产和监管阻碍，商用时间已推迟七年。波音表示正在研判测试结果并评估项目影响，同时继续开展777-9适航认证试飞。消息公布后波音股价早盘下跌4%至153.44美元，年内市值已缩水约三分之一。波音曾将777X首架交付推迟至2027年，最大客户阿联酋航空原预期2020年获得飞机。空客则考虑推出A350加长版与之竞争。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590770.htm",
+              "title": "Anthropic CEO谈AI新突破：以前药厂几个月的工作 现在Claude几天就能完成",
+              "brief": "Anthropic CEO阿莫代伊表示，以前药厂数月才能完成的研发工作，Claude几天时间就有望完成。他更关注AI能否让长期被忽视的罕见病患者获得治疗机会，希望降低研发成本，让缺乏商业回报的罕见病药物也有机会进入研发阶段。他还分享了父亲因不符合临床试验条件未能等到新药上市的家庭经历。谈及安全风险，他表示Claude并非定制版本，自己在经营决策时也会使用同一模型，但最终决定仍由人类做出。对于AI威胁密码体系和失控风险，他认为即便风险只有1%也不能掉以轻心，模型发布前需经过多阶段安全评估。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590784.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-15T00:55:32+08:00"
+              "published_at": "2026-12-15T06:46:12+08:00"
             },
             {
-              "title": "NASA完成RS-25发动机点火测试 为重返月球迈出关键一步",
-              "brief": "NASA成功完成RS-25发动机点火测试，为人类重返月球计划迈出关键一步。虽然测试发动机不会直接用于太空飞行，但让NASA及其主承包商L3Harris技术公司获得了大量宝贵性能数据，工程师将借此提升未来阿尔忒弥斯任务所用发动机的可靠性和性能。此次测试旨在为2028年的阿尔忒弥斯4号任务做准备，届时SLS火箭将从肯尼迪航天中心发射，把宇航员送往月球。每次发射需四台RS-25发动机，合计产生高达200万磅推力，所有发动机执行任务前均须在斯坦尼斯航天中心接受测试。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1590768.htm",
+              "title": "EA在2026年关停了15款游戏 包括《圣歌》",
+              "brief": "据外媒统计，EA在2026年共关停15款游戏，其中包括曾备受期待的《圣歌》。此外还有BioWare《龙腾世纪3：审判》PS3版、《Apex英雄》Switch版、《植物大战僵尸》系列部分版本、《战地：硬仗》《真实赛车3》《模拟人生移动版》，以及六款体育游戏。游戏关停的原因可能是授权到期、发行协议期限较短或服务器关闭。ComicBook认为这批游戏被关停是因为几乎没人玩了，但也指出每年彻底消失且未得到任何形式保存的游戏越来越多。随着纯数字发行普及，关停后玩家将无法再玩到这些作品，有实体版的游戏至少还能以某种形式留存。",
+              "source_url": "https://www.cnbeta.com.tw/articles/game/1590782.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-15T00:05:42+08:00"
+              "published_at": "2026-12-15T06:36:38+08:00"
             },
             {
-              "title": "美国最高法院驳回苹果Apple Watch进口禁令上诉案",
-              "brief": "美国最高法院驳回了苹果就Apple Watch进口禁令提起的上诉。此案源于苹果与Masimo之间围绕血氧测量技术的专利纠纷，核心问题之一是Masimo在该技术方面是否具备受保护的国内产业。ITC曾于2023年12月认定苹果Series 9和Ultra 2手表侵犯Masimo专利并短暂禁止进口，苹果随后移除血氧功能，又在海关批准下以数据转至iPhone显示的方式重新引入该功能。联邦巡回上诉法院此前维持了ITC裁决。丹纳赫已于今年6月以99亿美元收购Masimo，后者另在加州法院赢得6.34亿美元赔偿，苹果已上诉。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590766.htm",
+              "title": "佛州男子涉嫌侵入皮卡行窃被捕 其称想效仿《GTA6》赚钱",
+              "brief": "12月6日，29岁的Felix Canizales在佛罗里达州皮内拉斯帕克因试图闯入一辆雪佛兰皮卡被捕，他用手肘击打了试图制止他的车主，逃跑后被警员用泰瑟电击枪制住。他在医院接受评估时告诉警员，自己一直在《GTA6》里抢银行、偷车、赚钱，因受够了穷日子而决定把游戏里的做法搬到现实中。他还称当时醉得分不清现实和游戏，被追时以为自己在玩游戏。Canizales被控非法闯入车辆、殴打他人和抗拒执法，缴纳1.6万美元保释金后获释并作无罪答辩。警方怀疑酒精是事件促成因素之一。",
+              "source_url": "https://www.cnbeta.com.tw/articles/game/1590780.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-14T23:33:43+08:00"
+              "published_at": "2026-12-15T06:36:22+08:00"
             },
             {
-              "title": "NASA罗曼太空望远镜拍下银河系全景 单幅图像囊括逾3亿颗恒星",
-              "brief": "NASA罗曼太空望远镜在调试阶段于不到一天内拍下一幅包含逾3亿颗恒星的10吉像素银河系全景图像。罗曼兼具大视场与高分辨率，可将观测结果拼成马赛克图像。对银河系中心的观测原不在调试计划内，但望远镜表现出色，团队得以提前预览银河核球时域巡天项目。在五年主任务中，罗曼将用438天每12分钟拍摄一次银心区域，借助微引力透镜寻找隐藏行星和流浪行星，预计发现约10万颗凌星行星，并利用星震学研究30万颗红巨星，还将观测银河系中心的超大质量黑洞及其周围可能存在的小型黑洞。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1590764.htm",
+              "title": "《黑神话：悟空》制作人冯骥看完AI制作的短片 认为更大冲击还在后面",
+              "brief": "12月12日，GPT-6.3 Astra发布仅一天后，冯骥就测试了该模型。模型只收到一条提示，便花53分钟独立完成一部名为《Almost There》的动画短片，从写代码、3D动画到原创配乐均未经人工修改。冯骥将这次体验形容为一次降维打击，并表示这还只是开始，真正的冲击波还没开始，真正的大风暴还没登陆。不过他认为AI离改变日常工作还有很长的路，原因包括硬件限制、高性能芯片短缺以及组织适应速度较慢。他还认为AI省下的时间可以用来休息、锻炼、娱乐和陪伴家人。与此同时，Epic CEO表示公司全力投入AI。",
+              "source_url": "https://www.cnbeta.com.tw/articles/game/1590778.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-14T23:33:23+08:00"
+              "published_at": "2026-12-15T06:35:59+08:00"
             }
           ]
         },
         {
           "name": "IT之家",
           "articles": [
+            {
+              "title": "谷歌发布 AI 智能体 Gemini Agent，可代打电话购物下单",
+              "brief": "谷歌发布全新 AI 智能体 Gemini Agent，其驻留在专门的 Agent 标签页中，与日历、Gmail 和云端硬盘等应用打通，能够调研商品、追踪产品、通过通用商务协议下单以及处理邮件。借助新一代语音模型，它还可代替用户致电商家，查询库存、获取报价、预约服务，并在通话后提供任务摘要。用户一次指令即可在 Gmail、日历、云端硬盘、文档、表格和网页上启动多项任务，锁屏后智能体也会在后台继续工作。此外，Gemini Live 新增支持超过 70 种语言的功能。Gemini Agent 现已面向美国、加拿大、澳大利亚和韩国用户开放，覆盖安卓、iOS、网页端、macOS 和 Windows 平台。",
+              "source_url": "https://www.ithome.com/1/041/827.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-15T07:14:29+08:00"
+            },
+            {
+              "title": "苹果推迟 Apple Watch 的 Siri 回顾与 Live Rewind 功能",
+              "brief": "苹果宣布推迟在 Apple Watch 上公开上线 Siri 回顾和 Live Rewind 两项音频智能功能，理由是需继续完善并解决客户及更广泛社区的反馈。这两项功能允许用户借助 Apple Watch 录制并转录实时音频：Siri 回顾可将对话转化为包含行动事项或要点的摘要，Live Rewind 则可查看刚刚说过的话的文本转录。目前二者仍保留在开发者测试版和公测版中。与此同时，Siri AI 仍在多方面升级：新增繁体中文、挪威语、土耳其语和越南语支持；应用操作能力扩展至日历、信息、邮件、Safari、照片等自有应用；健康应用也迎来重新设计。27.3 版软件更新已开始推送。",
+              "source_url": "https://www.ithome.com/1/041/826.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-15T07:05:34+08:00"
+            },
+            {
+              "title": "OpenAI 推出 Skydive：语音操控电脑，速度提升 17 倍",
+              "brief": "OpenAI 推出新功能 Skydive，将语音交互与 AI 电脑操控以低延迟方式结合，速度比现有语音功能快 17 倍。在最快模式下，Skydive 每分钟可点击 300 次，约为 ChatGPT 中 Terra 模型速度的 26 倍。该功能消耗 Token 极多，月费 100 美元的订阅用户每周仅能用约 5 小时，月费 500 美元的用户每周约 25 小时。由于交互实时进行，OpenAI 专门开发了新的两阶段安全机制：先由探测器检查模型内部激活状态并标记潜在违规行为，再由第二推理系统复查。团队表示，该功能对无障碍计算具有重要意义，让行动不便的用户可通过语音操作视频剪辑等软件。",
+              "source_url": "https://www.ithome.com/1/041/825.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-15T06:56:09+08:00"
+            },
             {
               "title": "苹果 iOS/iPadOS 27.3 正式版发布",
               "brief": "苹果现已向用户推送 iOS/iPadOS 27.3 正式版更新，具体更新内容稍后公布。回顾 iOS 27 的发布历程：2026 年 6 月 9 日发布首个 Beta，9 月 15 日推出 iOS 27.0 正式版，10 月 27 日发布 iOS 27.2，11 月 10 日推出 iOS 27.2.1，12 月 8 日发布 iOS 27.3 RC，其中 Safari 浏览器支持垂直标签页等新功能在 RC 版中亮相。IT之家欢迎用户在评论区分享更新后发现的新变化。",
@@ -384,27 +405,6 @@
               "source_url": "https://www.ithome.com/1/041/819.htm",
               "source_name": "IT之家",
               "published_at": "2026-12-15T02:24:11+08:00"
-            },
-            {
-              "title": "苹果 visionOS 27.3 正式版发布",
-              "brief": "苹果现已推送 visionOS 27.3 正式版更新，具体更新内容稍后公布。回顾 visionOS 27 发布历史：2026 年 6 月 9 日发布首个 Beta，9 月 15 日推出 visionOS 27.0 正式版，9 月 29 日发布 27.0.1，10 月 27 日推出 27.2，11 月 10 日发布 27.2.1，12 月 8 日推出 27.3 RC，期间经过多轮 Beta 测试。IT之家欢迎用户在投稿或评论区分享更新后发现的新变化。",
-              "source_url": "https://www.ithome.com/1/041/818.htm",
-              "source_name": "IT之家",
-              "published_at": "2026-12-15T02:24:10+08:00"
-            },
-            {
-              "title": "苹果 macOS 27.3 正式版发布",
-              "brief": "苹果现已推送 macOS 27.3 正式版更新，具体更新内容稍后公布。回顾 macOS 27 发布历史：2026 年 6 月 9 日发布首个 Beta，9 月 15 日推出 macOS 27.0 正式版，9 月 29 日发布 27.0.1，10 月 27 日推出 27.2，12 月 8 日发布 27.3 RC。此前 RC 版带来国行 iPad 和 Mac 新增 Apple 智能等变化，Beta 版还包含精细化管理隐私权限、Siri AI 开放视频架构域等新功能。",
-              "source_url": "https://www.ithome.com/1/041/817.htm",
-              "source_name": "IT之家",
-              "published_at": "2026-12-15T02:24:10+08:00"
-            },
-            {
-              "title": "苹果 iPadOS 27.3 正式版发布",
-              "brief": "苹果现已推送 iPadOS 27.3 正式版更新。回顾 iOS/iPadOS 27 发布历史：2026 年 6 月 9 日发布首个 Beta，9 月 15 日推出 iOS 27.0 正式版，9 月 29 日发布 27.0.1，10 月 27 日推出 27.2，11 月 10 日发布 27.2.1，12 月 8 日推出 27.3 RC，Safari 浏览器支持垂直标签页等新功能在 RC 版中亮相。IT之家欢迎用户在投稿或评论区分享更新后发现的新内容。",
-              "source_url": "https://www.ithome.com/1/041/816.htm",
-              "source_name": "IT之家",
-              "published_at": "2026-12-15T02:24:09+08:00"
             }
           ]
         },
@@ -412,39 +412,39 @@
           "name": "IGN",
           "articles": [
             {
-              "title": "《指环王：追猎咕噜》预告片首度亮相，年轻版阿拉贡与甘道夫登场",
-              "brief": "《指环王》新片《追猎咕噜》发布首支预告片，首次展示了年轻版阿拉贡、甘道夫等经典角色的形象。影片聚焦咕噜这一角色的故事，延续中土世界的叙事脉络。预告片公开后引发影迷广泛关注，观众得以先睹新一代演员对这些标志性角色的诠释，影片的演员阵容与故事设定也随之成为讨论焦点。",
-              "source_url": "https://www.ign.com/articles/the-lord-of-the-rings-the-hunt-for-gollum-trailer-reveals-first-look-at-younger-aragorn-gandalf-and-more",
+              "title": "《指环王：猎捕咕噜》首支预告中的角色盘点",
+              "brief": "《指环王：猎捕咕噜》发布首支预告片，引发影迷对片中登场角色的热烈讨论。这部以咕噜为主角的电影由华纳兄弟打造，预告片中出现了多个《指环王》系列中的经典角色与新的精灵人物，观众纷纷猜测各角色的身份与背景。影片将聚焦咕噜在魔戒故事之间的重要经历，进一步拓展中土世界的银幕版图。IGN对预告片中出现的角色进行了逐一梳理与解读，帮助观众识别画面中的熟悉面孔。",
+              "source_url": "https://www.ign.com/articles/the-lord-of-the-rings-the-hunt-for-gollum-whos-who-in-the-first-trailer",
               "source_name": "IGN",
-              "published_at": "2026-12-15T01:19:29+08:00"
+              "published_at": "2026-12-15T04:35:07+08:00"
             },
             {
-              "title": "《复仇者联盟：毁灭日》反响不会改变《秘密战争》，导演称早已知晓争议所在",
-              "brief": "据相关消息，《复仇者联盟：毁灭日》公映后的观众反响不会促使创作团队改动后续的《复仇者联盟：秘密战争》。两位导演表示，他们早已清楚影片的争议会落在哪些地方，因此在剧本和故事走向上已有明确规划，不会因外界反应而调整。这一表态显示漫威对这两部作品的整体叙事有着长期且坚定的安排。",
-              "source_url": "https://www.ign.com/articles/avengers-doomsday-reactions-wont-change-secret-wars-because-directors-know-where-the-controversy-will-lie",
+              "title": "AMC取消《行尸走肉：死亡之城》，尼根将在多部新衍生剧中回归",
+              "brief": "AMC宣布取消《行尸走肉》衍生剧《死亡之城》，这部由杰弗里·迪恩·摩根和劳伦·科汉主演的剧集将不再续订新季。不过，剧中人气角色尼根不会就此消失，AMC计划推出多个新的《行尸走肉》衍生项目，尼根将在其中一部中回归。此举是AMC调整《行尸走肉》宇宙布局的一部分，官方表示将继续扩展这一系列的故事版图，为观众带来更多围绕经典角色展开的新剧情。",
+              "source_url": "https://www.ign.com/articles/the-walking-dead-dead-city-canceled-by-amc-negan-will-return-in-one-of-several-new-spin-off-projects",
               "source_name": "IGN",
-              "published_at": "2026-12-15T00:59:18+08:00"
+              "published_at": "2026-12-15T04:28:31+08:00"
             },
             {
-              "title": "《最终幻想7》PC配置公布 容量达250GB超过GTA6",
-              "brief": "《最终幻想7》新作PC版系统配置要求正式公布，游戏安装容量高达250GB，超过《GTA 6》的体量，成为容量最庞大的游戏之一。官方同时公布了最低与推荐配置，涵盖处理器、显卡、内存和存储空间等方面的要求，玩家需要预留充足的硬盘空间才能安装这款大作。此次配置信息的公布也让玩家对游戏PC版的画面表现和优化情况有了初步了解，可以据此判断自己的电脑是否能够流畅运行。",
-              "source_url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
+              "title": "《星球大战：旧共和国武士》重制版总监确认开发全程不使用AI",
+              "brief": "《星球大战：旧共和国武士》重制版的开发总监公开确认，游戏开发过程中完全不使用人工智能技术，甚至连编程环节也不例外。这一表态回应了玩家社区对游戏行业日益依赖生成式AI的担忧。开发团队强调，重制版将由人工完成全部工作，包括代码编写、美术与内容创作，以保证作品质量并尊重创作者。此番声明在玩家中获得不少正面反响，也显示出该团队对传统开发方式的坚持与信心。",
+              "source_url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
               "source_name": "IGN",
-              "published_at": "2026-12-15T00:24:32+08:00"
+              "published_at": "2026-12-15T03:56:09+08:00"
             },
             {
-              "title": "拉瑞安发布短片宣布《神界》实机演示2027年初公布",
-              "brief": "开发商拉瑞安发布了一部短片，宣布旗下新作《神界》的大规模实机游戏演示将于2027年初正式公开。这部短片的发布意在向玩家确认项目的进展情况，并预告即将到来的重磅内容展示。拉瑞安此前凭借《博德之门3》广受好评，其新作《神界》自公布以来便备受关注。此次实机演示将为玩家首次展示游戏的实际画面、玩法机制与整体规模，届时玩家可以全面了解这款备受期待的作品。",
-              "source_url": "https://www.ign.com/articles/divinity-gameplay-reveal-confirmed-april-2027-larian",
+              "title": "暴雪推迟《魔兽世界：至暗之夜》第三赛季，承诺未来放缓更新节奏",
+              "brief": "暴雪娱乐宣布推迟《魔兽世界：至暗之夜》资料片第三赛季的上线时间，同时承诺未来将放缓内容更新节奏。开发商表示，希望借此减轻玩家的赶工压力，让玩家有更充裕的时间体验当前内容，而不是被密集的赛季节奏裹挟。此举也旨在给开发团队更多打磨时间，提升内容质量。此前有玩家反馈更新过快导致疲劳，暴雪此次调整被视为对社区意见的回应，具体新档期将择日公布。",
+              "source_url": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
               "source_name": "IGN",
-              "published_at": "2026-12-15T00:17:08+08:00"
+              "published_at": "2026-12-15T03:12:58+08:00"
             },
             {
-              "title": "日本独立游戏《醉酒女神回流》5天销量突破200万份",
-              "brief": "日本独立游戏《醉酒女神回流》在发售仅5天内销量突破200万份，取得惊人的商业成功。这一成绩的取得与网络上围绕角色Femme Soule形成的热烈讨论和创作热潮密不可分。玩家们在社交媒体上的大量关注、二次创作和话题传播，为这款独立游戏带来了远超预期的曝光度，吸引了大批新玩家购买。这一现象也展示了网络社区热度对独立游戏推广和销量所能产生的巨大推动作用。",
-              "source_url": "https://www.ign.com/articles/how-online-obsession-with-femme-soule-helped-japanese-indie-game-drunken-goddess-reflux-sell-2m-copies-in-just-5-days",
+              "title": "前克莱尔配音演员Alyson Court因针对新配音演员的推文遭批评",
+              "brief": "曾为《生化危机》系列克莱尔·雷德菲尔德配音的演员Alyson Court陷入争议。她在社交媒体上发布了一条被认为暗讽克莱尔新任配音演员的推文，该角色将在《生化危机：圣女密码》相关新作中由新演员演绎。此言论引发玩家不满，不少网友批评其缺乏风度，Alyson Court因此遭到舆论反弹。这一事件也再度引发关于游戏角色配音更替时新老演员关系的讨论，目前当事双方尚未进一步公开回应。",
+              "source_url": "https://www.ign.com/articles/former-claire-redfield-actor-alyson-court-faces-backlash-over-shady-tweet-toward-characters-new-resident-evil-veronica-performer",
               "source_name": "IGN",
-              "published_at": "2026-12-15T00:11:34+08:00"
+              "published_at": "2026-12-15T03:09:43+08:00"
             }
           ]
         }
