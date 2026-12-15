@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T07:22:29.760802+08:00",
+  "generated_at": "2026-12-15T09:22:17.146339+08:00",
   "sections": [
     {
       "category": "主要",
@@ -9,45 +9,52 @@
           "name": "MacRumors",
           "articles": [
             {
-              "title": "Claude 现可为 iPhone 和 iPad 打造自定义主屏幕小组件",
-              "brief": "Anthropic 的 Claude 现已支持通过自然语言请求为 iPhone 或 iPad 主屏幕构建自定义小组件。用户可以告诉 Claude 想看到什么内容以及外观要求，Claude 可从已连接的应用中获取信息，并将生成的小组件显示在主屏幕上。例如可创建显示下一个会议详情和加入按钮的小组件、发布倒计时小组件或复古记分牌小组件。小组件访问应用或信息前会先征得用户许可，通常在应用关闭后每 15 到 60 分钟更新一次，若七天未打开应用则会停止更新。部分功能类型不受支持，创建和使用小组件计入套餐用量限制，每个小组件每天每设备最多调用 Claude 30 次。该功能目前以测试版形式向 Pro、Max 和 Ultra 套餐用户开放，需 iOS 26.4 和 iPadOS 26.4。",
-              "source_url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
+              "title": "iOS 27.3 新功能全览",
+              "brief": "苹果发布 iOS 27.3，这是 iOS 27 的第二个重大更新。Safari 新增垂直标签页布局和自适应深色模式。Siri AI 可跨应用执行更多操作：在邮件中退订和撤回消息，在天气、Safari、文件等应用中完成各类任务；新的“询问页面内容”功能可读取整个网页；一次请求可批量查找多达 1000 封邮件、消息、照片和文件并进行移动、标记或分享。Siri AI 获得健康数据访问权限，可一键控制多个智能家居设备，并新增繁体中文、越南语等语言支持，但在欧盟和中国大陆仍不可用。苹果还发布开发者预览版，允许开发者将应用接入 Siri AI。",
+              "source_url": "https://www.macrumors.com/guide/ios-27-3-features/",
               "source_name": "MacRumors",
-              "published_at": "2026-12-15T07:17:49+08:00"
+              "published_at": "2026-12-15T09:18:21+08:00"
             },
             {
-              "title": "iOS 27.3 的 Safari 可告知网站勿出售你的数据",
-              "brief": "苹果在 iOS 27.3、iPadOS 27.3、macOS 27.3 和 visionOS 27.3 的 Safari 中新增了全局隐私控制（Global Privacy Control）选项。开启该设置后，Safari 会告知用户访问的每个网站不要出售或共享其数据，免去逐个网站手动选择退出的麻烦。苹果提醒，各网站对如何响应此偏好设置负责，在某些国家和地区有法律要求特定企业遵守该设置，例如在加州，该设置等同于《加州消费者隐私法》下的禁止出售请求。部分网站在开启此功能后可能无法正常工作，此时可在 Safari 设置中关闭。关闭时 Safari 会询问是否删除网站数据，因为有些网站将偏好保存在 Cookie 等数据中。该功能默认关闭，可在 Safari 设置的高级部分开启。",
-              "source_url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/",
+              "title": "iOS 27.3 支持一次为最多 100 人购买应用订阅",
+              "brief": "苹果随 iOS 27.3、iPadOS 27.3 和 macOS 27.3 推出 App Store 新功能“团体购买”，用户可在支持该功能的应用中批量购买订阅，一次最多覆盖 100 人，适用于团队、协作小组或小企业员工共用同一应用的场景。由一人付费为整个团体购买订阅，可邀请成员并按需重新分配席位。开发者可按人头统一定价，或通过最多五个价格档位为大团体提供折扣。被邀请成员无需付费，买家需为未使用的席位付费，可随时增加席位或在下次续订前移除席位。苹果负责邀请流程，买家可在订阅设置中管理成员，开发者也可自建邀请系统。",
+              "source_url": "https://www.macrumors.com/2026/12/14/ios-27-3-group-subscriptions/",
               "source_name": "MacRumors",
-              "published_at": "2026-12-15T06:50:55+08:00"
+              "published_at": "2026-12-15T09:12:50+08:00"
             },
             {
-              "title": "iPhone 版 Gemini 推出可购物、致电商家的智能代理",
-              "brief": "谷歌今日为 Gemini iOS 应用加入代理功能，推出一款号称个人化、主动且强大的智能代理，类似于 OpenAI Dots、Claude Duet 和 Meta 的 Muse。该代理通过单一对话工作，在硬件隔离的虚拟机中后台完成任务。每天早上，它会读取 Gmail 和日历等应用，创建优先事项清单并标记日程冲突，对未付账单和紧急邮件等时效性事项发送提醒。在获得用户许可后，它可通过谷歌密码管理器安全登录第三方网站，并在美国使用 Google Pay 完成购买，还可在部分国家致电商家获取报价或预约。用户可通过应用中的 Agent 标签页查看其活动。该代理目前免费，在美国、加拿大、澳大利亚和韩国开放，升级版 Gemini Live 正在全球推出（英国和欧洲经济区除外）。",
-              "source_url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
+              "title": "OpenAI 推出 Skydive，实现 ChatGPT 实时操控 Mac",
+              "brief": "OpenAI 发布 ChatGPT Mac 应用新功能 Skydive，可在用户说话或打字的同时查看屏幕实时视频流，从而导航应用和文件、输入内容并完成任务。OpenAI 称其默认速度比现有计算机使用方案快 17 倍，最快档位快 26 倍，有助于打字或使用鼠标困难的用户。Skydive 常在用户描述任务时就开始执行第一步，可在同一会话中切换文字与语音。用户可实时观看并反馈，移动鼠标即可接管，也可用屏幕按钮或双击 Escape 停止；发送消息、永久删除文件等操作前会暂停请求确认。该功能不保存屏幕图像、视频或音频，目前面向 Pro 及 Business Premium 用户开放。",
+              "source_url": "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
               "source_name": "MacRumors",
-              "published_at": "2026-12-15T05:55:28+08:00"
+              "published_at": "2026-12-15T08:29:59+08:00"
             },
             {
-              "title": "iOS 键盘应用 Nintype 2 发布，每分钟最多可输入 200 个单词",
-              "brief": "十年前颇受欢迎的 iPhone 键盘应用 Nintype 推出续作 Nintype 2，现已登陆 iOS。该键盘结合点按、快速滑动和快捷操作，采用双拇指滑动输入方式，减少抬指次数以提高 iPhone 和 iPad 的打字速度。应用提供多种输入模式：Conventional（滑动选词后自动加空格）、Classic（打字短暂停顿时自动加空格）、Manual（无自动空格）和 Taps Only（关闭滑动）。输入的词语显示在顶栏，可通过轻扫切换选择其他词语，另有紧凑模式可从空格键轻扫选词。Nintype 2 可学习姓名、俚语等新词，支持收藏或禁用特定词语，还可从 X 键下滑将词语转为表情符号。iPad 版提供分离式和压缩式键盘布局。老用户可导入词库和设置。应用内置教程和练习场。开发者 Yose Widjaja 称自己每分钟最多可输入 200 个单词，日常使用 120 词左右更为现实。应用不收集分析数据，输入数据不会离开设备，完全访问权限仅用于声音、同步设置和导入主题。",
-              "source_url": "https://www.macrumors.com/2026/12/14/nintype-2-keyboard-app/",
+              "title": "Apple Intelligence 随 iOS 27.3 正式在中国上线",
+              "brief": "iOS 27.3、iPadOS 27.3 和 macOS 27.3 首次将 Apple Intelligence 功能带入中国。此前苹果与阿里巴巴合作并获中国监管机构批准后才得以推出。中国的 Apple Intelligence 整合阿里通义千问模型，上线功能包括：信息、FaceTime 和电话的实时翻译；可生成文本的写作工具；视觉智能；照片清除功能；Genmoji；照片自然语言搜索和回忆影片；邮件摘要、智能回复与优先邮件；通知摘要、优先通知与专注模式；备忘录录音摘要；通话记录摘要；键入 Siri 与语言理解增强，Siri 可将请求转交通义千问以给出更深入的回答。国行版本不含 Siri AI，支持设备包括 iPhone 15 Pro 及后续机型、M 系列iPad 和 Mac 等。",
+              "source_url": "https://www.macrumors.com/2026/12/14/apple-intelligence-china-ios-27-3-2/",
               "source_name": "MacRumors",
-              "published_at": "2026-12-15T04:20:42+08:00"
+              "published_at": "2026-12-15T08:23:14+08:00"
             },
             {
-              "title": "苹果分享 iOS 27.3 中 Siri AI 的 10 项新功能用法",
-              "brief": "苹果今日发布的 iOS 27.3、iPadOS 27.3 和 macOS 27.3 更新新增了 Siri AI 应用功能，让 Siri 能在应用内及跨应用完成更多操作。Siri 可以管理大量文件或照片、访问健康数据、整理邮件等。为展示这些新能力，苹果分享了 10 项建议用户尝试的功能。据苹果介绍，Siri 可以在邮件应用中将邮件分类到文件夹、将图片添加到相册、整理或关闭 Safari 标签页。用户还可以询问 Siri 语音留言的内容，或查询睡眠评分等个人健康信息。在 Mac 上，用户可让 Siri 按类型整理文件，或删除超过一个月未打开的文件，例如旧截图。在 iPad 上，用户可以扫描类似课程表的内容，让 Siri 一次性将所有日程事件添加到日历应用中。完整的建议列表可在苹果新闻室发布中查看。Siri AI 需要支持 Apple Intelligence 的设备才能使用。",
-              "source_url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
+              "title": "苹果因白宫宴会厅捐款遭参议员质询",
+              "brief": "美国参议员理查德·布卢门撒尔就向特朗普总统白宫宴会厅项目的捐款质询苹果、谷歌、Meta、微软等公司。其办公室致函在政府有待处理事务或并购案期间捐款的企业，要求苹果解释捐款的时机、情况和目的。布卢门撒尔致信苹果 CEO 约翰·特努斯，称美国人民有权知道捐款是否换取政府的优待，并要求提供参与募捐的人员、代表苹果行事的员工及所有相关通信的细节。据报道苹果承诺捐款 2500 万美元；截至 9 月，特朗普政府已募集 3.33 亿美元私人捐款，宴会厅预计耗资约 6 亿美元。白宫此前否认捐赠者获得优待。",
+              "source_url": "https://www.macrumors.com/2026/12/14/apple-white-house-ballroom-donation-scrutiny/",
               "source_name": "MacRumors",
-              "published_at": "2026-12-15T03:29:22+08:00"
+              "published_at": "2026-12-15T08:05:29+08:00"
             }
           ]
         },
         {
           "name": "9to5Mac",
           "articles": [
+            {
+              "title": "9to5Mac 每日播报：iOS 28 与 watchOS 28 爆料汇总",
+              "brief": "本期 9to5Mac Daily 播客讨论了多条苹果相关爆料：2027 年 MacBook Pro 将搭载 M7 系列芯片；苹果计划对 Apple Watch 进行多次重新设计，并对 watchOS 进行重新思考；iOS 28 可能大幅改进 iPhone 多任务处理；HomeView 27.3 测试版为某重要安全功能提供了新证据。此外，iOS 27.3 已发布，部分实用改动容易被忽视，苹果还推迟了 Apple Watch 的 Siri 回顾和实时回放功能。节目每个工作日录制，可在 Apple Podcasts、Overcast、Spotify 等平台收听订阅。",
+              "source_url": "https://9to5mac.com/2026/12/14/daily-december-14-2026/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-15T08:28:43+08:00"
+            },
             {
               "title": "Apple TV 宣布伊德里斯·艾尔巴主演并执导的新心理惊悚片",
               "brief": "Apple TV 宣布与伊德里斯·艾尔巴再度合作推出心理惊悚片《Bola》，艾尔巴将担任主演、导演兼制片人。双方于 2020 年签署优先合作协议，此前曾合作出热门剧集《劫机七小时》，该剧今年早些时候已回归第二季。《Bola》改编自尼尔·拉布特的戏剧《This Is How It Goes》，将于 2027 年 2 月 19 日在美国部分影院上映，2 月 26 日登陆 Apple TV 并在英国部分影院上映。剧情讲述出身富贵的博拉为平静家庭生活放弃部分自我，丈夫科迪拼命守护这份安逸，而神秘老同学费米突然归来并进入他们的生活，埋藏的情感复苏，婚姻平衡被打破，一场涉及秘密的危险游戏就此展开，威胁着这个看似完美的家庭。",
@@ -75,19 +82,19 @@
               "source_url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-15T05:02:11+08:00"
-            },
-            {
-              "title": "新研究显示 Apple Watch 用户运动量远超推荐水平",
-              "brief": "苹果在发布 iOS 27.3 的新闻稿中公布了 Apple Health 研究的新分析结果。基于约 5 万名参与者共享的数据，2026 年全年 Apple Watch 用户平均每天运动 35 分钟，约合每周 245 分钟，达到美国心脏协会建议的每周 150 分钟标准的大约 1.6 倍。苹果指出，该分析假设手表记录的运动分钟数大致对应中等强度有氧运动，并引用 CDC 调查显示美国仅 47% 成年人达到推荐运动量。苹果未直接归功于手表，但表示用户持续稳定的运动水平表明 Apple Watch 可能在全年保持运动动力方面发挥作用。",
-              "source_url": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-15T04:41:29+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "安卓2026年12月Google系统更新内容一览",
+              "brief": "谷歌发布了2026年12月的Google系统更新，为安卓设备带来多项功能改进。其中最引人注目的是Gemini应用中新增的Gemini agent功能，这是一种持续的对话形式，能够主动向用户发送消息，提供更智能的助手体验。本次系统更新通过Google Play系统组件分发，覆盖Play商店、设备连接、隐私安全等多个模块，用户可在系统设置中检查并安装最新更新。",
+              "source_url": "https://9to5google.com/2026/12/14/december-2026-google-system-updates/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-15T07:59:00+08:00"
+            },
             {
               "title": "《Lumines Arise》在 Quest 上令作者深深着迷，Camouflaj 的努力才刚刚开始",
               "brief": "Camouflaj 推出的《Lumines Arise》现已登陆 Meta Quest 平台，这款益智游戏凭借标志性的方块消除玩法和出色的沉浸式设计，让作者在体验后深深着迷。游戏在 VR 中呈现出绚丽的视觉效果，音乐与方块消散的节奏紧密配合，带来独特的沉浸感。作者认为这款作品充分展现了 Camouflaj 在 VR 游戏开发上的实力，而这也只是该工作室在 Quest 平台发展的开端，未来还将有更多值得期待的作品推出。",
@@ -115,13 +122,6 @@
               "source_url": "https://9to5google.com/2026/12/14/libernovo-omni-pro-review/",
               "source_name": "9to5Google",
               "published_at": "2026-12-15T02:30:00+08:00"
-            },
-            {
-              "title": "Gemini Live 推出代理功能，即将接入 Google Messages",
-              "brief": "谷歌宣布代理版 Gemini Live 正式向全球所有用户免费推出，支持 70 多种语言。用户可一口气连续说出多项任务，Gemini 会在 Gmail、日历、Drive、Docs、Sheets 和网络上并行处理，也能通过摄像头或屏幕共享把眼前的内容变成有序行动，例如把商店里的商品扫描成节日愿望清单、盘点储物箱内容存入表格，或比较商品后保存到文档。Live 会话结束后 Gemini 仍会继续工作，并在文档、表格、邮件草稿或调研完成后发送通知。此外，Gemini 代理很快将能接入 Google Messages，从短信中提取细节、帮你了解聊天内容并起草和发送回复，需在 Android 端手动连接，消息历史依然保持私密。",
-              "source_url": "https://9to5google.com/2026/12/14/gemini-live-agentic-google-messages/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-15T01:01:00+08:00"
             }
           ]
         },
@@ -209,6 +209,27 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "星链互联网最常见的五个问题",
+              "brief": "星链通过数千颗在轨卫星提供互联网服务，无需铺设昂贵线缆，只需在合适位置安装碟形天线即可，尤其适合光纤难以覆盖的农村地区。但星链并非没有问题。其网络容量并非无限，用户需与其他客户共享带宽，在晚6点至11点的高峰时段，随着需求上升，网速可能明显下降，这在星链用户较多的地区尤为常见。此外，冬季碟形天线上积雪结冰也会影响连接，天线摆放位置不当同样会造成困扰。文章整理了星链用户最常遇到的几类问题及相应的排查与解决建议。",
+              "source_url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-15T08:30:00+08:00"
+            },
+            {
+              "title": "什么样的充电宝参数才算够好",
+              "brief": "选购充电宝时，大容量固然重要，但充电能力和速度更为关键。多数用户在外出时希望尽快完成充电，因此USB-C接口和Power Delivery快充协议是两个核心特性，尤其对支持快充的新款手机而言。笔记本电脑通常需要45W至100W的输出功率，游戏本或高性能本要求更高，此时容量和功率更为重要。无线充电虽方便，但Qi2和MagSafe充电宝的功率一般只有15W至25W，且需保持对位，不适合快速补电。此外，部分产品配备数字显示屏、内置充电线或支持多设备同时快充。选购时还应注意知名实验室的安全认证标识，而非只看毫安时数值和评分。",
+              "source_url": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-15T08:00:00+08:00"
+            },
+            {
+              "title": "HDMI线并非总是最佳选择的四个原因",
+              "brief": "HDMI凭借单线传输高清视频和音频、低延迟的优势，已成为连接电视和投影仪的标准接口，广泛用于游戏机、笔记本和回音壁等设备。但在某些场景下存在更优选择。首先是长距离传输：测试表明普通HDMI线在约7.62米内工作可靠，超过后可能出现数据丢失，导致像素化甚至黑屏，4K及更高分辨率下尤其明显，此时应选用内置信号增强电路或光纤HDMI线，并注意这类线材多有方向性。其次，干扰和线材磨损也会影响HDMI传输质量。文章针对PC或笔记本用户，介绍了四种HDMI线可能不适合的具体情况及替代方案。",
+              "source_url": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-15T07:30:00+08:00"
+            },
+            {
               "title": "SSD 通常能用多久？",
               "brief": "固态硬盘没有确切的寿命期限，但大多数消费级 SSD 在不停电长期存放的情况下可以使用五到十年，甚至比所装的电脑更耐用。金士顿估计 SSD 寿命约为机械硬盘的两倍，SATA 与 M.2 之间寿命差异不大。SSD 一旦损坏，数据几乎无法恢复。数据中心等高强度使用场景会加速损耗，而普通用户即使用大文件或玩游戏、剪视频也难以触及硬盘极限。想让 SSD 更长寿，应注意设备散热通风，必要时可加装散热片和导热垫，同时让固件负责垃圾回收和数据重分配。",
               "source_url": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
@@ -221,33 +242,19 @@
               "source_url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
               "source_name": "Engadget",
               "published_at": "2026-12-15T05:21:53+08:00"
-            },
-            {
-              "title": "Roku频道去哪了？改名而非下线，你需要知道这些",
-              "brief": "Roku自2017年起通过Roku Channel提供免费广告支持的影视内容，2021年收购Quibi内容库后还进军原创节目。近日该应用在Google TV、Android和iOS等平台上悄然消失。实际上，Roku并未放弃流媒体业务，而是将应用改名为Roku App，界面与Roku电视棒体验类似，用户仍可观看免费影视和500多个直播频道，登录账号后还能访问通过平台订阅的其他流媒体服务。旧移动应用将被改造为Roku Remote遥控器，其他智能电视平台将在未来几个月陆续获得新体验。",
-              "source_url": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-15T05:00:00+08:00"
-            },
-            {
-              "title": "法庭文件披露Meta计划斥资数百万美元购书用于AI训练",
-              "brief": "最新解封的法庭文件揭示了Meta内部的Project Vellum计划，即通过合法购买大量出版物收集AI训练数据。此前法官裁定用盗版书籍训练AI模型可能违法后，Meta改变了策略。文件显示公司计划收购数百万本书并拆除书脊以便扫描，员工曾讨论在两周内花费8000万美元购买100万本书，还考虑雇佣大批承包商、收购书店或私人图书馆来扩充藏书。这些细节出自图书出版商对Meta提起的版权侵权诉讼。Meta的策略转变源于去年出版商对Anthropic的集体诉讼裁决，该案认定训练属于合理使用，但不应使用盗版材料。",
-              "source_url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-15T04:55:53+08:00"
-            },
-            {
-              "title": "苹果推迟Apple Watch的Siri Recap和Live Rewind功能",
-              "brief": "苹果刚发布27.3系统更新，覆盖iOS设备、iPad、Mac和Apple Watch，但备受期待的Siri Recap和Live Rewind功能将不会随此次更新登陆Series 12和Ultra 4等新款手表。苹果向The Verge表示，需要进一步打磨并回应客户和社区的反馈。目前这两个功能仍以开发者测试版和公测版形式提供，公司尚未公布正式上线日期。两项功能属于Audio Intelligence套件，可将手表变为持续聆听设备：Siri Recap用AI总结现实对话，Live Rewind显示最近15秒对话的文字记录。它们依赖S11芯片内置的隐私工具，且推出时需用户主动选择开启。",
-              "source_url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-15T03:51:45+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "24州总检察长起诉，试图阻止预测市场体育博彩联邦规则",
+              "brief": "据路透社此前报道，来自纽约、俄亥俄、亚利桑那、宾夕法尼亚等24个州的总检察长于周一提起诉讼，试图阻止一项允许Kalshi和Polymarket等预测市场提供体育博彩的联邦规则。诉讼称，美国商品期货交易委员会（CFTC）缺乏实施该规则的权限，该规则将凌驾于各州赌博法律之上。该规则于本月初最终敲定，为CFTC判断特定事件合约是否违背公共利益建立了框架，将为预测市场上的全国性体育博彩打开大门。",
+              "source_url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+              "source_name": "The Verge",
+              "published_at": "2026-12-14T18:29:12-05:00"
+            },
             {
               "title": "Kodiak在得州启动每日无人驾驶货运服务",
               "brief": "自动驾驶卡车初创公司Kodiak AI正式取消长途半挂卡车上的安全驾驶员，在达拉斯与休斯敦之间为宜家开展每日无人驾驶货运业务。首趟运输于12月5日完成，标志着该公司经过四年监管测试的成果，累计行驶里程达80万英里，与宜家合作完成近1400次货物运输。Kodiak目前投入五辆无人驾驶卡车，每晚各运行一个班次。此举旨在缩小与Aurora、Gatik等资金更雄厚的竞争对手在自动驾驶卡车领域的差距。",
@@ -275,13 +282,6 @@
               "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
               "source_name": "The Verge",
               "published_at": "2026-12-14T14:00:00-05:00"
-            },
-            {
-              "title": "苹果 iOS 27.3 更新扩展 Siri AI 功能",
-              "brief": "苹果发布了 iOS 27.3 更新，为 Siri AI 带来扩展功能，同时对 iPhone 上的 Safari、健康和 Apple TV 应用进行更新。此次更新后，Siri AI 可以在信息、邮件、音乐、照片和日历等苹果自家应用中执行更多操作，而不仅仅是回答问题或执行基本语音指令。用户可以让 Siri 管理日历事件、在 Apple Music 中创建播放列表、定时或撤回发送信息、整理文件文件夹和 Safari 标签页等。此外，苹果此前预览的重新设计的健康应用也随此次更新推出。这是继 9 月 iOS 27 推出 Siri AI 重大改版后的又一次重要软件更新，彭博社报道称 iOS 28 明年还将迎来更侧重多任务处理的大型更新。",
-              "source_url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-              "source_name": "The Verge",
-              "published_at": "2026-12-14T13:32:19-05:00"
             }
           ]
         }
@@ -372,39 +372,39 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "谷歌发布 AI 智能体 Gemini Agent，可代打电话购物下单",
-              "brief": "谷歌发布全新 AI 智能体 Gemini Agent，其驻留在专门的 Agent 标签页中，与日历、Gmail 和云端硬盘等应用打通，能够调研商品、追踪产品、通过通用商务协议下单以及处理邮件。借助新一代语音模型，它还可代替用户致电商家，查询库存、获取报价、预约服务，并在通话后提供任务摘要。用户一次指令即可在 Gmail、日历、云端硬盘、文档、表格和网页上启动多项任务，锁屏后智能体也会在后台继续工作。此外，Gemini Live 新增支持超过 70 种语言的功能。Gemini Agent 现已面向美国、加拿大、澳大利亚和韩国用户开放，覆盖安卓、iOS、网页端、macOS 和 Windows 平台。",
-              "source_url": "https://www.ithome.com/1/041/827.htm",
+              "title": "甲骨文试图驳斥“AI悲观论”：2027至2030财年投资资金已全部落实",
+              "brief": "甲骨文公布2027财年第二季度业绩，营收同比增长38%至221亿美元，高于华尔街预估的213亿美元，净利润因上年同期出售Ampere股份带来一次性收益而同比减少19%。公司剩余履约义务高达6380亿美元。面对外界对AI基础设施投资过度及OpenAI支付能力的质疑，甲骨文采取多项财务安排，包括额外融资200亿美元、通过客户合同预付款延后约1100亿美元前期支出，并获得157亿美元供应商融资承诺。本季度自由现金流为负244亿美元，公司重申2027财年资本支出指引为900亿至950亿美元。",
+              "source_url": "https://www.ithome.com/1/041/857.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T07:14:29+08:00"
+              "published_at": "2026-12-15T09:12:12+08:00"
             },
             {
-              "title": "苹果推迟 Apple Watch 的 Siri 回顾与 Live Rewind 功能",
-              "brief": "苹果宣布推迟在 Apple Watch 上公开上线 Siri 回顾和 Live Rewind 两项音频智能功能，理由是需继续完善并解决客户及更广泛社区的反馈。这两项功能允许用户借助 Apple Watch 录制并转录实时音频：Siri 回顾可将对话转化为包含行动事项或要点的摘要，Live Rewind 则可查看刚刚说过的话的文本转录。目前二者仍保留在开发者测试版和公测版中。与此同时，Siri AI 仍在多方面升级：新增繁体中文、挪威语、土耳其语和越南语支持；应用操作能力扩展至日历、信息、邮件、Safari、照片等自有应用；健康应用也迎来重新设计。27.3 版软件更新已开始推送。",
-              "source_url": "https://www.ithome.com/1/041/826.htm",
+              "title": "小米REDMI Pad 3平板官宣12月18日上市：10000mAh电池，支持青山护眼",
+              "brief": "小米REDMI Pad 3平板宣布将于12月18日上市，新机可选三款配色，基本沿用前代设计，机身背部仍为单摄方案，摄像头位于竖向长条形模组内，并带有AI Camera标识。据外媒此前爆料，新机最高配备8GB内存和256GB存储，具备IP52级防尘防水能力，支持15W充电，内置10000mAh大电池，并支持青山护眼功能。此外该平板还支持名校真题和AI智能作业辅导。价格信息暂未公布，预计将在上市时揭晓。",
+              "source_url": "https://www.ithome.com/1/041/856.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T07:05:34+08:00"
+              "published_at": "2026-12-15T09:10:26+08:00"
             },
             {
-              "title": "OpenAI 推出 Skydive：语音操控电脑，速度提升 17 倍",
-              "brief": "OpenAI 推出新功能 Skydive，将语音交互与 AI 电脑操控以低延迟方式结合，速度比现有语音功能快 17 倍。在最快模式下，Skydive 每分钟可点击 300 次，约为 ChatGPT 中 Terra 模型速度的 26 倍。该功能消耗 Token 极多，月费 100 美元的订阅用户每周仅能用约 5 小时，月费 500 美元的用户每周约 25 小时。由于交互实时进行，OpenAI 专门开发了新的两阶段安全机制：先由探测器检查模型内部激活状态并标记潜在违规行为，再由第二推理系统复查。团队表示，该功能对无障碍计算具有重要意义，让行动不便的用户可通过语音操作视频剪辑等软件。",
-              "source_url": "https://www.ithome.com/1/041/825.htm",
+              "title": "三星电机辅助铰链专利曝光，未来折叠手机将实现自动开合",
+              "brief": "三星一项新专利显示，公司正探索将电机、磁性传感器及角度传感器集成到折叠屏铰链中。用户只需轻轻拨动手机，系统便能识别开合意图，满足触发条件后铰链角度仅需变化3度，电机即可接管后续动作，辅助手机展开或闭合。该技术有望实现单手轻松展开折叠屏，并让开合过程更平稳可控。铰链具备软件控制能力后，开合速度、阻尼、悬停角度等都有了新想象空间。该专利编号为US 2026/0390313 A1，于2025年9月提交，但目前尚无证据表明其将在下一代Galaxy折叠屏上量产。",
+              "source_url": "https://www.ithome.com/1/041/855.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T06:56:09+08:00"
+              "published_at": "2026-12-15T09:10:07+08:00"
             },
             {
-              "title": "苹果 iOS/iPadOS 27.3 正式版发布",
-              "brief": "苹果现已向用户推送 iOS/iPadOS 27.3 正式版更新，具体更新内容稍后公布。回顾 iOS 27 的发布历程：2026 年 6 月 9 日发布首个 Beta，9 月 15 日推出 iOS 27.0 正式版，10 月 27 日发布 iOS 27.2，11 月 10 日推出 iOS 27.2.1，12 月 8 日发布 iOS 27.3 RC，其中 Safari 浏览器支持垂直标签页等新功能在 RC 版中亮相。IT之家欢迎用户在评论区分享更新后发现的新变化。",
-              "source_url": "https://www.ithome.com/1/041/820.htm",
+              "title": "三星再发调侃苹果iPhone Duo视频，称Galaxy Z Fold8是全球最轻大折叠机",
+              "brief": "三星再次发布视频，调侃苹果首款折叠屏手机iPhone Duo，视频中三星将iPhone Duo渲染成砖头样式，同时宣称Galaxy Z Fold8是全球最轻的大折叠屏手机。此前三星已发布多段视频和图片调侃苹果iPhone Duo，包括折叠屏切“苹果”、“折叠屏我们有丰富经验”等内容，并在加拿大投放“裂纹折叠屏”广告，暗讽iPhone Duo屏幕质量问题。两大厂商围绕折叠屏产品的营销交锋持续升级，引发外界广泛关注。",
+              "source_url": "https://www.ithome.com/1/041/854.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T02:25:20+08:00"
+              "published_at": "2026-12-15T08:58:56+08:00"
             },
             {
-              "title": "苹果 watchOS 27.3 正式版发布",
-              "brief": "苹果已推送 watchOS 27.3 正式版更新，具体更新内容稍后公布。回顾 watchOS 27 发布历史：2026 年 6 月 9 日发布首个 Beta，9 月 15 日推出 watchOS 27.0 正式版，9 月 29 日发布 27.0.1，10 月 27 日推出 27.2，11 月 10 日发布 27.2.1，12 月 8 日推出 27.3 RC，期间经历多次 Beta 测试。IT之家欢迎用户在投稿或评论区分享更新后发现的新内容。",
-              "source_url": "https://www.ithome.com/1/041/819.htm",
+              "title": "停服维护28小时后，《逃离塔科夫》已重新上线",
+              "brief": "《逃离塔科夫》开发商Battlestate Games的服务器出现故障，维护时间一度被“无限期延长”，停服约28小时后，游戏在安装一个小更新后已可重新登录。此次故障影响了BSG旗下所有服务，包括公司官网和《塔科夫竞技场》等。《塔科夫竞技场》比核心平台更早恢复，官方已通过发放战利品箱的形式向所有玩家发放补偿。《逃离塔科夫》撤离模式玩家的补偿方案尚未公布，但大概率会是类似的补偿方式。官方此前曾承诺为停服发放补偿。",
+              "source_url": "https://www.ithome.com/1/041/853.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T02:24:11+08:00"
+              "published_at": "2026-12-15T08:58:09+08:00"
             }
           ]
         },
@@ -412,39 +412,58 @@
           "name": "IGN",
           "articles": [
             {
-              "title": "《指环王：猎捕咕噜》首支预告中的角色盘点",
-              "brief": "《指环王：猎捕咕噜》发布首支预告片，引发影迷对片中登场角色的热烈讨论。这部以咕噜为主角的电影由华纳兄弟打造，预告片中出现了多个《指环王》系列中的经典角色与新的精灵人物，观众纷纷猜测各角色的身份与背景。影片将聚焦咕噜在魔戒故事之间的重要经历，进一步拓展中土世界的银幕版图。IGN对预告片中出现的角色进行了逐一梳理与解读，帮助观众识别画面中的熟悉面孔。",
-              "source_url": "https://www.ign.com/articles/the-lord-of-the-rings-the-hunt-for-gollum-whos-who-in-the-first-trailer",
+              "title": "《使命召唤：现代战争4》差点没有收录 Shipment 地图",
+              "brief": "据 IGN 报道，《使命召唤：现代战争4》在开发过程中曾一度计划不加入经典小图 Shipment。这张以混乱快节奏对抗著称的地图长期以来是系列玩家最喜爱的地图之一，开发团队对其去留进行了内部讨论。最终考虑到玩家对这张地图的深厚感情以及在多人模式中的高人气，制作组还是决定将其保留在游戏中。这一消息曝光后引发玩家热议，不少人表示如果没有 Shipment，游戏的多人体验将大打折扣。",
+              "source_url": "https://www.ign.com/articles/call-of-duty-modern-warfare-4-almost-didnt-include-shipment",
               "source_name": "IGN",
-              "published_at": "2026-12-15T04:35:07+08:00"
+              "published_at": "2026-12-15T08:43:38+08:00"
             },
             {
-              "title": "AMC取消《行尸走肉：死亡之城》，尼根将在多部新衍生剧中回归",
-              "brief": "AMC宣布取消《行尸走肉》衍生剧《死亡之城》，这部由杰弗里·迪恩·摩根和劳伦·科汉主演的剧集将不再续订新季。不过，剧中人气角色尼根不会就此消失，AMC计划推出多个新的《行尸走肉》衍生项目，尼根将在其中一部中回归。此举是AMC调整《行尸走肉》宇宙布局的一部分，官方表示将继续扩展这一系列的故事版图，为观众带来更多围绕经典角色展开的新剧情。",
-              "source_url": "https://www.ign.com/articles/the-walking-dead-dead-city-canceled-by-amc-negan-will-return-in-one-of-several-new-spin-off-projects",
+              "title": "《复仇者联盟：末日》演员谈 Kai Cenat 爆红 Twitch 直播：我当时完全不知道发生了什么",
+              "brief": "据 IGN 报道，主播 Kai Cenat 此前在 Twitch 上进行的一场直播意外走红，引发广泛关注。多位《复仇者联盟：末日》的演员在受访时分享了他们对这场 viral 直播的真实感受，其中一位坦言：我当时完全不知道到底发生了什么。这场直播因内容出人意料而在社交媒体上迅速传播，吸引了大量观众围观讨论。演员们的坦率回应也让外界看到好莱坞剧组对这类网络文化现象的真实态度，相关片段在网络上持续发酵。",
+              "source_url": "https://www.ign.com/articles/i-didnt-know-what-the-hell-was-going-on-avengers-doomsday-cast-share-their-real-feelings-about-kai-cenats-viral-twitch-stream",
               "source_name": "IGN",
-              "published_at": "2026-12-15T04:28:31+08:00"
+              "published_at": "2026-12-15T08:38:04+08:00"
             },
             {
-              "title": "《星球大战：旧共和国武士》重制版总监确认开发全程不使用AI",
-              "brief": "《星球大战：旧共和国武士》重制版的开发总监公开确认，游戏开发过程中完全不使用人工智能技术，甚至连编程环节也不例外。这一表态回应了玩家社区对游戏行业日益依赖生成式AI的担忧。开发团队强调，重制版将由人工完成全部工作，包括代码编写、美术与内容创作，以保证作品质量并尊重创作者。此番声明在玩家中获得不少正面反响，也显示出该团队对传统开发方式的坚持与信心。",
-              "source_url": "https://www.ign.com/articles/star-wars-kotor-remake-directors-confirm-no-ai-is-being-used-in-the-games-development-even-for-coding",
+              "title": "Epic Games COO 称 AI 开发 GTA 6 级别的游戏并非遥不可及",
+              "brief": "据 IGN 报道，Epic Games 首席运营官近日发表言论称，借助人工智能技术，开发一款类似《侠盗猎车手6》规模的游戏并非遥不可及。他表示，随着 AI 工具的快速进步，游戏开发中许多以往需要耗费大量人力和时间的工作可以被大幅简化，大型开放世界游戏的制作门槛有望显著降低。此番言论在业界引发讨论，支持者认为 AI 将改变游戏开发方式，而质疑者则指出，GTA 6 级别的作品仍依赖大量创意与人工打磨，AI 短期内难以完全替代。",
+              "source_url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
               "source_name": "IGN",
-              "published_at": "2026-12-15T03:56:09+08:00"
+              "published_at": "2026-12-15T08:17:02+08:00"
             },
             {
-              "title": "暴雪推迟《魔兽世界：至暗之夜》第三赛季，承诺未来放缓更新节奏",
-              "brief": "暴雪娱乐宣布推迟《魔兽世界：至暗之夜》资料片第三赛季的上线时间，同时承诺未来将放缓内容更新节奏。开发商表示，希望借此减轻玩家的赶工压力，让玩家有更充裕的时间体验当前内容，而不是被密集的赛季节奏裹挟。此举也旨在给开发团队更多打磨时间，提升内容质量。此前有玩家反馈更新过快导致疲劳，暴雪此次调整被视为对社区意见的回应，具体新档期将择日公布。",
-              "source_url": "https://www.ign.com/articles/blizzard-delays-wow-midnight-season-3-promises-slower-updates-in-the-future",
+              "title": "《猎捕咕噜》预示中土世界重返大银幕，指环王粉丝热议",
+              "brief": "据 IGN 报道，电影《猎捕咕噜》发布最新内容，预示着中土世界即将重返大银幕，引发《指环王》粉丝的热烈反响。这部影片聚焦人气角色咕噜的故事，被视为托尔金奇幻世界在电影层面的延续。许多粉丝在社交媒体上表达期待，希望新作能重现彼得·杰克逊执导的《指环王》三部曲的经典质感，也有人对改编质量表示谨慎观望。随着更多细节逐步曝光，这部作品已成为该系列粉丝近期关注的焦点话题之一。",
+              "source_url": "https://www.ign.com/articles/the-lord-of-the-rings-fans-react-as-the-hunt-for-gollum-teases-a-return-to-middle-earth-on-the-big-screen",
               "source_name": "IGN",
-              "published_at": "2026-12-15T03:12:58+08:00"
+              "published_at": "2026-12-15T07:49:59+08:00"
             },
             {
-              "title": "前克莱尔配音演员Alyson Court因针对新配音演员的推文遭批评",
-              "brief": "曾为《生化危机》系列克莱尔·雷德菲尔德配音的演员Alyson Court陷入争议。她在社交媒体上发布了一条被认为暗讽克莱尔新任配音演员的推文，该角色将在《生化危机：圣女密码》相关新作中由新演员演绎。此言论引发玩家不满，不少网友批评其缺乏风度，Alyson Court因此遭到舆论反弹。这一事件也再度引发关于游戏角色配音更替时新老演员关系的讨论，目前当事双方尚未进一步公开回应。",
-              "source_url": "https://www.ign.com/articles/former-claire-redfield-actor-alyson-court-faces-backlash-over-shady-tweet-toward-characters-new-resident-evil-veronica-performer",
+              "title": "HBO 正在开发全新《星际迷航》剧集",
+              "brief": "据 IGN 报道，一部全新的《星际迷航》剧集目前正处于开发阶段，将登陆 HBO 平台。这一消息标志着这个拥有数十年历史的科幻经典IP再次扩展其版图。近年来《星际迷航》系列已推出多部剧集作品，覆盖不同时代与角色线，粉丝群体庞大且活跃。此次与 HBO 合作的新剧具体剧情设定、时间线以及主创阵容尚未正式公布，外界普遍猜测其可能会带来全新的叙事视角。消息公布后，不少粉丝表达了对新剧品质与风格的期待。",
+              "source_url": "https://www.ign.com/articles/new-star-trek-series-in-development-for-hbo",
               "source_name": "IGN",
-              "published_at": "2026-12-15T03:09:43+08:00"
+              "published_at": "2026-12-15T07:33:43+08:00"
+            }
+          ]
+        },
+        {
+          "name": "蓝点网",
+          "articles": [
+            {
+              "title": "日本证书颁发机构SECOM将吊销14万张不合规证书",
+              "brief": "日本数字证书颁发机构SECOM发现部分证书颁发系统生成的序列号可被预测，计划在2026年12月19日前吊销所有受影响的TLS网站证书和S/MIME邮件证书。此次问题涉及数百万张证书，其中大部分已过期，目前仍有14.3万张有效证书受影响，使用SECOM、JPRS及日本国立信息学研究所UPKI证书的网站或服务均受波及。受影响系统使用SHA1PRNG生成序列号，初始化时采用与系统启动时间相关的数值，若能估计启动时间便可重现序列号，这违反了CA/浏览器论坛的安全随机数要求。SECOM于10月30日收到研究人员通报，11月5日完成修复并通报Mozilla。由于证书安全性未被破坏，SECOM最初认为无需吊销，但在Mozilla坚持下最终同意吊销全部受影响证书。相关网站需立即更换证书，公共服务等系统需提前协调维护时间以减少影响。",
+              "source_url": "https://www.landian.news/archives/155831.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-15T09:00:00+08:00"
+            },
+            {
+              "title": "研究员在公开显示器固件中发现12组有效HDCP 2.x私钥",
+              "brief": "安全研究员李旭升让AI智能体检查814份公开的显示器固件，意外发现12组有效的HDCP 2.x接收设备证书及私钥，并在Pixio PX 278 Wave和Samsung U32J590显示器上实机验证有效。HDCP用于保护播放设备与显示器之间传输的视频，奈飞4K视频等内容依靠该机制加密传输。研究人员通过利用已知漏洞从OnePlus 7 Pro提取HDCP所需的共享常量LC128，随后发现该常量存在于627份固件文件中。研究人员为FPGA开发板编写接收程序，证实12组私钥均可通过认证，并成功解密Safari中播放的受DRM保护的奈飞4K视频。李旭升已向相关制造商和HDCP授权机构报告问题，Pixio和LG确认了问题，但直接吊销证书会导致依赖这些身份的正常显示器无法播放受DRM保护的内容，固件更新和撤销名单分发也需要较长时间。",
+              "source_url": "https://www.landian.news/archives/155830.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-15T08:30:00+08:00"
             }
           ]
         }
