@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T09:22:17.146339+08:00",
+  "generated_at": "2026-12-15T11:21:54.915405+08:00",
   "sections": [
     {
       "category": "主要",
@@ -49,6 +49,27 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "欧盟制裁执行过度？苹果误伤已离开俄罗斯多年的开发者",
+              "brief": "据Ars Technica报道，欧盟此前禁止与俄罗斯和白俄罗斯境内加密货币相关实体进行交易，苹果为遵守制裁，封禁了被认为与两国有关联且涉足加密货币业务的开发者账号。然而执法范围过宽，不仅波及俄白本土开发者，还殃及多年前已移居他国并获得永久居留权的开发者。尽管苹果宣称可通过14天合规审查快速纠错，但至少三名开发者表示，提交的实际居留证明文件根本无法得到审查。苹果未详细说明封禁原因，开发者还失去电话支持，有的数月未获有效回复。一名位于阿根廷的开发者在69天无人回应后抱怨“没有人会理会”，另一名在印尼的开发者则陷入“无限升级”的支持流程循环。",
+              "source_url": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-15T11:01:19+08:00"
+            },
+            {
+              "title": "iPhone Duo适配应用数量已突破50万款",
+              "brief": "苹果营销高级副总裁Greg Joswiak此前在X上透露，11月16日iPhone Duo优化应用超过20万款，12月3日数量翻倍。如今苹果在发布iOS 27.3的同时发布新闻稿，指出iPhone Duo优化应用生态持续增长，自设备发布以来已超过50万款，并点名Fantastical、Netflix、Zoom和Asphalt Legends等适配应用。适配应用不足曾是iPhone Duo早期评测的主要槽点，但评测者也认可开发者更新的速度。原因之一可能是开发者的准备时间较短：苹果9月中旬才发布支持iPhone Duo开发的Xcode 27.1首个测试版，设备发售前不到三周才开始接受相关应用的App Store提交。随着iOS 27.3等软件更新推出，设备初期的诸多限制也在逐步改善。",
+              "source_url": "https://9to5mac.com/2026/12/14/there-are-now-more-than-half-a-million-iphone-duo-ready-apps/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-15T10:30:15+08:00"
+            },
+            {
+              "title": "据报道：苹果计划2027年为Apple Intelligence部署更强服务器",
+              "brief": "苹果2024年6月发布Apple Intelligence时，推出了注重隐私的Private Cloud Compute基础设施，让Apple Intelligence调用更强大的服务器端模型。首批服务器采用当时苹果最强芯片M2 Ultra。据Mark Gurman报道，尽管苹果此后对Private Cloud Compute进行了多项改进，许多云端功能仍由M2 Ultra芯片驱动。今年早些时候，软件版本中的证据显示苹果正开发基于M5的服务器架构及处理代理式AI请求的新基础设施；随后苹果还宣布将Google Cloud上托管的NVIDIA GPU纳入该体系。Gurman称，苹果计划2027年推出搭载更强大芯片的Private Cloud Compute服务器，以支持新的Apple Intelligence和Siri AI功能。该年苹果还将推出首款智能眼镜、配备摄像头的AirPods和HomeView机器人版本，Siri AI将成为硬件战略核心。",
+              "source_url": "https://9to5mac.com/2026/12/14/apple-intelligence-to-get-more-powerful-servers-in-2027-per-report/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-15T10:09:36+08:00"
+            },
+            {
               "title": "9to5Mac 每日播报：iOS 28 与 watchOS 28 爆料汇总",
               "brief": "本期 9to5Mac Daily 播客讨论了多条苹果相关爆料：2027 年 MacBook Pro 将搭载 M7 系列芯片；苹果计划对 Apple Watch 进行多次重新设计，并对 watchOS 进行重新思考；iOS 28 可能大幅改进 iPhone 多任务处理；HomeView 27.3 测试版为某重要安全功能提供了新证据。此外，iOS 27.3 已发布，部分实用改动容易被忽视，苹果还推迟了 Apple Watch 的 Siri 回顾和实时回放功能。节目每个工作日录制，可在 Apple Podcasts、Overcast、Spotify 等平台收听订阅。",
               "source_url": "https://9to5mac.com/2026/12/14/daily-december-14-2026/",
@@ -61,27 +82,6 @@
               "source_url": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-15T06:49:57+08:00"
-            },
-            {
-              "title": "苹果向最高法院提交答复书，称 Epic 禁令从未禁止其收取 27% 佣金",
-              "brief": "苹果与 Epic Games 的法律纠纷可追溯至 2020 年。Epic 在《堡垒之夜》中远程启用绕过苹果内购系统的支付方式后，苹果将其下架，Epic 随后起诉苹果违反反垄断法。2021 年法院要求苹果允许开发者引导用户使用应用外支付方式。苹果随后对外部支付链接交易收取最高 27% 佣金，并限制按钮设计，Epic 认为这违反了禁令，法院于 2025 年 4 月裁定苹果民事藐视法庭。苹果主张藐视裁定应基于行为是否被命令明确禁止，而非是否意图规避命令目的。上诉法院维持藐视裁定后，苹果向最高法院申请推翻该裁定，最高法院已于 6 月同意受理。苹果近日提交答复书，美国司法部、多州总检察长及微软、Spotify 等公司均已表态。",
-              "source_url": "https://9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-15T06:29:32+08:00"
-            },
-            {
-              "title": "iOS 27.3 为 iPhone Duo 带来三项新功能",
-              "brief": "iOS 27.3 为 iPhone Duo 引入三项新功能。其一是面部解锁，虽非完整 Face ID，不支持 Apple Pay 等功能，但可通过前摄像头快速解锁手机，识别数据不会离开设备；闲置超过 45 分钟后需改用触控 ID 或密码。同时新增注意力感知功能，可自动降低闹钟音量、防止屏幕变暗。其二是单手模式，与其它机型的垂直下移不同，iPhone Duo 的内容会横向移向拇指一侧，便于单手操作，可随时关闭。其三是合上折叠屏时的自动锁定设置，满足用户的不同偏好。",
-              "source_url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-15T05:18:16+08:00"
-            },
-            {
-              "title": "Xcode 27.3 新增 GitHub Copilot 支持并扩展智能编码功能",
-              "brief": "苹果发布 Xcode 27.3，新增对 GitHub Copilot 的支持，进一步扩展 AI 编码代理能力。自 Xcode 26 起苹果陆续引入 ChatGPT、Claude，Xcode 26.3 加入 OpenAI Codex 与 Claude Agent 的代理编码功能，Xcode 27 又支持 Google Gemini。此次更新还带来多项新技能：为 Mac 应用添加触控支持、处理本地化代码及常见问题、编写和运行 Siri 交互测试、利用基础模型框架构建 AI 功能。此外，编码代理还获得直接操作字符串目录的工具，可增删字符串、更改状态并通过 Swift 符号引用。",
-              "source_url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-15T05:02:11+08:00"
             }
           ]
         },
@@ -169,6 +169,13 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "摩托罗拉Razr Flex 2027真机照曝光，与iPhone Duo折叠屏正面对决",
+              "brief": "leaked 照片显示，iPhone Duo 的横向相机凸起位于机身左上角，而 Razr 采用居中的药丸形相机岛，配有双镜头和 LED 闪光灯，此外 Razr 还采用略带纹理的后盖和银色中框。展开后两者尺寸差异更明显：Razr 内屏更小、边框更厚，iPhone Duo 则提供更大显示面积。据此前爆料，Razr Flex 2027 将搭载未发布的骁龙 SM8845 Pro（传闻为骁龙8 Gen 5 Pro），运行 Android 17，配备 6.92 英寸 165Hz 内屏和 4.97 英寸外屏，电池 5000mAh，支持 25W 无线充电，后置双 5000 万像素摄像头（主摄+超广角），支持蓝牙 6.0、Wi-Fi 7、UWB、5G 和 NFC，具备面部解锁和屏下指纹，渲染图还显示支持手写笔。配色包括米色、绿色和金色等，零售商泄露的价格约为 1680 美元。",
+              "source_url": "https://www.androidauthority.com/motorola-razr-flex-2027-vs-iphone-duo-images-3746402/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-15T11:12:17+08:00"
+            },
+            {
               "title": "FCC 新规将改变亚马逊等零售商明年上架无线设备的方式",
               "brief": "美国联邦通信委员会（FCC）出台新规，要求电商平台在商品页面展示设备的 FCC 认证标识，消费者可凭该唯一识别码在 FCC 数据库中查询设备的授权信息。新规旨在防止未经授权的设备流入亚马逊、Temu 和 AliExpress 等平台，并明确平台即使对第三方卖家的违规行为不知情，也可能要为销售此类设备承担责任。不过新规也有重要豁免：二手设备和规模较小的第三方卖家可免于此要求，规则生效前上架且未做实质性更新的listing同样豁免，例如仅改价格不算更新，但更换产品照片则需遵守新规。",
               "source_url": "https://www.androidauthority.com/marketplaces-fcc-id-rules-for-gadgets-3746376/",
@@ -195,19 +202,26 @@
               "source_url": "https://www.androidauthority.com/google-messages-upscaling-3746313/",
               "source_name": "Android Authority",
               "published_at": "2026-12-15T05:32:01+08:00"
-            },
-            {
-              "title": "谷歌消息应用安全检查功能首次曝光",
-              "brief": "Android Authority 在 Google Messages 应用特定版本中成功启用了可能即将推出的安全检查功能界面。该功能位于对话的附件菜单中，首次点击时会出现功能介绍页面。与普通安全检查会通知所有紧急联系人不同，谷歌消息的实现方式可能仅与发起对话的联系人共享位置。用户需指定发起原因和持续时间，预设原因包括独自行走、跑步、乘坐交通工具和徒步等，也可自定义；预设时长有15分钟、30分钟、1小时和8小时等选项。目前最终的发送按钮尚无功能，接收端的具体表现也未知。该功能本质上是明确实时位置共享与完全不共享位置之间的折中方案。由于只能手动启用界面而无法使用实际功能，谷歌仍在开发中。此为基于开发中代码的APK拆解报告，功能可能不会最终发布。",
-              "source_url": "https://www.androidauthority.com/google-messages-safety-check-first-look-3746316/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-15T05:16:33+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "英国要求 Meta 向第三方 AI 代理开放 WhatsApp",
+              "brief": "英国竞争与市场管理局（CMA）已命令 Meta 允许除 Muse 以外的其他 AI 代理在英国运营 WhatsApp，同时评估该公司是否违反竞争规则。这是监管机构在本月初对 Meta 展开反垄断调查后采取的临时措施。CMA 表示，调查将聚焦 Meta 是否通过阻止第三方 AI 聊天机器人接入 WhatsApp 并与用户互动，从而滥用其市场支配地位。由于 Meta 自家的 Muse 在应用中易于使用，监管机构担心公司限制了英国用户选择 AI 代理的能力，并可能阻碍 AI 代理市场在推出和普及关键时期的竞争与成长。此前欧盟委员会也在六月要求 Meta 向其他 AI 代理开放该聊天应用。",
+              "source_url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-15T10:44:35+08:00"
+            },
+            {
+              "title": "如何调整 Apple Watch 的振动强度",
+              "brief": "如果觉得 Apple Watch 在手腕上的振动令人烦躁，可以进入设置>声音与触感>触感，将其切换为关闭，这能让大部分提醒变得不那么打扰。同一菜单中还有两个开关：表冠触感控制转动数字表冠时的点击反馈，系统触感控制操作系统控件时的反馈，它们不影响通知提醒，但对振动敏感的用户也可以一并关闭。另一种减少干扰的方式是静音但保留振动：按侧边按钮打开控制中心，点击铃铛图标关闭系统声音。想要彻底休息时，可使用勿扰模式或专注模式静音几乎所有通知。此外，还可在 iPhone 的 Watch 应用中管理各应用的通知，选择镜像 iPhone 通知或在手表上不显示提醒，部分应用还能保留屏幕通知但关闭声音和振动。",
+              "source_url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-15T09:30:00+08:00"
+            },
             {
               "title": "星链互联网最常见的五个问题",
               "brief": "星链通过数千颗在轨卫星提供互联网服务，无需铺设昂贵线缆，只需在合适位置安装碟形天线即可，尤其适合光纤难以覆盖的农村地区。但星链并非没有问题。其网络容量并非无限，用户需与其他客户共享带宽，在晚6点至11点的高峰时段，随着需求上升，网速可能明显下降，这在星链用户较多的地区尤为常见。此外，冬季碟形天线上积雪结冰也会影响连接，天线摆放位置不当同样会造成困扰。文章整理了星链用户最常遇到的几类问题及相应的排查与解决建议。",
@@ -228,20 +242,6 @@
               "source_url": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
               "source_name": "Engadget",
               "published_at": "2026-12-15T07:30:00+08:00"
-            },
-            {
-              "title": "SSD 通常能用多久？",
-              "brief": "固态硬盘没有确切的寿命期限，但大多数消费级 SSD 在不停电长期存放的情况下可以使用五到十年，甚至比所装的电脑更耐用。金士顿估计 SSD 寿命约为机械硬盘的两倍，SATA 与 M.2 之间寿命差异不大。SSD 一旦损坏，数据几乎无法恢复。数据中心等高强度使用场景会加速损耗，而普通用户即使用大文件或玩游戏、剪视频也难以触及硬盘极限。想让 SSD 更长寿，应注意设备散热通风，必要时可加装散热片和导热垫，同时让固件负责垃圾回收和数据重分配。",
-              "source_url": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-15T07:00:00+08:00"
-            },
-            {
-              "title": "Claude 可为 iOS 和 Android 设备生成小组件",
-              "brief": "Anthropic 为其聊天机器人 Claude 推出新功能，可根据自然语言提示在手机主屏幕生成定期更新的个性化小组件。该功能目前处于测试阶段，仅向 Pro、Max 和 Ultra 等最高档订阅用户开放。设备需运行 iOS 26.4 以上或 Android 12 以上系统。示例小组件包括会议详情与加入链接、工作截止日期倒计时与任务清单、业余体育赛事比分等。小组件即使关闭 Claude 也会每 15 至 60 分钟刷新一次，但一周未打开应用则暂停更新。创建小组件及其周期性请求都计入账户用量限额，因此使用频率取决于订阅计划。谷歌也已在 Android 17 上推出类似工具。",
-              "source_url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-15T05:21:53+08:00"
             }
           ]
         },
@@ -372,45 +372,52 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "甲骨文试图驳斥“AI悲观论”：2027至2030财年投资资金已全部落实",
-              "brief": "甲骨文公布2027财年第二季度业绩，营收同比增长38%至221亿美元，高于华尔街预估的213亿美元，净利润因上年同期出售Ampere股份带来一次性收益而同比减少19%。公司剩余履约义务高达6380亿美元。面对外界对AI基础设施投资过度及OpenAI支付能力的质疑，甲骨文采取多项财务安排，包括额外融资200亿美元、通过客户合同预付款延后约1100亿美元前期支出，并获得157亿美元供应商融资承诺。本季度自由现金流为负244亿美元，公司重申2027财年资本支出指引为900亿至950亿美元。",
-              "source_url": "https://www.ithome.com/1/041/857.htm",
+              "title": "甲骨文：微软退租的 GPU 集群快速售出，还多赚了 12%",
+              "brief": "三年前，微软为支持必应搜索引擎签下了当时规模最大的 GPU 集群合同，但几个月前通知甲骨文不再续租。甲骨文在设备归还前，就以比微软原合同价高出 12% 的溢价将该集群转售，并在归还后仅用 6.5 小时完成安全重新配置并交付给未透露姓名的新客户。甲骨文高管借此向华尔街分析师传递信号：公司扩建云算力的巨额投资终将得到回报，即使有大型客户退出也无妨。针对市场对 OpenAI 支付能力的担忧，甲骨文还表示该季度签署了价值 420 亿美元的其他客户合同，包括谷歌、Meta 等公司的合作。",
+              "source_url": "https://www.ithome.com/1/041/942.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T09:12:12+08:00"
+              "published_at": "2026-12-15T11:14:39+08:00"
             },
             {
-              "title": "小米REDMI Pad 3平板官宣12月18日上市：10000mAh电池，支持青山护眼",
-              "brief": "小米REDMI Pad 3平板宣布将于12月18日上市，新机可选三款配色，基本沿用前代设计，机身背部仍为单摄方案，摄像头位于竖向长条形模组内，并带有AI Camera标识。据外媒此前爆料，新机最高配备8GB内存和256GB存储，具备IP52级防尘防水能力，支持15W充电，内置10000mAh大电池，并支持青山护眼功能。此外该平板还支持名校真题和AI智能作业辅导。价格信息暂未公布，预计将在上市时揭晓。",
-              "source_url": "https://www.ithome.com/1/041/856.htm",
+              "title": "大众汽车被印度追税 12 亿美元：申诉遭法院驳回，80 年才能赚回来",
+              "brief": "印度孟买高等法院裁定，税务机关可继续对大众汽车展开调查，允许其审查最久至 12 年前的进口货物。2024 年，印度当局指控大众在进口奥迪、斯柯达和大众汽车零部件时适用 10% 关税，而非整车套件应缴的 30% 至 35% 关税，追缴 2012 年至 2024 年间高达 12 亿美元的税款、罚款和利息。大众否认所有指控，称这将吞噬其过去 25 年在印度投入的 14 亿美元资金。此裁决仅针对税务机关是否有权回溯 12 年调查，未对实质问题作出判断。大众可向最高法院上诉，截至 2026 年 3 月底财年，其印度子公司利润仅 1500 万美元，追税额相当于 80 年利润。",
+              "source_url": "https://www.ithome.com/1/041/940.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T09:10:26+08:00"
+              "published_at": "2026-12-15T11:11:20+08:00"
             },
             {
-              "title": "三星电机辅助铰链专利曝光，未来折叠手机将实现自动开合",
-              "brief": "三星一项新专利显示，公司正探索将电机、磁性传感器及角度传感器集成到折叠屏铰链中。用户只需轻轻拨动手机，系统便能识别开合意图，满足触发条件后铰链角度仅需变化3度，电机即可接管后续动作，辅助手机展开或闭合。该技术有望实现单手轻松展开折叠屏，并让开合过程更平稳可控。铰链具备软件控制能力后，开合速度、阻尼、悬停角度等都有了新想象空间。该专利编号为US 2026/0390313 A1，于2025年9月提交，但目前尚无证据表明其将在下一代Galaxy折叠屏上量产。",
-              "source_url": "https://www.ithome.com/1/041/855.htm",
+              "title": "蔚来公布全新 ET5T 座舱预告：主驾零重力座椅、天际屏、氛围灯上车",
+              "brief": "蔚来公布了全新 ET5T 旅行车的座舱预告图，展示了横贯整个中控台的细长形天际屏，主驾配备零重力座椅。车门饰板上可见座椅调节按钮、门板氛围灯和镂空面板音响，集成发光件更显豪华质感，后排座椅还有望支持靠背和坐垫调节。此前蔚来已公布新车外观。据蔚来联合创始人、总裁秦力洪此前在财报沟通会上披露，全新 ET5T 将于 12 月 19 日举办的 2026 NIO Day 发布并开启预定，2027 年 3 月开启试驾，4 月正式交付。",
+              "source_url": "https://www.ithome.com/1/041/939.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T09:10:07+08:00"
+              "published_at": "2026-12-15T11:08:39+08:00"
             },
             {
-              "title": "三星再发调侃苹果iPhone Duo视频，称Galaxy Z Fold8是全球最轻大折叠机",
-              "brief": "三星再次发布视频，调侃苹果首款折叠屏手机iPhone Duo，视频中三星将iPhone Duo渲染成砖头样式，同时宣称Galaxy Z Fold8是全球最轻的大折叠屏手机。此前三星已发布多段视频和图片调侃苹果iPhone Duo，包括折叠屏切“苹果”、“折叠屏我们有丰富经验”等内容，并在加拿大投放“裂纹折叠屏”广告，暗讽iPhone Duo屏幕质量问题。两大厂商围绕折叠屏产品的营销交锋持续升级，引发外界广泛关注。",
-              "source_url": "https://www.ithome.com/1/041/854.htm",
+              "title": "八位堂 GC 蓝牙手柄国行发售：设计灵感源自 GameCube 控制器，本体 269 元",
+              "brief": "八位堂 GC 蓝牙手柄国行发售，本体售价 269 元，外观设计灵感源自经典 GameCube 控制器。该手柄配备 TMR 摇杆，新增与原版 Z 肩键对称的 ZL 按键，并添加了截图按键。设备支持三模连接，兼容 Windows 以及 Nintendo Switch 1/2 主机，三维尺寸为 140.1 × 102.95 × 67.6 毫米，质量 218.1 克。",
+              "source_url": "https://www.ithome.com/1/041/938.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T08:58:56+08:00"
+              "published_at": "2026-12-15T11:07:16+08:00"
             },
             {
-              "title": "停服维护28小时后，《逃离塔科夫》已重新上线",
-              "brief": "《逃离塔科夫》开发商Battlestate Games的服务器出现故障，维护时间一度被“无限期延长”，停服约28小时后，游戏在安装一个小更新后已可重新登录。此次故障影响了BSG旗下所有服务，包括公司官网和《塔科夫竞技场》等。《塔科夫竞技场》比核心平台更早恢复，官方已通过发放战利品箱的形式向所有玩家发放补偿。《逃离塔科夫》撤离模式玩家的补偿方案尚未公布，但大概率会是类似的补偿方式。官方此前曾承诺为停服发放补偿。",
-              "source_url": "https://www.ithome.com/1/041/853.htm",
+              "title": "国产 AI 算力新引擎：DeepSeek 携手华为开发评测集，昇腾效率暴涨 3.57 倍",
+              "brief": "DeepSeek 构建了两个内部评测集以提升模型递归自我改进能力：Internal-RSI-Infra-Bench 覆盖分布式并行与通信、强化学习基础设施、Agent Harness 开发等工程能力；Internal-Ascend-Kernel-Bench 则专门针对华为昇腾 950DT 计算卡开发，衡量模型为其编写正确且高效底层算子的能力。该评测集把编译通过、精度对齐、真实芯片执行时间串成闭环。测试显示三代模型解决率阶梯式跃升：DeepSeek V4 Pro 为 6.7%，V4.1 Flash 1017 为 50.0%，V4.1 Flash 1214 达 65.3%。最新版本通过率达 48.1%，昇腾算子加速比提升至 3.57 倍。",
+              "source_url": "https://www.ithome.com/1/041/933.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T08:58:09+08:00"
+              "published_at": "2026-12-15T11:01:12+08:00"
             }
           ]
         },
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "《复仇者联盟：毁灭日》影评解禁时间公布",
+              "brief": "IGN 报道了电影《复仇者联盟：毁灭日》的影评解禁时间。该片作为漫威电影宇宙的重要作品，备受影迷关注，影评解禁时间往往能反映片方对影片质量的信心。按照惯例，影评通常在影片正式上映前几天统一解禁，媒体与观众届时可以了解首批口碑反馈。目前 IGN 页面显示访问受限，具体解禁的确切日期与时间点暂未能从页面正文获取，感兴趣的观众可关注 IGN 后续更新，以获取《复仇者联盟：毁灭日》的首批评分与影评内容。",
+              "source_url": "https://www.ign.com/articles/heres-when-avengers-doomsday-reviews-will-go-live",
+              "source_name": "IGN",
+              "published_at": "2026-12-15T09:20:03+08:00"
+            },
             {
               "title": "《使命召唤：现代战争4》差点没有收录 Shipment 地图",
               "brief": "据 IGN 报道，《使命召唤：现代战争4》在开发过程中曾一度计划不加入经典小图 Shipment。这张以混乱快节奏对抗著称的地图长期以来是系列玩家最喜爱的地图之一，开发团队对其去留进行了内部讨论。最终考虑到玩家对这张地图的深厚感情以及在多人模式中的高人气，制作组还是决定将其保留在游戏中。这一消息曝光后引发玩家热议，不少人表示如果没有 Shipment，游戏的多人体验将大打折扣。",
@@ -438,13 +445,6 @@
               "source_url": "https://www.ign.com/articles/the-lord-of-the-rings-fans-react-as-the-hunt-for-gollum-teases-a-return-to-middle-earth-on-the-big-screen",
               "source_name": "IGN",
               "published_at": "2026-12-15T07:49:59+08:00"
-            },
-            {
-              "title": "HBO 正在开发全新《星际迷航》剧集",
-              "brief": "据 IGN 报道，一部全新的《星际迷航》剧集目前正处于开发阶段，将登陆 HBO 平台。这一消息标志着这个拥有数十年历史的科幻经典IP再次扩展其版图。近年来《星际迷航》系列已推出多部剧集作品，覆盖不同时代与角色线，粉丝群体庞大且活跃。此次与 HBO 合作的新剧具体剧情设定、时间线以及主创阵容尚未正式公布，外界普遍猜测其可能会带来全新的叙事视角。消息公布后，不少粉丝表达了对新剧品质与风格的期待。",
-              "source_url": "https://www.ign.com/articles/new-star-trek-series-in-development-for-hbo",
-              "source_name": "IGN",
-              "published_at": "2026-12-15T07:33:43+08:00"
             }
           ]
         },
@@ -452,18 +452,39 @@
           "name": "蓝点网",
           "articles": [
             {
+              "title": "谷歌开发实验性工具APKSim 可在Mac和Linux上直接运行安卓应用",
+              "brief": "谷歌正在开发名为APKSim的实验性工具，允许开发者在Mac或Linux设备上直接运行安卓应用，无需启动完整的安卓模拟器或虚拟机。该工具也被称为DroidSim，目前隐藏在Android CLI命令行工具中，尚未正式发布。APKSim在桌面版安卓运行时上运行Android 17框架，在应用进程内模拟部分系统服务，安卓应用可作为独立窗口打开。有开发者测试发现启动应用只需1到2秒，内存占用仅0.5GB，远低于完整模拟器的数GB。目前APKSim不支持Google Play系列服务和相机，谷歌表示其定位为轻量级工具，用于填补JVM测试与模拟器之间的空缺，并非取代模拟器。",
+              "source_url": "https://www.landian.news/archives/155835.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-15T11:00:00+08:00"
+            },
+            {
+              "title": "豆包手机突然下线系统级智能体 不再提供图形界面自动化操作",
+              "brief": "据豆包手机助手团队发布的公告，系统级智能体服务已于2026年12月14日22时下线，包括图形界面智能体等功能，此次调整主要涉及努比亚M153和努比亚NaviX Ultra。图形界面智能体是该产品核心功能，用户发出指令后，助手可识别屏幕并通过模拟点击、滑动和输入在应用中执行自动化操作，例如帮用户点外卖。豆包团队未说明下线原因，也未说明服务是否会恢复，仅在公告中表示将与合作伙伴妥善处理，具体需用户联系努比亚官方客服咨询。由于很多用户购买这两款手机就是冲着该功能，公告引发不少用户不满。豆包手机初代版于2025年12月发布，此前已有多款应用封禁其自动化操作。",
+              "source_url": "https://www.landian.news/archives/155834.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-15T10:30:00+08:00"
+            },
+            {
+              "title": "深度求索推出DeepSeek V4.1 Flash 1214版更新 强化电脑操作能力",
+              "brief": "深度求索日前发布DeepSeek V4.1 Flash 1214版更新，重点提升模型通过智能体框架操作电脑、调用工具和执行长程任务的能力，新版本已在DS网页端、移动端和API上线，并已开源发布。新版模型在获得相应权限和明确指令后，可通过智能体框架读取屏幕信息、操作电脑并完成多步骤任务，适配DeepSeek Harness、Codex、Claude Code、OpenCode等框架。与1017版相比，1214版在Terminal-Bench得分从39.2提升至61.1，Terminal-Bench-Science从11.3提升至46.5，OSWorld V2.1从74.9提升至83.3。深度求索表示，旧版模型并未针对电脑操作训练，不推荐使用，从1214版开始后续新模型都将支持电脑操作。",
+              "source_url": "https://www.landian.news/archives/155833.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-15T10:00:00+08:00"
+            },
+            {
+              "title": "Android 18测试版出现AV2视频编解码器相关代码 谷歌开始做准备",
+              "brief": "谷歌在最新发布的Android 18 Beta 1版中开始为AV2视频编解码器支持做准备。经检查发现，新版本的MP4解析组件中出现AV2相关标识，还包含读取AV2视频配置和画面信息的代码，以及8-bit、10-bit、HDR10和HDR10+等视频类型的定义。不过现阶段Android 18并未内置AV2编解码器，相关MP4文件解析功能也未启用，播放AV2视频还需要硬件或软件解码器支持，目前支持AV2硬解的芯片极少。AV2是开放媒体联盟开发的AV1后继视频编码标准，据该联盟评估，在多种内容和分辨率测试中，AV2在相近画质下的压缩效率较AV1提高约30%，可减少流量和网络带宽消耗，预计2027年起新芯片将陆续支持。",
+              "source_url": "https://www.landian.news/archives/155832.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-15T09:30:00+08:00"
+            },
+            {
               "title": "日本证书颁发机构SECOM将吊销14万张不合规证书",
               "brief": "日本数字证书颁发机构SECOM发现部分证书颁发系统生成的序列号可被预测，计划在2026年12月19日前吊销所有受影响的TLS网站证书和S/MIME邮件证书。此次问题涉及数百万张证书，其中大部分已过期，目前仍有14.3万张有效证书受影响，使用SECOM、JPRS及日本国立信息学研究所UPKI证书的网站或服务均受波及。受影响系统使用SHA1PRNG生成序列号，初始化时采用与系统启动时间相关的数值，若能估计启动时间便可重现序列号，这违反了CA/浏览器论坛的安全随机数要求。SECOM于10月30日收到研究人员通报，11月5日完成修复并通报Mozilla。由于证书安全性未被破坏，SECOM最初认为无需吊销，但在Mozilla坚持下最终同意吊销全部受影响证书。相关网站需立即更换证书，公共服务等系统需提前协调维护时间以减少影响。",
               "source_url": "https://www.landian.news/archives/155831.html",
               "source_name": "蓝点网",
               "published_at": "2026-12-15T09:00:00+08:00"
-            },
-            {
-              "title": "研究员在公开显示器固件中发现12组有效HDCP 2.x私钥",
-              "brief": "安全研究员李旭升让AI智能体检查814份公开的显示器固件，意外发现12组有效的HDCP 2.x接收设备证书及私钥，并在Pixio PX 278 Wave和Samsung U32J590显示器上实机验证有效。HDCP用于保护播放设备与显示器之间传输的视频，奈飞4K视频等内容依靠该机制加密传输。研究人员通过利用已知漏洞从OnePlus 7 Pro提取HDCP所需的共享常量LC128，随后发现该常量存在于627份固件文件中。研究人员为FPGA开发板编写接收程序，证实12组私钥均可通过认证，并成功解密Safari中播放的受DRM保护的奈飞4K视频。李旭升已向相关制造商和HDCP授权机构报告问题，Pixio和LG确认了问题，但直接吊销证书会导致依赖这些身份的正常显示器无法播放受DRM保护的内容，固件更新和撤销名单分发也需要较长时间。",
-              "source_url": "https://www.landian.news/archives/155830.html",
-              "source_name": "蓝点网",
-              "published_at": "2026-12-15T08:30:00+08:00"
             }
           ]
         }
