@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:22:43.448371+08:00",
+  "generated_at": "2026-12-16T07:22:24.557460+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,20 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "苹果为妙控键盘、鼠标和触控板发布新固件",
+              "brief": "苹果日前为多款Mac妙控配件发布了新固件，包括妙控鼠标、妙控键盘和妙控触控板。此次更新涵盖USB-C版妙控鼠标、USB-C版妙控触控板、USB-C版妙控键盘、第二代妙控键盘、多款带触控ID的妙控键盘等型号，大多数配件更新后固件版本号相同。代码显示，触控ID键盘可能获得了指纹处理和加密验证等方面的改进。新固件会在配件与运行macOS、iOS、iPadOS或tvOS的设备配对时自动安装，用户无法手动安装固件更新。",
+              "source_url": "https://www.macrumors.com/2026/12/15/magic-accessories-new-firmware/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-16T06:21:27+08:00"
+            },
+            {
+              "title": "研究员因报告被搁置公开iOS未修复漏洞",
+              "brief": "安全研究员lostfnm因向苹果报告漏洞五个月未获回应，公开了一个名为hotd0g的零日漏洞。该漏洞是影响iOS 15至iOS 27.3的沙盒逃逸，利用快捷指令后台服务siriactionsd在处理书签数据时跳过安全检查的缺陷，并结合PhotosFileProvider中的路径遍历漏洞，可对其他应用的数据容器进行读写，获取应用数据和媒体文件。漏洞无法访问钥匙串、健康数据和密码应用，也不能更改隐私权限。攻击者需诱导用户安装并运行含恶意代码的应用，无法通过网站或消息远程传播。研究员称已于2026年7月24日向苹果提交报告，但至今未获处理。",
+              "source_url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-16T06:04:52+08:00"
+            },
             {
               "title": "苹果公布假日季发货截止日期",
               "brief": "苹果公司今日更新官网，公布了美国及其他国家和地区的假日季发货截止日期。美国用户需在12月22日前下单，才有机会在12月24日前免费收到现货商品。各国截止日期有所不同：加拿大和墨西哥为12月21日，英国为12月23日中午，中国、日本和巴西等国暂未公布截止时间。值得注意的是，12月24日送达仅适用于官网上标注有现货的商品。苹果在部分地区还提供更快的快递配送服务，但目前该服务并非免费。去年，在标准配送截止日期过后，苹果曾在美国和加拿大大部分都市区为符合条件的现货商品提供免费两小时送达服务，在澳大利亚提供三小时送达服务。",
@@ -28,26 +42,26 @@
               "source_url": "https://www.macrumors.com/2026/12/15/apple-music-app-store-conversational-ai-search/",
               "source_name": "MacRumors",
               "published_at": "2026-12-16T03:13:35+08:00"
-            },
-            {
-              "title": "iOS 27.4 测试版为 Safari 添加图片搜索功能",
-              "brief": "iOS 27.4 和 iPadOS 27.4 首个测试版在 Safari 中引入了图片搜索功能，照片和文件会自动上传至 Google 或用户选择的其他搜索引擎。智能搜索栏中新增了一个相机图标，点击即可进入相机模式拍摄照片；用户也可以点击地址栏，使用左侧新增的“+”按钮打开相机或上传照片、文件。安装更新后首次启动 Safari 时，苹果会让用户选择加入或退出这一新搜索功能，设置应用的 Safari 部分还提供“立即上传附件”开关，方便日后更改。除图片搜索外，测试中尚未发现其他新功能。由于该版本在假期期间开始测试，预计将主要聚焦于漏洞修复和性能改进。",
-              "source_url": "https://www.macrumors.com/2026/12/15/ios-27-4-safari-image-search/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-16T02:50:32+08:00"
-            },
-            {
-              "title": "苹果发布 macOS Golden Gate 27.4 首个测试版",
-              "brief": "苹果今日向开发者发布了 macOS Golden Gate 27.4 更新的首个测试版，距 macOS Golden Gate 27.3 正式发布仅一天。已注册的开发者可以通过打开系统设置应用，点击“通用”、选择“软件更新”并加入 macOS Golden Gate 测试版计划来下载该测试版。目前尚不清楚苹果会在 macOS 27.4 更新中加入哪些新功能。由于 WWDC 和九月 iPhone 发布会上展示的大部分功能已经推出，这一版本的更新内容还有待进一步观察，后续测试版可能逐步揭示更多细节。",
-              "source_url": "https://www.macrumors.com/2026/12/15/apple-first-macos-golden-gate-27-4-beta/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-16T02:07:52+08:00"
             }
           ]
         },
         {
           "name": "9to5Mac",
           "articles": [
+            {
+              "title": "妙控键盘、鼠标和触控板获得新固件更新",
+              "brief": "据 MacRumors 发现，苹果今日为多款 Mac 外设发布了固件更新，包括妙控触控板、妙控键盘和妙控鼠标。此次更新的设备及其固件版本包括：第二代妙控键盘、带触控 ID 的妙控键盘、带触控 ID 和数字小键盘的妙控键盘均升至 2.0.6；USB-C 版本的三款妙控键盘、妙控鼠标和妙控触控板均升至 3.1.9。苹果尚未发布更新说明，但相关人士指出最大变化集中在触控 ID 键盘，涉及指纹处理、加密验证、内存安全和硬件认证等方面。更新过程自动进行，只要外设与运行 macOS、iOS、iPadOS 或 tvOS 的设备处于配对状态，就会在后台完成。用户可在 Mac 的系统设置蓝牙中查看当前固件版本，不过部分设备在安装更新后显示的版本号可能不变。",
+              "source_url": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-16T06:44:13+08:00"
+            },
+            {
+              "title": "Spotify 扩展 Audiobooks+ 推出无限收听目录和新套餐",
+              "brief": "Spotify 宣布对 Audiobooks+ 进行一系列更新，包括面向家庭和学生的新订阅选项，以及为重度听书用户提供的新权益。此前 Spotify 已在全球超过 180 个市场推出有声读物服务，提供超过 35 万个书目的内容，涵盖 120 多种语言。符合条件的 Spotify Premium 订阅用户每月可获得最多 15 小时的有声书收听时长，也可单独购买书目、购买一次性加油包或订阅去年推出的 Audiobooks+。此次新变化包括：Audiobooks+ 家庭版，一次购买即可让家庭套餐的每位成员拥有各自的收听额度，并首次向儿童开放有声书；新的 30 小时档位；无限收听目录，让订阅者收听部分精选书目时不再消耗每月额度；以及面向学生的折扣订阅。年轻听众可访问经筛选的适龄内容，也可请求家长批准以访问其他书籍，30 小时档订阅者每月最多可获得 45 小时收听时长。",
+              "source_url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-16T05:50:11+08:00"
+            },
             {
               "title": "苹果 SF Symbols 图标库新增涂鸦和语义搜索功能",
               "brief": "苹果为 SF Symbols 图标库推出了新的搜索功能。SF Symbols 是苹果设计的图标库，可与系统字体和界面无缝集成，支持多种字重和缩放，并可自定义颜色、渲染风格和动画。该库自 2019 年推出时的约 1500 个图标增长到目前的 7378 个。尽管原有搜索工具支持按名称和相关关键词查找，开发者有时仍难以找到想要的图标。最新更新新增了语义搜索和视觉搜索两项功能：语义搜索允许开发者用自己的语言描述所需图标，无需猜测确切名称；视觉搜索则可让用户手绘草图、粘贴图片，或用取景工具选取 Mac 屏幕上的内容来查找视觉相似的图标。搜索结果不仅显示最接近的匹配，还会展示相关图标及其变体。此外，更新还增加了命令行支持，方便使用 AI 编程工具的开发者访问整个图标库。",
@@ -68,26 +82,26 @@
               "source_url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-16T04:23:05+08:00"
-            },
-            {
-              "title": "苹果推出 Creators Call 视频系列，展示创意应用使用技巧",
-              "brief": "苹果推出名为 Creators Call 的新视频系列，展示 Logic Pro 和 Final Cut Pro 的使用方法。自今年 1 月底推出整合创意应用于单一订阅的 Apple Creator Studio 以来，苹果一直与独立创作者合作展示其软件功能，此前曾通过 Instagram 账号分享委托作品和幕后视频。新系列中，音乐人 Ellie Dixon 和电影制作人 Samba 通过 FaceTime 接听创作者朋友的来电，共享屏幕并讲解从基础功能到高级技巧的内容。Dixon 演示如何在 Logic Pro 中将语音备忘录制作成歌曲，以及如何通过尝试音频效果和智能速度等功能摆脱创作瓶颈；Samba 则讲解 Final Cut Pro 制作视频的基础，从素材整理到磁性时间线，并分享常用键盘快捷键和省时剪辑技巧。视频为想入门这两款应用的用户提供了实用建议。",
-              "source_url": "https://9to5mac.com/2026/12/15/apple-launches-new-creators-call-video-series-to-showcase-its-creative-apps/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-16T04:19:17+08:00"
-            },
-            {
-              "title": "iOS 27.4 首个开发者测试版新功能汇总",
-              "brief": "苹果已向开发者测试用户推送 iOS 27.4 首个测试版，用户可在设置的软件更新中的测试版更新里选择 iOS 27 开发者测试版进行下载安装，首个公开测试版预计几天内发布。新变化包括：Safari 地址栏新增图像搜索功能，点击相机按钮即可拍照并用 Google 搜索，也可通过地址栏加号按钮选择已有照片或文件；Siri AI 为澳大利亚、爱尔兰和南非英语新增了富有表现力的语音，此前语速和表现力滑块仅支持美式和英式英语；iPhone Duo 上的沙丘壁纸在自定义锁定屏幕时新增动态选项；苹果还在 Apple Music 和 App Store 测试新的搜索或询问输入框，可让 Apple Music 创建播放列表或让 App Store 对比应用，并支持追问。预计 Siri 回顾和 Rewind 功能也将包含在此版本中。",
-              "source_url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-16T04:16:31+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "Meta Quest 3S 与 25 美元 Meta Quest 礼品卡最后一次重回促销",
+              "brief": "Meta Quest 3S 头显与 25 美元 Meta Quest 礼品卡优惠再次回归，报道称这是该促销活动最后一次上线。此次折扣面向想要购买入门级 VR 设备的用户，Quest 3S 以更亲民的价格提供接近 Quest 3 的核心体验，而礼品卡则可用于购买游戏和应用内容。有意入手的用户需要在促销结束前完成购买，错过这次将不再有同样的优惠机会。",
+              "source_url": "https://9to5google.com/2026/12/15/the-meta-quest-3s-and-25-meta-quest-gift-cards-are-back-on-sale-again-one-last-time/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-16T05:50:26+08:00"
+            },
+            {
+              "title": "Chrome 159 为 Chromebook 带来 11 项新功能与改进",
+              "brief": "Google 发布 Chrome 159 更新，为 Chromebook 带来 11 项新功能与改进。此次更新涵盖系统性能优化、界面细节调整以及多项实用性增强，旨在提升 ChromeOS 设备的整体使用体验。用户可通过系统设置中的更新选项检查并安装最新版本，更新完成后即可体验这些新增功能。建议 Chromebook 用户尽快升级以获得更稳定流畅的使用感受。",
+              "source_url": "https://9to5google.com/2026/12/15/chrome-159-googlebook/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-16T05:34:34+08:00"
+            },
             {
               "title": "有人把 Android XR 刷进 HTC Vive 头显，引发诸多疑问",
               "brief": "有开发者成功将谷歌面向XR设备打造的Android XR系统刷入HTC Vive头显运行，这一非官方移植令人意外。Android XR本是谷歌联合三星等厂商推出的扩展现实操作系统，此前主要应用于新款头显和智能眼镜。此次移植显示了该系统在旧款硬件上的兼容潜力，但也带来了驱动适配、功能完整性等疑问。此事在XR社区引发关注，不少用户好奇旧设备能否借此获得谷歌 Gemini 等AI功能支持，后续表现仍有待验证。",
@@ -108,20 +122,6 @@
               "source_url": "https://9to5google.com/2026/12/15/amazon-alexa-tablet-11-review/",
               "source_name": "9to5Google",
               "published_at": "2026-12-16T03:30:49+08:00"
-            },
-            {
-              "title": "Google Fi 网络切换功能现已在 Pixel 9 及更新机型上推出",
-              "brief": "Google Fi 推出了原生网络切换功能，目前已面向 Pixel 9 及更新的机型开放。该功能允许手机在 Google Fi 的不同底层网络之间智能切换，以获得更佳的信号和连接质量，用户无需手动干预。此前部分机型已先行测试该特性，如今正式扩展至 Pixel 9 系列及之后的设备，进一步提升了 Fi 用户在信号较弱区域的使用体验。",
-              "source_url": "https://9to5google.com/2026/12/15/google-fi-networking-switching-pixel/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-16T03:11:39+08:00"
-            },
-            {
-              "title": "今日安卓应用优惠与免费领取：FrogBoy、Paper Mayhem、Overrogue 等",
-              "brief": "Google Play 商店今日推出多款应用和游戏的限时优惠与免费领取活动，其中包括 FrogBoy、Paper Mayhem、Overrogue 等作品。部分付费应用和游戏可免费下载，另有一些以折扣价提供，涉及解谜、动作等多种类型。距离圣诞节还有十天，活动列表将持续更新，感兴趣的安卓用户可前往 Google Play 领取或以优惠价格购入心仪的应用和游戏。",
-              "source_url": "https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-16T02:39:47+08:00"
             }
           ]
         },
@@ -169,45 +169,66 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "Android Canary 2612 出厂镜像已现身谷歌服务器",
+              "brief": "谷歌服务器上开始出现 Android Canary 2612 的出厂镜像文件。此举通常预示着下一个 Android 18 Beta 版本将于本周晚些时候发布。想要参与 Android Canary 测试的用户，需先确保手机数据已安全备份，然后使用谷歌的 Android Flash Tool 将相应的 Canary 版本刷入自己的 Pixel 手机。Canary 版本属于早期实验性系统，可能存在较多不稳定因素，普通用户需谨慎尝试，建议仅由有刷机经验的开发者或测试者使用。",
+              "source_url": "https://www.androidauthority.com/android-canary-2612-3746938/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-16T06:19:02+08:00"
+            },
+            {
+              "title": "One UI 9.5 疑似人像视频滤镜泄露，将登陆 Galaxy 设备",
+              "brief": "有泄露信息展示了三星将在 One UI 9.5 中为 Galaxy 设备带来的人像视频滤镜。此外，相关功能还包括为录音设置开始和结束时间的选项，可方便用户安排语音录制计划。据悉，该功能还将支持自动转录，将录音内容转换为文字。这些新特性有望进一步提升 Galaxy 设备在视频拍摄和语音记录方面的使用体验，不过目前官方尚未确认这些功能的具体发布时间和最终形态。",
+              "source_url": "https://www.androidauthority.com/one-ui-protrait-video-cinematic-filters-3746929/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-16T06:05:40+08:00"
+            },
+            {
+              "title": "部分安卓用户的 Gemini 免提短信功能出现故障",
+              "brief": "部分安卓用户反映，通过语音指令让 Gemini 发送短信时功能失效，涉及 Google Messages 等应用，WhatsApp 也受影响。用户仍可通过语音指令拨打电话，只是短信发送环节出现问题。受影响用户尝试了清除缓存、检查权限、重装相关应用等常见排查手段，均无效。有用户表示手动点击发送按钮也时常失败，需多次尝试。不过该问题并非普遍存在，部分设备如 Pixel 8 上语音发短信一切正常。媒体已联系谷歌寻求回应，目前尚无官方说明。",
+              "source_url": "https://www.androidauthority.com/gemini-voice-commands-texting-bug-3746901/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-16T05:45:37+08:00"
+            },
+            {
+              "title": "Google Fi 宣布 Super Network 已面向符合条件的 Pixel 手机广泛开放",
+              "brief": "谷歌宣布 Google Fi 的 Super Network 现已面向符合条件的 Pixel 手机广泛开放。用户需确保 Pixel 已启用 Fi eSIM，并运行最新的 12 月更新（查找带 CP4A 前缀的版本），同时将 Fi 应用更新至最新版本。完成这些准备后，只需等待系统自动完成配置即可。谷歌提醒，切换功能开关或使用拨号器秘密代码等方法并不能加快配置进程，用户无需听信论坛上的各类传言。若完成上述步骤后仍无法使用 Super Network，可联系 Fi 客服寻求帮助。",
+              "source_url": "https://www.androidauthority.com/google-fi-super-network-access-3746887/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-16T05:27:37+08:00"
+            },
+            {
               "title": "Spotify扩展有声书Plus月度限额，新增30小时附加包",
               "brief": "Spotify为其有声书Plus服务推出新的30小时附加包，用户在用完每月标准收听时长后可以额外购买，继续收听有声书。不过这一新选项目前并未面向美国用户开放，相关优惠也仅限于部分欧洲国家。报道称，该附加包目前只在爱尔兰、奥地利、芬兰和比利时推出，美国用户暂时无法享受这一扩展额度或相关折扣。除有声书业务调整外，Spotify还于近期发布了2026年度 Wrapped 年终听歌报告，带来了多项新功能，同时保留了用户喜爱的经典内容。文章末尾的读者投票询问哪家音乐流媒体平台的年终总结做得最好，候选包括Spotify、Apple Music和YouTube Music等。",
               "source_url": "https://www.androidauthority.com/spotify-30-hour-audiobook-plus-add-on-3746908/",
               "source_name": "Android Authority",
               "published_at": "2026-12-16T05:02:45+08:00"
-            },
-            {
-              "title": "Gemini桌面版：Mac后台自动化免费开放，Windows新增快捷键",
-              "brief": "谷歌宣布Gemini桌面版在Mac上免费开放后台自动化功能。该功能允许AI在后台执行任务，如填写网页表单、批量编辑照片、制作演示文稿等，同时主屏幕和光标保持空闲可用。该功能目前以英语提供，覆盖美国、印度、日本和韩国的用户。Windows用户虽然暂时没有后台自动化，但获得了一项新功能：按Alt+G即可在任意打开的应用或窗口上调出迷你聊天窗口，Gemini可提供分步操作指引、审查或创意建议。使用迷你聊天时，Gemini可连接本地文件夹，在安全沙箱中整理和编辑文件。迷你聊天和窗口共享功能面向全球所有用户开放，本地文件夹连接则在除欧洲经济区、英国、瑞士和尼日利亚之外的地区可用。",
-              "source_url": "https://www.androidauthority.com/gemini-desktop-updates-mac-windows-3746881/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-16T03:47:24+08:00"
-            },
-            {
-              "title": "NVIDIA Shield 2疑遭曝光，读者期待更强芯片与长期支持",
-              "brief": "三年前，Android Authority曾就NVIDIA Shield电视盒的继任者发起读者投票。当时近60%的读者希望新机型搭载更强的处理器，27.1%的读者看重长期软件支持，7.8%希望改进游戏功能。如今，有关Shield 2的迄今最有力的证据已经出现，据传新机型将配备4GB内存、运行Android 16并支持杜比视界。作者表示自己仍在使用已被谷歌停产的Chromecast with Google TV（4K），非常期待一款新的Shield产品，但希望获得最新系统和明确的支持周期承诺。价格也是关键因素：在NVIDIA十月涨价后，Shield TV Pro现售价299.99美元，对2019年的硬件来说并不便宜。文章邀请读者讨论新Shield应采用Google TV还是Android TV界面，以及心理价位等问题。",
-              "source_url": "https://www.androidauthority.com/new-nvidia-shield-tv-features-open-thread-3746885/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-16T03:43:07+08:00"
-            },
-            {
-              "title": "YouTube推出动态视频横幅，为频道页面增添新活力",
-              "brief": "YouTube正在为频道页面推出全新的动态视频横幅功能。与传统的静态图片横幅不同，新功能允许创作者使用视频作为频道顶部的横幅内容，使频道页面更具吸引力和个性化表现力。报道指出，该功能正在逐步向用户推送，符合条件的创作者应很快能在自己的频道中看到并使用这一选项。此次更新同时覆盖移动端和桌面端平台，意味着不同设备上的用户都能体验到这一视觉升级。此举被视为YouTube持续改进创作者工具、丰富频道呈现方式的一部分，帮助频道主以更生动的方式展示品牌形象和内容特色，吸引访问者进一步浏览和订阅。",
-              "source_url": "https://www.androidauthority.com/youtube-rolls-out-video-banners-3746872/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-16T03:33:28+08:00"
-            },
-            {
-              "title": "三星Galaxy Z Fold 9、Fold 9 Ultra与Flip 9现身IMEI数据库",
-              "brief": "三星Galaxy Z Fold 9、Fold 9 Ultra和Flip 9已出现在IMEI数据库中，这对此前传闻可能被砍掉的Galaxy Z Flip 9尤为重要。据悉，Galaxy Z Flip 9代号为B9，Galaxy Z Fold 9代号为H9，高端机型Galaxy Z Fold 9 Ultra代号为Q9，这些代号与数据库中的记录相符，进一步印证了此前的发现。虽然未在此次备案中出现，三星还可能推出代号Q9B的Galaxy Z TriFold 2，以及代号Z9的卷轴屏设备，后两者或于明年年底前后亮相，有别于常规的夏季折叠屏发布窗口。加上中端机型和Galaxy S旗舰系列，三星明年或迎来迄今最丰富的手机产品线。预计2027年初S系列发布后，关于新折叠屏的更多信息将陆续公布。",
-              "source_url": "https://www.androidauthority.com/galaxy-z-flip-9-fold-9-imei-database-3746834/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-16T02:46:11+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "电视运动平滑为何导致\"肥皂剧效应\"及如何关闭",
+              "brief": "许多人在家看电影时发现画面流畅得不够自然，这就是俗称的\"肥皂剧效应\"，其根源通常是电视的运动平滑设置。电影通常以每秒24帧拍摄，这一规格早已成为影视质感的一部分。但现代平板电视刷新率更高，例如在120Hz电视上，每帧会停留五次刷新，可能出现卡顿感。运动平滑功能通过帧插入技术在真实帧之间生成新帧，即帧插值，可减轻液晶屏的运动模糊，适合体育等快节奏内容。但应用到电影上会改变24帧画面固有的节奏，使镜头平移和演员动作显得过于顺滑，呈现出接近60帧的日间肥皂剧质感。此外，复杂镜头下还可能产生视觉伪影，许多电视厂商建议观看电影时关闭该功能。",
+              "source_url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-16T07:00:00+08:00"
+            },
+            {
+              "title": "摩托罗拉将于1月6日CES 2027发布折叠屏手机",
+              "brief": "摩托罗拉今年持续布局折叠屏手机市场，推出了多款呼应品牌翻盖机历史的Razr新机型，几个月前还开始预告一款护照式设计的版本。12月15日，摩托罗拉在X平台发布最新预告，将这款新折叠屏手机与CES 2027期间的日期正式绑定，宣布新Razr将于2027年1月6日登场。迄今所有宣传视频显示，其轮廓与苹果今年早些时候发布的iPhone Duo和三星Galaxy Fold 8非常相似，采用方形机身配垂直铰链的设计，而非展开为细长屏幕的横向翻盖铰链。评测者普遍欣赏这种宽扁设计带来的额外屏幕空间。此前泄露信息称新Razr将有皮革米色和织物质感深绿色等配色，起售价约1700美元。",
+              "source_url": "https://www.engadget.com/2347408/motorola-plans-foldable-phone-launch-on-january-6-at-ces-2027/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-16T06:36:34+08:00"
+            },
+            {
+              "title": "Bluesky现已支持编辑已发布帖子",
+              "brief": "Bluesky宣布正在测试帖子编辑功能，用户在设置菜单中启用Beta功能后，点击每条帖子下方的三点菜单即可看到新的\"编辑帖子\"按钮。帖子发布后五分钟内可以编辑，适合修正错别字或快速调整措辞，图片和视频的文字描述及替代文本也可修改。该功能存在若干限制：发布后无法添加、删除或更换图片和视频，且每条帖子只能编辑一次。测试中，编辑按钮旁会显示倒计时提醒剩余时间。编辑后点击帖子下方的\"已编辑\"字样可查看编辑历史，且编辑历史对所有人公开，任何人都能看到修改内容。相比之下，X仅向付费用户开放编辑功能，Threads于2023年免费提供编辑，同样限五分钟窗口。",
+              "source_url": "https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-16T05:26:22+08:00"
+            },
             {
               "title": "为什么不要把旧充电宝扔进垃圾桶",
               "brief": "充电宝和所有电子产品一样，最终都会老化报废。直接把它丢进垃圾存在严重隐患：内部的锂离子或聚合物电池被垃圾车挤压后可能过热、起火甚至爆炸，还可能释放有毒气体。这种自加热连锁反应被称为热失控，会造成火灾风险并释放有害污染物。更安全的做法是先确认充电宝已报废，然后送到当地电子废弃物回收中心，例如 Staples、Best Buy 或 Micro Center 等门店。也可以查询厂商的以旧换新回收计划，或通过市政垃圾管理网站找到家庭危险废物处理点，投放鼓包或损坏的旧充电宝。",
@@ -221,33 +242,19 @@
               "source_url": "https://www.engadget.com/2347197/wuben-g5-flashlight-edc-stocking-stuffer/",
               "source_name": "Engadget",
               "published_at": "2026-12-16T04:30:00+08:00"
-            },
-            {
-              "title": "纽约时报与谷歌达成AI内容合作协议",
-              "brief": "据The Wrap报道，纽约时报与谷歌达成一项多年期AI内容授权协议。协议允许谷歌基于纽约时报既有文章展示实时AI摘要，并在其各类模型中展示报纸内容的简短摘录，还允许谷歌利用该报的文字内容训练AI模型。谷歌表示其新闻AI计划现已涵盖超过400家全球出版物，为内容交付和授权付费。双方未披露协议财务细节。纽约时报此前也与亚马逊签过类似协议，据报道年价值2000万至2500万美元。但对OpenAI，该报选择起诉，指控其与微软未经授权使用数百万篇文章训练AI系统，案件仍在进行中，同时它还起诉了Perplexity。",
-              "source_url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-16T03:30:36+08:00"
-            },
-            {
-              "title": "哪些安卓手机与摩托罗拉Signature 27最为相似",
-              "brief": "摩托罗拉Signature 27是一款传统直板旗舰，配置亮眼：搭载高通骁龙8 Elite Extreme Gen 6处理器、7000mAh硅碳电池、90瓦快充和12GB内存，机身材质包括织物和凯夫拉。屏幕为6.8英寸AMOLED Duo，分辨率2772乘1272，后置50MP广角和超广角镜头、200MP潜望长焦，并首发事件视觉传感器用于捕捉高速运动物体。该机在Best Buy及线上有售，512GB版起价1599美元。与它最相似的安卓机型多不在美国销售，例如同样搭载该骁龙芯片、配备6.8英寸屏幕的荣耀Magic 9 Pro Max，其分辨率略高但屏幕亮度不及摩托罗拉。",
-              "source_url": "https://www.engadget.com/2337956/android-phones-most-similar-motorola-signature-27/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-16T03:30:00+08:00"
-            },
-            {
-              "title": "这项CPU规格没有你想象的那么重要",
-              "brief": "选购CPU时，时钟频率往往是最先看到的指标，它表示处理器每秒可执行的周期数，现代CPU多运行在4.5至5.5GHz之间。但频率差异并不能说明全部问题，因为不同CPU采用多线程、不同容量的L3缓存和不同架构。频率只有在同系列同代产品之间比较才有意义。例如2022年的AMD Ryzen 7 5800X3D基础频率3.4GHz、加速4.5GHz，而Intel Core Ultra 5 245K基础4.2GHz、加速5.2GHz，理论上Intel应占优势，但游戏测试中5800X3D反而高出约7%，原因在于其更大的L3缓存让CPU能以更快的缓存替代较慢的系统内存存取关键数据。",
-              "source_url": "https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-16T03:00:00+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "Gemini 电脑操作功能现已在 Mac 上免费开放",
+              "brief": "谷歌宣布，Gemini 的电脑操作功能现已在 macOS 版 Gemini 应用中免费提供，用户无需订阅即可让 Gemini 代为处理桌面上的繁琐或重复性任务。该功能在后台窗口运行，用户可在聊天界面观看实时预览，适用场景包括从 PDF 中提取信息填写网页表单、比较运费报价、在图片编辑器中批量修饰人像，以及根据照片文件夹查询价格并草拟转卖商品列表等。聊天中会显示任务进度更新。该功能上月刚上线时仅面向 AI Plus、Pro 和 Ultra 订阅用户，目前以英语面向美国、印度、日本和韩国年满 18 岁的个人谷歌账户用户开放。此外，OpenAI 昨日发布了由 GPT-6.1 驱动的 Skydive 更新。",
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+              "source_name": "The Verge",
+              "published_at": "2026-12-15T16:45:14-05:00"
+            },
             {
               "title": "《纽约时报》与谷歌达成AI内容授权协议",
               "brief": "《纽约时报》宣布与谷歌达成一项多年期AI内容授权协议。根据协议，谷歌可以基于《纽约时报》的文章训练其AI模型，并可在其AI产品中引用这些文章的摘要和节选。这是《纽约时报》达成的第二份AI授权协议，此前已与亚马逊达成类似协议。与此同时，该报社仍在就其作品被AI模型逐字复制的问题，对OpenAI、微软、Perplexity和SpaceX提起版权诉讼。今年10月，谷歌宣布其新闻AI试点计划成员已超过400家，包括Axios、CNN、英国《金融时报》和《福布斯》等出版机构。",
@@ -275,13 +282,6 @@
               "source_url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
               "source_name": "The Verge",
               "published_at": "2026-12-15T14:15:36-05:00"
-            },
-            {
-              "title": "Soundcore Liberty 5 Pro 耳机降至黑五低价",
-              "brief": "Anker 旗下 Soundcore Liberty 5 Pro 无线耳机目前正在亚马逊、百思买、沃尔玛及 Anker 官网降价至 129.99 美元，原价为 169.99 美元，此前仅在黑五和网一期间降至此价位。这款耳机在语音通话方面表现出色，充电盒还配备小屏幕。Anker 官网的优惠活动有效期至 12 月 21 日凌晨 3 点（美东时间），其他零售商暂未公布活动结束日期。同期还有《寂静岭：镇落》、LG 55 英寸 QLED 电视和 Bose SoundLink Max 蓝牙音箱等促销。",
-              "source_url": "https://www.theverge.com/gadgets/1056533/anker-soundcore-liberty-5-pro-silent-hill-townfall-deal-sale",
-              "source_name": "The Verge",
-              "published_at": "2026-12-15T14:04:36-05:00"
             }
           ]
         }
@@ -346,39 +346,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "用户称希捷处置送修的《赛博朋克2077》限量固态硬盘并拒赔",
-              "brief": "用户avrona将《赛博朋克2077》限量主题固态硬盘寄给希捷数据恢复部门，该限量系列仅2077块。希捷客服曾书面保证退还硬盘和收藏版散热片，但实验室确认数据无法恢复后，公司仍将两者报废。avrona要求解释并索赔，希捷最终回复称报废流程已结束，散热片不在厂区内，无法退还、更换或提供其他解决办法。他称当初花300美元购买，如今同款市价约需1000美元。帖子引发数千次回应，有用户建议其持书面凭证向小额索赔法院起诉。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590952.htm",
+              "title": "OpenAI CEO奥特曼赴国会讨论AI共同安全标准",
+              "brief": "OpenAI CEO奥特曼计划与参众两院议员会面，在国会山停留一整天，南达科他州共和党参议员朗兹和弗吉尼亚州民主党参议员华纳证实将与其会面。OpenAI发言人称，奥特曼与总裁布罗克曼计划敦促国会及特朗普政府官员带头推动全球建立AI安全标准，可能通过在美国设立新的联邦机构实现，这一信息也曾在佛罗里达G20峰会期间传达。不过华纳对设立AI机构能否在华盛顿获得支持表示怀疑，因为共和党历来反对设立新的数字监管机构，他称在特朗普政府期间不指望看到新机构诞生。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590964.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T05:09:59+08:00"
+              "published_at": "2026-12-16T06:53:57+08:00"
             },
             {
-              "title": "研究发现部分狒狒可能像人类一样享受学习本身",
-              "brief": "法国巴黎文理研究大学团队让22只几内亚狒狒通过触摸屏在难度不同的任务间选择，需选对符号才能获得食物奖励，狒狒可自由进出测试间。每只完成1500次试验后，研究人员将选择与数学模型对比。总体看狒狒约三分之二时间选择最简单任务，但名为马科和洛梅的两只个体不断选择更难任务，放弃易得奖励迎接挑战。研究者认为这表明部分狒狒似乎享受学习本身。不过研究只涉及一小群圈养狒狒，与人类类比尚为时过早，后续需设计能直接测量学习进展的实验。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1590950.htm",
+              "title": "FDA批准GRAIL多癌种血液筛查产品Galleri上市",
+              "brief": "FDA批准GRAIL旗下多癌种血液筛查产品Galleri上市，适用人群为50岁以上且未因疑似癌症接受诊断评估的成年人。该产品通过基因测序和机器学习识别血液中DNA片段的异常甲基化特征，一次抽血可筛查约100种癌症及其亚型，并预测癌症可能起源的组织。GRAIL此前已售出约65万份检测。但临床研究显示其对癌症整体检出率仅约35%和31.6%，约三分之二癌症未被检出，能否降低癌症死亡率也未获证实，FDA要求对3.5万名用户进行三年跟踪研究，并强调该产品不能替代常规筛查手段。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1590962.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T03:31:38+08:00"
+              "published_at": "2026-12-16T06:53:40+08:00"
             },
             {
-              "title": "Meta旗下Muse人工智能助手推出Windows桌面版",
-              "brief": "Meta旗下Muse人工智能助手推出Windows桌面版，为完整的Windows原生程序而非渐进式网页应用，同时支持x64和ARM64架构电脑。用户可选择授予应用访问个人电脑的权限，这些权限均为可选，并非强制。Muse对Meta而言是一大成功，该公司10月表示已有超过1000万人创建了Muse智能体。Muse发布后，OpenAI、Anthropic和Google等竞争对手纷纷高调公布各自的AI智能体计划，目前也都已为自家AI聊天机器人提供Windows桌面应用。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590948.htm",
+              "title": "Claude Code桌面及网页端上线双向语音对话",
+              "brief": "Anthropic在Claude Code桌面应用和网页端上线双向语音对话功能，用户可与Claude语音交流，Claude以语音作答并将要求传递给当前编程会话执行。此前Claude Code已在命令行终端和VS Code扩展中支持语音听写，此次更新后可双向语音交流。但涉及权限申请、执行计划审批及多项选择的环节仍需在屏幕上确认。该功能支持最新版Claude桌面应用，网页端可通过Chrome、Safari、Edge及Opera浏览器访问，命令行终端、VS Code及移动端暂不支持。OpenAI今年7月也已在ChatGPT桌面应用中上线语音编程功能。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590960.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T03:30:35+08:00"
+              "published_at": "2026-12-16T06:53:19+08:00"
             },
             {
-              "title": "Google Gemini for Mac向所有用户免费开放电脑操作功能",
-              "brief": "Google Gemini for Mac的电脑操作功能自今年11月上线以来仅对付费账户开放，现面向美国、印度、日本和韩国四国的18岁及以上个人账户免费提供，初期仅支持英文。新版应用还增加与邮件、备忘录、提醒事项、日历和信息等苹果原生应用的连接能力，Gemini可读取其中内容，但发送或保存前仍需用户确认。此外支持在聊天窗口旁以标签页并排创建和更新文件，可显示macOS原生预览及实时Google Docs和Sheets文档。相关更新从当天起逐步推送。Mac版Gemini于2026年4月发布。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590946.htm",
+              "title": "OpenAI自研AI芯片智能体推理测试能效达英伟达旗舰17倍",
+              "brief": "据SemiAnalysis旗下测试平台InferenceX公布的数据，OpenAI自研AI芯片Jalapeño在FP4精度下按每兆瓦预配供电容量计算，每秒可处理2210万个词元，而英伟达Vera Rubin NVL72为129万个，能效相差17.1倍，两者P90端到端延迟相近。该差距反映相同供电容量下系统整体吞吐量，并非单颗芯片速度相差17倍。AgentX测试基于393段Claude Code真实会话记录，模拟智能体多轮交互过程。Jalapeño可将生成回复时反复使用的数据保留在本地，减少芯片间数据搬运延迟。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590958.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T03:29:02+08:00"
+              "published_at": "2026-12-16T06:53:03+08:00"
             },
             {
-              "title": "肯尼迪机场滑行道两架客机发生碰撞",
-              "brief": "美国肯尼迪机场滑行道上，奋进航空一架庞巴迪CRJ-900支线客机与以色列航空一架波音787-9客机发生碰撞。奋进航空机组通报后方飞机撞上自己，短期内无法移动。当时机场大雾降雨，能见度很差，塔台管制员表示几乎看不清外面。事故发生在航站楼机坪区域，该区域飞机不受空中交通管制指挥。两架航班合计搭载310名乘客，官方通报三人受轻伤，乘客乘大巴返回航站楼，两架航班均被取消，机场整体运营保持正常。达美航空表示，事故发生在一架飞机被拖车推出机位准备滑出的过程中，将配合主管部门调查。FAA将调查该事件，纽约-新泽西港务局拒绝评论碰撞原因。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590944.htm",
+              "title": "《GTA6》直播在中国大陆受限 六家平台均未见开播",
+              "brief": "《GTA6》直播在中国大陆受限。主播此前为避免封禁会遮住游戏中部分内容，遇到露骨或暴力场景时切换画面，但11月底以来直播未经警告就被强制中断的情况增多。哔哩哔哩有创作者发布的《GTA6》攻略视频全部被隐藏，重新上传也未通过审核。按照2022年起施行的规定，中国平台不得直播未经监管部门批准的游戏，《侠盗猎车手》系列尚无作品在大陆取得许可证。此次禁令针对游戏直播，玩家仍可在自己的游戏主机上启动《GTA6》。",
+              "source_url": "https://www.cnbeta.com.tw/articles/movie/1590956.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T03:13:07+08:00"
+              "published_at": "2026-12-16T06:52:32+08:00"
             }
           ]
         },
@@ -386,39 +386,39 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "苹果 visionOS 27.4 开发者预览版 Beta 发布",
-              "brief": "苹果向开发者推送 visionOS 27.4 开发者预览版 Beta 更新，距离上次发版时间不久。文章由机器人发布，具体更新内容稍后补充。文中附 visionOS 27 发布历史：2026 年 9 月 15 日发布 visionOS 27.0 正式版，随后陆续推出 27.0.1、27.2 各测试版与正式版、27.2.1 修复版、27.3 多个 Beta 与 RC 版本，12 月 15 日发布 visionOS 27.3 正式版（24N311）。用户可通过开发者计划或 Beta 版软件计划升级体验。",
-              "source_url": "https://www.ithome.com/1/042/521.htm",
+              "title": "OpenAI 提议设立联邦 AI 监管机构，呼吁 AI 发展不能超过人类掌控能力",
+              "brief": "OpenAI CEO 奥尔特曼和总裁布罗克曼提议设立联邦 AI 监管机构，确保美国继续引领 AI 技术发展，二人预计将会见美国国会两党议员及政府官员。备忘录中写道，AI 的发展速度不能超过人类掌控 AI 的能力。新机构将重点关注最强大的 AI 系统，为 AI 能力设定上限，有权独立或委托外部专家开展检查，开发者须通过各阶段安全检查才能进入下一开发阶段，未达安全标准者可被叫停后续开发直至风险解决。奥尔特曼强调政府有必要采取行动，具体细节由联邦政府官员决定。",
+              "source_url": "https://www.ithome.com/1/042/531.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T02:15:39+08:00"
+              "published_at": "2026-12-16T07:12:42+08:00"
             },
             {
-              "title": "苹果 macOS 27.4 开发者预览版 Beta 发布",
-              "brief": "苹果面向开发者推送 macOS 27.4 开发者预览版 Beta 更新。公开测试版需注册 Apple Beta 版软件计划，开发预览版需登录注册苹果开发者计划，之后通过系统设置的软件更新进行升级。文章由机器人发布，具体更新内容稍后补充。文中附 macOS 27 发布历史：2026 年 9 月 15 日发布 27.0 正式版，此后陆续推出 27.0.1、27.2 各测试版与正式版、27.3 各 Beta 与 RC 版本，12 月 15 日发布 macOS 27.3 正式版（26C62）。",
-              "source_url": "https://www.ithome.com/1/042/520.htm",
+              "title": "谷歌发布 Gemini Decision 2 前沿决策模型：时延更低，定价不变",
+              "brief": "谷歌发布 Gemini Decision 2 决策模型，已在 Gemini for business 中开放公开预览。该模型在 Artificial Analysis Decision Index 基准测试中获得 79 分，并列第一名，端到端 API 延迟降至 120 至 170 毫秒。定价保持不变，每 100 万个输入 token 收费 0.10 美元，输出 token 完全免费。与逐字生成的传统模型不同，决策模型可在单次计算步骤中直接返回候选选项的概率分数。该模型在多步推理、长上下文评估、评分标准打分、多语言理解及多模态任务方面提升显著。YouTube 和 Google Shopping 团队已在内部使用相关 API。",
+              "source_url": "https://www.ithome.com/1/042/530.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T02:15:39+08:00"
+              "published_at": "2026-12-16T07:10:30+08:00"
             },
             {
-              "title": "苹果 iOS/iPadOS 27.4 开发者预览版 Beta 发布",
-              "brief": "苹果向开发者推送 iOS/iPadOS 27.4 开发者预览版 Beta 更新。公开测试版需注册 Apple Beta 版软件计划，开发预览版需登录注册苹果开发者计划，再通过设置中的软件更新升级。文章由机器人发布，具体更新内容稍后补充。文中附 iOS 27 发布历史：2026 年 9 月 15 日发布 iOS 27.0 正式版，此后陆续推出 27.0.1、27.2 各测试版与正式版、27.2.1 修复版、27.3 各 Beta 与 RC 版本，12 月 15 日发布 iOS 27.3 正式版（24C69）。",
-              "source_url": "https://www.ithome.com/1/042/519.htm",
+              "title": "苹果 iOS 27.4 开发者 Beta 更新：Safari 图像搜索、iPhone Duo 动态壁纸等",
+              "brief": "苹果推送 iOS 27.4 开发者预览版，Safari 智能搜索栏新增相机图标，点击可进入相机模式拍照搜索，也可上传照片或文件，用户可自行选择启用或禁用该功能。Siri AI 的富有表现力的语音功能新增澳大利亚、爱尔兰和南非三种本地化英语语音，支持变体增至五种，每种提供语速和表现力调节滑块，但该功能对硬件要求较高。iPhone Duo 的沙丘壁纸在自定义锁屏时新增动态选项。苹果还在 Apple Music 和 App Store 测试全新的 Search or Ask AI 搜索体验，支持按心情查找音乐、比较应用功能等。",
+              "source_url": "https://www.ithome.com/1/042/529.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T02:15:38+08:00"
+              "published_at": "2026-12-16T07:06:41+08:00"
             },
             {
-              "title": "苹果 watchOS 27.4 开发者预览版 Beta 发布",
-              "brief": "苹果面向开发者推送 watchOS 27.4 开发者预览版 Beta 更新。公开测试版需注册 Apple Beta 版软件计划，开发预览版需登录注册苹果开发者计划，之后通过设置中的软件更新进行升级。文章由机器人发布，具体更新内容稍后补充。文中附 watchOS 27 发布历史：2026 年 9 月 15 日发布 watchOS 27.0 正式版，此后陆续推出 27.0.1、27.2 各测试版与正式版、27.2.1 修复版、27.3 各 Beta 与 RC 版本，12 月 15 日发布 watchOS 27.3 正式版（24S310）。",
-              "source_url": "https://www.ithome.com/1/042/518.htm",
+              "title": "特努斯：决定接任苹果 CEO 前，我曾征求过我妻子意见",
+              "brief": "苹果新任 CEO 特努斯透露，在接受 CEO 职位前曾征求妻子意见，他表示这会给生活带来多方面影响，需要时间好好想想。特努斯在苹果工作 25 年，曾主持多款重要产品研发，一直是库克最有可能的继任者。他在科技行业关键时期、苹果奋力追赶 AI 技术的背景下，接掌市值 4.7 万亿美元的苹果。最终是妻子鼓励他接任，称他热爱苹果，一定要接下这份工作。报道称，艾格重返迪士尼 CEO、贝索斯创办亚马逊前，也都曾征求妻子的意见并获得支持。",
+              "source_url": "https://www.ithome.com/1/042/528.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T02:14:04+08:00"
+              "published_at": "2026-12-16T07:03:35+08:00"
             },
             {
-              "title": "漫威电影《复仇者联盟 5》今日上映：预售破 3 亿，口碑两极分化",
-              "brief": "《复仇者联盟 5》于12月16日上午9时起在内地公映，没有零点场，制式覆盖2D、3D、CINITY、IMAX、中国巨幕与杜比影院，中国内地是全球唯一可观看IMAX版本的市场，预售票房已破3亿元。首波社交媒体口碑解禁后评价两极分化：好评多聚焦小罗伯特·唐尼饰演的毁灭博士，认为其角色塑造出色、影片基调更黑暗；批评则集中在角色过多、背景交代冗长、粉丝服务过载等剧本问题。烂番茄评分预测约为61.5%，或成MCU评分最低影片之一。罗素兄弟表示争议在预料之内，不会因此改动《秘密战争》的剧本方向。",
-              "source_url": "https://www.ithome.com/1/042/514.htm",
+              "title": "谷歌 macOS 版 Gemini 应用向用户免费开放电脑操作功能",
+              "brief": "谷歌 macOS 版 Gemini 应用的电脑操作功能向免费用户开放公开预览，可帮用户从 PDF 中提取规格参数填写表单、批量编辑人像照片、查询价格并准备二手转售草稿列表等。该功能此前仅面向 AI Plus、Pro 和 Ultra 订阅用户，现在美国、印度、日本和韩国地区 18 岁以上个人账户用户可免费使用英文版。OpenAI 也在同日宣布 ChatGPT macOS 应用的 Skydive 电脑操作计划，声称可通过解读屏幕实时视频流执行桌面任务。此外，Gemini 应用还支持创建文件、编辑谷歌文档及连接苹果邮件、备忘录等应用。",
+              "source_url": "https://www.ithome.com/1/042/527.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T00:00:00+08:00"
+              "published_at": "2026-12-16T06:59:32+08:00"
             }
           ]
         },
@@ -426,39 +426,39 @@
           "name": "IGN",
           "articles": [
             {
-              "title": "七级炼狱主唱回应Slayer的Kerry King自曝否决了他不喜欢的《GTA6》电台乐队",
-              "brief": "《侠盗猎车手6》的电台内容引发热议，Slayer乐队吉他手Kerry King透露，他为游戏电台挑选音乐时，曾否决了一些自己不喜欢的乐队。这一言论曝光后，Avenged Sevenfold乐队主唱M. Shadows作出回应，就此事发表了看法。此次互动显示，摇滚和金属音乐人在为游戏电台选曲时拥有相当的话语权，也会根据个人品味进行筛选。该消息由IGN报道，进一步展现了游戏与音乐圈之间的紧密联系，引发玩家和乐迷的讨论。",
-              "source_url": "https://www.ign.com/articles/avenged-sevenfold-frontman-responds-after-slayers-kerry-king-reveals-he-vetoed-bands-he-didnt-like-for-gta-6-radio-station",
+              "title": "HBO《哈利·波特》剧集或将重现电影中最具争议的手法之一",
+              "brief": "据IGN报道，HBO正在制作的《哈利·波特》剧集可能会重复电影系列中一种最具争议性的拍摄手法。这一手法在当年曾引发观众的广泛讨论和批评，如今剧集版是否会沿用引发关注。由于原网页返回403错误无法访问，文章正文内容暂不可获取，具体细节尚待官方进一步公布或后续报道补充说明，读者可关注HBO方面关于该剧集的更多消息。",
+              "source_url": "https://www.ign.com/articles/hbos-harry-potter-series-could-repeat-one-of-the-films-most-controversial-gimmicks",
               "source_name": "IGN",
-              "published_at": "2026-12-16T03:42:01+08:00"
+              "published_at": "2026-12-16T05:54:30+08:00"
             },
             {
-              "title": "《流放之路2》玩家意识到要反复游玩漫长的剧情战役",
-              "brief": "据IGN报道，《流放之路2》的玩家逐渐意识到，游戏包含一段相当漫长的剧情战役，而在新赛季或新角色中，玩家需要反复体验这段内容。由于游戏采用赛季制玩法，每次开启新赛季都意味着从头开始推进剧情，这令部分玩家感到疲惫，并在社区中引发讨论。有玩家认为漫长的战役可以带来完整的故事体验和成长曲线，也有玩家希望游戏能提供跳过或加速战役的机制，以便更快进入终局内容。这一话题成为近期玩家关注的焦点。",
-              "source_url": "https://www.ign.com/articles/path-of-exile-2-players-are-realizing-theyll-have-to-play-a-long-campaign-over-and-over",
+              "title": "《魔兽世界》或助网球选手泰勒·弗里茨赢得重要赛事冠军",
+              "brief": "据IGN报道，职业网球选手泰勒·弗里茨在一项重大赛事中夺冠，而这背后可能与《魔兽世界》有关。报道称弗里茨是这款游戏的忠实玩家，游戏或许在心理调节和放松方面对他起到了帮助作用。由于原网页返回403错误无法访问，文章正文内容暂不可获取，他夺冠与游戏之间的具体关联细节尚不清楚，读者可关注后续报道了解更多信息。",
+              "source_url": "https://www.ign.com/articles/wow-forever-may-have-helped-tennis-player-taylor-fritz-win-a-huge-tournament",
               "source_name": "IGN",
-              "published_at": "2026-12-16T03:10:46+08:00"
+              "published_at": "2026-12-16T05:47:33+08:00"
             },
             {
-              "title": "光环开发史将被拍成讽刺喜剧电影，《战神》演员Ólafur Darri Ólafsson主演",
-              "brief": "据IGN报道，一部讲述《光环》系列开发历程的电影正在筹备中，该片将以讽刺喜剧的形式呈现。主演确定为曾出演《战神》电视剧集的冰岛演员Ólafur Darri Ólafsson。影片将聚焦《光环》诞生背后的故事，以喜剧视角讲述这款传奇射击游戏开发过程中的种种波折与趣事。这类以游戏开发为题材的影视作品近年逐渐增多，反映出游戏文化在主流影视领域的影响力不断扩大。该片具体上映时间及更多制作细节尚未公布，玩家和影迷都在期待后续消息。",
-              "source_url": "https://www.ign.com/articles/the-making-of-halo-gets-satirical-comedy-movie-starring-god-of-wars-lafur-darri-lafsson",
+              "title": "乐高漫威×星球大战跨界挑战开启粉丝投票，完整套装阵容公布",
+              "brief": "据IGN报道，乐高Ideas举办的漫威×星球大战跨界挑战赛现已开放粉丝投票阶段。此次挑战以“希望集结”为主题，将两大热门IP的粉丝创作作品汇聚一堂，官方公布了全部入围套装的完整阵容名单，粉丝可以为自己喜爱的作品投票支持。由于原网页返回403错误无法访问，具体的套装清单和投票规则细节暂不可获取，感兴趣的粉丝可前往乐高官方渠道查看详情。",
+              "source_url": "https://www.ign.com/articles/lego-ideas-marvel-x-star-wars-hope-assembles-crossover-challenge-now-open-for-fan-voting-set-lineup",
               "source_name": "IGN",
-              "published_at": "2026-12-16T02:42:55+08:00"
+              "published_at": "2026-12-16T05:22:16+08:00"
             },
             {
-              "title": "据报道HBO《哈利·波特》剧集仅第一季就耗资高达2亿美元",
-              "brief": "据IGN报道，HBO出品的《哈利·波特》剧集制作成本惊人，消息显示仅第一季的制作费用就高达约2亿美元。这一预算规模使其跻身最昂贵的电视剧集之列，反映出HBO对该系列的高度重视。剧集计划对原著小说进行全面重述，每季对应一部小说，预计制作周期长达十年。庞大的投入主要用于还原魔法世界的场景、特效以及大规模演员阵容。目前剧集仍在制作阶段，粉丝们对这部备受期待的作品寄予厚望，其最终呈现效果和市场表现值得关注。",
-              "source_url": "https://www.ign.com/articles/hbos-harry-potter-reportedly-cost-a-whopping-200-million-for-its-first-season-alone",
+              "title": "曼尼·L·佩雷斯获TGA奖项，粉丝深挖其过往出演角色",
+              "brief": "据IGN报道，演员曼尼·L·佩雷斯在游戏大奖上获奖后，引发粉丝们对她过往演艺经历的浓厚兴趣，纷纷深入挖掘她曾经参与配音和出演的各类角色。这一获奖让更多玩家认识到了这位演员，也让她的早期作品重新受到关注。由于原网页返回403错误无法访问，文章正文内容暂不可获取，她过往角色的具体名单和获奖详情有待后续报道补充。",
+              "source_url": "https://www.ign.com/articles/manni-l-perezs-game-awards-win-has-fans-going-down-the-rabbit-hole-of-her-past-roles",
               "source_name": "IGN",
-              "published_at": "2026-12-16T02:32:04+08:00"
+              "published_at": "2026-12-16T05:13:25+08:00"
             },
             {
-              "title": "《全面战争：战锤40K》艾达灵族阵营公布内容全汇总",
-              "brief": "IGN对《全面战争：战锤40K》中艾达灵族阵营的官方公布内容进行了完整汇总。作为游戏新增的可玩阵营，艾达灵族拥有独特的兵种单位、传奇领主以及专属的战役机制。公布内容涵盖阵营预览视频、单位展示以及设计师对玩法思路的介绍。艾达灵族以高度机动和精准打击为特色，玩家可利用其灵活的战术风格在战场上快速穿梭。该阵营的加入进一步扩充了游戏的种族阵容，为玩家提供了全新的战役体验。本文整理了此次阵营公布中呈现的全部要点信息。",
-              "source_url": "https://www.ign.com/articles/everything-we-saw-in-the-total-war-warhammer-40000-aeldari-faction-reveal",
+              "title": "AI模组修复《上古卷轴4：湮灭复刻版》PC性能问题，贝塞斯达为何没做到",
+              "brief": "据IGN报道，一个由AI技术制作的模组成功修复了《上古卷轴4：湮灭复刻版》在PC平台上的性能问题，显著改善了游戏的运行表现。这一成果引发了玩家的讨论：为什么贝塞斯达官方没有解决这些问题？由于原网页返回403错误无法访问，文章正文内容暂不可获取，该模组的具体技术原理以及官方后续是否会改进性能优化，仍有待进一步报道和确认。",
+              "source_url": "https://www.ign.com/articles/an-ai-mod-fixed-oblivion-remastereds-pc-performance-why-didnt-bethesda",
               "source_name": "IGN",
-              "published_at": "2026-12-16T01:31:35+08:00"
+              "published_at": "2026-12-16T04:20:58+08:00"
             }
           ]
         }
