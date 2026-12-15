@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated_at": "2026-12-15T17:22:12.411773+08:00",
+  "generated_at": "2026-12-15T19:21:39.130448+08:00",
   "sections": [
     {
       "category": "主要",
@@ -49,6 +49,13 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "Apple @ Work：Tusker 的 Kush Patel 谈为何 IT 团队用 Mac 搭建 AI 集群",
+              "brief": "在 Apple @ Work 节目中，Tusker 首席创新官 Kush Patel 分享了 IT 团队为何选择用 Mac 搭建 AI 集群，而不是等待 GPU 服务器和云端 AI 容量。他讨论了企业如何判断是否真的需要专用 AI 基础设施、什么情况下本地 AI 比云方案更合适，以及 Mac 集群的能力边界在哪里。节目由 Mosyle 赞助，该公司为超过 45,000 家组织提供 Apple 设备的部署、管理与保护方案。听众可通过 Apple Podcasts、Spotify 等平台收听本期节目。",
+              "source_url": "https://9to5mac.com/2026/12/15/tuskers-kush-patel-on-why-it-teams-are-building-ai-clusters-out-of-macs/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-15T19:00:00+08:00"
+            },
+            {
               "title": "欧盟制裁执行过度？苹果误伤已离开俄罗斯多年的开发者",
               "brief": "据Ars Technica报道，欧盟此前禁止与俄罗斯和白俄罗斯境内加密货币相关实体进行交易，苹果为遵守制裁，封禁了被认为与两国有关联且涉足加密货币业务的开发者账号。然而执法范围过宽，不仅波及俄白本土开发者，还殃及多年前已移居他国并获得永久居留权的开发者。尽管苹果宣称可通过14天合规审查快速纠错，但至少三名开发者表示，提交的实际居留证明文件根本无法得到审查。苹果未详细说明封禁原因，开发者还失去电话支持，有的数月未获有效回复。一名位于阿根廷的开发者在69天无人回应后抱怨“没有人会理会”，另一名在印尼的开发者则陷入“无限升级”的支持流程循环。",
               "source_url": "https://9to5mac.com/2026/12/14/report-apples-enforcement-of-eu-sanctions-hits-developers-who-left-russia-years-ago/",
@@ -75,13 +82,6 @@
               "source_url": "https://9to5mac.com/2026/12/14/daily-december-14-2026/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-15T08:28:43+08:00"
-            },
-            {
-              "title": "Apple TV 宣布伊德里斯·艾尔巴主演并执导的新心理惊悚片",
-              "brief": "Apple TV 宣布与伊德里斯·艾尔巴再度合作推出心理惊悚片《Bola》，艾尔巴将担任主演、导演兼制片人。双方于 2020 年签署优先合作协议，此前曾合作出热门剧集《劫机七小时》，该剧今年早些时候已回归第二季。《Bola》改编自尼尔·拉布特的戏剧《This Is How It Goes》，将于 2027 年 2 月 19 日在美国部分影院上映，2 月 26 日登陆 Apple TV 并在英国部分影院上映。剧情讲述出身富贵的博拉为平静家庭生活放弃部分自我，丈夫科迪拼命守护这份安逸，而神秘老同学费米突然归来并进入他们的生活，埋藏的情感复苏，婚姻平衡被打破，一场涉及秘密的危险游戏就此展开，威胁着这个看似完美的家庭。",
-              "source_url": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-15T06:49:57+08:00"
             }
           ]
         },
@@ -169,45 +169,52 @@
           "name": "Android Authority",
           "articles": [
             {
-              "title": "摩托罗拉传闻中的摄像头耳机或命名为“Vision Buds Pro”",
-              "brief": "摩托罗拉正在研发一款内置摄像头的耳机，最新消息显示其可能被命名为“Vision Buds Pro”。目前尚不清楚这款耳机的具体功能和发布时间，但预计会在 CES 2027 上亮相。同场展会中，摩托罗拉还将展示其首款宽幅折叠屏手机 Razr Flex 2027。若消息属实，Vision Buds Pro 将成为少数配备摄像头的耳机产品之一，具体配置和上市计划仍有待官方确认，感兴趣的用户可关注后续报道。",
-              "source_url": "https://www.androidauthority.com/motorola-vision-buds-pro-earbuds-camera-3746555/",
+              "title": "Google Play 图书与有声书或将新增专注模式及全新进度显示选项",
+              "brief": "根据APK拆解，Google Play图书与有声书应用可能很快推出专注模式。该模式可通过电子书内右上角三点按钮进入，也可能出现在应用常规设置中作为专属选项。专注模式包含阅读模式和收听模式两种，前者在阅读电子书时暂停通知，后者在收听时暂停通知，两者各有独立开关。来电和闹钟相关的通知仍会显示，确保用户不错过重要提醒。专注模式预计将与安卓的勿扰模式或类似模式同步，开启时设备端勿扰模式也会被激活，因此应用需要获得更改勿扰设置的权限。此外，谷歌还在设置中的电子书阅读选项下准备三种进度显示方式：本章剩余页数、页码加已读百分比，或不显示，信息将出现在页面底部。具体发布时间尚不清楚。",
+              "source_url": "https://www.androidauthority.com/google-play-books-focus-mode-3746603/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-15T17:03:02+08:00"
+              "published_at": "2026-12-15T19:16:02+08:00"
             },
             {
-              "title": "Thread 组织下一代网状网络标准采用 sub-GHz 频段面向室内密集环境",
-              "brief": "Thread 组织推出了代号为 Tweed 的下一代网状网络标准，采用 sub-GHz 频段，适用于设备密集的室内环境。由于该频段的特性，新标准预计主要部署在工厂自动化等工业场景，而非普通家庭照明控制。这一工业导向虽限制了当前应用范围，但优势在于不会割裂 Thread 硬件支持，现有 Thread 智能家居设备可继续与现有网状网络兼容使用。若未来成员企业决定将 Thread 本身扩展至 sub-GHz 频段，也可以借助 Tweed 积累的经验。",
-              "source_url": "https://www.androidauthority.com/tweed-by-thread-group-3746380/",
+              "title": "T-Mobile 免费赠送节日主题袜子，快来看看如何领取",
+              "brief": "T-Mobile在十二月推出免费节日袜子赠送活动，为用户带来冬日暖意。此次活动面向T-Mobile用户，感兴趣的人可以按照官方指引参与领取。文章同时附带了读者调查，询问用户是否愿意转向SpaceX的星链移动服务。据报道，SpaceX正与至少一家主要网络基础设施提供商洽谈，计划让星链移动成为美国第四大运营商。调查选项包括毫不犹豫会切换、取决于价格、取决于覆盖范围以及不会切换等。目前已有超过1800人参与投票。这篇新闻属于T-Mobile相关报道，读者还可在评论区分享自己的看法，或查看其他读者对是否考虑摩托罗拉旗舰手机等话题的意见和讨论。",
+              "source_url": "https://www.androidauthority.com/t-mobile-free-socks-3746641/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-15T17:00:04+08:00"
+              "published_at": "2026-12-15T18:47:30+08:00"
             },
             {
-              "title": "爆料称三星 4.99 美元 Galaxy AI Premium 订阅计划或被搁置",
-              "brief": "据爆料，三星此前测试的每月 4.99 美元 Galaxy AI Premium 订阅计划可能已被搁置。该订阅原本可解锁 Now Brief 中的额外自定义卡片，但相关迹象显示计划生变。另有消息称，三星浏览器近期更新移除了指向 AI Plan 应用的直接链接，被视为计划搁置的进一步证据。不过这并不代表计划已取消，可能只是漏洞，或三星打算在 Galaxy S27 系列发布时一同公布。One UI 9.5 Beta 1 的拆解显示，Gen Video 积分等多项疑似 Premium 相关功能被 Galaxy S27 的 AI 版本限制锁定，三星仍可能在旗舰发布前恢复这些限制。",
-              "source_url": "https://www.androidauthority.com/samsung-galaxy-ai-premium-plan-on-hold-leak-3746551/",
+              "title": "将 Galaxy Watch 连接 Google Health：体验后发现并不值得折腾",
+              "brief": "Google Health是谷歌的健康平台，其AI健康教练属于Google Health Premium，在部分国家也包含在Google AI Pro和Ultra订阅中。该应用可从多个数据源汇总信息，甚至能接入医疗机构数据，具体取决于提供商是否支持集成。作者所在地区谷歌不出售Pixel或Fitbit设备，但仍想测试Google Health与其他穿戴设备的兼容性。首次设置时，应用会提示连接Pixel或Fitbit穿戴设备、体脂秤或用手机记录步数，容易让人以为不支持其他设备，实际上并非如此。虽然Google Health直接兼容Fitbit和Pixel穿戴设备，但可通过安卓的Health Connect连接其他设备，兼容Samsung Health、Garmin Connect、小米运动健康、Oura等应用。作者在设置时选择暂不添加设备，之后通过主页设置清单中的连接应用选项完成了Galaxy Watch的接入。",
+              "source_url": "https://www.androidauthority.com/using-google-health-with-samsung-galaxy-watch-3742195/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-15T16:58:11+08:00"
+              "published_at": "2026-12-15T18:30:23+08:00"
             },
             {
-              "title": "配备可拆卸电池的三星 Galaxy Tab Active 6 美国上市临近",
-              "brief": "三星 Galaxy Tab Active 6 平板电脑已通过美国 FCC 认证，距其美国上市又近一步。FCC 文件显示该平板支持 Wi-Fi 7，相比 Tab Active 5 的 Wi-Fi 6 有所升级，但认证信息未确认 USB-C 充电速度。此外，韩国安全认证机构 Safety Korea 的备案首次展示了真机外观：三星延续了较厚的边框、圆角设计，并在屏幕下方保留三枚实体导航按键。此前爆料指出，该平板将有 Wi-Fi 和 5G 版本，支持 S Pen，前后摄像头维持 1300 万和 500 万像素不变。三星计划于 2027 年初推出，价格、电池容量和芯片信息尚未公布。",
-              "source_url": "https://www.androidauthority.com/galaxy-tab-active-6-fcc-certification-3746547/",
+              "title": "Motorola Razr Fold 的 Android 17 更新已在美国开始推送",
+              "brief": "摩托罗拉Razr Fold的Android 17更新现已在美国推出。此次更新引入可堆叠小组件，帮助用户在不放弃常用小组件的情况下收回主屏幕空间，还支持主题化应用图标，并可在经典布局下隐藏快速设置磁贴标签。通知系统也大幅改进：实时更新可在不刷屏的情况下提供实时信息，通知摘要可浓缩冗长的消息对话，机器学习还能将个人消息与次要提醒分开。此外，用户可以调低HDR亮度或完全禁用HDR增强，在夜间刷Instagram或浏览照片时尤其实用。美国用户可前往设置的系统更新页面检查更新。摩托罗拉承诺为该机提供软件支持至2033年3月，希望未来的安卓大版本更新能更快在全球其他地区推送。",
+              "source_url": "https://www.androidauthority.com/motorola-razr-fold-android-17-update-us-3746598/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-15T16:53:40+08:00"
+              "published_at": "2026-12-15T18:01:02+08:00"
             },
             {
-              "title": "Facer Imagine 可通过 AI 在 Wear OS、watchOS、RTOS 甚至 Tizen 上生成表盘",
-              "brief": "表盘平台 Facer 推出 AI 功能 Facer Imagine，用户输入文字描述即可生成自定义表盘，并能结合天气和健身数据，还可通过后续提示继续微调效果。除 AI 生成外，用户也可在桌面版 Facer Creator 中手动调整生成的表盘的各个图层和动画，或先在手机上开始设计再转到桌面端完成。该功能支持 Apple Watch、Wear OS、Tizen 和 RTOS 手表，现已登陆 Android、iPhone 和 Facer Creator，限时向所有 Facer 用户免费开放。公司还宣布 Facer 将支持 Garmin 智能手表，Garmin 用户可使用其表盘库和 AI 创建功能，具体上线时间和支持机型尚未公布，用户可加入等候名单。",
-              "source_url": "https://www.androidauthority.com/facer-imagine-ai-custom-watch-faces-3746517/",
+              "title": "什么是后量子密码学？它对你的安全、手机和账户意味着什么",
+              "brief": "这篇文章解释了后量子密码学的基本概念及其对个人安全的影响。密码学的核心在于两个要素：将数据转换为他人无法读取的看似随机格式的加密算法，以及用于加密和解密信息的密钥。密钥如同锁的钥匙，必须妥善保管。密码算法种类繁多，在安全性、计算速度和数据大小上各有优劣；密钥也有不同长度，需要在速度与强度之间权衡。传统密码学目前尚未被破解：银行卡信息、消息等敏感数据通常由AES-256等强对称加密保护，对已知的实际攻击仍然极其安全。密码的存储方式略有不同，一般以加盐的加密哈希形式保存而非AES加密。问题在于量子计算机可能威胁现有的加密体系，因此需要提前了解并准备向后量子密码学的过渡。",
+              "source_url": "https://www.androidauthority.com/post-quantum-cryptography-security-explained-3743083/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-15T15:51:09+08:00"
+              "published_at": "2026-12-15T18:00:35+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "《星际迷航》掌门人亚历克斯·库茨曼正式卸任",
+              "brief": "据报道，负责《星际迷航》系列近整个流媒体时代的制作人亚历克斯·库茨曼正式卸任。他曾是2009年《星际迷航》及《暗黑无界》的联合编剧，自《发现号》之后担任系列总负责人，对过去十年所有真人剧集拥有最终决定权，并参与打造《发现号》《皮卡德》《奇异新世界》等作品。其离开早有迹象：派拉蒙已陆续砍掉或缩减其多个项目，包括《星际舰队学院》首季后即被取消，以及《奇异新世界》获缩短的第五季。另有消息称，天空之舞收购后，新领导层计划在HBO重启全新《星际迷航》剧集，欲将其打造为高端品质剧。",
+              "source_url": "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-15T17:47:05+08:00"
+            },
             {
               "title": "苹果 Siri AI 现已登陆 HomePod mini 2",
               "brief": "苹果最新软件更新为 HomePod mini 2 智能音箱带来 Siri AI 功能，该功能自10月产品发布时即已公布。用户需先通过家庭应用将 HomePod mini 2 升级至 HomePod Software 27.3，同时因音箱依赖连接的 iPhone 或 iPad 处理 Siri 查询，还须先升级至 iOS 27.3 或 iPadOS 27.3。安装后在家庭应用中选择 HomePod，进入设置并开启 Siri AI 即可。为让该基于 Apple Intelligence 的助手提供含个人上下文的回答，HomePod mini 2 须与所连接设备登录同一 Apple 账户，从而访问信息、邮件、照片、日历和备忘录中的数据，例如查询收件箱中的航班号或日历中的重要会议日期。此外，Siri AI 可回答各类问题、发现新音乐和播客，还支持一句话同时控制多个智能家居配件。",
@@ -235,13 +242,6 @@
               "source_url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
               "source_name": "Engadget",
               "published_at": "2026-12-15T08:30:00+08:00"
-            },
-            {
-              "title": "什么样的充电宝参数才算够好",
-              "brief": "选购充电宝时，大容量固然重要，但充电能力和速度更为关键。多数用户在外出时希望尽快完成充电，因此USB-C接口和Power Delivery快充协议是两个核心特性，尤其对支持快充的新款手机而言。笔记本电脑通常需要45W至100W的输出功率，游戏本或高性能本要求更高，此时容量和功率更为重要。无线充电虽方便，但Qi2和MagSafe充电宝的功率一般只有15W至25W，且需保持对位，不适合快速补电。此外，部分产品配备数字显示屏、内置充电线或支持多设备同时快充。选购时还应注意知名实验室的安全认证标识，而非只看毫安时数值和评分。",
-              "source_url": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-15T08:00:00+08:00"
             }
           ]
         },
@@ -294,6 +294,13 @@
           "name": "Solidot",
           "articles": [
             {
+              "title": "针对微软 IIS 漏洞的攻击在扩大",
+              "brief": "微软上周的例行安全更新修复了高危漏洞 CVE-2026-142748 aka NemesIIS，该漏洞的风险评分为 9.8/10 分。在发布补丁数小时内，众多黑客组织就在 AI 工具帮助下对尚未及时打上补丁的 IIS 服务器展开攻击。安全公司 ESET 周一报告称发现了一种蠕虫病毒，其设计目的旨在对互联网进行详尽扫描，搜寻存在 NemesIIS 漏洞的服务器，在发现后对其发动攻击。受攻击影响的美国政府机构包括 NASA、能源部、专利局、国家公园管理局，以及橡树岭国家实验室和内华达国家安全基地等政府相关实体。任何安装了 IIS 的 Windows 服务器管理员都应确保服务器已安装所有补丁，检查日志以确认服务器是否已被入侵。",
+              "source_url": "https://www.solidot.org/story?sid=86170",
+              "source_name": "Solidot",
+              "published_at": "2026-12-15T17:02:26+08:00"
+            },
+            {
               "title": "AI 如何影响哈佛的 Math 55 课",
               "brief": "Math 55 是哈佛面向大一学生的数学选修课，以难度极高和进度极快著称，比尔盖茨曾选修并拿到 B+。今年选修这门课的学生正处于特殊时刻：他们读初中时 AI 算术还不如小学生，读高中时 AI 已能在国际数学奥赛中获得金牌，进入大学时 AI 已能解决一系列长期困扰人类的数学难题。随着 AI 前沿实验室在数学上投入数亿美元，数学成为衡量 AI 进步最直观的标尺。哈佛数学教授 Lauren Williams 认为，仅因 AI 解决了一些猜想就断言数学已死太荒诞，还有无数猜想等待提出。今年 Math 55 注册人数达 70 人创历史新高，约三分之一为女性。课程禁止学生用 AI 完成作业，但可将其作为理解内容的辅助工具，教授改为口试或线下笔试。",
               "source_url": "https://www.solidot.org/story?sid=86169",
@@ -320,13 +327,6 @@
               "source_url": "https://www.solidot.org/story?sid=86165",
               "source_name": "Solidot",
               "published_at": "2026-12-14T23:23:19+08:00"
-            },
-            {
-              "title": "科学家培育大肠杆菌6万代",
-              "brief": "研究人员受长期进化实验LTEE启发，开展了一项新实验，通过机器连续供应生长培养基，让大肠杆菌永久保持指数生长状态。实验连续运行两年，细菌分裂约6万次，而LTEE用了25年才达到这一数字。经过6万代后，大肠杆菌每16.7分钟就能翻一番，而实验开始时需要19分钟，细胞也长得更大，但复制基因组的速度反而变慢了。5个独立种群出现了相似突变，最常突变的基因fhuA提供了对噬菌体Φ80的抗性，表明进化可在相同条件下反复得出相似的遗传解决方案。",
-              "source_url": "https://www.solidot.org/story?sid=86164",
-              "source_name": "Solidot",
-              "published_at": "2026-12-14T23:06:35+08:00"
             }
           ]
         },
@@ -360,6 +360,13 @@
           "name": "cnBeta",
           "articles": [
             {
+              "title": "AirPods Max 发布六周年：外观设计基本未变 苹果仍延续初代思路",
+              "brief": "AirPods Max 于六年前发布，定价549美元，是苹果首次进军高端头戴式耳机市场，上市之初供不应求。耳机采用H1芯片、铝金属耳罩和织物头梁，但随后暴露出冷凝水、闲置耗电、头梁松弛及缺乏电源按键等问题。2024年9月苹果将接口换成USB-C并推出新配色，2025年4月固件更新加入无损音频。今年3月发布的AirPods Max 2搭载H2芯片，降噪提升最多1.5倍，并新增高动态范围放大器，但重量仍为386.2克，续航与价格不变，机身偏重、头梁耐用性和携带保护等批评基本未解决。分析师郭明錤曾预测更轻型号将于2027年量产。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590894.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-15T17:57:13+08:00"
+            },
+            {
               "title": "韦氏词典年度词汇agency：机器也具有自主能动性",
               "brief": "梅里亚姆-韦伯斯特词典公布2026年度词汇为agency（自主能动性），指出这已不再是人类独有的特质，机器同样具备。特约编辑彼得·索科洛夫斯基表示，当前正处于一种文化不安的时代，这个词既捕捉到全新的焦虑，也承载着新的决心。词典方希望选出一个既能体现AI产业蓬勃发展现状，又反映人们思考这项技术应扮演什么角色的词汇。今年用户高频检索的alignment（对齐）、human-made（人造）等词也围绕相近主题。其他高关注度词汇还包括Odyssey、trillionaire（万亿富翁）、rebuke（谴责）和maxxing等。",
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1590892.htm",
@@ -386,13 +393,6 @@
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1590886.htm",
               "source_name": "cnBeta",
               "published_at": "2026-12-15T16:32:20+08:00"
-            },
-            {
-              "title": "海光发布深算四号高端GPU 官宣AI计算性能大幅提升",
-              "brief": "海光信息发布深算四号高端GPU。该产品采用高性能多芯粒架构，通过计算、显存与芯粒互连的协同设计突破单芯粒性能与容量限制，并引入金刚石均热层及复合材料散热片提升散热能力。深算四号延续FP16及FP8原生支持，新增MXFP4和NVFP4计算能力，整体AI计算性能大幅提升；搭载288GB大容量显存，带宽达7.2TB/s。产品面向大模型训练、高通量推理及多智能体协作，覆盖智能终端、AI服务器及超节点场景，形成标准加速卡、风冷及液冷模组系列。大会同时发布高速互连交换芯片HySwitch 2.0。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1590884.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-15T16:31:51+08:00"
             }
           ]
         },
@@ -400,39 +400,39 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "苹果 iCloud+ 在港澳台加量不加价：新增 Apple TV 及精选音乐服务，Arcade 首次登陆香港",
-              "brief": "苹果宣布在香港、澳门、台湾及新加坡、马来西亚等地区的 iCloud+ 订阅服务中新增 Apple TV、Apple Arcade 和 Apple Music Select 服务，用户无需额外付费。其中 Apple Arcade 首次登陆香港，提供超过 200 款游戏，包括《Football Manager 27 Touch》《NBA 2K27 Arcade Edition》等，并支持无广告、无内购及离线游玩。Apple TV 方面用户可观看《F1》《人生切割术》等原创内容。Apple Music Select 则是无广告精选电台服务。价格方面，香港基础套餐 50GB 每月 8 港元，最多可与五位家庭成员共享。调整后香港用户无法再单独订阅 Apple TV 或 Apple Arcade，原有独立订阅将被取消并转入 iCloud+，游戏进度予以保留。",
-              "source_url": "https://www.ithome.com/1/042/245.htm",
+              "title": "消息称追觅因拖欠合作款将被停用飞书账号，坏账规模或超百万元",
+              "brief": "据报道，追觅因拖欠合作款将被停用飞书账号，飞书商业专业版官网标价为80元每人每月。追觅约七千人的参保规模属于典型大客户，年框谈判通常有折扣，按折后有效单价50至65元每人每月估算，其飞书年费合理区间约在250万至440万元。截至发稿，飞书方面未回应。此前追觅旗下多家公司在11月下旬至12月初新增股权冻结记录，公司回应称系诉讼中的财产保全措施，属正常司法程序，不影响日常经营。追觅以扫地机起家，2025年营收超400亿元，净利润达30亿元。",
+              "source_url": "https://www.ithome.com/1/042/436.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T17:14:05+08:00"
+              "published_at": "2026-12-15T19:16:41+08:00"
             },
             {
-              "title": "珂芝推出 GT75HE 单模磁轴全铝键盘：8KHz 回报率，649 元",
-              "brief": "珂芝推出 GT75HE 单模磁轴全铝键盘，售价 649 元。该键盘采用铝合金材质结合 25um 双层闪粉喷涂工艺，提供梦幻蓝、动力银、锻碳黑金及冰莓粉四种配色，搭配原厂高度 PC 材质五面全锻碳纹透光键帽，机身左侧设有办公与电竞模式拨动开关。结构上采用 PCB 硅胶粒 Gasket 结构和铝合金定位板，搭载环诺星瞳磁轴，采用 POM 轴心、定制磁块与 20mm 加长弹簧，总行程 3.55±0.2mm，初始触发压力 33±8gf，寿命约 1 亿次。官方称其配备自研天枢方案、960MHz 主控芯片与车规级霍尔传感器，支持 4800kHz 通道扫描率，按键延迟低至 0.08ms。",
-              "source_url": "https://www.ithome.com/1/042/240.htm",
+              "title": "影石Luna系列云台相机调价：Luna Ultra涨200元，Luna Pro涨170元",
+              "brief": "影石Insta360 Luna系列云台相机于12月15日起上调价格，其中Luna Ultra售价上调200元至4199元，Luna Pro由3399元起调整为3569元起，上调170元。上月底多家影石经销商曾发文预告此次涨价，原因是受半导体、存储等关键零部件价格及供应链综合成本抬升影响。作为参考，大疆上月也调整了Osmo Pocket 4P、Osmo Pocket 4等云台相机产品的价格，部分产品涨幅达到560元。",
+              "source_url": "https://www.ithome.com/1/042/419.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T17:12:42+08:00"
+              "published_at": "2026-12-15T19:10:26+08:00"
             },
             {
-              "title": "华为 Pura X View 销量破 138 万台：周增超十万",
-              "brief": "最新数据显示，华为 Pura X View 阔直板手机销量已突破 138 万台，目前仍保持周销超十万台的势头。博主 @数码闲聊站曾在 10 月透露，该机为今年势头最猛的国产旗舰，实销均价约 7000 元，其中约 30% 用户来自苹果。该机于 9 月 9 日开启首销，搭载麒麟 9030S 处理器，售价 5999 元起。其核心亮点是 16:9.5 比例的 6.39 英寸屏幕，分辨率为 2232×1320，四等边黑边宽度均为 1.05mm，屏占比达 96.1%。截至 11 月 29 日，该机出货量已突破 150 万台。",
-              "source_url": "https://www.ithome.com/1/042/239.htm",
+              "title": "Debian 14「Forky」明年3月15日启动初始冻结，计划2027下半年发布",
+              "brief": "Debian开发者公布Debian 14「Forky」的时间表，表示将在一定程度上沿用Debian 13「Trixie」的开发时间表，希望这次能够更早发布，并呼吁开发者共同推进相关工作。根据安排，Debian 14的初始冻结和工具链冻结定于2027年3月15日启动，软冻结定于4月15日启动；针对关键软件包及缺少autopkgtest自动化测试覆盖的软件包，硬冻结将于5月15日开始；完整冻结的具体日期尚未公布。冻结阶段主要用于限制软件包版本和功能变更，逐步将开发重点转向缺陷修复、稳定性改进及发布准备。",
+              "source_url": "https://www.ithome.com/1/042/407.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T17:12:18+08:00"
+              "published_at": "2026-12-15T19:05:23+08:00"
             },
             {
-              "title": "百度萝卜快跑在迪拜增时扩区，运营范围达 200 平方公里",
-              "brief": "百度萝卜快跑无人驾驶出行服务在迪拜市场增时扩区，运营范围达到 200 平方公里，是目前迪拜覆盖面积最大、服务时间最长、车队规模最大的出行服务平台。当地居民和游客可通过 Apollo Go 平台直接呼叫无人驾驶服务。目前萝卜快跑已串联迪拜商务办公区、中高端居住区与大型商圈，覆盖早晚高峰及夜间时段。鉴于晚间至深夜是迪拜餐饮、休闲与聚会的重要时段，本次运营时间延长至 23 点，以更好满足当地夜间出行需求。近两年来萝卜快跑持续加大出海布局，除迪拜外，已在英国伦敦、瑞士核心区域开启公开道路测试。",
-              "source_url": "https://www.ithome.com/1/042/215.htm",
+              "title": "消息称华为Pura 90系列手机销量突破200万台",
+              "brief": "最新爆料显示，截至2026年第29周（7月13日至7月19日），华为Pura 90系列手机销量突破200万台。此前该系列于2026年第8周销量破100万台，从数据看，Pura 90系列用时约20周达成了第二个百万台销量。该系列中Pura 90 Pro/Pro Max于4月29日开售，首发麒麟9030S处理器，售价5499元起；Pura 90于5月9日开售，搭载麒麟9010S处理器，售价4699元起；10月新增的Plus机型首发麒麟9025芯片，配备5000万像素一英寸主摄和5700mAh电池，焕新优惠价5199元起。",
+              "source_url": "https://www.ithome.com/1/042/402.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T16:59:32+08:00"
+              "published_at": "2026-12-15T19:04:19+08:00"
             },
             {
-              "title": "小米推出米家冰箱巨能装 Pro 513L 法式：3499 元",
-              "brief": "小米推出米家冰箱巨能装 Pro 513L 法式冰箱，售价 3499 元。这款冰箱采用双系统设计，带有 2 个蒸发器和 2 个风机，可减少食材串味，高效锁鲜。配备离子全域净化系统，除菌率可达 99.999%。冷冻层配备双层直开大抽屉，上层最宽可达 65cm，可轻松存储战斧牛排、大羊腿等食材。机身薄至 60mm，容量达 513L，方便安装。保湿抽屉内置生态保湿膜，支持 -1°C~5°C 可调变温，为不同食材提供专属温度锁鲜。该冰箱还支持小米澎湃智联、接入米家 App，并支持 OTA 在线升级。",
-              "source_url": "https://www.ithome.com/1/042/214.htm",
+              "title": "郭明錤：OpenAI首款消费级AI硬件2027年Q2量产，全年出货600-700万台",
+              "brief": "分析师郭明錤预测，OpenAI首款消费级AI硬件将于2027年第二季度量产，2027年全年出货量约600万至700万台。他认为这款设备可能成为OpenAI在IPO叙事中区别于Anthropic和SpaceX的关键差异化因素，消费级AI硬件有望成为OpenAI展示业务布局和竞争优势的重要组成部分。此前郭明錤曾于2026年5月披露，OpenAI正推进首款AI Agent手机项目，目标最快2027年上半年量产，预计2027年和2028年合计出货约3000万部。该硬件由前苹果设计师Jony Ive参与打造，立讯精密等中国厂商深度参与。",
+              "source_url": "https://www.ithome.com/1/042/393.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-15T16:58:58+08:00"
+              "published_at": "2026-12-15T18:54:57+08:00"
             }
           ]
         },
