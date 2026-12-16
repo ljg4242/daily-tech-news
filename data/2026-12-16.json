@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T19:22:10.432161+08:00",
+  "generated_at": "2026-12-16T21:22:47.864577+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "苹果为旧款 Mac 修复超过 200 个安全漏洞",
+              "brief": "苹果本周发布了 macOS Tahoe 26.7.4 和 macOS Sequoia 15.8.4 更新，包含针对超过 200 个安全漏洞的修复。这两个更新与 macOS Golden Gate 27.3 一同在周一推出。根据苹果安全支持文档中列出的 CVE 编号，macOS Tahoe 26.7.4 修复了 205 个漏洞，macOS Sequoia 15.8.4 修复了 211 个，其中 190 个为两者共有。修复内容涵盖一个可能让应用获取 root 权限的 AirPlay 漏洞，以及一个可能向未授权应用泄露用户位置的 Wi-Fi 问题。苹果未表示这些漏洞已被积极利用。由于新款系统已不再支持 Intel 处理器，此次更新对 Intel Mac 用户尤为重要。苹果同日还为旧系统发布了 Safari 27.3，iOS 26.7.4 和 iPadOS 26.7.4 则修复了 97 个漏洞。",
+              "source_url": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-16T20:08:35+08:00"
+            },
             {
               "title": "AirPods Max 3：我们目前所知的一切",
               "brief": "苹果下一代头戴式耳机 AirPods Max 3 最早可能于明年发布。今年的 AirPods Max 2 主要升级为 N2 芯片、改进的主动降噪、新放大器、自适应音频、对话感知和实时翻译功能。分析师郭明錤此前预测，更轻的新款 AirPods Max 将于 2027 年进入量产，但未说明减重幅度和材料。目前各代 AirPods Max 重量均约 386 克，若 2027 年推出新机，2020 年 12 月的设计将沿用六到七年。此外，智能保护壳和触控操作、更模块化的设计也可能是改进方向。",
@@ -35,19 +42,26 @@
               "source_url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
               "source_name": "MacRumors",
               "published_at": "2026-12-16T08:04:58+08:00"
-            },
-            {
-              "title": "苹果为妙控键盘、鼠标和触控板发布新固件",
-              "brief": "苹果日前为多款Mac妙控配件发布了新固件，包括妙控鼠标、妙控键盘和妙控触控板。此次更新涵盖USB-C版妙控鼠标、USB-C版妙控触控板、USB-C版妙控键盘、第二代妙控键盘、多款带触控ID的妙控键盘等型号，大多数配件更新后固件版本号相同。代码显示，触控ID键盘可能获得了指纹处理和加密验证等方面的改进。新固件会在配件与运行macOS、iOS、iPadOS或tvOS的设备配对时自动安装，用户无法手动安装固件更新。",
-              "source_url": "https://www.macrumors.com/2026/12/15/magic-accessories-new-firmware/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-16T06:21:27+08:00"
             }
           ]
         },
         {
           "name": "9to5Mac",
           "articles": [
+            {
+              "title": "AI 模型可借助 MacBook 摄像头通过拇指动作推算 iPhone 密码",
+              "brief": "测试显示，名为 GPT-6.3 Astra 的 AI 模型在观看 MacBook 摄像头拍摄的视频后，即使手机屏幕完全被遮挡，也能通过观察用户拇指的动作位置推算密码。在五段视频中，有四段该模型在 10 次尝试内猜出正确密码。相比之下，Gemini 4 Neon 仅在一段视频中达到该标准，Claude Opus 5.5 则拒绝执行此任务。有网友建议苹果效仿 Android 的功能，随机化密码数字键盘的显示位置。不过目前这更像是概念验证，实际攻击仍面临诸多障碍：用户多数使用面容或触控 ID 解锁，攻击者还需拿到手机实物，且苹果的锁定机制最多只允许九次尝试，并从第四次起逐步延长等待时间。但 AI 能力提升迅速，未来新模型或可能首次尝试即破解密码。",
+              "source_url": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-16T20:44:23+08:00"
+            },
+            {
+              "title": "想在圣诞前收到苹果礼物？这些是 12 月 24 日送达的最后下单期限",
+              "brief": "苹果将为现货商品提供 12 月 24 日前送达的两日配送服务，但有三点注意事项。首先，该配送选项仅适用于苹果有现货的产品，建议将商品加入购物篮后在结账页面查看具体配送日期和选项。其次，各国截止日期不同，例如英国为 12 月 23 日中午，加拿大为 12 月 21 日，最新日期可在首页顶部的小横幅中查看，部分国家需点击左右箭头切换多条信息才能看到。最后，一切还取决于快递公司，考虑到快递服务的可靠性通常不高，采取卡点式节日购物风险较大。文章还推荐了苹果电视 4K、AirPods Pro 3、AirTag 2 等适合送礼的产品。",
+              "source_url": "https://9to5mac.com/2026/12/16/giving-the-gift-of-apple-heres-the-last-day-for-dec-24-delivery/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-16T20:04:49+08:00"
+            },
             {
               "title": "天气频道新应用可告知航班延误原因",
               "brief": "天气频道推出iOS应用Flights，可帮助用户预判航班延误风险及其原因。应用的“我的飞机在哪”功能可追踪乘客所乘飞机的到达情况，因前序航班晚点是延误风险评分的因素之一，其他因素还包括机场繁忙程度、能见度、风力以及是否需要除冰。“出发窗口”功能则显示恶劣天气何时好转。该应用还利用其提供给航空公司的预报数据，显示航线沿途可能的颠簸位置，并可计算顺风或逆风对飞行时间的影响，同时综合车程、安检排队和登机时间，帮助用户决定何时出发前往机场。应用现已在App Store免费上架，支持iPhone和iPad，无需登录即可追踪首个航班。",
@@ -68,26 +82,19 @@
               "source_url": "https://9to5mac.com/2026/12/15/daily-december-15-2026/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-16T07:45:38+08:00"
-            },
-            {
-              "title": "妙控键盘、鼠标和触控板获得新固件更新",
-              "brief": "据 MacRumors 发现，苹果今日为多款 Mac 外设发布了固件更新，包括妙控触控板、妙控键盘和妙控鼠标。此次更新的设备及其固件版本包括：第二代妙控键盘、带触控 ID 的妙控键盘、带触控 ID 和数字小键盘的妙控键盘均升至 2.0.6；USB-C 版本的三款妙控键盘、妙控鼠标和妙控触控板均升至 3.1.9。苹果尚未发布更新说明，但相关人士指出最大变化集中在触控 ID 键盘，涉及指纹处理、加密验证、内存安全和硬件认证等方面。更新过程自动进行，只要外设与运行 macOS、iOS、iPadOS 或 tvOS 的设备处于配对状态，就会在后台完成。用户可在 Mac 的系统设置蓝牙中查看当前固件版本，不过部分设备在安装更新后显示的版本号可能不变。",
-              "source_url": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-16T06:44:13+08:00"
-            },
-            {
-              "title": "Spotify 扩展 Audiobooks+ 推出无限收听目录和新套餐",
-              "brief": "Spotify 宣布对 Audiobooks+ 进行一系列更新，包括面向家庭和学生的新订阅选项，以及为重度听书用户提供的新权益。此前 Spotify 已在全球超过 180 个市场推出有声读物服务，提供超过 35 万个书目的内容，涵盖 120 多种语言。符合条件的 Spotify Premium 订阅用户每月可获得最多 15 小时的有声书收听时长，也可单独购买书目、购买一次性加油包或订阅去年推出的 Audiobooks+。此次新变化包括：Audiobooks+ 家庭版，一次购买即可让家庭套餐的每位成员拥有各自的收听额度，并首次向儿童开放有声书；新的 30 小时档位；无限收听目录，让订阅者收听部分精选书目时不再消耗每月额度；以及面向学生的折扣订阅。年轻听众可访问经筛选的适龄内容，也可请求家长批准以访问其他书籍，30 小时档订阅者每月最多可获得 45 小时收听时长。",
-              "source_url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-16T05:50:11+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "Discord 用户今天应检查新隐私设置",
+              "brief": "Discord 推出的新隐私设置于今日正式生效，涉及用户数据的使用方式和个性化体验选项。平台建议用户尽快查看并调整相关配置，以决定是否允许自己的数据被用于新功能。许多用户对新设置的默认选项感到担忧，认为其可能影响隐私保护。用户可前往账户设置的隐私选项页面，手动关闭不希望启用的功能，确保个人数据的使用符合自己的偏好。",
+              "source_url": "https://9to5google.com/2026/12/16/discord-users-today-is-the-day-to-check-on-those-scary-new-privacy-settings/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-16T21:19:38+08:00"
+            },
             {
               "title": "Android 18 Beta 新功能开启服务端推送：锁屏应用快捷方式和通知角标",
               "brief": "Android 18 Beta 中的部分新功能正通过服务端推送的方式逐步向用户开放，无需等待完整的系统更新即可启用。此次推送的功能包括锁屏界面的应用快捷方式，用户可以直接从锁屏快速启动常用应用，以及通知角标功能，帮助用户更直观地查看未读提醒。通过服务端 controlled 推送，谷歌可以分批激活这些特性，以便更灵活地测试稳定性并及时发现问题。目前这些功能已开始在 Beta 用户中陆续出现，尚未收到推送的用户可耐心等待后续开放。",
@@ -115,19 +122,19 @@
               "source_url": "https://9to5google.com/2026/12/15/chrome-159-googlebook/",
               "source_name": "9to5Google",
               "published_at": "2026-12-16T05:34:34+08:00"
-            },
-            {
-              "title": "有人把 Android XR 刷进 HTC Vive 头显，引发诸多疑问",
-              "brief": "有开发者成功将谷歌面向XR设备打造的Android XR系统刷入HTC Vive头显运行，这一非官方移植令人意外。Android XR本是谷歌联合三星等厂商推出的扩展现实操作系统，此前主要应用于新款头显和智能眼镜。此次移植显示了该系统在旧款硬件上的兼容潜力，但也带来了驱动适配、功能完整性等疑问。此事在XR社区引发关注，不少用户好奇旧设备能否借此获得谷歌 Gemini 等AI功能支持，后续表现仍有待验证。",
-              "source_url": "https://9to5google.com/2026/12/15/someone-put-android-xr-on-an-htc-vive-headset-and-i-have-a-lot-of-questions/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-16T05:12:44+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "男子用ChatGPT对抗Airbnb诉讼，却因AI使用面临制裁",
+              "brief": "堪萨斯州44岁小企业主蒂尔曼在与Airbnb的商标纠纷中自行辩护，所有法律论据均借助ChatGPT完成。联邦治安官威兰德裁定，蒂尔曼让OpenAI Codex访问Airbnb作为诉讼证据的机密文件，违反了保护令。蒂尔曼辩称自己从未上传文件，文件仍保存在硬盘上，但法院认定其违规。法院永久禁止其在案件中用AI处理Airbnb机密材料，设定移除AI访问权限的期限，并要求其支付Airbnb提出制裁动议的合理费用。蒂尔曼已正式请求联邦地区法官复核该裁决。此案凸显了AI让普通人以新方式参与法律系统，也揭示了其中的风险。",
+              "source_url": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-16T20:15:53+08:00"
+            },
             {
               "title": "FDA批准未经充分验证的多癌种血液检测，专家表示担忧",
               "brief": "美国食品药品监督管理局（FDA）近日批准了首个多癌种检测（MCD）血液测试Galleri，可用于筛查50岁及以上人群数十种癌症，包括许多尚无推荐筛查手段的癌种。该测试由加州生物技术公司Grail研发，自2021年起借助监管漏洞在无批准情况下上市，批准后价格将从950美元降至800美元。测试原理是通过下一代测序分析血液中可能由癌细胞释放的DNA片段的化学标记模式。然而专家对此表示担忧，因为该测试在一项大型临床试验中未能早期发现癌症，在另一项较小试验中漏掉了65%的癌症，存在假阳性引发不必要检查和假阴性延误诊治的风险。",
@@ -155,13 +162,6 @@
               "source_url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-16T02:00:31+08:00"
-            },
-            {
-              "title": "美国24州起诉特朗普政府，反对预测市场上体育博彩新规",
-              "brief": "美国24个州起诉特朗普政府，试图阻止商品期货交易委员会（CFTC）的一项新规。该规则于12月9日刊登在联邦公报上，宣称有权允许体育博彩等赌博事件合约在CFTC监管的交易所交易，即使此类合约违反州赌博法律。俄亥俄州总检察长威尔逊表示，CFTC不能改写联邦法律来接管体育博彩监管，各州多年来建立的消费者保护机制恐被预测市场绕开。该规则将于2027年2月8日生效，各州要求法院制止这一“非法夺权”，维护州对体育博彩的监管权。",
-              "source_url": "https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-16T01:39:31+08:00"
             }
           ]
         },
@@ -169,45 +169,52 @@
           "name": "Android Authority",
           "articles": [
             {
-              "title": "Android 技巧：快速访问你最常用的系统设置",
-              "brief": "频繁打开设置应用查找常用选项既费时又繁琐，借助 Activity Launcher 应用，用户可以为屏幕超时、通知历史、存储、开发者选项、应用链接、安装未知应用等系统设置创建快捷方式，直接放到主屏幕或文件夹中使用。该应用还能为内置和第三方应用内的具体功能创建快捷方式，点击即可直达相应页面，省去多次点击。使用时可先隐藏需要 root 权限的私有活动，仅显示受支持的项目。Play Store 版本含广告，无广告版本可从 F-Droid 或 GitHub 获取。",
-              "source_url": "https://www.androidauthority.com/quickly-access-most-used-settings-on-android-3745899/",
+              "title": "1Root-S26 工具可在不解锁引导加载程序的情况下 root 三星 Galaxy S26 Ultra",
+              "brief": "1Root-S26 是一款利用漏洞为 Galaxy S26 系列提供临时 root 的工具，已在 Galaxy S26 Ultra 的四个系统版本（One UI 9.0 和 One UI 9.5 Beta 3）上测试通过。使用时需先安装并初始化 Shizuku，再安装 1Root-S26 并授予 Shizuku 权限，确认设备信息匹配后下载 OneSU，将其设为 SU 管理器，然后部署对应载荷并启动漏洞利用。媒体在运行 One UI 9.5 Beta 3 的 Galaxy S26 Ultra 上实测，第一次运行返回“漏洞利用失败”，第二次尝试却意外成功，OneSU 显示越狱模式生效且 SELinux 仍保持强制执行状态。不过临时 root 无法解锁引导加载程序，一旦损坏关键软件组件可能导致手机变砖无法修复，也无法刷入自定义 ROM 或内核。",
+              "source_url": "https://www.androidauthority.com/1root-s26-samsung-galaxy-temporary-root-exploit-3747185/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-16T19:00:50+08:00"
+              "published_at": "2026-12-16T20:57:00+08:00"
             },
             {
-              "title": "读者调查：哪种 YouTube 广告最让你反感？",
-              "brief": "Android Authority 发起读者调查，询问当前哪种 YouTube 广告最令人生厌，选项包括长时不可跳过广告、连续多条广告、打断视频的中插广告、暂停页和弹窗广告，以及使用 Premium 或广告拦截工具而无广告的情况。此前 7 月的调查中，超过 91% 的受访者表示注意到广告变多了。不少读者认为订阅 YouTube Premium 可在各平台去除广告并附带额外功能，但也有人不认为值得为此付费。文章还邀请读者讨论广告是否增多、出现在哪些平台，以及是否会因此关闭视频或转向其他平台。",
-              "source_url": "https://www.androidauthority.com/youtube-ads-worst-type-open-thread-3746767/",
+              "title": "摩托罗拉 Razr Flex 2027 完整规格与大量营销图曝光",
+              "brief": "零售商列表泄露了摩托罗拉 Razr Flex 2027 的完整规格。内屏为 6.92 英寸 LTPO AMOLED，分辨率 2364×1728，支持 165Hz 自适应刷新率；外屏 4.97 英寸，峰值亮度达 7000 尼特，覆盖第三代大猩猩玻璃。处理器为高通骁龙 8 Gen 5（最高 3.8GHz），提供 12GB+256GB 或 512GB 存储组合。后置双 5000 万像素相机，主摄为索尼 LYTIA L910，超广角兼微距，前置 3200 万像素自拍镜头。5000mAh 电池支持 60W 有线和 30W 无线充电，配备 Bang & Olufsen 调校扬声器、Wi-Fi 7、蓝牙 6.0、NFC，运行 Android 17，通过 MIL-STD-810H 耐用性认证但无 IP 防水等级。256GB 版本定价 1799 欧元，约合 1930 美元，预计 1 月 6 日发布。",
+              "source_url": "https://www.androidauthority.com/motorola-razr-flex-2027-full-specs-leak-3747151/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-16T19:00:26+08:00"
+              "published_at": "2026-12-16T19:53:29+08:00"
             },
             {
-              "title": "Spotify 正在测试用户资料页改版，新增消息与分享按钮",
-              "brief": "Spotify 正在测试用户个人资料页的重新设计。新界面采用更醒目的渐变背景，头像、显示名称、用户名及关注者数量展示方式有所调整。用户自己的资料页可能把分享选项移出三点菜单，与改版的编辑按钮并列；他人资料页则可能在关注按钮旁新增独立的分享和消息按钮，配合去年上线的应用内消息功能，方便用户互相关联。播放列表或改为三列圆角卡片网格，展示更大的封面、保存数和创建者名称，一屏可预览六个列表。资料页还可能新增常听歌手板块。目前该界面尚未完成，多个按钮点击后显示即将推出，上线时间未定。",
-              "source_url": "https://www.androidauthority.com/spotify-user-profile-redesign-3747094/",
+              "title": "Spotify 正在测试新自定义筛选器和更强钉选功能以优化资料库",
+              "brief": "Spotify 正在测试“你的资料库”页面的多项改版。钉选项目可能改为四列网格展示，而非目前的顶部列表形式，用户还可选择是否启用专属钉选区域，并在列表与网格视图间切换，同时支持紧凑视图。新版本还测试多项选择功能，用户可同时选中多个项目，将其移动到文件夹或从资料库中移除，支持跨类型批量操作播放列表、单曲和播客等，也可批量取消钉选。筛选器方面，Spotify 将提供“记住筛选器”选项，让筛选条件保持生效直至用户手动清除，并允许用户重新排序、移除或添加建议筛选器，甚至创建新筛选器。此外，界面顶部可能新增收听历史专用图标，底部栏的“你的资料库”或改名为“资料库”。目前尚不确定这些变化何时正式推出。",
+              "source_url": "https://www.androidauthority.com/spotify-your-library-redesign-test-3747093/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-16T18:43:55+08:00"
+              "published_at": "2026-12-16T19:51:29+08:00"
             },
             {
-              "title": "体验 LineageOS 24：把老 PC 变成 Android 桌面",
-              "brief": "作者用一台仍停留在 Windows 10 的老英特尔 Haswell 电脑测试 LineageOS 24 PC 版。由于硬件不满足 Windows 11 的 TPM 2.0 和受支持处理器要求，这台电脑面临淘汰，而 Android 系统或许能让它重获新生。安装方式有两种：装入现有分区并通过 GRUB 引导，或从 USB 驱动器直接启动，后者需要一个 8GB 以上的 U 盘，之后还可选择永久安装到硬盘。系统采用基于 microG 的配置并集成 F-Droid，为传统 Google Play 方案提供了替代选择，但并不代表每个应用或系统层面都更私密安全。多数读者表示愿意等待更多错误修复后再尝试。",
-              "source_url": "https://www.androidauthority.com/lineageos-24-pc-android-17-review-3745665/",
+              "title": "Spotify 或将支持把歌曲冷知识直接分享到 WhatsApp 和 Snapchat",
+              "brief": "通过拆解 Spotify 安装包发现，Spotify 正在开发“关于这首歌”内容的分享功能，支持 WhatsApp、Snapchat 等平台，还包含短信选项以及将内容发布到 WhatsApp 状态的快捷方式。分享卡片包含歌曲名称、艺人信息和几行歌曲冷知识，底部带有品牌标识，并注明信息来自第三方来源。从截图来看，分享卡片还可能附带歌曲音频本身，但尚不清楚这是否仅限于某些社交平台。目前无法确定该分享功能何时上线，但预计不会太久。若实现，该功能将与 Spotify 正在开发的其他社交功能形成配合，例如改版后的用户个人资料界面，可能加入新的消息和分享快捷入口等多项变化。",
+              "source_url": "https://www.androidauthority.com/spotify-android-about-the-song-sharing-apk-teardown-3747143/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-16T18:30:12+08:00"
+              "published_at": "2026-12-16T19:48:23+08:00"
             },
             {
-              "title": "网传测试称 GPT-6.3 Astra 仅凭观看打字即可猜出手机 PIN 码",
-              "brief": "Intelligence 公司的 John Fish 在 X 上发布实验称，GPT-6.3 Astra 模型在获得该公司所谓的防御访问权限后，可通过观看打字视频猜出手机 PIN 码。视频由 MacBook 网络摄像头拍摄，模拟在公共场所或视频会议中不易被察觉的偷拍场景，画面中手机屏幕被遮挡，仅显示拇指移动轨迹。不过该测试疑点颇多：公司未详细说明测试方法，不清楚视频是否包含按键声等线索，且只要正确密码出现在前 10 次猜测中即算成功，而多数手机在多次输错后会延迟或锁定。视频中使用的设备为 iPhone 17 Pro Max，这也是一周内第二起类似传播性说法。",
-              "source_url": "https://www.androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103/",
+              "title": "在安卓手机上运行 iOS 体验：性能卡顿，难以日常使用",
+              "brief": "借助 iDroid 项目，安卓手机可以下载并运行约 11GB 的 iOS 固件，需要至少 6GB 运行内存（建议 8GB）和 50GB 可用存储空间，并需开启开发者选项、调整安卓子进程限制或使用 ADB。安装仅需一分钟左右，之后可直接进入 iOS 主屏幕。实测中，Tensor G6 芯片的 Pixel 11 Pro XL 上滑动菜单明显迟滞，动画帧率低，打开应用有停顿；搭载骁龙 8 Elite Gen 6 的小米 18 Pro 主屏稍流畅但应用加载仍慢，性能浮层显示帧率经常跌破 30fps。同时运行整个 iOS 环境导致 CPU 和内存占用高，电池续航和机身温度也受影响。此外顶部下滑常触发安卓通知栏，上滑返回主屏常直接退出 iDroid，操作体验相当不便。",
+              "source_url": "https://www.androidauthority.com/idroid-ios-hands-on-3746783/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-16T18:00:31+08:00"
+              "published_at": "2026-12-16T19:30:10+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "Trettitre Retro Ambient Audio System 评测：小巧时尚的实体音乐中枢",
+              "brief": "Engadget 编辑 James Trew 评测了 Trettitre Retro Ambient Audio System（RAAS），这是一套模块化 HiFi 系统，包括可壁挂的磁带机、CD 播放机和立式黑胶唱机，均以现代方式诠释复古格式，支持蓝牙、磁吸安装，唱机还配有无线充电和发光面板。整机内置电池约可续航 10 小时，设有 3.5mm 输出。售价 479 美元，对三件套系统来说价格亲民，安装设置简便，设计时尚，但部分部件为塑料材质，手动唱臂操作不便，连接选项也较为精简，评分 7.9 分。",
+              "source_url": "https://www.engadget.com/2347503/trettitre-retro-ambient-audio-system-review/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-16T20:30:00+08:00"
+            },
             {
               "title": "NASA 探测器首次揭示日球层内部新结构",
               "brief": "NASA 的星际测绘与加速探测器（IMAP）自今年 2 月开始为期两年的科学任务，持续观测日球层。在运行的前六个月内，该探测器已发现这个包裹太阳系、抵御宇宙辐射的巨大气泡的新结构与细节。最引人注目的发现是一种被称为\"细丝\"的内部结构，过去从未被观测到。它是日球层边缘一个卷曲、纤薄的构造，会随时间变化。科学家此前曾预测其存在，推测它与太阳在 11 年活动周期中从低到高活动的转变有关。研究日球层有助于规划更安全的载人深空任务，也能帮助寻找其他宜居行星。",
@@ -235,13 +242,6 @@
               "source_url": "https://www.engadget.com/2347440/lg-debuts-its-next-micro-rgb-tv-tech-coming-to-ces-2027/",
               "source_name": "Engadget",
               "published_at": "2026-12-16T09:00:00+08:00"
-            },
-            {
-              "title": "电视运动平滑为何导致\"肥皂剧效应\"及如何关闭",
-              "brief": "许多人在家看电影时发现画面流畅得不够自然，这就是俗称的\"肥皂剧效应\"，其根源通常是电视的运动平滑设置。电影通常以每秒24帧拍摄，这一规格早已成为影视质感的一部分。但现代平板电视刷新率更高，例如在120Hz电视上，每帧会停留五次刷新，可能出现卡顿感。运动平滑功能通过帧插入技术在真实帧之间生成新帧，即帧插值，可减轻液晶屏的运动模糊，适合体育等快节奏内容。但应用到电影上会改变24帧画面固有的节奏，使镜头平移和演员动作显得过于顺滑，呈现出接近60帧的日间肥皂剧质感。此外，复杂镜头下还可能产生视觉伪影，许多电视厂商建议观看电影时关闭该功能。",
-              "source_url": "https://www.engadget.com/2340467/why-motion-smoothing-causes-soap-opera-effect-how-to-turn-off/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-16T07:00:00+08:00"
             }
           ]
         },
@@ -249,39 +249,39 @@
           "name": "The Verge",
           "articles": [
             {
-              "title": "LG将在CES展示新增青色LED的RGB LED电视",
-              "brief": "LG将在CES 2027上展示其RGB LED电视的下一代产品。新款116英寸Quad Color Micro RGB AI MRGB99电视在红、绿、蓝LED基础上加入青色光源作为背光，并配合针对新背光结构优化的色彩滤光片。LG声称该电视可覆盖BT.2020色彩空间面积的130%，而2026年的RGB LED电视覆盖率最高为100%。该电视计划于2027年推出。",
-              "source_url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+              "title": "Siri AI 让 HomePod Mini 2 更智能但更慢",
+              "brief": "随着 iOS 27.3 本周发布，Siri AI 终于登陆 HomePod Mini 2，这款苹果入门级智能扬声器迎来重大升级。新助手在第二代音箱发货一个半月后到来，比 iPhone 上的 Siri AI 晚了三个月。升级后的生成式 AI 助手在家庭控制和个性化请求方面表现出色，不再需要把网页结果转到 iPhone 上查看。不过评论指出，在智能家居领域，它仍然落后于 Alexa Plus 和 Gemini。",
+              "source_url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
               "source_name": "The Verge",
-              "published_at": "2026-12-15T20:00:00-05:00"
+              "published_at": "2026-12-16T08:00:00-05:00"
             },
             {
-              "title": "Gemini 电脑操作功能现已在 Mac 上免费开放",
-              "brief": "谷歌宣布，Gemini 的电脑操作功能现已在 macOS 版 Gemini 应用中免费提供，用户无需订阅即可让 Gemini 代为处理桌面上的繁琐或重复性任务。该功能在后台窗口运行，用户可在聊天界面观看实时预览，适用场景包括从 PDF 中提取信息填写网页表单、比较运费报价、在图片编辑器中批量修饰人像，以及根据照片文件夹查询价格并草拟转卖商品列表等。聊天中会显示任务进度更新。该功能上月刚上线时仅面向 AI Plus、Pro 和 Ultra 订阅用户，目前以英语面向美国、印度、日本和韩国年满 18 岁的个人谷歌账户用户开放。此外，OpenAI 昨日发布了由 GPT-6.1 驱动的 Skydive 更新。",
-              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+              "title": "ChatGPT 桌面语音控制 Skydive 堪称未来预览",
+              "brief": "Skydive 是 ChatGPT 桌面应用中的语音控制模式，目前仅支持 MacOS，需要每月 100 美元的 Pro 或更高账户才能使用。启用后需允许其录制音频和屏幕内容并访问麦克风，OpenAI 表示不会保存屏幕的图像或视频。启用后屏幕顶部会出现“控制计算机”的文本栏，用户可以输入提示，也可以点击麦克风图标使用语音控制。作者试用后认为它反应迅速，是个安静的伙伴，体验让人重新审视与语音技术交互的态度。",
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
               "source_name": "The Verge",
-              "published_at": "2026-12-15T16:45:14-05:00"
+              "published_at": "2026-12-16T08:00:00-05:00"
             },
             {
-              "title": "《纽约时报》与谷歌达成AI内容授权协议",
-              "brief": "《纽约时报》宣布与谷歌达成一项多年期AI内容授权协议。根据协议，谷歌可以基于《纽约时报》的文章训练其AI模型，并可在其AI产品中引用这些文章的摘要和节选。这是《纽约时报》达成的第二份AI授权协议，此前已与亚马逊达成类似协议。与此同时，该报社仍在就其作品被AI模型逐字复制的问题，对OpenAI、微软、Perplexity和SpaceX提起版权诉讼。今年10月，谷歌宣布其新闻AI试点计划成员已超过400家，包括Axios、CNN、英国《金融时报》和《福布斯》等出版机构。",
-              "source_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+              "title": "《复仇者联盟：毁灭日》片尾彩蛋仅限“无限视界”版本",
+              "brief": "据 IGN 援引迪士尼代表的确认，《复仇者联盟：毁灭日》的片尾彩蛋将只在 Infinity Vision 放映版本中呈现，截至 2026 年 10 月该格式仅覆盖约 5500 块银幕。这意味着影片周五在美国上映时，只能在普通影院观看的观众将看不到彩蛋。对于不知情的影迷来说，等到字幕结束后只会面对空白的银幕和亮起的场灯。片尾彩蛋一直是漫威电影体验的重要组成部分，如今被锁定在迪士尼的营销噱头之后。",
+              "source_url": "https://www.theverge.com/entertainment/1057352/avengers-doomsday-post-credits-scene-infinity-vision",
               "source_name": "The Verge",
-              "published_at": "2026-12-15T16:09:49-05:00"
+              "published_at": "2026-12-16T07:50:16-05:00"
             },
             {
-              "title": "Skylight新款智能日历降至年内最低价",
-              "brief": "15英寸的Skylight Calendar 2智能日历在亚马逊、沃尔玛和百思买的价格已回落至269.99美元的历史最低价，优惠50美元。用户也可直接从Skylight官网以同样价格购买；若注册该公司每年79美元的Plus订阅服务，价格可低至249.99美元，且该订阅在2月1日前免费提供。这款设备可挂在墙上或立在厨房台面上，方便管理家庭日程、分配家务和创建购物清单，适合作为实用的礼物或用来规划新一年的生活。若想要更大的屏幕，还可以选择27英寸的Skylight Calendar Max。",
-              "source_url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
+              "title": "AI 购物漏洞百出却可能带来商机",
+              "brief": "AI 智能代理本应为我们代办一切，包括购物，但现实要复杂得多。文章回顾了 1916 年田纳西州孟菲斯首家 Piggly Wiggly 自选超市的开业，顾客自行在货架间挑选商品，取代了此前由店员代为取货的模式。据 Lisa C. Tolbert 在书中所述，从柜台服务转向自助服务带来丰厚利润，该店通过销售更多商品并削减运营成本，利润几乎翻了两番，Piggly Wiggly 也由此发展为连锁企业。AI 购物目前仍故障频出、混乱不堪，但其对商业的影响可能十分深远。",
+              "source_url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
               "source_name": "The Verge",
-              "published_at": "2026-12-15T15:30:00-05:00"
+              "published_at": "2026-12-16T07:00:00-05:00"
             },
             {
-              "title": "《GTA 6》PS5版首次打折促销",
-              "brief": "零售商Woot目前正在以69.99美元的价格出售《侠盗猎车手6》PS5标准版的数字兑换码，比其他所有商店的常规售价便宜10美元。这是该游戏自发售以来的首次降价，折扣幅度虽然不大，但对于一款内容庞大的游戏来说仍具吸引力。兑换码将以物流单号的形式发放。对于尚未入手这款游戏又拥有PS5主机的玩家而言，这是一个难得的机会。",
-              "source_url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+              "title": "美国众议院通过法案禁止中国汽车销售至 2042 年",
+              "brief": "美国众议院本月一致通过《2026 联网汽车安全法案》，这是一项得到通用汽车、福特和 Stellantis 支持的两党法案，禁止中国汽车在美进口和销售至少至 2042 年。法案目前在参议院遇到阻力，兰德·保罗反对快速通过，理由是所有权规则会影响到梅赛德斯-奔驰等有中国投资者的车企。评论认为，禁售外国竞争对手直到 2042 年并不会促使传统车企制造更好、更便宜的电动车，只是让它们得以拖延。",
+              "source_url": "https://www.theverge.com/transportation/1057014/congress-ban-chinese-cars-ev-protectionism-privacy",
               "source_name": "The Verge",
-              "published_at": "2026-12-15T14:33:05-05:00"
+              "published_at": "2026-12-16T07:00:00-05:00"
             }
           ]
         }
@@ -293,6 +293,13 @@
         {
           "name": "Solidot",
           "articles": [
+            {
+              "title": "2026年朝鲜黑客窃取的加密货币价值高达74亿美元",
+              "brief": "区块链分析公司TRM Labs本周发布的报告指出，2026年朝鲜黑客窃取的加密货币价值高达74亿美元，是2025年的四倍多，占全年被盗加密货币总额的83%。截至12月7日，今年黑客窃取的加密货币总额近90亿美元，较去年全年增长210%。金额暴涨的主要原因是最大加密货币交易所币安在今年10月被盗走63.6亿美元，其中半数被追回。朝鲜黑客窃取的加密货币份额持续上升，从2020年的7%增至2025年的63%，今年达到83%。即使剔除币安被盗金额，朝鲜黑客窃取的加密货币仍高达10.5亿美元。",
+              "source_url": "https://www.solidot.org/story?sid=86185",
+              "source_name": "Solidot",
+              "published_at": "2026-12-16T19:58:39+08:00"
+            },
             {
               "title": "美国卫星市场面临发射危机",
               "brief": "发射能力曾被视为已解决的问题，但美国正面临日益严重的发射危机。原因是最大的火箭发射提供商 SpaceX 准备淘汰主力火箭 Falcon 9，全面转向下一代火箭 Starship。SpaceX 已停止销售 2028 年之后的 Falcon 9 商业发射服务，而 Starship 尚未完成测试，也未开始提供商业发射服务。目前美国有大量积压的卫星等待发射，且没有一家商业发射服务商能填补 SpaceX 留下的空白。如果新火箭研发进度滞后，发射危机可能持续更长时间。已有观察人士建议美国政府将 SpaceX 收归国有，或至少收编其 Falcon 9 业务。",
@@ -320,13 +327,6 @@
               "source_url": "https://www.solidot.org/story?sid=86181",
               "source_name": "Solidot",
               "published_at": "2026-12-16T15:37:12+08:00"
-            },
-            {
-              "title": "好莱坞“被杀次数最多的人”艾尔·梁去世，享年74岁",
-              "brief": "美国演员、武术家和特技演员艾伯特·梁（Al Leong）12月10日因中风并发症去世，享年74岁。他以武术身手、长卷发和醒目胡须知名，虽很少开口，却是80、90年代好莱坞动作片常客，多饰演被巨星击败的反派手下或恐怖分子，曾与梅尔吉布森、布鲁斯威利斯、施瓦辛格等合作，出演作品超75部。因角色下场凄惨，他被称为“好莱坞被杀次数最多的人”。",
-              "source_url": "https://www.solidot.org/story?sid=86180",
-              "source_name": "Solidot",
-              "published_at": "2026-12-16T15:31:39+08:00"
             }
           ]
         },
@@ -374,39 +374,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "Anthropic联合创始人：明年AI体感速度或快十倍",
-              "brief": "Anthropic联合创始人杰克·克拉克表示，AI发展速度极快，明年用户对AI的体感速度可能是今年的十倍。他认为AI系统参与前沿科学研究将推动生物学研究、机器人等领域变革，带来新能力，同时产生需要应对的风险。关于AI的递归自我改进，即AI参与研发更强的后续系统并不断重复这一过程，他认为完全递归自我改进更有可能在2027年具备技术可行性，而非2028年，但强调技术可行并不意味着应该实施，人类需保持对技术的控制。在安全方面，Anthropic已将约100名技术人员从能力研发转向安全与安保工作，他预计政府将更多参与AI治理，第三方测试也将发挥作用。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591070.htm",
+              "title": "服务器DDR5内存现货价格较峰值暴跌近40% 但PC玩家仍在等待更便宜的内存",
+              "brief": "自10月初见顶以来，服务器DDR5内存现货价格大幅回调，平均现货价从约2190美元降至1365美元，一周内下跌12.78%，回落至2026年6月的水平，但仍是一年前的三倍以上。相比之下，16GB台式机DDR5模组同期仅下跌0.14%，内存芯片现货价的下降尚未转化为零售端实质降价，32GB DDR5-6000套装中位零售价仍达549.99美元。现货价格反映公开市场交易，大型厂商多通过合同锁定供应，因此消费者未必立即受益。TrendForce认为，受消费需求走弱、厂商库存上升及2027年采购计划缩减等影响，DRAM合约价有望在2027年底开始下降；Omdia则预计传统DRAM价格2027年再涨30%后逐步回落。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591084.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T18:06:09+08:00"
+              "published_at": "2026-12-16T21:13:16+08:00"
             },
             {
-              "title": "微信上线“声音清晰度增强”功能",
-              "brief": "微信上线“声音清晰度增强”功能，可通过预估用户听力损失程度，匹配最适合的增强算法，针对不同类型进行精准补偿，在提升清晰度的同时避免声音失真。开发负责人、微信音频技术工程师冯启朋表示，目标是技术普惠，团队开发了36种细分算法，覆盖通话、语音消息、直播、短视频等场景，并适配耳机、听筒、扬声器等多种外设。手机端算法精度虽与专业助听器尚有差距，但其零成本、无负担的特性可率先帮助数千万听障老人明显提升言语识别度。腾讯还计划将助听算法开放给手机厂商等合作伙伴，让更多听障用户听得更清晰。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591068.htm",
+              "title": "2亿美元英伟达芯片被盗案：加州警方已追回货物 两人被捕",
+              "brief": "加州丰塔纳警方追回一批零售估值超过2亿美元的英伟达被盗芯片，并逮捕两名嫌疑人。警方发现有两辆车尾随被盗半挂卡车，随后在帕姆代尔找到第二辆满载英伟达芯片的卡车，逮捕36岁的巴努·帕尔塔普·拉纳，此前已逮捕嫌疑人阿姆林德·辛格。执法部门尚未说明货物如何被盗及原定运往何处。丰塔纳警察局警司魏斯克表示，这是一个专门瞄准高价值货柜的老练犯罪团伙，参与行动的警员还阻止了第三批同类货物被盗。法庭文件显示，两人被起诉重大盗窃罪及侵占、损毁逾300万美元财物相关罪名，两人均作无罪抗辩，保释金各为10万美元。警方仍在调查是否还有其他涉案人员。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591082.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T18:04:21+08:00"
+              "published_at": "2026-12-16T19:48:12+08:00"
             },
             {
-              "title": "美国游戏显卡报价平均超建议零售价两倍 RTX 5090达7100美元",
-              "brief": "据PlanMyPC追踪数据，美国新一代游戏显卡市场报价平均超过厂商建议零售价的两倍。GeForce RTX 5090目前约售7100美元，远高于建议零售价；RTX 5080约售2100美元，建议价为999美元；RTX 5070 Ti从建议价749美元涨至1490美元。入门价位显卡同样大幅涨价，RTX 5050最初定价249美元，现约售608美元；配备16GB显存的Radeon RX 9060 XT从349美元涨至750美元。临近年底价格仍无好转迹象，过去30天追踪的9款显卡中有7款涨价。在内存持续短缺、AI需求不断增长的背景下，建议零售价与实际售价差距越来越大。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591066.htm",
+              "title": "民航局回应充电宝新国标问题：旧标3C充电宝暂不受影响",
+              "brief": "民航局公布《中国民航局关于旅客携带充电宝乘机的规定（征求意见稿）》，意见反馈将于12月24日截止，其中过渡期后旅客携带境内购置的充电宝应符合新国标要求的条款引发广泛关注。新规出于四点考虑：机上起火冒烟事件频发、明确充电宝机上全程不得使用并应始终关闭、明晰判定标准并建立不符合要求充电宝清单、强化政策协同并设置合理过渡期。民航局建议旅客非必要不携带充电宝乘机，并提示充电宝只能随身携带、严禁托运、机上不得使用；旧标CCC有效认证充电宝在新规实施前仍可正常携带。移动电源新国标由工信部于2026年3月发布，2027年4月1日起实施。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591080.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T17:24:53+08:00"
+              "published_at": "2026-12-16T19:46:47+08:00"
             },
             {
-              "title": "黄仁勋将亮相CES 2027 复职后拟重返全球科技展会舞台",
-              "brief": "英伟达CEO黄仁勋计划出席CES 2027，这是其复职后首次重返全球大型科技展会。今年11月12日黄仁勋辞去CEO等职务，11天后董事会一致投票恢复其职务，但针对其个人行为及受出口管制AI芯片流入中国等问题的调查仍在进行。复职以来他在公开商业活动中相对低调，未在本月初的GTC华盛顿大会发表演讲，此次出席被视为传递重新聚焦业务的信号。CES 2027将于2027年1月6日至9日在拉斯维加斯举行，英伟达将重点展示本地AI、物理AI与机器人、RTX Spark及GeForce RTX等技术产品，具体演讲安排尚未公布。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591064.htm",
+              "title": "特朗普提出的“超级智能”表述写入G20宣言 未提乌克兰战争与气候变化",
+              "brief": "在佛罗里达州多拉尔举行的G20峰会上，特朗普提出的“超级智能”一词被写入《多拉尔宣言》，宣言脚注写明“出于对本届主席国的尊重”各方同意使用该表述。宣言承诺推进有利于增长的税收政策，确认各国自主选择能源组合的主权权利，并强调包括霍尔木兹海峡在内关键航道通航自由的重要性。公报获19个成员及17个嘉宾国支持，但巴西以美方贸易、能源相关措辞及删除气候议题为由未签署。宣言未提及乌克兰战争和气候变化，引发气候领域专家失望。特朗普此前已要求美国联邦机构用“超级智能”替换“人工智能”。G20主席国明年将交给英国，英国计划11月在曼彻斯特举办峰会。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591078.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T17:20:47+08:00"
+              "published_at": "2026-12-16T19:44:43+08:00"
             },
             {
-              "title": "充电宝新国标临近 商家愁库存3C充电宝难售",
-              "brief": "充电宝新国标将于2027年4月1日正式实施，部分商家已面临库存压力。目前线下实体店销售的新国标充电宝价格普遍在200元至400元，线上电商平台售价约150元。有商家表示，去年充电宝乘机规则调整后，店内无3C认证的充电宝难以销售，已造成不小经济损失，如今还有很多符合现行标准的3C认证充电宝尚未售出，又面临乘机规则调整带来的销售压力。商家坦言，标准更迭给生产厂商和零售商都带来经营压力，后续进货只能逐步转向新国标产品。值得注意的是，新乘机规定仍处于征求意见阶段，具体执行时间以民航局正式文件为准。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591062.htm",
+              "title": "酷睿Ultra 9 4970K BFC的Xe3核显OpenCL性能被曝比Arrow Lake低约32%",
+              "brief": "酷睿Ultra 9 4970K BFC作为Nova Lake-S处理器中的高端型号，拥有28个核心，集成基于Xe3架构、包含两个核心的核显，具备16个计算单元，最高频率达3100 MHz。从这一代起，英特尔调整了图形架构组织方式：旧Xe-LPG架构每个Xe核心配备16个256位向量单元，而Xe3将每个核心的向量单元减少到8个，位宽翻倍至512位。尽管其核显频率比酷睿Ultra 9 285K的2000 MHz高出55%，但在Geekbench 6 OpenCL测试中仅获13845分，明显低于285K接近20000分的成绩，落后约30%至32%。不过Arrow Lake核显核心数量是其两倍，跑分也不等同于实际游戏性能，后续结果可能变化。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591076.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-16T17:20:29+08:00"
+              "published_at": "2026-12-16T19:38:24+08:00"
             }
           ]
         },
@@ -414,39 +414,39 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "Nextorage 发布 14 合 1 雷电 5 扩展坞：双雷电 5 下行、双 HDMI",
-              "brief": "Nextorage 推出 NX-DKT08PRO 雷电 5 扩展坞，提供 14 合 1 接口配置。上行侧配备 1 个雷电 5 接口，支持 140W USB PD 供电；下行侧提供 2 个雷电 5 接口（30W + 15W）、4 个 USB-A 10Gbps 接口、1 个 USB-C 10Gbps 接口、2 个 HDMI 2.1 接口、2.5GbE RJ-45 网口、UHS-II SD 与 microSD 读卡器，以及支持 24bit/192kHz 的 3.5mm 音频插孔。该扩展坞即将于当地时间明日发售，预计含税价格为 47980 日元，约合 1988 元人民币。",
-              "source_url": "https://www.ithome.com/1/043/084.htm",
+              "title": "李楠曝GPT-6.3 Astra可通过键盘打字音猜测输入内容",
+              "brief": "李楠发文称，GPT-6.3 Astra能够通过键盘打字音来猜测输入内容，并建议以后使用静音键盘，避免输入内容被AI捕捉。从测试结果看，该模型还不能仅凭声音完全复刻原始内容，但绝大部分内容已保持一致，对比图中仅漏掉“今天”两个字，并补上了原始输入中缺失的标点。有网友询问是否所有机械键盘每个键频率都不同，李楠回应称会有差异，但他怀疑关键还是节奏的规律。李楠自己也直呼“太可怕了”。据此前报道，GPT-6.3 Astra (Max) 于12月13日发布，首秀即以1951分空降前端开发榜榜首，并以1385.0位列智能体榜第2名。",
+              "source_url": "https://www.ithome.com/1/043/143.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T19:15:00+08:00"
+              "published_at": "2026-12-16T21:17:32+08:00"
             },
             {
-              "title": "特斯拉确认：佛州 Model Y 致命车祸前 30 秒曾启用辅助驾驶功能",
-              "brief": "美国佛罗里达州 40 号州道发生一起致命车祸，一辆 2024 款 Model Y 向右侧偏移后，驾驶员猛打方向越过中线，与迎面驶来的雪佛兰 Silverado 皮卡相撞。车上有 6 人，包括 4 名儿童，一名 12 岁男孩死亡，另有 3 名儿童及副驾驶乘客重伤。特斯拉向 NHTSA 提交的事故报告显示，车辆事故前时速约 64.4 公里，安全气囊弹出，遥测数据确认驾驶辅助系统处于启用状态，但未说明是 Autopilot 还是 FSD，事故经过和软件版本被标记为机密商业信息。当地警方仍在调查。",
-              "source_url": "https://www.ithome.com/1/043/083.htm",
+              "title": "消息称美光开发出“2-2-2-2”结构HBM内存样品，部分采用混合键合",
+              "brief": "据报道，美光已开发出“2-2-2-2”结构的HBM内存样品，部分采用混合键合技术。这一方案被视为从热压键合向混合键合过渡期的折中方案，相较完全使用混合键合工艺难度更低。混合键合与热压键合的关键区别在于裸片表面有无凸块结构：凸块意味着数据传输路径更长，影响性能、能效和导热；而无凸块的混合键合需要很高的对准精度，影响了商业化进程。行业最初预计混合键合会在HBM4中应用，但目前看要等到2028年左右的HBM5才用于量产。三星电子和SK海力士也考虑过该方案，但认为其仅替换约一半热压键合，无法充分展现混合键合优势，更倾向于全混合键合。",
+              "source_url": "https://www.ithome.com/1/043/142.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T19:13:40+08:00"
+              "published_at": "2026-12-16T21:13:17+08:00"
             },
             {
-              "title": "一加公布全新充电器“小魔盒”：多口设计，12 月 17 日见",
-              "brief": "一加官方公布全新充电器产品“小魔盒”，采用多口设计，将于 12 月 17 日正式亮相。据此前报道，一加 Turbo7 Pro 提供曜影灰、决胜紫、追光白三种配色，具备防水、金属中框和超声波指纹等特性。手机正面搭载一块 185Hz 屏幕，支持全局 165Hz 刷新率，配备第五代骁龙 8 芯片，出厂写入全新一代“风驰游戏内核”，官方称之为 Turbo 档首个 185FPS 极速枪神。该机还配备 9000mAh 冰川电池与 100W 超级闪充，支持 IP66/68/69/69K 防尘防水。",
-              "source_url": "https://www.ithome.com/1/043/082.htm",
+              "title": "中兴通讯拟向长鑫存储发行1.48亿股新H股，募资约26.44亿港元",
+              "brief": "中兴通讯公告，拟向长鑫存储技术（香港）有限公司发行1.48亿股新H股，认购价每股17.87港元，所得款项总额约26.44亿港元（约合22.64亿元人民币）。认购价较12月16日H股收市价18.81港元折让约5%。认购股份约占已发行H股总数的19.58%，占已发行股份总数的3.09%。认购方为香港注册公司，系长鑫科技全资附属公司，主要从事半导体芯片销售。中兴通讯表示，所得款项净额拟用于加强算力产品研发投入。长鑫存储成立于2017年，总部位于合肥，为全球第四大DRAM供应商，其母公司长鑫科技于2026年7月登陆科创板。中兴通讯2026年上半年算力营收同比增长超55%。",
+              "source_url": "https://www.ithome.com/1/043/141.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T19:12:04+08:00"
+              "published_at": "2026-12-16T21:11:00+08:00"
             },
             {
-              "title": "荣耀 Power3 手机高清外观图曝光：有望搭载 14000mAh 电池，1 月 14 日开启预约",
-              "brief": "荣耀 Power3 手机高清外观图曝光，新机延续家族化外观设计，后置矩阵镜组，疑似配备两颗闪光灯，并提供酒红配色，机身背板印有“Power”小金标。据博主 @数码闲聊站 爆料，荣耀 Power3 已疑似备案，新机代号 Krupp，搭载天玑 8500 系增强芯片，拥有 14000mAh± 超大电池，暂定于 1 月登场。官方此前宣布该机将于 1 月 14 日开启预约，定位“最强户外轻旗舰”。",
-              "source_url": "https://www.ithome.com/1/043/081.htm",
+              "title": "Meta联合多国执法机构打击缅甸诈骗园区，删除超24.5万个账号",
+              "brief": "Meta联合多国执法机构开展打击缅甸诈骗园区的行动，没收了价值约640万美元（约合4561万元人民币）的加密货币，并删除超过24.5万个与诈骗园区有关的Facebook和Instagram账号。此次联合行动切断了18286个IP地址的非法互联网连接，这些IP地址为40个诈骗园区提供网络服务。各方还干扰了泰缅边境地区的通信信号，并切断非法铺设的光纤线路。Meta副总裁兼副总法律顾问克里斯·桑德比表示，这些园区的诈骗活动范围远超东南亚，诈骗目标遍布全球四大洲。FBI表示，已有超过1.12万名美国人通过此次行动收到诈骗预警并获得保护，并指出许多诈骗活动将老年人作为目标。",
+              "source_url": "https://www.ithome.com/1/043/140.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T19:06:38+08:00"
+              "published_at": "2026-12-16T20:56:53+08:00"
             },
             {
-              "title": "GEEKOM 预览首款已知 AMD \"Medusa Point\" 迷你主机，采用 LPCAMM2 内存模组",
-              "brief": "GEEKOM 预览首款已知搭载 AMD \"Medusa Point\" 平台的 A10 Ultra 迷你主机，采用 LPDDR5X-8533 LPCAMM2 内存模组，兼具带宽与可更换性，配备 2 个 M.2 2280 PCIe Gen4 x4 插槽，无线网卡支持 Wi-Fi 7 和蓝牙 5.4。接口方面，正面提供 4 个 10Gbps USB 和 3.5mm 音频插孔，反面提供 2 个 40Gbps USB-C、2 个 USB-A 10Gbps、2 个 HDMI 2.1 和 2 个 2.5GbE 网口。同时亮相的 GeekBook G16 Mega 笔记本采用锐龙 AI Max 处理器，支持 140W 性能释放，配备 16 英寸 165Hz 屏幕和 99.9Whr 电池。",
-              "source_url": "https://www.ithome.com/1/043/079.htm",
+              "title": "广汽埃安Ray7 702后驱EMB宁德版上市，限时价13.47万元",
+              "brief": "广汽埃安Ray7 702后驱EMB宁德版上市，限时价13.47万元，搭载华为智擎全栈技术。新车长宽高分别为4960/1900/1460mm，轴距2920mm；搭载宁德时代整包电池，采用弹匣电池2.0技术，CLTC纯电续航702km；悬架为前双叉臂独立悬架、后五连杆独立悬架；后置电机最大功率180kW，峰值扭矩235N·m，0-100km/h加速6.9秒。车内配备8.8英寸仪表加15.6英寸中控屏，内置高通骁龙8295P座舱芯片，配备3个4D毫米波雷达、5个高清摄像头和12个超声波雷达，支持L2级驾驶辅助。前排一体式运动座椅提供加热、通风和主驾按摩功能，并可限时免费升级17扬澎湃音响系统。",
+              "source_url": "https://www.ithome.com/1/043/139.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-16T19:00:05+08:00"
+              "published_at": "2026-12-16T20:51:25+08:00"
             }
           ]
         },
@@ -454,39 +454,39 @@
           "name": "IGN",
           "articles": [
             {
+              "title": "BioWare联合创始人：加拿大政府对挽救工作室的兴趣已减弱",
+              "brief": "BioWare联合创始人表示，加拿大政府此前对挽救这家知名游戏工作室所表现出的兴趣如今已经逐渐消退。BioWare曾以《龙腾世纪》《质量效应》《博德之门》等系列闻名，但近年来经历了裁员、项目调整和人员流失。此举意味着工作室未来可能难以获得来自政府层面的支持或干预，其走向将更多取决于母公司EA的经营决策。该言论引发了业界对BioWare前景以及加拿大游戏产业扶持政策的关注与讨论。",
+              "source_url": "https://www.ign.com/articles/bioware-canadian-government-interest-died-down",
+              "source_name": "IGN",
+              "published_at": "2026-12-16T20:22:39+08:00"
+            },
+            {
+              "title": "Rockstar发布《GTA6》Real Dimez歌曲，彩蛋使某一版歌词成为官方正史",
+              "brief": "Rockstar正式发布了《侠盗猎车手6》中虚构组合Real Dimez的歌曲，其中包含一个有趣的彩蛋。由于在歌曲的某个版本中，制作人名单出现了与主角Jason相关的署名信息，这使得该版本歌词被官方认定为游戏正史的一部分。Real Dimez是《GTA6》世界观中的说唱组合，此前曾在预告片中亮相。这一发布让玩家对游戏的音乐内容与角色背景故事有了更多了解，也进一步激发了社区对游戏细节的挖掘热情。",
+              "source_url": "https://www.ign.com/articles/gta-6-real-dimez-song-released-easter-egg-jason-credits",
+              "source_name": "IGN",
+              "published_at": "2026-12-16T19:29:36+08:00"
+            },
+            {
+              "title": "小罗伯特·唐尼因偶遇拉脱维亚酒店员工，中途重录《复仇者联盟：毁灭日》全部台词",
+              "brief": "小罗伯特·唐尼在《复仇者联盟：毁灭日》拍摄过半时，因与一名拉脱维亚酒店员工的偶然相遇，决定重新录制自己在影片中的全部台词。据报道，这次邂逅让他对角色的演绎方式有了新的理解，促使他要求重做此前已完成的配音工作。唐尼将在片中饰演毁灭博士，这是他回归漫威电影宇宙后最受瞩目的角色。此举显示他对角色塑造的认真态度，也引发了影迷对影片最终呈现效果的强烈期待。",
+              "source_url": "https://www.ign.com/articles/robert-downey-jr-re-recorded-all-his-avengers-doomsday-dialogue-halfway-through-shooting-the-movie-after-a-chance-encounter-with-a-latvian-hotel-worker",
+              "source_name": "IGN",
+              "published_at": "2026-12-16T18:57:00+08:00"
+            },
+            {
+              "title": "《蜘蛛侠：崭新之日》加长版登陆美国Netflix，迎接新年",
+              "brief": "《蜘蛛侠：崭新之日》的加长版现已在美国Netflix上线，恰逢新年期间与观众见面。这一版本相比院线版增加了额外内容，为影迷提供了更丰富的观影体验。影片作为蜘蛛侠系列的新作，此前上映时取得了不俗的票房成绩，流媒体平台的上线让更多观众有机会观看加长版中的独家片段。此次登陆Netflix也被视为索尼为影片拓展后续观看渠道、延续话题热度的重要举措，适合假期期间全家观看。",
+              "source_url": "https://www.ign.com/articles/spider-man-brand-new-day-extended-version-swings-onto-netflix-in-the-us-just-in-time-for-new-year",
+              "source_name": "IGN",
+              "published_at": "2026-12-16T17:21:52+08:00"
+            },
+            {
               "title": "《复仇者联盟：末日》彩蛋仅在无限视界版放映中呈现",
               "brief": "据IGN报道，《复仇者联盟：末日》的片尾彩蛋将仅限于 Infinity Vision 特殊版本放映场次中出现，普通场次观众无法观看到这一内容。这意味着只有选择该特定放映格式的观众才能率先看到彩蛋，官方此举或与特殊放映体验的推广有关，也引发了影迷对普通场是否会有其他彩蛋安排的讨论。",
               "source_url": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-limited-to-infinity-vision-screenings-only",
               "source_name": "IGN",
               "published_at": "2026-12-16T08:45:38+08:00"
-            },
-            {
-              "title": "纽约游戏大奖2027提名名单公布 新增三个奖项类别",
-              "brief": "据IGN报道，纽约游戏大奖2027的提名名单正式公布，同时组委会宣布新增三个全新的奖项类别，进一步扩展了奖项覆盖范围。该奖项每年评选年度优秀游戏作品及开发者，新类别的加入被视为对游戏行业多元化发展的回应。提名公布后，各奖项的最终获奖结果将在后续颁奖典礼上揭晓。",
-              "source_url": "https://www.ign.com/articles/new-york-game-awards-2027-nominees-revealed-alongside-three-new-categories",
-              "source_name": "IGN",
-              "published_at": "2026-12-16T08:18:16+08:00"
-            },
-            {
-              "title": "MCU粉丝观影总时长超10亿小时 迎接《复仇者联盟：末日》",
-              "brief": "据IGN报道，在《复仇者联盟：末日》上映前夕，漫威电影宇宙的粉丝们在流媒体平台上的观影总时长已超过10亿小时。这一数据反映出影迷为迎接这部新作，纷纷重刷此前的漫威系列电影，回顾剧情脉络和角色故事。庞大的重看热潮也显示出MCU多年来积累的强大观众基础与IP号召力。",
-              "source_url": "https://www.ign.com/articles/mcu-fans-have-streamed-more-than-1-billion-hours-of-marvel-movies-in-the-run-up-to-avengers-doomsday",
-              "source_name": "IGN",
-              "published_at": "2026-12-16T07:07:57+08:00"
-            },
-            {
-              "title": "查宁·塔图姆：漫威否决牌王黑红眼睛设定 称观众难以共情",
-              "brief": "据IGN报道，演员查宁·塔图姆透露，在制作与牌王相关的电影时，漫威曾否决了角色标志性的黑色与红色眼睛造型设计，理由是认为这种过于夸张的形象对观众来说不够亲切、难以产生共鸣。牌王是X战警人气角色，其招牌特征包括发光的红黑眼眸，此番表态揭示了角色银幕化过程中设计取舍的内幕。",
-              "source_url": "https://www.ign.com/articles/channing-tatum-says-marvel-turned-down-gambits-black-and-red-eyes-because-they-were-not-relatable-enough-for-audiences",
-              "source_name": "IGN",
-              "published_at": "2026-12-16T06:54:54+08:00"
-            },
-            {
-              "title": "HBO《哈利·波特》剧集或将重现电影中最具争议的手法之一",
-              "brief": "据IGN报道，HBO正在制作的《哈利·波特》剧集可能会重复电影系列中一种最具争议性的拍摄手法。这一手法在当年曾引发观众的广泛讨论和批评，如今剧集版是否会沿用引发关注。由于原网页返回403错误无法访问，文章正文内容暂不可获取，具体细节尚待官方进一步公布或后续报道补充说明，读者可关注HBO方面关于该剧集的更多消息。",
-              "source_url": "https://www.ign.com/articles/hbos-harry-potter-series-could-repeat-one-of-the-films-most-controversial-gimmicks",
-              "source_name": "IGN",
-              "published_at": "2026-12-16T05:54:30+08:00"
             }
           ]
         },
