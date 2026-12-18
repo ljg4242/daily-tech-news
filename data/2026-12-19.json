@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T03:24:21.562628+08:00",
+  "generated_at": "2026-12-19T05:24:02.259358+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "苹果在一起法律纠纷中被判仅支付2美元",
+              "brief": "2025年，美国陪审团认定iPhone、iPad和Apple Watch中的无线芯片侵犯了西班牙公司TOT Power Control的一项3G专利，判令苹果支付1.1亿美元损害赔偿。但据路透社报道，美国一名法官近日将苹果需支付的赔偿金额削减至仅2美元，理由是原判决对TOT专利技术价值的认定基于推测，缺乏事实依据。这一裁决大幅改变了此前的赔偿结果。",
+              "source_url": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-19T04:40:17+08:00"
+            },
             {
               "title": "MacRumors 节目回顾：2026 年苹果大事盘点",
               "brief": "在 2026 年最后一期 MacRumors Show 节目中，主持人回顾了苹果这一年最重要的发布、惊喜与遗憾。这一年苹果迎来成立 50 周年，约翰·特努斯接替蒂姆·库克出任 CEO。苹果推出了多条全新产品线，其中售价仅 599 美元、教育用户 499 美元的 MacBook Neo 成为最大惊喜之一，它采用 iPhone 16 Pro 的 A18 Pro 芯片、铝合金机身、Liquid Retina 显示屏和无风扇设计。随后苹果停产 Mac Pro，结束了近 20 年的模块化台式机产品线。WWDC 上开发者终于能试用 Siri AI，系统性能提升也广受好评。此外，受全球内存短缺影响，苹果在 6 月上调了多数硬件价格，Apple Music、Apple TV 等服务价格也不断上涨。",
@@ -42,45 +49,59 @@
           "name": "9to5Mac",
           "articles": [
             {
-              "title": "iOS 27.4 代码曝光 iPhone Duo 与 Siri AI 多项新功能",
-              "brief": "iOS 27.4 测试版代码显示苹果正在开发多项尚未上线的新功能。iPhone Duo 用户将获得更快的密码自动填充体验，自动填充建议出现后可立即通过触控 ID 验证，无需再点击额外按钮，与面容 ID 的体验类似。Siri AI 方面也有两个重要变化：其一，iOS 27.4 beta 1 显示 Siri AI 即将登陆第二代 HomePod，家庭应用在音箱报告符合条件时可以启用该功能，而此前 iOS 27.3 只接受 mini 2 机型；其二，系统中出现了新的 Siri AI 端侧路由器，可帮助助手更好地判断应将请求发送至哪个私有云计算模型，理论上既能提升响应速度，也有助于节省每日使用限额。",
-              "source_url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
+              "title": "iOS 27.3 全新设计的 Apple Health 应用需要较新的 iPhone 机型",
+              "brief": "iOS 27.3 为 Apple TV、Apple Music、Siri AI、iCloud+ 等带来多项升级，其中一大亮点是去年 9 月随新款 Apple Watch 首次亮相的全新 Apple Health 应用。新版应用更加个性化和信息化，新增“洞察”标签页、“长寿”标签页、教育视频、居家运动评估等功能。不过，由于新体验依赖 Apple Intelligence，用户需要 iPhone 15 Pro 或更新机型才能使用；老机型或未开启 Apple Intelligence 的设备将无法体验，且新功能初期仅支持部分语言。",
+              "source_url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-19T02:23:30+08:00"
+              "published_at": "2026-12-19T04:42:33+08:00"
             },
             {
-              "title": "CarPlay 上的 AI 聊天应用已达 10 款，还在持续增加",
-              "brief": "自谷歌 11 月为 Gemini 添加 CarPlay 支持后，各大 AI 公司纷纷跟进。Grok、Claude 和 Meta AI 的开发商如今各自在 CarPlay 上架了第二款应用。Grok 用户需单独下载 Grok Bot 才能在车内呼叫自己的智能代理，例如开车途中让名为 Juno 的机器人把上午十点的会议推迟半小时，Juno 会确认新时间；也可以在原版 Grok 应用中继续与手机上的对话，还能在 CarPlay 中切换声音。Anthropic 的 Claude Duet 是面向工作的 AI 代理，可查阅邮件和日历中的任务，关闭应用后仍继续执行，用户也能在原版 Claude 应用中语音指派任务，但需要 Pro、Max、Ultra 或 Team 订阅。此外 ChatGPT、Perplexity、Microsoft Copilot 等应用也均支持 CarPlay。",
-              "source_url": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
+              "title": "专利纠纷中苹果的赔偿金额从 1.107 亿美元降至仅 2 美元",
+              "brief": "去年 6 月底，特拉华州联邦法院陪审团裁定苹果侵犯了西班牙公司 TOT Power Control 的一项涉及 3G 无线标准功率控制技术的专利，判赔 1.107 亿美元，按每台侵权设备 0.25 美元的专利费率计算。该专利被指用于 iPhone、iPad 和 Apple Watch 中的无线芯片。苹果随后提出上诉。法官 Maryellen Noreika 近日裁定，TOT 未能证明其专利在整体技术价值中所占比例，赔偿额缺乏依据，因此推翻原判，改判名义性赔偿 1 美元及补充赔偿 1 美元，并驳回利息和持续专利费请求。",
+              "source_url": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-19T02:07:32+08:00"
+              "published_at": "2026-12-19T04:30:50+08:00"
             },
             {
-              "title": "Grok Bot 登陆 CarPlay，一周前刚上线 Apple Watch",
-              "brief": "Grok Bot 宣布其 iPhone 应用现已支持 Apple CarPlay，这意味着车载大屏上会出现两款 Grok 应用。原版 Grok 应用早在 5 月就加入了 CarPlay 支持，可通过语音模式开启新对话或继续最近的聊天，还能切换语音。Grok Bot 则用于呼叫 AI 代理处理任务，例如演示中迟到的司机让名为 Juno 的机器人把上午十点的会议改到十点半，Juno 确认更改后，双方对话内容都会显示在 CarPlay 屏幕上，用户还可在 CarPlay 中静音麦克风或结束通话。此前 Grok Bot iPhone 版已于本月早些时候接入 Apple Health，Mac 版 11 月起可访问邮件、信息和备忘录。要体验需将 iPhone 应用更新至 1.32.0 版本。",
-              "source_url": "https://9to5mac.com/2026/12/18/grok-bot-apple-carplay/",
+              "title": "Apple TV 五部热门剧集入选电视评论协会年度最佳榜单",
+              "brief": "电视评论协会（TCA）公布 2026 年度 20 佳剧集榜单，Apple TV 有五部剧集入选，数量超过所有其他平台。入选作品包括艾丽·范宁、米歇尔·菲佛等人主演的喜剧剧集《Margo's Got Money Troubles》、塔蒂亚娜·马斯拉尼主演的心理惊悚剧、比尔·劳伦斯的喜剧《Shrinking》、加里·奥德曼主演的谍战剧《Slow Horses》，以及凯蒂·迪普尔德的恐怖喜剧《Widow's Bay》。紧随其后的是 HBO Max 和 Hulu 各四部，Netflix 仅两部。该榜单由 230 多名专业影视记者投票产生。",
+              "source_url": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-19T01:27:12+08:00"
+              "published_at": "2026-12-19T03:58:53+08:00"
             },
             {
-              "title": "Apple TV 下周调整播出安排，三部大结局提前两天上线",
-              "brief": "Apple TV 通常在每周三或周五更新剧集。但下周，所有周五档剧集都将提前至周三播出，且恰好都是季终集，包括热门犯罪惊悚剧《Nocturne》、安东尼·麦凯与杰米·多南主演的劫案剧《12 12 12》，以及苹果出品的四集贾斯汀·汀布莱克纪录片《TIMBERLAKE》。由于周五正值圣诞节，苹果将这三部剧集的大结局提前至 12 月 23 日周三播出，而苹果历来在播出日前一晚上线新内容，因此实际可在 12 月 22 日周二晚 9 点（美东时间）观看。同晚还有周二档喜剧《Bad Monkey》和《Stick》的新剧集。三部季终剧中目前只有《Nocturne》已获第二季续订。",
-              "source_url": "https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/",
+              "title": "Channels 应用更新：支持 iPhone Duo 折叠屏等多项新功能",
+              "brief": "Channels 7.5 版本为苹果折叠屏 iPhone Duo 带来全面优化，支持外屏、内屏及不同折叠姿态，例如半折叠时内容在上半屏播放、控件显示在下半屏。iPhone 和 iPad 版本重新引入标签页导航，用户可在应用内自定义导航栏显示的板块及其顺序。更新还新增“精选卡片”功能，可在各板块顶部突出展示媒体库内容，并支持自定义首页、剧集、电影和儿童板块的行排列。视频播放器获得新设计和改进的控制功能，同时推出 DVR 服务器管理功能和升级的商业广告检测。",
+              "source_url": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-19T01:23:47+08:00"
+              "published_at": "2026-12-19T03:45:46+08:00"
             },
             {
-              "title": "Security Bite 播客：监控定价、假日诈骗与个人数据价值（下）",
-              "brief": "9to5Mac 每周安全深度栏目 Security Bite 播客发布与 Incogni 旗下 Ironwall 创始人兼 CEO Ron Zayas 对话的下集。节目探讨了假日季商家如何利用个人数据为不同用户设定价格，即所谓“监控定价”。两人还聊到当前流行的诈骗手法，以及 Safari 新增的“全局隐私控制”设置等功能。本期节目可在 Apple Podcasts、Spotify、Amazon Music、Pocket Casts 等平台收听，旨在帮助用户了解数据隐私威胁并保护自身信息安全。",
-              "source_url": "https://9to5mac.com/2026/12/18/security-bite-podcast-surveillance-pricing-holiday-scams-and-what-your-data-is-worth-with-ironwalls-ron-zayas-part-2/",
+              "title": "HomeKit 周刊：Onvis Matter 智能插座助你开启 2027 智能家居",
+              "brief": "Onvis S4AM 是一款支持 Matter over Thread 的新型智能插座，可将台灯、风扇、咖啡机、加湿器等设备接入 Apple Home，并追踪用电量。它直接加入 Apple Home 并本地运行，不占用 Wi-Fi 网络；Thread 设备还能组成网格，每增加一个插座都会增强网络。使用时需要 Thread 边界路由器，如 HomePod mini、HomePod 或支持 Thread 的 Apple TV 4K。需要注意的是，接入的设备需保持物理开关处于开启状态，否则插座断电恢复后无法自动工作。智能插座是入门智能家居最简单的方式。",
+              "source_url": "https://9to5mac.com/2026/12/18/onvis-matter-thread-smart-plug-apple-home/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-19T00:44:40+08:00"
+              "published_at": "2026-12-19T03:36:00+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "Nomad重回安卓：推出Galaxy S26 Ultra Horween皮革保护壳",
+              "brief": "Nomad自2019年为Pixel 4推出保护壳后，首次重返安卓市场，为Galaxy S26 Ultra推出三款Horween皮革保护壳。这些保护壳采用美国植鞣Horween皮革，会随着使用逐渐形成独特包浆。由于Galaxy S26 Ultra未内置Qi2磁铁，每款保护壳均配有磁吸模块，可吸附磁吸充电器、车载支架或钱包，同时兼容Samsung Pay并不遮挡S Pen插槽。其中Modern Leather Case售价79美元，采用聚碳酸酯框架与TPU缓冲边框，可承受约2.4米跌落，边缘高于屏幕1.1毫米，有黑色和乡村棕两种配色，是日常使用的首选。公司表示这只是其Galaxy产品线的开端。",
+              "source_url": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-19T04:12:40+08:00"
+            },
+            {
+              "title": "三星Galaxy Watch年末促销：最高降价42%",
+              "brief": "三星仍在对其智能手表进行大幅折扣，赶在节日前购买可省下不少费用。本次最佳优惠是白色版Galaxy Watch Ultra，售价377.27美元，降价42%，其30天平均价格为616.54美元。蓝色版售价430.54美元，钛银版为449.99美元。Galaxy Watch Ultra 2售价629.99美元（9折），因此2025款Ultra性价比更高。预算有限的话，Galaxy Watch 8的40毫米版售价229.99美元（优惠60美元），44毫米版为249.99美元（优惠80美元）。作者更推荐Watch 8而非Watch 9，原因是Watch 9的续航表现令人失望，是三星近年最差的机型之一。",
+              "source_url": "https://9to5google.com/2026/12/18/these-last-minute-galaxy-watch-deals-are-up-to-42-off/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-19T03:59:57+08:00"
+            },
             {
               "title": "周五安卓应用优惠与免费推荐：《荒野大镖客》《王座陨落》等",
               "brief": "本期周五安卓应用优惠汇总带来多款 Google Play 平台的折扣与限免应用，其中包括《荒野大镖客：救赎》《王座陨落》和《Project Neon》等知名游戏与应用。此外，百思买在假期前推出最后的“最后一刻抢购”促销活动，涵盖苹果和安卓设备、游戏、电视、乐高等多种商品，为消费者提供 holiday 购物前的最后优惠机会，感兴趣的用户可在活动结束前入手心仪商品。",
@@ -101,26 +122,33 @@
               "source_url": "https://9to5google.com/2026/12/18/google-pixel-tablet-2-pen-keyboard-leak/",
               "source_name": "9to5Google",
               "published_at": "2026-12-19T01:05:00+08:00"
-            },
-            {
-              "title": "Galaxy S26 Ultra 长期体验：三星趋于保守的一年",
-              "brief": "作者长期使用 Galaxy S26 Ultra 后认为，前代 S25 Ultra 是他近几年最喜欢的手机，本期望新机型能解决小问题。S26 Ultra 延续了清晰的 Galaxy 设计语言，做工可靠，但圆润边角不如以往的方正造型合他心意。隐私屏幕概念不错但会让屏幕发灰，如今他仅在银行应用中保留。最遗憾的是缺少磁吸配件生态，想要裸机使用时不便，作者推测竖向摄像模组是磁吸难以实现的障碍，期待三星未来如何解决。",
-              "source_url": "https://9to5google.com/2026/12/18/galaxy-s26-ultra-long-term-look-the-year-samsung-settled-video/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-19T01:00:00+08:00"
-            },
-            {
-              "title": "优惠信息：Pixel Watch 5 最高减 200 美元等",
-              "brief": "holiday 促销汇总：Best Buy 开启年末 Last-Minute Doorbuster 大促，涵盖苹果、安卓设备、游戏、电视等。其中 41mm Pixel Watch 5 LTE 抛光银表壳版本开放盒（excellent 成色）售价 299.99 美元，较 500 美元原价便宜 200 美元；45mm 开放盒版 319 美元。全新 Pixel Watch 5 也有最高 100 美元折扣，Pixel 11 Pro XL 最高降价 450 美元。此外亚马逊全新 Alexa 平板最高减 160 美元，Nothing CMF Buds Neo 降噪耳机仅 20 美元。",
-              "source_url": "https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-19T00:52:35+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "星舰首次从佛州太空海岸发射的路线图",
+              "brief": "SpaceX位于肯尼迪航天中心的星舰新发射台已启动，周五进行的推进剂加注测试标志着佛州首飞进入准备阶段。周四凌晨，SpaceX将不锈钢超重型助推器运抵39A发射综合体并吊装到发射台上，这是该发射台建设近五年来首次安装火箭。工程师周五早晨开始对23层楼高的助推器进行低温推进剂部分加注测试，后续计划多次加注，最终填充800万磅甲烷和液氧。该助推器于12月12日由特制运输船从得克萨斯州布朗斯维尔运抵肯尼迪航天中心，此前在Gigabay机库内被竖起。与此同时，团队正准备另一枚星舰本周末从得州发射。",
+              "source_url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-19T05:06:44+08:00"
+            },
+            {
+              "title": "网络安全调查期间国务院将部分系统下线",
+              "brief": "据路透社获得的内部备忘录，美国国务院因一次未公开的潜在安全事件将部分系统下线，其网络事件响应小组的调查正在进行，受影响系统预计在调查和修复期间保持离线。国务院发言人回应称，部门在NemesIIS漏洞披露后积极打补丁并实施额外安全措施，保护了部门信息。知情官员表示，此次下线未造成重大运营影响，似乎也没有数据被不当访问。国务院未确认该事件是否与NemesIIS漏洞有关。该漏洞（CVE-2026-142748）CVSS评分高达9.8分，可远程利用、无需认证即可触发，攻击者能在运行ASP.NET的IIS网络服务器上执行恶意代码。",
+              "source_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-19T04:48:59+08:00"
+            },
+            {
+              "title": "狐火效应让木质项链发出绿色荧光",
+              "brief": "瑞士科学家开发出一种利用狐火效应的生物杂交发光木材，并用它制作了一条简单的项链，研究成果发表在《物质与光》期刊上。狐火是某些真菌附着在腐朽木材上产生的生物荧光现象，最早由亚里士多德在约公元前382年记录。研究团队选择了欧洲白蜡木、欧洲山毛榉、挪威枫木和欧洲赤松四种木质素成分、密度和细胞结构各不相同的木材，用白腐真菌Desarmillaria tabescens感染木块。真菌在木材内部繁殖，数月后出现生物荧光，各种木材在三到四个月内达到最大亮度。研究人员称在合适条件下荧光可持续数年，但真菌啃食木材也导致木块质量和强度下降。",
+              "source_url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-19T03:40:03+08:00"
+            },
             {
               "title": "法官拒绝阻止数据索取要求，数十名ICE批评者或被曝光身份",
               "brief": "美国公民自由联盟警告称，特朗普政府可能即将曝光数十名甚至数百名在网上匿名批评美国移民与海关执法局（ICE）的用户。今年11月，四名社交媒体用户提起集体诉讼，指控司法部和国土安全部的官员滥用大陪审团传票，对ICE抗议者进行报复。文件显示，官员以对ICE暴力威胁进行刑事调查为名，引用批评ICE的帖文要求社交媒体用户提供真实姓名。原告称，政府的最终目标是迫使Bluesky、X和Meta定期暴露用户信息，协助编制ICE“煽动者”观察名单。目前法官拒绝阻止数据索取要求，但政府需获得法官批准才能查看这些姓名。",
@@ -134,27 +162,6 @@
               "source_url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-19T01:59:32+08:00"
-            },
-            {
-              "title": "Ars Technica年度慈善抽奖活动提醒：捐款即有机会赢取礼品",
-              "brief": "Ars Technica年度慈善抽奖活动仍在进行，读者可向电子前沿基金会（EFF）或Child's Play慈善组织捐款，即有机会赢取总价值近4000美元的礼品，中奖无需购买。活动开始几天内，已有超过100名读者捐款逾14000美元，其中EFF获得约六成捐款。虽然距离2020年超过58000美元的纪录仍有差距，但活动将持续到2027年1月4日星期一。参与方式很简单：通过PayPal或信用卡向Child's Play或EFF捐款，也可通过Ars Technica活动页面支持Child's Play，或从其捐赠页面选择特定医院的亚马逊愿望清单物品进行捐赠。捐款金额不限，每一笔都有帮助。捐款后即可注册参与抽奖，奖品完整清单见活动启动公告。",
-              "source_url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-19T01:45:32+08:00"
-            },
-            {
-              "title": "电商网站信用卡窃取攻击卷土重来，超100个站点被感染",
-              "brief": "安全公司InfoHawk周四发布的报告显示，自9月以来，已有超过100个热门电商网站感染了窃取信用卡信息的恶意代码，信用卡窃取攻击再度大规模回归。近期受害网站包括lowes.com、spectrum.com和vevor.com，这三家网站11月合计拥有7700万访客，其支付卡处理文件被植入代码，一旦客户输入信用卡信息即被窃取并发送给攻击者。Lowe's和Vevor网站的文件是因网站本身被入侵而被篡改，Spectrum则是外部供应商遭入侵所致。另有七个网站以类似方式被攻击。安全公司Report-URI独立证实了Lowe's网站的数据泄露，其使用测试银行卡完成交易后确认数据外泄成功。报告还指出，人工智能正在改变此类窃取攻击的经济成本。",
-              "source_url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-19T01:23:52+08:00"
-            },
-            {
-              "title": "Anthropic 推出“克劳德猜想”计划，邀请科学家验证 AI 生物学发现",
-              "brief": "Anthropic 于周四发布了一份开放目录，收录了由 Claude 及其内部生物学家生成的数百项潜在发现，并邀请科学家对这些所谓的“克劳德猜想”进行进一步研究，为此公司提供最高一亿美元的资金。其分子生物学团队让 Claude 智能体分析公开的基因组学数据，过去两个月产生了数以万计的候选发现，其中一种方法被称为“基因组凝视”，即向 Claude 提供多达六万四千个原始 DNA 字母进行分析。与数学领域不同，生物学需要在现实世界中验证，Anthropic 虽已建立湿实验室和分子生物学团队，但仍需外部科学家协助开展实验。部分科学家对前沿 AI 实验室主导研究优先级表示不安。",
-              "source_url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-19T01:00:22+08:00"
             }
           ]
         },
@@ -162,39 +169,39 @@
           "name": "Android Authority",
           "articles": [
             {
-              "title": "摩托罗拉 Razr Flex 27 真机实拍图曝光，折叠痕迹几乎不可见",
-              "brief": "摩托罗拉即将推出的折叠屏手机 Razr Flex 27 的真机实拍图近日流出，展示了设备的多个细节。图片显示其顶部边缘有一颗 textured 按键，普遍被认为是一颗专属 AI 键。机身可半开并支撑在特定角度，实现帐篷模式放置。内屏正面照显示，即便在白色背景下，折痕也几乎不可见，表现令人鼓舞。据悉，内屏将支持 165Hz 刷新率，外屏为 120Hz。实拍图还显示其尺寸小于 iPhone Duo 和 Galaxy Z Fold 8 等竞品，后者内屏均为 7.6 英寸，而 Razr Flex 27 预计配备 6.92 英寸内屏。尽管机身更小，它仍将搭载约 5000mAh 的大电池，配合传闻中的骁龙 8 Gen 5 Advanced 芯片，续航表现值得期待。该机预计于 1 月 6 日在 CES 2027 上正式发布，价格和美国上市信息尚待确认。",
-              "source_url": "https://www.androidauthority.com/motorola-razr-flex-27-real-life-images-leak-3748405/",
+              "title": "Gemini 有时会告诉孩子们圣诞老人是假的",
+              "brief": "谷歌的智能音箱和带屏设备在回答圣诞老人相关问题时通常会保留神秘感，但用户在手机上直接询问 Gemini 时，它却会如实回答圣诞老人并不存在。有孩子询问时，Gemini 还给出了圣诞老人的语音问候和动画。此外，有用户反映 Gemini 告诉孩子们书架小精灵其实是父母布置的，可能破坏节日乐趣。家长在节日季让孩子使用手机上的 Gemini 时需多加留意，避免孩子因此失望。",
+              "source_url": "https://www.androidauthority.com/gemini-for-home-santa-3748456/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-19T02:31:37+08:00"
+              "published_at": "2026-12-19T05:16:09+08:00"
             },
             {
-              "title": "三星 Galaxy Z Fold 8 缺失 Flex Mode，第三方应用将其带回",
-              "brief": "三星 Galaxy Z Fold 8 的铰链设计不支持保持半折叠状态，但仍可在约 90 度角保持稳定。一款名为 Nice to Flex You 的应用利用铰链传感器数据，为 Fold 8 带来了非官方的 Flex Mode 替代方案。其开发者已在 Reddit 上发布预告，并在上架 Play 商店前招募测试者。该应用设置简单，只需授予使用情况访问、悬浮窗显示、通知访问等权限，即可选择半折叠时自动开启 Flex Mode 或通过按钮触发。应用提供玻璃、铝制和夜间三种主题，并可自定义指针大小、速度、颜色，支持反向滚动、滚动条及触觉反馈等双指滚动选项。它兼容几乎所有应用：媒体类应用默认打开播放控制，其他应用则打开触控板；观看视频时媒体控制会自动隐藏以减少干扰并省电，还提供打开其他应用、查看通知、全屏展开等专属按钮。",
-              "source_url": "https://www.androidauthority.com/galaxy-z-fold-8-flex-mode-unofficial-app-3748266/",
+              "title": "JBL Live Pro 2 蓝色版降噪耳机降价 90 美元",
+              "brief": "JBL Live Pro 2 降噪耳机蓝色款目前促销，价格直降 90 美元。这款耳机主打主动降噪功能，是 JBL 旗下颇受欢迎的真无线产品。文章借此发起了读者投票，比较各大流媒体平台的年度听歌回顾功能，包括 Spotify Wrapped、Apple Music Replay 和 YouTube Music Recap 等，邀请读者分享自己对不同平台年终盘点体验的看法，并参与评论讨论。",
+              "source_url": "https://www.androidauthority.com/jbl-live-pro-2-deal-3748479/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-19T02:30:04+08:00"
+              "published_at": "2026-12-19T04:50:06+08:00"
             },
             {
-              "title": "Google Wallet 或将支持通过 Gemini 添加会员卡、礼品卡和票券",
-              "brief": "代码中的新文本字符串显示，Google Wallet 正在接入一项名为 addPass 的功能，可打开 Google Wallet 的添加通行证流程，让用户查找或扫描后保存会员卡、礼品卡、交通票券及其他类型的通行证，但不用于添加信用卡或借记卡。这意味着用户未来可能只需向 Gemini 提出请求即可向 Wallet 添加新卡。不过 Gemini 并不会包办全部操作，该功能更像是快速进入 Wallet 添加流程的捷径，例如用户可用手机相机向 Gemini 展示要添加的票券，随后 Gemini 会调出 Wallet 并准备保存。字符串中还包含一些限制条件，例如家长可通过 Family Link 阻止儿童向 Wallet 添加通行证，受监督账户只能添加会员卡和礼品卡，日本地区暂不支持添加交通票券，这些均与现有规则一致。",
-              "source_url": "https://www.androidauthority.com/wallet-gemini-passes-3748389/",
+              "title": "Android 18 或将更易查看哪些系统应用协同工作",
+              "brief": "媒体在分析 Android 18 Beta 2 时发现，设置中的系统菜单新增了系统应用和服务板块，目前包含附加软件包选项，可列出设备上的系统组件及其存储占用。代码显示谷歌正准备将系统应用分组，每组可拥有独立名称、图标和通知设置，用户可查看哪些软件包共同构成某项服务并统一管理。该分组功能还有望扩展到电池、流量、通知、位置访问等页面，不过 Beta 2 中分组功能尚未启用。",
+              "source_url": "https://www.androidauthority.com/android-18-related-system-apps-apk-teardown-3748451/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-19T01:58:51+08:00"
+              "published_at": "2026-12-19T04:33:47+08:00"
             },
             {
-              "title": "Android 18或让玩家自定义摇杆灵敏度与死区",
-              "brief": "Android 18将引入游戏摇杆控制选项，允许玩家调整摇杆的灵敏度和死区。调整灵敏度可帮助用户在精准操作和快速响应之间找到平衡；增大死区（即摇杆中心附近游戏忽略移动的缓冲区域）则有助于避免摇杆漂移或误触带来的意外输入。新设置还配有左右摇杆的可视化图表，每次调整后都会实时更新，直观展示变化对控制器响应的影响。此外，Google还为每个摇杆的水平和垂直方向提供了单独的反向开关，玩家可自由组合。这些自定义选项是即将推出的多控制器配置文件功能的一部分，用户可为射击、赛车、飞行模拟等不同类型游戏创建独立布局。默认配置文件可编辑但不可删除，其他配置可通过三点图标删除。",
-              "source_url": "https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/",
+              "title": "ChatGPT 新语音模型可同时看、听并与你对话",
+              "brief": "OpenAI 发布 GPT-Live-1.2 语音模型，支持全双工视频，可在用户说话时同时观看、聆听并回应，屏幕共享同样适用，例如帮助用户设置 Google Home 自动化。新模型还提升了推理和指令遵循能力，支持多种语言的自然口音，可区分说话者并在嘈杂环境中识别呼唤。该模型已成为 Plus、Pro、Business 和 Enterprise 用户的默认语音模型，免费用户则获得功能稍弱的 GPT-Live-1.2 Quip，同时 ChatGPT 新增 15 种语音。",
+              "source_url": "https://www.androidauthority.com/chatgpt-gpt-live-1-2-full-duplex-video-3748446/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-19T00:56:25+08:00"
+              "published_at": "2026-12-19T04:16:35+08:00"
             },
             {
-              "title": "Tribit StormBox Micro 3降价至50美元以下，追平最低价",
-              "brief": "Tribit StormBox Micro 3便携蓝牙音箱目前售价降至50美元以下，追平其历史最低价格。这款音箱以小巧便携著称，适合户外和日常使用，此次降价使其性价比进一步提升。对想入手小型便携音箱的用户来说，现在是不错的购买时机。 deals促销类商品价格波动较快，感兴趣的用户建议尽快下单，以免错过这一低价。更多相关优惠信息可关注Android Authority的每日优惠汇总，获取最新折扣动态。",
-              "source_url": "https://www.androidauthority.com/deal-tribit-stormbox-micro-3-3748400/",
+              "title": "谷歌推出 Gemini Helium，取代 Hydrogen 的更快更高效模型",
+              "brief": "谷歌发布 Gemini Helium 模型，取代此前的 Hydrogen，速度更快、效率更高。该模型擅长代码修复、后端提交、界面迭代和代码库调查，可进行精准修改而非重写周边代码，大幅减少未经请求的操作和虚假陈述，并支持调试、根因分析等多步骤工程流程。Helium 已成为 Gemini Agent 的默认模型，面向所有用户开放，AI Pro 和 Ultra 订阅者还可在搜索 AI 模式中使用。价格为输入每百万 token 1.5 美元、输出 7.5 美元，上下文窗口为 100 万 token。",
+              "source_url": "https://www.androidauthority.com/google-introduces-gemini-helium-3748410/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-19T00:37:29+08:00"
+              "published_at": "2026-12-19T03:38:56+08:00"
             }
           ]
         },
@@ -202,39 +209,39 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "为什么不能轻信每一个验证码",
+              "brief": "验证码是网站用来区分人类用户与机器人程序的安全机制，传统形式要求用户辨认扭曲文字或选择图片，现代部分验证码已无需用户操作即可完成验证。然而，网络上并非所有验证码都值得信任。骗子越来越频繁地利用人们对验证码服务的信任，伪造外观逼真的验证码页面，诱骗用户执行恶意脚本或泄露敏感个人信息，这种手段在网络安全领域被称为ClickFix。虽然假冒验证码从标志到文案都相当逼真，但仔细观察仍能发现破绽。文章介绍了如何识别虚假验证码，以及不小心上当后应采取的措施。",
+              "source_url": "https://www.engadget.com/2344784/why-you-shouldnt-trust-every-captcha/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-19T05:00:00+08:00"
+            },
+            {
+              "title": "送给妈妈的七件不无聊的科技礼物",
+              "brief": "圣诞节妈妈往往是全家节日准备的幕后功臣，但她们自己收到的常是蜡烛、护手霜和围巾等无聊礼物。文章认为，如果想送妈妈真正喜欢的礼物，科技产品是最佳选择：实用、耐用，每次使用都会想起你。这份清单中的每一款产品都旨在解决日常生活中的某个烦人问题，妈妈拿到手可能马上就会用起来。名单不包括数码相框，因为去年可能已经送过。文章首先推荐智能手表，涵盖苹果、谷歌、Garmin、Pebble、三星等多个品牌，其中谷歌Pixel Watch 5适合经常双手忙碌或想知道疲劳原因的妈妈，可提供睡眠与健康数据。",
+              "source_url": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-19T04:45:02+08:00"
+            },
+            {
+              "title": "Anker Soundcore Liberty 5 Pro与Pro Max评测：通话清晰，AI笔记实用",
+              "brief": "Anker的Liberty 5 Pro（170美元）和Liberty 5 Pro Max（230美元）耳机主打独特卖点：公司宣称这两款真无线耳机拥有市面上最佳的通话质量，并持有吉尼斯世界纪录作证明。Soundcore系列一贯的定位是以较低价格提供可靠品质，作为更昂贵产品的可行替代。评测结果显示Anker做到了这一点，两款耳机跻身当前最佳耳机之列。评分8.7/10针对Liberty 5 Pro Max，优点包括出色的音质、同类最佳的通话表现、实用的AI笔记功能和舒适佩戴，缺点是降噪表现一般、转录摘要偏长，且日后可能需要付费订阅笔记功能。",
+              "source_url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-19T04:30:00+08:00"
+            },
+            {
+              "title": "SpaceX将在周末再次尝试星舰双重回收",
+              "brief": "SpaceX于11月成功捕获星舰上级后宣布，本周末将再次发射，计划同时回收星舰和超重助推器，目标实现轨道发射系统的首次完整回收。公司虽然早在2024年就首次捕获过超重助推器，但尚未在同一次飞行中同时回收两个部分。第16次飞行最早可能于美国东部时间12月20日周日 下午4点进行，前提是获得监管批准。与11月的发射类似，此次任务将向轨道运送Starlink V3卫星以扩大网络容量。此次公司储备了更多推进剂，并在隔热罩上增加了更多防热瓦。SpaceX将利用三颗Starlink卫星上的相机监测星舰隔热罩状态，确认其能否安全返航并被捕获。",
+              "source_url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-19T04:16:46+08:00"
+            },
+            {
               "title": "圣诞前夕仍来得及送达的科技礼物推荐",
               "brief": "如果来不及为圣诞购物，也不必担心，许多礼物可以直接发送到收件人的邮箱。任天堂Switch在线会员是游戏玩家的稳妥之选，年费订阅20美元起，提供在线联机、云存档以及超过100款NES和超级NES经典游戏；若对方拥有Switch 2，还可选择50美元的扩展包订阅，畅玩 growing 的GameCube游戏库。对于爱阅读的人，Kindle+订阅是不错的选择，期限从6个月到2年不等，涵盖电子书、杂志和大量有声书，读者在家阅读后可在通勤时无缝接续收听。",
               "source_url": "https://www.engadget.com/2350836/last-minute-tech-gifts-for-christmas-delivery/",
               "source_name": "Engadget",
               "published_at": "2026-12-19T03:09:19+08:00"
-            },
-            {
-              "title": "任天堂将于12月22日举行《塞尔达》电影专场直面会",
-              "brief": "真人电影《塞尔达传说》将于4月30日在全球院线上映，但至今仅公布过几张剧照，尚未发布任何预告片。任天堂宣布将于12月22日上午9点（美东时间）举行专场Nintendo Direct直播，内容聚焦这部即将上映的电影，并承诺展示电影片段，让观众首次一窥电影中的世界。此前曝光的图片仅有林克和塞尔达两位角色，尚未展示任何奇幻元素，观众也不清楚电影剧情取材自系列中的哪些故事。影片由韦斯·波尔执导，新人演员本杰明·埃文·安斯沃思和博·布拉加森分别饰演林克与塞尔达。",
-              "source_url": "https://www.engadget.com/2350738/theres-a-nintendo-direct-about-the-zelda-movie-scheduled-for-december-22-at-9am-et/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-19T02:14:42+08:00"
-            },
-            {
-              "title": "五个适合DIY爱好者的3D打印礼物创意",
-              "brief": "如果拥有3D打印机，仍来得及亲手制作特别的圣诞礼物。3D打印利用自制或从创客网站获取的CAD模型构建立体物件，多数家用设备采用FDM熔融沉积成型和塑料线材，经验丰富的创客则使用能实现更精细细节的高端设备。相比商店里千篇一律的商品，为收礼人量身定制的礼物更有心意，许多优秀设计的打印成本仅为几元钱。推荐创意包括：用LED灯珠与镂空光栅片制作的个性化灯箱和灯笼，灯光透过打印面板即可显现隐藏的图像，是展示珍贵照片和纪念素描的绝佳方式。",
-              "source_url": "https://www.engadget.com/2350719/cool-3d-printed-gift-ideas-diyers/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-19T02:06:40+08:00"
-            },
-            {
-              "title": "显卡温度多高才算过热？",
-              "brief": "运行游戏等高负载任务时显卡会明显发热，虽然GPU本身能耐高温，但超过临界点仍会导致性能降频并缩短寿命。各大厂商中只有英伟达公布了安全温度上限：RTX 20系列为88至89摄氏度，RTX 30系列为92至93摄氏度，RTX 40系列约90摄氏度，RTX 50系列为85至90摄氏度。AMD方面，2022年曾表示RX 7900 XTX的110摄氏度热点温度属正常，热点指显卡上最热点的读数，通常比核心温度高约11摄氏度，换算后与英伟达数据相近。若电脑负载时性能骤降或风扇异常响亮，可用HWiNFO等软件监控温度排查过热问题。",
-              "source_url": "https://www.engadget.com/2344346/graphics-card-how-hot-is-too-hot/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-19T01:45:00+08:00"
-            },
-            {
-              "title": "ChatGPT语音模式现可同时“看到”周围环境",
-              "brief": "OpenAI发布了新的GPT-Live-1.2模型，ChatGPT语音模式得以同时听、说和看。该功能适用于翻译文字或获取分步指导，与Google Lens和苹果视觉智能形成直接竞争。启动语音模式时摄像头不会自动开启，用户也可选择共享屏幕。此次更新还新增15种声音，其中4种为英语声音，语音模式现共提供11种语言的41种声音。GPT-Live-1.2建立在7月发布的双工架构之上，可在生成回复的同时持续处理语音及来自摄像头或共享屏幕的视频帧。该模型已成为ChatGPT、Codex和Dots中Plus、Pro、Business及Enterprise用户的默认语音模型。",
-              "source_url": "https://www.engadget.com/2350512/chatgpts-voice-mode-can-see-now-too/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-19T00:03:45+08:00"
             }
           ]
         },
@@ -337,6 +344,13 @@
           "name": "cnBeta",
           "articles": [
             {
+              "title": "NASA“PUNCH”任务首次呈现太阳风的3D影像",
+              "brief": "NASA的PUNCH任务由四颗卫星组成，每四分钟对整个内太阳系的太阳风拍摄一次，其捕捉的阳光比银河系背景光还暗约一千倍。太阳风由日冕粒子向外流动形成，充满日球层。西南研究院科学家利用偏振光测量，为影像增添了深度信息。最新发布的数据覆盖2025年9月起的40天，是有史以来第一部太阳风偏振光影像，画面中青绿色表示偏振程度高、接近成像平面的部分，橙色则偏振较低、向画面前方延伸，呈现三维结构。影像展现了太阳风笔直的尖刺状喷流和卷曲的日冕物质抛射。每帧影像由12张图像合成，运行团队需高精度对齐图像并去除明亮的天空背景光。项目已拍摄超过250万帧图像，平均每17秒一帧，图像对齐精度达二十五分之一像素。科学家正利用这些三维信息改进太空天气预报，加深对太阳风大尺度结构的理解。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1591480.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-19T04:52:27+08:00"
+            },
+            {
               "title": "美国政府将Megaspeed印尼子公司列入贸易黑名单",
               "brief": "美国商务部将Megaspeed的印尼子公司Megaspeed International Indonesia列入贸易黑名单，该公司是此次被列入清单的多家地区性云企业之一。美方称这些公司存在重大风险，可能参与将先进计算产品转移至令人担忧的最终用途和最终用户。被列入清单的公司实际上被禁止获得美国的先进技术。此前有消息称Megaspeed曾购买数十亿美元的英伟达芯片，并因涉嫌向中国走私芯片接受美新两国调查。美国商务部上月已将Megaspeed列入黑名单，还计划出台新的芯片追踪要求，防止芯片被转运至中国。",
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1591478.htm",
@@ -363,13 +377,6 @@
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1591472.htm",
               "source_name": "cnBeta",
               "published_at": "2026-12-19T00:23:37+08:00"
-            },
-            {
-              "title": "《塞尔达传说》真人版电影首曝影像将于下周Nintendo Direct直面会登场",
-              "brief": "任天堂宣布，《塞尔达传说》真人版电影的首曝影像将于下周的Nintendo Direct直面会上亮相，该节目将于美国东部时间12月22日上午9点播出。上个月任天堂为Switch 2推出了《塞尔达传说：时之笛》重制版，成为年度最畅销游戏之一。这部电影自公布以来任天堂一直较为低调，已知由导演韦斯·鲍尔执导，博·布拉加森和本杰明·埃文·安斯沃思分别饰演塞尔达公主和林克。这是首部以塞尔达宇宙为背景的电影，任天堂此前通过《超级马力欧兄弟大电影》及其2026年续作已在院线取得成功。《塞尔达传说》真人版电影将于2027年4月30日登陆院线。",
-              "source_url": "https://www.cnbeta.com.tw/articles/movie/1591470.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-19T00:22:36+08:00"
             }
           ]
         },
