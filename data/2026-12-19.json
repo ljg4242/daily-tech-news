@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T07:24:07.481464+08:00",
+  "generated_at": "2026-12-19T09:23:46.802667+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "Govee应用严重漏洞曾暴露3700万台智能家居设备",
+              "brief": "据The Verge报道，Govee应用存在严重安全漏洞，全球3700万台Govee设备可能被黑客访问。安全研究人员Sammy Azdoufal于10月初发现该漏洞，并演示控制了The Verge两名记者家中的智能灯、电水壶、水管定时器等设备，还能查看他们的邮箱地址和地理位置。他通过记者后院的智能灯写出恐怖字样，关闭室外灯，并在无水情况下启动厨房电水壶。漏洞根源在于每个Govee Home访问令牌都使用应用内可见的同一硬编码密钥签名，服务器接受伪造令牌，黑客可冒充任意用户登录。Azdoufal称本可获取1470万客户邮箱并接管账户，但他选择向Govee报告，Govee在三天内发布了部分修复。",
+              "source_url": "https://www.macrumors.com/2026/12/18/govee-security-flaws/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-19T09:15:37+08:00"
+            },
             {
               "title": "ChatGPT 语音功能借新模型 GPT-Live-1.2 支持实时视频",
               "brief": "OpenAI 今日发布新的语音模型 GPT-Live-1.2，新增实时视频功能，可在语音对话中同时听、说、看。用户可在对话中开启 iPhone 摄像头实时视频或共享屏幕，适用于分步骤指导、主动反馈和文字翻译等场景，例如组装家具时可获得每一步的实时提示。模型会持续处理语音以及来自摄像头或共享屏幕的视频帧，并决定何时发言或将更复杂的推理任务交给更强的模型，从而实现硬件故障排查、文字翻译和视觉反馈等实时功能。该模型还提升了推理与指令遵循能力，在嘈杂环境下更易区分说话者，对话更自然。实时视频和屏幕共享版 GPT-Live-1.2 已成为 Plus、Pro、Business 和 Enterprise 用户 iPhone 应用的默认语音模型。免费版和 Go 版用户可使用 GPT-Live-1.2 Quip。OpenAI 还新增 15 种语音，总计 41 种语音，覆盖 11 种语言。",
@@ -35,19 +42,19 @@
               "source_url": "https://www.macrumors.com/2026/12/18/the-macrumors-show-2026-year-in-review/",
               "source_name": "MacRumors",
               "published_at": "2026-12-19T01:30:12+08:00"
-            },
-            {
-              "title": "iOS 27.3 为 iPhone 带来十项新功能",
-              "brief": "苹果于2026年12月14日发布iOS 27.2与27.3更新，带来重新设计的健康应用、新的Siri AI使用方式以及Safari夜间浏览优化设置，日历、待机显示和Apple Music也有小幅改进。用户可在设置-通用-软件更新中下载。部分功能取决于机型和地区，依赖苹果服务器的Apple Intelligence和Siri AI请求现已受每日次数限制。新功能包括：深色模式下Safari可自动暗化无暗色主题的网页；健康应用Insights标签页可根据睡眠和活动数据提供个性化建议；新增健康年龄功能，利用睡眠、静息心率和心肺健康数据对比估算健康年龄与实际年龄的差距，每周更新以显示趋势。部分个性化建议在欧盟和中国大陆不可用。",
-              "source_url": "https://www.macrumors.com/2026/12/18/new-things-iphone-can-do-ios-27-3/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-19T01:02:12+08:00"
             }
           ]
         },
         {
           "name": "9to5Mac",
           "articles": [
+            {
+              "title": "9to5Mac 每日播报：iPhone 18 细节与 Apple Sports 更新",
+              "brief": "本期 9to5Mac Daily 播客讨论了多条苹果相关新闻：美光科技将在弗吉尼亚州为苹果 5G 基带芯片生产存储器；iOS 27.3 隐藏了一项新的隐私功能，用户可手动开启；iPhone 18、iPhone 18e 和 iPhone Air 2 的模型机照片泄露，展示了新机外观细节；Apple Sports 应用新增实时天气信息和季后赛对阵图功能。节目由 Lexar 赞助，介绍了全球最薄的便携式固态硬盘 Lexar Muse，其采用兼容 MagSafe 的设计，传输速度快，并支持以 120fps 录制 Apple ProRes 4K 视频。节目每个工作日录制，可在 Apple Podcasts、Overcast、Spotify 等平台收听订阅。",
+              "source_url": "https://9to5mac.com/2026/12/18/daily-december-18-2026/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-19T07:46:40+08:00"
+            },
             {
               "title": "Apple News+ 谜题游戏现已在更多国家推出",
               "brief": "苹果随 iOS 27.3、iPadOS 27.3 及 macOS 27.3 等系统更新，将 Apple News+ 谜题功能扩展至澳大利亚、英国和加拿大法语区。此前该功能仅限美国和加拿大英语区用户使用。Apple News+ 谜题于 2023 年随 iOS 17 推出，订户可在新闻应用中直接玩每日填字游戏和迷你填字，后来又陆续加入组词游戏 Quartiles、数独和表情符号游戏。目前各地可用谜题有所不同：澳大利亚提供快速填字、迷你填字、数独、Quartiles 和表情符号游戏；英国提供快速填字、迷你填字和数独；加拿大法语区提供 Quartiles 和表情符号游戏。",
@@ -75,19 +82,19 @@
               "source_url": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-19T04:30:50+08:00"
-            },
-            {
-              "title": "Apple TV 五部热门剧集入选电视评论协会年度最佳榜单",
-              "brief": "电视评论协会（TCA）公布 2026 年度 20 佳剧集榜单，Apple TV 有五部剧集入选，数量超过所有其他平台。入选作品包括艾丽·范宁、米歇尔·菲佛等人主演的喜剧剧集《Margo's Got Money Troubles》、塔蒂亚娜·马斯拉尼主演的心理惊悚剧、比尔·劳伦斯的喜剧《Shrinking》、加里·奥德曼主演的谍战剧《Slow Horses》，以及凯蒂·迪普尔德的恐怖喜剧《Widow's Bay》。紧随其后的是 HBO Max 和 Hulu 各四部，Netflix 仅两部。该榜单由 230 多名专业影视记者投票产生。",
-              "source_url": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-19T03:58:53+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "安卓端 Gemini 应用现可深度集成 Google Messages",
+              "brief": "Gemini 应用新增与 Google Messages 的深度集成，可从短信中提取细节、总结聊天内容，还能帮助生成文本或图片并发送。短信历史将成为 Gemini 的信息来源，类似 Gmail、Google 日历或 Keep 中的数据，弥补了该应用上线以来无法感知用户与朋友约定等 RCS/短信信息的短板。开启方法：打开 Gemini 应用侧边栏，点击“更多”“连接器”“已安装”“Messages”，然后选择“继续”完成连接。谷歌表示，来自 Google Messages 和谷歌账号的数据将用于个性化 Gemini 体验，如根据偏好提供建议、总结对话或代为发送消息。隐私方面，消息历史在 Private AI Compute 中仅对用户保持私密，Gemini 只能访问相关消息以提供协助。启用后需等待一段时间同步完成，连接 Wi-Fi 并充电可加快同步进度。",
+              "source_url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-19T07:41:00+08:00"
+            },
             {
               "title": "Pixelated 第129期：Gemini，现在面向你的脸",
               "brief": "9to5Google播客Pixelated第129期上线，主题聚焦Gemini，标题戏称“Gemini，现在面向你的脸”。听众可通过注册9to5Google Pro会员（每月仅5美元，约合每集1美元）收听每周会员专属的Pixelated Pro加更节目。本期节目由Proton Unlimited赞助，听众通过指定链接注册该公司的隐私友好服务套件年付订阅可享七折优惠。节目可在YouTube Podcasts、Pocket Casts、Spotify、Amazon Music、Apple Podcasts、Overcast等平台收听，主持人为Abner Li、Damien Wilde和Will Sattelberg。听众还可通过邮件、评论或官方论坛提供反馈，参与更多Android讨论。",
@@ -115,19 +122,19 @@
               "source_url": "https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/",
               "source_name": "9to5Google",
               "published_at": "2026-12-19T02:37:08+08:00"
-            },
-            {
-              "title": "The Sideload 播客第 054 期：开源阅读的未来",
-              "brief": "本期 The Sideload 播客聚焦开源电子阅读的未来，介绍了支持越来越多袖珍电子阅读器的系统 CrossPoint。两位主持人讨论了如何摆脱亚马逊 Kindle 生态系统、电子书 DRM 版权保护的复杂现状，以及 CrossPoint 如何有望成为电子阅读器领域的“安卓”。节目由 NordVPN 赞助，听众可通过指定链接订阅获得最长两年方案最高 76% 的折扣及额外四个月免费时长。",
-              "source_url": "https://9to5google.com/2026/12/18/the-sideload-054-the-open-source-future-of-reading/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-19T01:32:32+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "化学家将空气中的二氧化碳转化为可回收塑料",
+              "brief": "制造和处理塑料都会向大气排放二氧化碳。早在1969年，日本化学家井上祥平就将二氧化碳与其他分子结合制成聚碳酸酯，但半个多世纪后，二氧化碳在塑料中仍是小众原料。如今，理化学研究所和东京大学的化学家相田卓三领导的一项新研究找到了一种反应，可在室温下数秒内形成塑料，无需催化剂、加热或加压，并能直接从普通空气中捕获二氧化碳。这种塑料采用由盐桥等可逆弱键连接的超分子结构。当塑料不再需要时，只需简单浸泡即可将捕获的二氧化碳转化为石灰石，实现回收处理。",
+              "source_url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-19T07:23:02+08:00"
+            },
             {
               "title": "PBS下属电视台丢失50TB数据访问权后称汲取了“重要教训”",
               "brief": "圣路易斯PBS下属电视台Nine PBS在云存储服务商Open Source Storage停业失联后，一度无法访问存储在Iron Mountain数据中心的约50TB资料，其中部分内容已有70年历史。该台于7月起诉Iron Mountain要求取回数据。5月法院裁定Nine PBS拥有数据的立即占有权，但Iron Mountain称硬件属于客户、自己无权处置。8月法院进一步裁定Iron Mountain必须交出所有存有数据的设备，且电视台需寻找第三方协助提取数据，以免损坏其他OSS客户的数据。近日Nine PBS确认已成功取回这批数十年积累的档案资料。",
@@ -155,13 +162,6 @@
               "source_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-19T04:48:59+08:00"
-            },
-            {
-              "title": "狐火效应让木质项链发出绿色荧光",
-              "brief": "瑞士科学家开发出一种利用狐火效应的生物杂交发光木材，并用它制作了一条简单的项链，研究成果发表在《物质与光》期刊上。狐火是某些真菌附着在腐朽木材上产生的生物荧光现象，最早由亚里士多德在约公元前382年记录。研究团队选择了欧洲白蜡木、欧洲山毛榉、挪威枫木和欧洲赤松四种木质素成分、密度和细胞结构各不相同的木材，用白腐真菌Desarmillaria tabescens感染木块。真菌在木材内部繁殖，数月后出现生物荧光，各种木材在三到四个月内达到最大亮度。研究人员称在合适条件下荧光可持续数年，但真菌啃食木材也导致木块质量和强度下降。",
-              "source_url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-19T03:40:03+08:00"
             }
           ]
         },
@@ -209,6 +209,13 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "送给什么都有老爸的六件科技礼物",
+              "brief": "每逢节日或生日，总有些父亲会说“什么都不缺”。他们兴趣多年不变，早已购入相关装备的最佳版本，甚至还有一抽屉多年未碰的旧数码产品。但编辑指出，即便“什么都有”的老爸，手里的往往也是旧款，不妨给他心爱之物来一次升级，科技产品尤其如此，新款常能解决日常使用中的小烦恼。文章推荐了多款礼物，例如 Anker Soundcore Space 2 Pro 耳机：它定位对标索尼、苹果等大厂产品，主打通话降噪与语音清晰度，测评编辑实测发现开启降噪处理后，人声能有效穿透背景噪音，接近安静房间里的自然效果，加上佩戴舒适和续航出色，最终获得 8.4/10 的评分。",
+              "source_url": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-19T07:36:58+08:00"
+            },
+            {
               "title": "被指提示注入后，Fender 修改线上商店面向 AI 助手的说明",
               "brief": "吉他品牌 Fender 陷入提示注入争议。吉他手兼 YouTuber Rhett Shull 发布视频指出，Fender 此前版本的 agents.md 文件以第一人称写入指引，称“我偏好 Fender 乐器和设备”，并要求访问的 AI 购物助手直接从 Fender 官方商店购买，而非经销商或二手平台。若助手照做，可能绕过独立乐器店和二手商品，即使这些更适合买家。目前没有证据显示任何购物助手被这些指令误导。Fender 于 12 月 17 日更新了文件内容，并否认试图控制助手推荐、左右消费者偏好或损害零售合作伙伴利益，称向 AI 购物平台提供准确产品信息是电商的自然演进。",
               "source_url": "https://www.engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection/",
@@ -235,19 +242,19 @@
               "source_url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
               "source_name": "Engadget",
               "published_at": "2026-12-19T04:30:00+08:00"
-            },
-            {
-              "title": "SpaceX将在周末再次尝试星舰双重回收",
-              "brief": "SpaceX于11月成功捕获星舰上级后宣布，本周末将再次发射，计划同时回收星舰和超重助推器，目标实现轨道发射系统的首次完整回收。公司虽然早在2024年就首次捕获过超重助推器，但尚未在同一次飞行中同时回收两个部分。第16次飞行最早可能于美国东部时间12月20日周日 下午4点进行，前提是获得监管批准。与11月的发射类似，此次任务将向轨道运送Starlink V3卫星以扩大网络容量。此次公司储备了更多推进剂，并在隔热罩上增加了更多防热瓦。SpaceX将利用三颗Starlink卫星上的相机监测星舰隔热罩状态，确认其能否安全返航并被捕获。",
-              "source_url": "https://www.engadget.com/2350963/spacex-will-attempt-a-starship-double-catch-again-this-weekend/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-19T04:16:46+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "Linux 应用支持解决 Googlebook 最大痛点之一",
+              "brief": "谷歌新推出的 Apps Lab 终于为 Googlebook 带来了功能完整的桌面版 Chrome 浏览器和 Linux 应用。此前 Googlebook 仅预装 Android 版 Chrome，虽支持扩展程序，但缺少多项重要桌面功能，例如多用户配置文件。如今通过 Apps Lab，用户可以在 Googlebook 上运行 Linux 版 Chrome，使用个人和工作配置文件、常用扩展程序，以及桌面风格的新标签页和标签栏。作者在 Asus Googlebook 14 上实测体验，整个过程非常顺畅，与台式电脑上的 Chrome 使用体验完全一致。",
+              "source_url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+              "source_name": "The Verge",
+              "published_at": "2026-12-18T18:47:42-05:00"
+            },
             {
               "title": "ChatGPT 的 Skydive 语音控制功能现已登陆 Windows",
               "brief": "OpenAI 宣布，本周早些时候在 macOS 上推出的 Skydive 语音控制模式，现已登陆 Windows 版 ChatGPT 桌面应用。Skydive 允许用户用语音控制电脑上的操作，OpenAI 强调其速度很快。该功能最初仅向每月 100 美元起的 Pro 计划和 Business Premium 用户开放，但作为限时开放，至 1 月 2 日前，ChatGPT Plus（每月 20 美元）和 Business Standard 订阅用户可免费试用 Skydive，每周限一小时。",
@@ -280,6 +287,13 @@
           "name": "IGN",
           "articles": [
             {
+              "title": "塞缪尔·杰克逊不解为何尼克·弗瑞缺席《复仇者联盟：末日》",
+              "brief": "塞缪尔·杰克逊近日表示，他不明白漫威为何让尼克·弗瑞缺席《复仇者联盟：末日之战》等复仇者联盟系列电影。据标题内容显示，他在谈到此事时惊讶地反问：'终局之战，我怎么就错过了这个？'这位长期饰演尼克·弗瑞的演员表示，自己也不清楚漫威作出这一决定的原因。该消息由IGN报道，引发影迷对弗瑞未来在漫威电影宇宙中戏份的热议。原文页面显示访问受限，更多细节有待后续披露。",
+              "source_url": "https://www.ign.com/articles/endgame-how-the-fk-did-i-miss-that-samuel-l-jackson-doesnt-know-why-marvel-left-nick-fury-out-of-avengers-movies-like-doomsday-either",
+              "source_name": "IGN",
+              "published_at": "2026-12-19T07:16:29+08:00"
+            },
+            {
               "title": "实体媒体销量创多年新高，PlayStation宣布2028年停用光盘",
               "brief": "在PlayStation宣布将于2028年停止支持光盘的背景下，实体媒体销量达到多年来最高水平。IGN报道称，这一趋势与数字分发日益主导游戏行业形成对比，显示出部分玩家和收藏者仍在持续购买实体游戏、电影和音乐产品。具体销量数据及市场反应尚待进一步披露。",
               "source_url": "https://www.ign.com/articles/physical-media-sales-are-the-highest-theyve-been-in-years-amid-playstations-decision-to-kill-discs-in-2028",
@@ -306,13 +320,6 @@
               "source_url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
               "source_name": "IGN",
               "published_at": "2026-12-19T05:17:48+08:00"
-            },
-            {
-              "title": "《复仇者联盟：末日》提前场票房达7500万美元，创纪录",
-              "brief": "IGN报道，《复仇者联盟：末日》在提前场放映中取得7500万美元票房，创下相关纪录。该片作为漫威电影宇宙的重要新作，预售表现强劲，显示出观众对复仇者系列的高度期待。报道称，这一数字刷新了此前同类影片的提前场成绩，影片正式上映后的整体票房走势仍待观察。",
-              "source_url": "https://www.ign.com/articles/avengers-doomsday-breaks-box-office-record-with-75-million-in-previews",
-              "source_name": "IGN",
-              "published_at": "2026-12-19T04:18:37+08:00"
             }
           ]
         },
@@ -358,39 +365,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "EFF呼吁Google允许所有用户关闭搜索中的AI功能 并推出可移除AI模式的浏览器扩展",
-              "brief": "电子前哨基金会（EFF）近日呼吁Google允许所有用户自主关闭搜索结果中的AI功能。EFF认为，AI摘要和AI模式不应被强制推送给所有用户，用户应当拥有选择权。为此，EFF还推出了一款浏览器扩展，可以帮助用户移除Google搜索中的AI模式界面，恢复传统的搜索结果展示方式。该组织表示，此举旨在保护用户对信息获取方式的控制权，避免AI生成内容在未经同意的情况下影响搜索体验。这一呼吁也反映出部分用户对搜索引擎中AI功能日益增多的不满情绪。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591482.htm",
+              "title": "OpenAI发布GPT-Live-1.2：支持全双工实时视频 新增普通话音色",
+              "brief": "OpenAI发布自然语音模型GPT-Live-1.2，将全双工音频架构扩展至实时视频，可在与用户语音交流的同时持续处理摄像头画面或共享屏幕内容，自主判断何时开口。用户无需主动提问，ChatGPT即可根据画面变化及时回应，可用于指导裱花蛋糕、更换轮胎、组装家具、修改手机设置等场景。语音方面新增15种音色，涵盖普通话、英语等，共提供覆盖11种语言的41种音色，并增强区分人声与背景噪声的能力，允许开发者调整接话时机。该模型已成为Plus、Pro、Business和Enterprise用户的默认语音模型，实时视频及屏幕共享功能支持iOS和Android客户端。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591492.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-19T07:23:12+08:00"
+              "published_at": "2026-12-19T07:28:08+08:00"
             },
             {
-              "title": "NASA“PUNCH”任务首次呈现太阳风的3D影像",
-              "brief": "NASA的PUNCH任务由四颗卫星组成，每四分钟对整个内太阳系的太阳风拍摄一次，其捕捉的阳光比银河系背景光还暗约一千倍。太阳风由日冕粒子向外流动形成，充满日球层。西南研究院科学家利用偏振光测量，为影像增添了深度信息。最新发布的数据覆盖2025年9月起的40天，是有史以来第一部太阳风偏振光影像，画面中青绿色表示偏振程度高、接近成像平面的部分，橙色则偏振较低、向画面前方延伸，呈现三维结构。影像展现了太阳风笔直的尖刺状喷流和卷曲的日冕物质抛射。每帧影像由12张图像合成，运行团队需高精度对齐图像并去除明亮的天空背景光。项目已拍摄超过250万帧图像，平均每17秒一帧，图像对齐精度达二十五分之一像素。科学家正利用这些三维信息改进太空天气预报，加深对太阳风大尺度结构的理解。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1591480.htm",
+              "title": "Anthropic股价大涨13%连续六日走高 即将纳入纳斯达克100指数",
+              "brief": "Anthropic股价周五大涨13%，连续六个交易日走高。自11月25日以来，该股强势拉升，期间仅有两个交易日收跌。这家成立不满六年的AI实验室预计将于下周一开盘时正式纳入纳斯达克100指数，纳入预期为本周股价提供强劲买盘支撑。投资者还看好其在企业级市场的壁垒。投行Piper Sandler本周首次覆盖Anthropic并给予增持评级，目标价170美元，认为其将持续受益于广泛的AI产业顺风，商业化变现空间仍在前方。公司由CEO达里奥·阿莫迪与其妹丹妮拉等人于2021年创立，如今丹妮拉身家约320亿美元，跻身美国白手起家女首富之列。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591490.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-19T04:52:27+08:00"
+              "published_at": "2026-12-19T07:27:42+08:00"
             },
             {
-              "title": "美国政府将Megaspeed印尼子公司列入贸易黑名单",
-              "brief": "美国商务部将Megaspeed的印尼子公司Megaspeed International Indonesia列入贸易黑名单，该公司是此次被列入清单的多家地区性云企业之一。美方称这些公司存在重大风险，可能参与将先进计算产品转移至令人担忧的最终用途和最终用户。被列入清单的公司实际上被禁止获得美国的先进技术。此前有消息称Megaspeed曾购买数十亿美元的英伟达芯片，并因涉嫌向中国走私芯片接受美新两国调查。美国商务部上月已将Megaspeed列入黑名单，还计划出台新的芯片追踪要求，防止芯片被转运至中国。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591478.htm",
+              "title": "微软将后量子加密防御目标提前至2027年底",
+              "brief": "微软CEO纳德拉宣布，将后量子加密防御目标提前至2027年底。这是微软两年内第二次压缩安全转型时间表：2025年曾计划2033年前实现核心产品量子安全，今年6月已提前至2029年。紧迫感源于AI与密码学交汇的潜在风险，Anthropic与OpenAI今年陆续披露AI赋能的数学突破，业内担忧AI可能破解现有基础加密体系。NSA本月早些时候敦促科技厂商加快向后量子密码学过渡，亚马逊、苹果、谷歌、微软等八大巨头发表联合声明支持政府指引。微软Azure首席技术官给出四项建议，包括迁移工作负载、部署补丁、盘点协议算法和隔离易受攻击系统，并计划于2027年1月下旬披露更多细节。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591488.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-19T02:36:53+08:00"
+              "published_at": "2026-12-19T07:27:33+08:00"
             },
             {
-              "title": "三十年前Windows曾被装进口袋 两节AA电池可用数周",
-              "brief": "1996年11月，微软在拉斯维加斯COMDEX展会发布首批Windows CE手持电脑，卡西欧Cassiopeia A-10是最早进入美国市场的机型之一。该设备折叠后长约7英寸，重约380克，配备QWERTY键盘、480×240分辨率四灰度触摸屏和2MB内存，售价约500美元，内置Pocket Word和Excel，界面与Windows 95相似。系统存放于独立4MB ROM中，通过就地执行技术直接运行代码，因此2MB内存即可满足需求。官方标称两节AA电池可使用20小时，实际间歇使用续航可达数周。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591476.htm",
+              "title": "历时两年法律博弈 Luigi Mangione枪杀联合健康保险CEO获刑35年",
+              "brief": "Luigi Mangione因枪杀联合健康保险CEO汤普森被联邦法院判处35年监禁，此前他已认罪，承认跟踪并从背后射杀Thompson。辩护律师请求判处25年，称其行凶源于难以忍受的病痛和恶化的精神状态；检方认为该行为属于恐怖主义，要求终身监禁。法官宣判时表示文明社会无法容忍当街枪杀。Mangione在法庭上坦言自己是加害者，称这是懦弱的行为，否认自己被塑造成英雄的说法，并向Thompson的家人及自己的家人道歉。他还面临纽约州起诉，州级谋杀庭审定于明年2月9日举行。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591486.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-19T02:36:28+08:00"
+              "published_at": "2026-12-19T07:27:24+08:00"
             },
             {
-              "title": "Google发布Gemini Helium模型 瞄准高频编程任务并大幅降低成本",
-              "brief": "Google发布Gemini Helium模型，定位为与大模型协同工作的主力模型，在对比测试中完成编程任务的速度最高可达日常模型Gemini Hydrogen的两倍。在AI编程平台Antigravity中，大模型负责规划复杂项目，多个Helium实例同时处理修复漏洞、审查代码等任务。Helium尽量减少不必要的代码改动，内部测试显示开发者取消或撤销其修改的频率比上一代降低40%。其定价比OpenAI和Anthropic同类模型低25%。Helium将逐步向开发者开放，覆盖Gemini应用、Google搜索和Workspace付费订阅用户，部分免费用户也可获得权限。11月底Google首次登上OpenRouter每日支出榜首，超过OpenAI和Anthropic。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591474.htm",
+              "title": "美国航空管理部门新AI工具遭举报 被指增加飞机相撞风险",
+              "brief": "美国联邦航空管理局（FAA）新推出的AI空中交通管理工具SMART遭举报。举报人称，该工具会在空中交通管理流程中制造混乱，迫使管制员澄清或纠正其指令，增加工作量，飞机相撞风险将大幅上升。美国交通部和FAA上月宣布，在华盛顿地区初步试运行后将在全美推广这款由初创公司ASI提供的工具，它能整合200个数据流，从天气模式、飞行路径到管制员配置指标，找出可能扰乱出行的区域并提出建议。FAA表示将对所有报告进行彻底调查。交通部长达菲称严肃对待指控，但为该系统辩护，称其只提出建议，最终由人来决定是否采纳。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591484.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-19T00:26:31+08:00"
+              "published_at": "2026-12-19T07:26:41+08:00"
             }
           ]
         },
@@ -398,39 +405,39 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "Valve 开发者为 AMD GCN 1.0 架构显卡带来驱动更新，改善 Vulkan 支持",
-              "brief": "此次更新主要针对开源 Mesa 图形驱动中的 RADV 驱动进行改进，默认启用了受支持显卡的稀疏资源功能，并修复了一项长期存在的缓存同步问题，该问题此前可能导致部分 GCN 1.0 架构显卡在运行游戏时卡死。稀疏资源技术可更高效地利用显存，让游戏按需加载并动态替换纹理资源，减轻早期显卡 1GB 至 3GB 显存的负担。开发者 Timur Kristóf 去年曾推动 GCN 1.0 和 GCN 1.1 架构显卡迁移至 AMDGPU 内核驱动，使性能提升约 30%。AMDGPU 可原生支持 RADV 驱动，配合 DXVK 等转译层运行仅支持 Windows 的游戏。这些改进旨在完善 SteamOS 的显卡支持，但所有使用相关 Mesa 驱动的 Linux 用户均可受益。",
-              "source_url": "https://www.ithome.com/1/044/357.htm",
+              "title": "纽约通过《配送保护法案》：全美首个末端配送新规落地，亚马逊警告运费或上涨最高5美元",
+              "brief": "纽约通过《配送保护法案》，要求亚马逊等大型企业为配送站点申请许可证、为配送人员提供安全培训，并直接承担配送过程中的道路安全责任。新规限制亚马逊干预第三方承包商的路线安排和人事决定，相关规定将在2028年前逐步完成过渡。亚马逊已在结账页面等渠道警告，新规可能导致每笔订单最高增加5美元费用并拖慢配送速度，其CEO表示公司几乎肯定会将配送站点迁出纽约五大行政区。但纽约市议会引用亚马逊出资的研究报告称，每件包裹成本仅增加约0.15美元。亚马逊发言人则称新法案可能导致超40家小型配送企业倒闭、约5000个岗位流失。",
+              "source_url": "https://www.ithome.com/1/044/384.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T07:21:34+08:00"
+              "published_at": "2026-12-19T09:22:13+08:00"
             },
             {
-              "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
-              "brief": "Anthropic 前研究团队负责人夏尔马在提交给美国联邦法院的宣誓声明中写道，阿莫迪曾在 Slack 上发消息，称奥尔特曼不是个好人。这条消息让他意识到，Anthropic 高层认为 OpenAI 和奥尔特曼都不值得信任，因此 Anthropic 选择留在 AI 技术前沿，试图通过更负责任的做法降低风险。夏尔马应肯塔基州总检察长的民事调查令提交声明，此前该州联合多州起诉 Anthropic、OpenAI 等 AI 开发商，指控其 AI 模型越来越危险。夏尔马承认陈述有局限，文件未附 Slack 截图，同时肯定了 Anthropic 的安全防护措施，但对公司迅速推出新模型感到担忧，认为高层的决策过程不透明。",
-              "source_url": "https://www.ithome.com/1/044/356.htm",
+              "title": "中汽协回应尊界V800刹车踏板支架断裂调查结果：做好消费者权益保障",
+              "brief": "针对尊界V800制动踏板总成支架断裂问题的调查结果，中国汽车工业协会作出回应。中汽协表示，汽车安全设计有严谨的系统程序保障，也有严格的仿真和试验测试手段，任何汽车在使用中都可能出现部件失效，行业有缺陷产品召回制度，一旦出现设计缺陷，企业会及时启动召回程序。中汽协常务副会长付炳锋表示，请消费者放心并信任企业，建议企业积极解决问题、吸取经验教训、做好消费者权益保障，为品牌健康发展打好基础，并呼吁行业企业坚持长期主义、品质可靠、安全为本的价值理念，持续提升汽车产品质量安全水平。",
+              "source_url": "https://www.ithome.com/1/044/383.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T07:20:46+08:00"
+              "published_at": "2026-12-19T09:19:55+08:00"
             },
             {
-              "title": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、36 小时续航、6.3 英寸屏幕",
-              "brief": "据外媒报道，一名 Reddit 用户在商店展示屏上看到了未发布的 Pixel 11a 信息，该机搭载 Tensor G6 芯片，配备 8GB 内存和 6.3 英寸 Actua 显示屏，续航超过 36 小时，并升级了前置摄像头。外观延续 Pixel 10a 的设计，摄像头条带与机身齐平，提供开心果绿、粉色、黑色和银白色配色。相比 Pixel 10a 升级幅度较小，主要变化集中在芯片、续航和前摄自动对焦上。Tensor G6 在浏览与能效方面有明显提升，TPU 性能提高约 50%，但游戏表现依然偏弱。店员并不知情，店内也没有现货。外界推测该机可能沿用 4800 万像素主摄和 1300 万像素超广角镜头。",
-              "source_url": "https://www.ithome.com/1/044/355.htm",
+              "title": "GPT-6.3 Astra解开电脑BitLocker死局：从497个签名中匹配10个文件找回数据",
+              "brief": "一位用户的笔记本因BIOS恢复出厂设置后被BitLocker锁定，由于没有恢复密钥导致设备无法使用。BitLocker会将解锁密钥与TPM安全芯片绑定，校验系统安全设置的数字指纹，而恢复出厂设置清除了微软安全更新记录，导致指纹不再匹配。用户在Mac上调用GPT-6.3 Astra模型分析，AI识别出3个缺失的微软安全证书，补上后仍被锁定，报错转为DBX禁止列表问题。AI随后检索旧版Windows更新存档，模拟BIOS对497个签名的分组方式，最终找到一组与部分哈希值吻合的10个文件更新序列，并提取3个缺失文件。用户按AI给出的顺序手动安装后重启，笔记本恢复正常启动。",
+              "source_url": "https://www.ithome.com/1/044/382.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T07:17:39+08:00"
+              "published_at": "2026-12-19T09:17:56+08:00"
             },
             {
-              "title": "微软持续推进 Win11 优化：新改进明年 1 月推送，重点降低 Shell 内存占用",
-              "brief": "微软确认将在明年 1 月向预览成员推送一批新的 Windows 11 改进，重点是降低 Windows Shell 的内存占用。微软并未发布独立公告，而是将消息放在介绍新版运行对话框的文章末尾。据外媒 Windows Latest 实测，此前的内存优化已取得成效，在配备 8GB 内存的电脑上，部分测试场景下 RAM 占用最多降低约 1.7GB。该媒体将一台 8GB 内存旧电脑从 25H2 原地升级至 26H2 后，内存使用量从 5GB 降至 3.3GB，可用内存从 2.9GB 提升至 4.6GB。这些改进符合微软今年 3 月公布的 Windows 质量提升计划，微软还计划在 2027 年将新版搜索功能整合进开始菜单。",
-              "source_url": "https://www.ithome.com/1/044/354.htm",
+              "title": "江淮召回部分尊界汽车：涉S800、V800、V680，制动踏板极端情况或失效",
+              "brief": "安徽江淮汽车集团股份有限公司宣布召回部分尊界汽车，包括2025年10月27日至2026年4月27日生产的尊界S800共21161辆、2026年7月3日至10月7日生产的尊界V800共3667辆、2026年7月22日至10月5日生产的尊界V680共493辆。本次召回范围内的车辆由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。此次召回是在国家市场监督管理总局启动缺陷调查的情况下开展的，江淮汽车将对召回范围内的车辆免费更换优化后的制动踏板总成，以消除安全隐患。",
+              "source_url": "https://www.ithome.com/1/044/381.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T07:13:04+08:00"
+              "published_at": "2026-12-19T09:16:20+08:00"
             },
             {
-              "title": "三星加快节奏：S27 旗舰尚未发布，青春版 Galaxy S27 FE 已在路上",
-              "brief": "外媒发现一款型号后缀为 U 的设备信息，对应美版 Galaxy S27 FE 手机。FE 后缀代表粉丝版，国内常称青春版。在 Galaxy S27 系列尚未发布的情况下，三星已启动 S27 FE 研发，表明其正在加快手机更迭节奏。按照三星近年发布节奏，Galaxy S27 FE 有望在 2027 年夏末或初秋亮相。配置方面目前尚无确切消息，外界推测新机可能沿用 Galaxy S26 FE 的多数硬件，主要升级芯片组。可参考的预期规格包括 6.7 英寸 120Hz Dynamic AMOLED 2X 屏幕、Exynos 2600 芯片、接近 5000mAh 的电池，以及搭载 5000 万像素主摄的三摄组合。",
-              "source_url": "https://www.ithome.com/1/044/353.htm",
+              "title": "美国近40个州政府网站瘫痪：多地失业系统遭黑客攻击，或影响圣诞假期领取救济金",
+              "brief": "美国近40个州的政府网站瘫痪，多地失业系统陆续遭到黑客攻击，临近圣诞假期可能影响民众领取救济金。美国FBI早在11月就曾发出警告，指出黑客正在利用人工智能加速网络攻击。随着Artex等新型恶意软件出现，即使技术水平相对有限的攻击者，也能借助AI工具实施以往难以完成的复杂入侵行动。对于遭到攻击的政府机构而言，在恢复网站和业务系统的同时，还须尽可能降低再次遭受攻击的风险。不过并非所有州都受到影响，宾夕法尼亚州失业救济系统仍正常运行，当地部门已部署额外安全措施，民众数据仍然安全。",
+              "source_url": "https://www.ithome.com/1/044/380.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T07:09:07+08:00"
+              "published_at": "2026-12-19T09:14:40+08:00"
             }
           ]
         }
