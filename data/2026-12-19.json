@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T09:23:46.802667+08:00",
+  "generated_at": "2026-12-19T11:23:17.742993+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "Meta 将利用 Muse AI 聊天内容为 Facebook 和 Instagram 投放广告",
+              "brief": "据 Axios 报道，Meta 为其 Muse AI 智能体新增名为 Interests 的连接器，可将用户兴趣和购物偏好摘要共享给 Facebook 和 Instagram 用于广告定向。现有 Muse 用户可选择开启该功能，而账户中已有其他资料的新 Muse 用户将默认开启。开启后，系统还会使用功能激活前的 Muse 对话内容。用户可查看并编辑共享的信息，政治倾向和性取向等敏感信息会被过滤。Meta AI 产品负责人沙阿表示该功能保持可选，但未承诺不共享数据的用户能获得同等功能、价格或使用额度。Meta 称 2027 年 3 月 31 日前不会用 Muse 信息个性化广告，也未公布 Interests 上线时间。",
+              "source_url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-19T09:56:53+08:00"
+            },
             {
               "title": "Govee应用严重漏洞曾暴露3700万台智能家居设备",
               "brief": "据The Verge报道，Govee应用存在严重安全漏洞，全球3700万台Govee设备可能被黑客访问。安全研究人员Sammy Azdoufal于10月初发现该漏洞，并演示控制了The Verge两名记者家中的智能灯、电水壶、水管定时器等设备，还能查看他们的邮箱地址和地理位置。他通过记者后院的智能灯写出恐怖字样，关闭室外灯，并在无水情况下启动厨房电水壶。漏洞根源在于每个Govee Home访问令牌都使用应用内可见的同一硬编码密钥签名，服务器接受伪造令牌，黑客可冒充任意用户登录。Azdoufal称本可获取1470万客户邮箱并接管账户，但他选择向Govee报告，Govee在三天内发布了部分修复。",
@@ -35,19 +42,19 @@
               "source_url": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/",
               "source_name": "MacRumors",
               "published_at": "2026-12-19T04:40:17+08:00"
-            },
-            {
-              "title": "MacRumors 节目回顾：2026 年苹果大事盘点",
-              "brief": "在 2026 年最后一期 MacRumors Show 节目中，主持人回顾了苹果这一年最重要的发布、惊喜与遗憾。这一年苹果迎来成立 50 周年，约翰·特努斯接替蒂姆·库克出任 CEO。苹果推出了多条全新产品线，其中售价仅 599 美元、教育用户 499 美元的 MacBook Neo 成为最大惊喜之一，它采用 iPhone 16 Pro 的 A18 Pro 芯片、铝合金机身、Liquid Retina 显示屏和无风扇设计。随后苹果停产 Mac Pro，结束了近 20 年的模块化台式机产品线。WWDC 上开发者终于能试用 Siri AI，系统性能提升也广受好评。此外，受全球内存短缺影响，苹果在 6 月上调了多数硬件价格，Apple Music、Apple TV 等服务价格也不断上涨。",
-              "source_url": "https://www.macrumors.com/2026/12/18/the-macrumors-show-2026-year-in-review/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-19T01:30:12+08:00"
             }
           ]
         },
         {
           "name": "9to5Mac",
           "articles": [
+            {
+              "title": "苹果援引OpenAI对抗xAI的辩护，寻求驳回反诉",
+              "brief": "今年7月，苹果起诉OpenAI、两名前员工及乔尼·艾维的io Products公司，指控被告窃取并使用苹果未发布产品和技术的机密信息，以推进OpenAI的消费硬件开发。此后双方陷入漫长的程序拉锯：苹果在证据开示中获得扩大取证权限，OpenAI则指控一名回归苹果的前员工带走了逾百份与未发布硬件相关的机密文件。上月OpenAI正式反诉苹果，指控其窃取商业机密、威胁供应商、侵犯前员工隐私并限制员工流动。苹果表示这些反诉是转移诉讼焦点的手段，并已提交动议寻求驳回全部12项反诉，还援引OpenAI今年击败xAI商业机密诉讼时的辩护论点，指反诉依赖笼统的“基于信念”指控，不具可信性。",
+              "source_url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-19T09:54:37+08:00"
+            },
             {
               "title": "9to5Mac 每日播报：iPhone 18 细节与 Apple Sports 更新",
               "brief": "本期 9to5Mac Daily 播客讨论了多条苹果相关新闻：美光科技将在弗吉尼亚州为苹果 5G 基带芯片生产存储器；iOS 27.3 隐藏了一项新的隐私功能，用户可手动开启；iPhone 18、iPhone 18e 和 iPhone Air 2 的模型机照片泄露，展示了新机外观细节；Apple Sports 应用新增实时天气信息和季后赛对阵图功能。节目由 Lexar 赞助，介绍了全球最薄的便携式固态硬盘 Lexar Muse，其采用兼容 MagSafe 的设计，传输速度快，并支持以 120fps 录制 Apple ProRes 4K 视频。节目每个工作日录制，可在 Apple Podcasts、Overcast、Spotify 等平台收听订阅。",
@@ -75,13 +82,6 @@
               "source_url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-19T04:42:33+08:00"
-            },
-            {
-              "title": "专利纠纷中苹果的赔偿金额从 1.107 亿美元降至仅 2 美元",
-              "brief": "去年 6 月底，特拉华州联邦法院陪审团裁定苹果侵犯了西班牙公司 TOT Power Control 的一项涉及 3G 无线标准功率控制技术的专利，判赔 1.107 亿美元，按每台侵权设备 0.25 美元的专利费率计算。该专利被指用于 iPhone、iPad 和 Apple Watch 中的无线芯片。苹果随后提出上诉。法官 Maryellen Noreika 近日裁定，TOT 未能证明其专利在整体技术价值中所占比例，赔偿额缺乏依据，因此推翻原判，改判名义性赔偿 1 美元及补充赔偿 1 美元，并驳回利息和持续专利费请求。",
-              "source_url": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-19T04:30:50+08:00"
             }
           ]
         },
@@ -209,6 +209,13 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "Meta 将用 Muse 对话内容个性化 Facebook 和 Instagram 广告",
+              "brief": "Meta 宣布将在未来几天内向多数地区推出名为 Interests 的可选新连接器。该功能允许 Muse，即 Meta，将用户与 AI 代理对话中提供的信息分享给 Facebook 和 Instagram 等旗下应用，用于推送更个性化的内容和更相关的广告与购物推荐。例如，如果用户曾与 Muse 聊过徒步，就会看到更多风景步道的 Reels 和徒步装备广告。该功能对新用户默认开启，老用户需在设置中手动开启。Meta 表示摘要不会包含宗教信仰、性取向等高度隐私信息，只列出用户的品味、爱好和偏好，用户可在 Muse 设置中查看并编辑摘要，删除不想分享的兴趣。",
+              "source_url": "https://www.engadget.com/2351296/meta-interests-personalize-ads-facebook-and-instagram/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-19T10:24:49+08:00"
+            },
+            {
               "title": "送给什么都有老爸的六件科技礼物",
               "brief": "每逢节日或生日，总有些父亲会说“什么都不缺”。他们兴趣多年不变，早已购入相关装备的最佳版本，甚至还有一抽屉多年未碰的旧数码产品。但编辑指出，即便“什么都有”的老爸，手里的往往也是旧款，不妨给他心爱之物来一次升级，科技产品尤其如此，新款常能解决日常使用中的小烦恼。文章推荐了多款礼物，例如 Anker Soundcore Space 2 Pro 耳机：它定位对标索尼、苹果等大厂产品，主打通话降噪与语音清晰度，测评编辑实测发现开启降噪处理后，人声能有效穿透背景噪音，接近安静房间里的自然效果，加上佩戴舒适和续航出色，最终获得 8.4/10 的评分。",
               "source_url": "https://www.engadget.com/2351202/tech-gifts-for-dad-who-has-everything/",
@@ -235,13 +242,6 @@
               "source_url": "https://www.engadget.com/2347334/tech-gifts-for-mom-anything-but-boring/",
               "source_name": "Engadget",
               "published_at": "2026-12-19T04:45:02+08:00"
-            },
-            {
-              "title": "Anker Soundcore Liberty 5 Pro与Pro Max评测：通话清晰，AI笔记实用",
-              "brief": "Anker的Liberty 5 Pro（170美元）和Liberty 5 Pro Max（230美元）耳机主打独特卖点：公司宣称这两款真无线耳机拥有市面上最佳的通话质量，并持有吉尼斯世界纪录作证明。Soundcore系列一贯的定位是以较低价格提供可靠品质，作为更昂贵产品的可行替代。评测结果显示Anker做到了这一点，两款耳机跻身当前最佳耳机之列。评分8.7/10针对Liberty 5 Pro Max，优点包括出色的音质、同类最佳的通话表现、实用的AI笔记功能和舒适佩戴，缺点是降噪表现一般、转录摘要偏长，且日后可能需要付费订阅笔记功能。",
-              "source_url": "https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-19T04:30:00+08:00"
             }
           ]
         },
@@ -287,6 +287,13 @@
           "name": "IGN",
           "articles": [
             {
+              "title": "Xbox与Skydance合作 光环电影与魔兽电视剧确认开发",
+              "brief": "微软Xbox宣布与Skydance达成多年内容合作，将把旗下知名游戏IP搬上影视平台，其中包括《光环》真人电影以及基于《魔兽》宇宙开发的剧集。此次合作意味着Xbox进一步推进游戏IP的影视化战略，借助Skydance在影视制作方面的经验，将经典游戏世界观以全新形式呈现给观众。官方表示，双方希望打造高质量改编作品，在保持原作精神的同时吸引更广泛的受众，相关项目的具体制作阵容和上线时间尚未公布，更多细节有待后续揭晓。",
+              "source_url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
+              "source_name": "IGN",
+              "published_at": "2026-12-19T10:25:34+08:00"
+            },
+            {
               "title": "塞缪尔·杰克逊不解为何尼克·弗瑞缺席《复仇者联盟：末日》",
               "brief": "塞缪尔·杰克逊近日表示，他不明白漫威为何让尼克·弗瑞缺席《复仇者联盟：末日之战》等复仇者联盟系列电影。据标题内容显示，他在谈到此事时惊讶地反问：'终局之战，我怎么就错过了这个？'这位长期饰演尼克·弗瑞的演员表示，自己也不清楚漫威作出这一决定的原因。该消息由IGN报道，引发影迷对弗瑞未来在漫威电影宇宙中戏份的热议。原文页面显示访问受限，更多细节有待后续披露。",
               "source_url": "https://www.ign.com/articles/endgame-how-the-fk-did-i-miss-that-samuel-l-jackson-doesnt-know-why-marvel-left-nick-fury-out-of-avengers-movies-like-doomsday-either",
@@ -313,13 +320,6 @@
               "source_url": "https://www.ign.com/articles/avengers-doomsday-post-credits-diy-theater-recreation",
               "source_name": "IGN",
               "published_at": "2026-12-19T05:42:09+08:00"
-            },
-            {
-              "title": "《吸血鬼幸存者》开发商Poncle突然在Steam免费推出《吸血鬼派对》",
-              "brief": "IGN报道，《吸血鬼幸存者》开发商Poncle突然在Steam平台免费推出新作《吸血鬼派对》。该作未作大规模预热便直接上线，玩家可免费获取。报道称，这一举动延续了Poncle以低成本、快节奏方式推出作品的风格，也让《吸血鬼幸存者》系列的粉丝感到意外，具体玩法与内容尚待玩家体验。",
-              "source_url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-              "source_name": "IGN",
-              "published_at": "2026-12-19T05:17:48+08:00"
             }
           ]
         },
@@ -405,39 +405,39 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "纽约通过《配送保护法案》：全美首个末端配送新规落地，亚马逊警告运费或上涨最高5美元",
-              "brief": "纽约通过《配送保护法案》，要求亚马逊等大型企业为配送站点申请许可证、为配送人员提供安全培训，并直接承担配送过程中的道路安全责任。新规限制亚马逊干预第三方承包商的路线安排和人事决定，相关规定将在2028年前逐步完成过渡。亚马逊已在结账页面等渠道警告，新规可能导致每笔订单最高增加5美元费用并拖慢配送速度，其CEO表示公司几乎肯定会将配送站点迁出纽约五大行政区。但纽约市议会引用亚马逊出资的研究报告称，每件包裹成本仅增加约0.15美元。亚马逊发言人则称新法案可能导致超40家小型配送企业倒闭、约5000个岗位流失。",
-              "source_url": "https://www.ithome.com/1/044/384.htm",
+              "title": "Claude 下一代 Opus 将限制帮助用户研究大模型预训练",
+              "brief": "Anthropic 宣布，Claude 将屏蔽大语言模型预训练数据、分词器、模型架构、优化器及扩展规律等方向的工作，覆盖所有模型规模，并对公开发布的模型进行针对性训练调整，以放缓其在 LLM 研发能力上的提升速度，目标是使公开模型该领域能力不明显超出 Claude Opus 5.5。金融模型、推荐系统、反欺诈等非 LLM 工作不受影响，被拦截任务将自动回退到较早的 Claude 模型。Anthropic 解释称，算力倍增器这类算法改进可通过论文、泄露等途径扩散且无法收回，可能带来危险模型扩散和进展超出人类掌控等风险。公司已推迟下一次主要预训练至少六周，并测试 14 天等待期，同时支持对所有前沿开发者设置 60 至 90 天等待期。",
+              "source_url": "https://www.ithome.com/1/044/408.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T09:22:13+08:00"
+              "published_at": "2026-12-19T11:20:13+08:00"
             },
             {
-              "title": "中汽协回应尊界V800刹车踏板支架断裂调查结果：做好消费者权益保障",
-              "brief": "针对尊界V800制动踏板总成支架断裂问题的调查结果，中国汽车工业协会作出回应。中汽协表示，汽车安全设计有严谨的系统程序保障，也有严格的仿真和试验测试手段，任何汽车在使用中都可能出现部件失效，行业有缺陷产品召回制度，一旦出现设计缺陷，企业会及时启动召回程序。中汽协常务副会长付炳锋表示，请消费者放心并信任企业，建议企业积极解决问题、吸取经验教训、做好消费者权益保障，为品牌健康发展打好基础，并呼吁行业企业坚持长期主义、品质可靠、安全为本的价值理念，持续提升汽车产品质量安全水平。",
-              "source_url": "https://www.ithome.com/1/044/383.htm",
+              "title": "特斯拉在瑞士申请 TESLA ROBOT TAXI 商标，拓展自动驾驶网约车市场",
+              "brief": "特斯拉在瑞士申请 TESLA ROBOT TAXI 商标，涉及车辆租赁及个人车主间车辆共享等业务，这是其全球扩张 Robotaxi 网络计划的一部分。公司计划结合现有 Model Y 车型和专为自动驾驶出行设计的 Cybercab 逐步扩大服务规模。此前特斯拉已将 Cybercab 带到苏黎世参与欧洲巡回展示，并向瑞士联邦道路管理部门申请 FSD 辅助驾驶系统的监管许可，预计今年年底前有结果。Cybercab 目前生产速度已超过车队部署速度，未来将承担车队绝大部分载客里程。在美国，Robotaxi 已在奥斯汀、达拉斯、迈阿密等八个城市提供全天候服务，得州注册记录显示当地车队规模超过 2200 辆，其中绝大多数为 Cybercab，奥斯汀服务范围已扩大至约 690 平方英里。",
+              "source_url": "https://www.ithome.com/1/044/407.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T09:19:55+08:00"
+              "published_at": "2026-12-19T11:16:05+08:00"
             },
             {
-              "title": "GPT-6.3 Astra解开电脑BitLocker死局：从497个签名中匹配10个文件找回数据",
-              "brief": "一位用户的笔记本因BIOS恢复出厂设置后被BitLocker锁定，由于没有恢复密钥导致设备无法使用。BitLocker会将解锁密钥与TPM安全芯片绑定，校验系统安全设置的数字指纹，而恢复出厂设置清除了微软安全更新记录，导致指纹不再匹配。用户在Mac上调用GPT-6.3 Astra模型分析，AI识别出3个缺失的微软安全证书，补上后仍被锁定，报错转为DBX禁止列表问题。AI随后检索旧版Windows更新存档，模拟BIOS对497个签名的分组方式，最终找到一组与部分哈希值吻合的10个文件更新序列，并提取3个缺失文件。用户按AI给出的顺序手动安装后重启，笔记本恢复正常启动。",
-              "source_url": "https://www.ithome.com/1/044/382.htm",
+              "title": "江淮汽车：召回尊界车辆对当期经营业绩不产生重大影响",
+              "brief": "江淮汽车公告称，经初步评估，召回尊界车辆对公司当期经营业绩不产生重大影响。调查显示，尊界 V800 制动踏板总成支架断裂的主要原因是该总成基于同平台其他车型方案修改，江淮汽车未充分评估结构变化对支架承载能力的影响，支架结构强度设计存在问题。调查未发现制造工艺、装配质量、系统适配、环境与老化等其他导致支架断裂的潜在因素。江淮汽车已对相关制动踏板总成支架进行设计改进和试验验证，制定了尊界 V800 等车型召回方案，将履行召回法定义务。公司就事件对相关方造成的影响深表歉意，称将立即启动召回工作，尽快完成整改。公告同时指出，相关事项对部分车型销售产生一定影响，具体影响以后续定期报告为准。",
+              "source_url": "https://www.ithome.com/1/044/406.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T09:17:56+08:00"
+              "published_at": "2026-12-19T11:07:43+08:00"
             },
             {
-              "title": "江淮召回部分尊界汽车：涉S800、V800、V680，制动踏板极端情况或失效",
-              "brief": "安徽江淮汽车集团股份有限公司宣布召回部分尊界汽车，包括2025年10月27日至2026年4月27日生产的尊界S800共21161辆、2026年7月3日至10月7日生产的尊界V800共3667辆、2026年7月22日至10月5日生产的尊界V680共493辆。本次召回范围内的车辆由于制动踏板总成设计原因，极端情况下可能造成制动踏板功能失效，存在安全隐患。此次召回是在国家市场监督管理总局启动缺陷调查的情况下开展的，江淮汽车将对召回范围内的车辆免费更换优化后的制动踏板总成，以消除安全隐患。",
-              "source_url": "https://www.ithome.com/1/044/381.htm",
+              "title": "开源项目 Dive Makeup 登场：内存占用约 30MB，可当桌面 AI 导师",
+              "brief": "开源版 Skydive 项目 Dive Makeup 由开发者 web-casa 在 GitHub 推出，采用 Apache-2.0 协议，使用纯 Go 语言构建，运行时内存占用约 30MB，最新版本为 0.5.1，已获 778 个 Star。该项目可在 macOS 14 及更高版本、Windows 10 和 11 上原生运行，Linux 支持仍处预览阶段。安全设计上，它默认是只读的可视化屏幕教程工具，在屏幕上绘制实时、可穿透点击的注释，只有用户主动开启后才会接管鼠标和键盘，写入类操作仍需用户批准。当密码管理器、锁屏或登录界面处于前台时，屏幕捕获会自动暂停，连按两次 Esc 键即可立即收回控制权。模型接入采用自带密钥模式，支持 Qwen Omni Realtime、Gemini 及兼容 OpenAI 或 Anthropic 的规划器，并内置 MCP 服务器。",
+              "source_url": "https://www.ithome.com/1/044/405.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T09:16:20+08:00"
+              "published_at": "2026-12-19T11:07:34+08:00"
             },
             {
-              "title": "美国近40个州政府网站瘫痪：多地失业系统遭黑客攻击，或影响圣诞假期领取救济金",
-              "brief": "美国近40个州的政府网站瘫痪，多地失业系统陆续遭到黑客攻击，临近圣诞假期可能影响民众领取救济金。美国FBI早在11月就曾发出警告，指出黑客正在利用人工智能加速网络攻击。随着Artex等新型恶意软件出现，即使技术水平相对有限的攻击者，也能借助AI工具实施以往难以完成的复杂入侵行动。对于遭到攻击的政府机构而言，在恢复网站和业务系统的同时，还须尽可能降低再次遭受攻击的风险。不过并非所有州都受到影响，宾夕法尼亚州失业救济系统仍正常运行，当地部门已部署额外安全措施，民众数据仍然安全。",
-              "source_url": "https://www.ithome.com/1/044/380.htm",
+              "title": "虚假招聘面试成黑客新型攻击手段，多家企业遭重大网络安全事故",
+              "brief": "1Password 发布技术分析报告披露，其此前遭遇的攻击始于一名员工收到虚假招聘人员联系，对方声称某欧洲金融科技企业正在招聘开发人员并邀请面试。该员工同意参加一项实时编程挑战，于 11 月 14 日将包含恶意代码的代码仓库下载到个人电脑并完成测试，攻击者随后窃取其访问 1Password 内部 GitHub 组织的 GitHub CLI OAuth 令牌，利用该令牌下载平台源代码并向内部环境推送恶意代码。类似手法此前也被用于针对币安的攻击：一名冒充项目总监的攻击者通过正规招聘网站联系币安工程师，安排两轮面试后，要求对方下载包含恶意代码的项目仓库，进而入侵企业系统，造成 63 亿美元加密货币盗窃事件。外媒建议企业和员工核实招聘信息真实性，避免运行来自陌生招聘人员的代码。",
+              "source_url": "https://www.ithome.com/1/044/404.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-19T09:14:40+08:00"
+              "published_at": "2026-12-19T10:51:28+08:00"
             }
           ]
         }
