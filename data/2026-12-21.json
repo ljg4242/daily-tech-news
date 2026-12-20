@@ -1,0 +1,293 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:24:43.603744+08:00",
+  "sections": [
+    {
+      "category": "主要",
+      "sources": [
+        {
+          "name": "MacRumors",
+          "articles": [
+            {
+              "title": "iOS 27.3 正式发布、iOS 27.4 测试版推出、Apple Watch 重新设计等要闻回顾",
+              "brief": "苹果本周发布了 iOS 27.3 及相关更新，这是 2026 年的最后一次重要推送。iOS 27.3 为 Siri AI 带来新功能，将 Apple Intelligence 扩展至健康应用并采用全新界面，Safari 新增垂直标签组织和自适应深色模式，iPhone Duo 也获得面部解锁等多项增强。部分测试版中的 Apple Watch 功能未进入正式版。苹果同时开始测试 iOS 27.4，首个测试版包含 Safari 图像搜索、更多 Siri 语音选项和随时间自动切换明暗的动态壁纸等功能，预计假期后才会向公众发布。此外还有关于明年 Apple Watch 全面重新设计和 AirPods Max 的传闻。",
+              "source_url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-19T22:00:12+08:00"
+            },
+            {
+              "title": "Meta 将利用 Muse AI 聊天内容为 Facebook 和 Instagram 投放广告",
+              "brief": "据 Axios 报道，Meta 正为其 Muse AI 智能体新增“兴趣”连接器，可将用户兴趣和购物偏好摘要分享给 Facebook 和 Instagram 用于广告定向。现有 Muse 用户可自行选择加入，但在 Meta 账户下有其他资料的新用户将默认开启。该功能会使用激活前的 Muse 对话内容，关闭后停止分享新信息，但 Meta 可能继续使用已有数据。用户可查看和编辑共享内容，政治信仰、性取向等敏感信息会被过滤。Meta AI 产品负责人沙阿表示功能保持可选，但未承诺不共享数据的用户能获得相同功能和定价。Meta 称 2027 年 3 月 31 日前不会用 Muse 数据个性化广告，也未公布上线时间，同时正探索订阅和电商等变现方式。",
+              "source_url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-19T09:56:53+08:00"
+            },
+            {
+              "title": "Govee 安全漏洞曾危及全球 3700 万智能家居设备",
+              "brief": "据 The Verge 报道，Govee 应用存在严重安全漏洞，可让黑客访问全球 3700 万台 Govee 设备。研究人员萨米·阿兹杜法尔于 10 月初发现漏洞并主动上报而非利用。他控制了两名 The Verge 记者家中的灯光、电水壶、水管等设备，还能查看他们的邮箱和位置。他用智能灯在记者后院拼出“我看见你”字样，关闭户外灯，打开无水的水壶，甚至远程开启后院水管。漏洞根源在于每个 Govee Home 访问令牌都用应用内可见的同一硬编码密钥签名，服务器接受伪造令牌，攻击者可登录任意账户。他本可获取 1470 万客户邮箱并通过密码重置接管账户。Govee 在三天内发布了部分修复。",
+              "source_url": "https://www.macrumors.com/2026/12/18/govee-security-flaws/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-19T09:15:37+08:00"
+            }
+          ]
+        },
+        {
+          "name": "9to5Mac",
+          "articles": [
+            {
+              "title": "iPhone Duo：期待 iOS 28 借鉴 iPad 的三项改进",
+              "brief": "作者希望苹果在 iOS 28 中为折叠屏 iPhone Duo 带来三项源自 iPad 的软件改进。第一是支持内屏浮动小键盘：iPadOS 自 13 起就提供可缩小的浮动键盘并支持滑行输入，捏合即可拖动到任意位置，方便单手操作，而当前内屏键盘占用空间大且不支持滑行输入。第二是希望在内屏运行 iPad 应用，例如 Pixelmator Pro 等在 iPad 上体验更好或仅限 iPad 的应用，只要应用支持窗口缩放即可实现。第三是希望在竖屏模式下支持分屏，目前竖屏只能当作大号 iPhone 使用，仅横屏可分屏。若能实现竖屏上下分屏显示两个应用，将大幅提升使用体验，尽管这可能需要应用开发者的额外适配。",
+              "source_url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-21T01:17:42+08:00"
+            }
+          ]
+        },
+        {
+          "name": "9to5Google",
+          "articles": [
+            {
+              "title": "谷歌五代Nest Cam室外灯摄像头或将迎来二代升级：2K HDR与Matter支持",
+              "brief": "据Android Authority曝光，谷歌正准备推出新款Nest Cam with Floodlight（有线第二代），代号Spargi。新摄像头外观变化不大，保留了磁吸安装结构，通过导线连接摄像头与底座，最大升级在于镜头。新品将支持2K HDR视频和Matter协议，后者得益于该标准近年来的更新。泄露信息还显示，美国和欧盟版本均保留硬接线安装方式，新模型可能可复用部分原版安装配件，Matter支持已获批准。谷歌Home应用还暗示将提供6小时免费视频历史，是目前的两倍。发布时间尚未确定，2026年底前可能性很低，但进口记录显示谷歌库存或已就绪。",
+              "source_url": "https://9to5google.com/2026/12/20/google-nest-cam-floodlight-2nd-gen-2k-leak/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-21T01:05:00+08:00"
+            },
+            {
+              "title": "2026年是谷歌全面追赶的一年",
+              "brief": "文章回顾2026年谷歌的十大事件。2月4日，谷歌发布Pixel 10a，作为Pixel 9a的小幅升级版，499美元定价尚可，但此前价格上涨100美元使其竞争力下降。5月7日，99美元的Fitbit Air无屏手环发布，凭借出色的软件体验被评为年度产品。5月的Google I/O发布Gemini 3.5和Gemini Omni，重新设计搜索，并宣布AI Mode月用户超10亿，但也暴露谷歌落后于竞争对手。6月Android 17发布。谷歌以Gemini 3 Pro和苹果合作 bringing Gemini引入Siri AI开局，硬件部门因Pixel手机和智能手表热销表现强劲，但整体上公司多方面处于追赶状态，搜索业务改革也开始影响增长。",
+              "source_url": "https://9to5google.com/2026/12/20/2026-was-the-year-google-caught-up/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-21T00:56:26+08:00"
+            },
+            {
+              "title": "谷歌Gemini应用现可接入Google Messages实现更深整合",
+              "brief": "谷歌Gemini应用新增Google Messages连接器，可从短信中提取信息、总结聊天内容，弥补了应用上线以来的一大空白，让Gemini能感知用户与朋友在RCS/SMS对话中约定的事项等信息，类似其在Gmail、Google Calendar或Keep中的表现。启用方法：打开Gemini应用侧边栏，点击More，选择Connectors，进入Installed，点击Messages，在Google Messages卡片上选择继续并连接。谷歌表示消息历史将在Private AI Compute中保持私密，Gemini仅能访问相关消息以提供协助。用户数据将用于个性化Gemini体验、基于偏好提供建议、总结对话，以及通过Google Messages发送消息。启用后整合功能需一段时间才会生效。",
+              "source_url": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-19T07:41:00+08:00"
+            },
+            {
+              "title": "Pixelated播客第129期：聚焦Gemini新进展",
+              "brief": "9to5Google播客Pixelated第129期上线，主题围绕Gemini的最新动态展开。节目由Abner Li、Damien Wilde和Will Sattelberg主持，听众可通过YouTube Podcasts、Pocket Casts、Spotify、Amazon Music、Apple Podcasts和Overcast等平台收听。订阅9to5Google Pro（每月5美元）可收听每周的Pixelated Pro会员专属加更集。本期节目由Proton Unlimited赞助，听众通过专属链接订阅其年度隐私服务套餐可享七折优惠。听众可通过gtips@9to5g.com邮箱、文章评论或联系制作人提供反馈，也可加入9to5Google官方论坛参与更多Android话题讨论。",
+              "source_url": "https://9to5google.com/2026/12/18/pixelated-129-gemini-now-for-your-face/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-19T05:45:31+08:00"
+            },
+            {
+              "title": "Nomad重返Android市场，推出Galaxy S26 Ultra皮质保护壳",
+              "brief": "Nomad自2019年为Pixel 4推出保护壳后，首次重返Android市场，为Galaxy S26 Ultra推出三款Horween皮革保护壳，并表示这只是其Galaxy产品线的开始。三款壳均采用美国植鞣Horween皮革，初期质感略硬，随使用会逐渐形成独特包浆，每个壳的色泽都独一无二。由于Galaxy S26 Ultra未内置Qi2磁吸，所有Nomad壳均加入磁吸模块，可吸附磁吸充电器、车载支架或钱包，同时不影响Samsung Pay和S Pen接口。其中Modern Leather Case（79美元）是日常首选，背面为黑色或乡村棕色皮革，配聚碳酸酯边框和防滑TPU缓冲层，支持8英尺防摔，边框高于屏幕1.1毫米。",
+              "source_url": "https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-19T04:12:40+08:00"
+            }
+          ]
+        },
+        {
+          "name": "Ars Technica",
+          "articles": [
+            {
+              "title": "特朗普政府拟固化宽松的油气甲烷排放规则",
+              "brief": "甲烷是天然气的主要成分，也是全球变暖的重要推手，连石油公司也承认需要相关监管规则。然而十年来，美国联邦层面始终未能出台持久的甲烷政策，历任政府政策反复导致油气田基础设施排放的甲烷实际上处于无监管状态。如今，特朗普政府希望敲定比拜登政府方案宽松得多的标准。环保署10月公布的提案若获通过，可能结束该行业在联邦甲烷排放立法问题上长达十年的摇摆。分析人士指出，行业真正想要的是非常宽松的规则，并希望政府尽快完成此事。",
+              "source_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-19T20:15:32+08:00"
+            },
+            {
+              "title": "化学家将空气中的二氧化碳制成可回收塑料",
+              "brief": "自1969年日本化学家井上祥平首次用二氧化碳合成聚碳酸酯以来，CO2在塑料制造中始终是小众原料。近日，理化学研究所和东京大学化学家相田卓三团队在《科学》杂志发表新研究，发现一种可在室温下数秒内成塑的反应，无需催化剂、加热或加压，并能直接从普通空气中捕获二氧化碳。该塑料属于超分子塑料，分子单元之间靠可逆的盐桥而非强共价键连接。当塑料不再使用时，只需简单浸泡，即可将捕获的二氧化碳转化为石灰石，实现碳的固定与回收。",
+              "source_url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-19T07:23:02+08:00"
+            },
+            {
+              "title": "PBS电视台云服务商失联后成功找回50TB数据",
+              "brief": "圣路易斯PBS附属电视台Nine PBS的前云存储服务商Open Source Storage在合同到期后停止运营、无法联系，导致该台约50TB、部分历史长达70年的节目和影像数据无法取回。这些数据存放在Iron Mountain数据中心。今年7月，Nine PBS在丹佛地区法院起诉Iron Mountain。法院5月裁定该台拥有数据的即时占有权，8月进一步要求Iron Mountain交出所有存储设备，并需第三方协助恢复数据，以免损坏其他客户的数据。该台近日确认已成功取回数据，并表示学到了重要教训。",
+              "source_url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-19T06:55:08+08:00"
+            }
+          ]
+        },
+        {
+          "name": "Android Authority",
+          "articles": [
+            {
+              "title": "你的新手机可能没那么新，教你如何检查",
+              "brief": "手机中的DRAM是易失性内存，不像NAND闪存那样存在有限的写入擦除寿命；而eMMC和UFS存储使用NAND闪存，会随数据读写逐渐磨损，寿命取决于内存类型和使用强度。闪存通过磨损均衡技术将写入分散到各个存储块，以延长单元寿命并维持标称容量，该功能由存储控制器而非操作系统管理。遗憾的是，Android系统没有直接的设置项或诊断应用可以查看内存芯片是否在别的手机上被写入过，厂商也不提供元件来源报告。像Wear Level Insight这类工具可以读取兼容设备的内存健康信息，但通常需要root权限，且兼容性因机型软硬件而异。作者在自己的Pixel和Galaxy手机上未root时均无法获取数据。即便拿到磨损数据，也只能说明存储磨损程度，无法证明芯片曾被装在别的手机上，因此在购买新机时参考价值有限。",
+              "source_url": "https://www.androidauthority.com/new-phone-hardware-checklist-3747401/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-19T19:00:01+08:00"
+            },
+            {
+              "title": "最佳安卓日历应用不在Play商店，教你如何安装",
+              "brief": "MA Calendar可以通过GitHub直接下载APK安装，也可以通过F-Droid安装。F-Droid是专为开源应用设计的替代应用商店，搜索MA Calendar即可安装并保持更新。作者个人偏好的方式是使用Obtainium，这款应用可以把开发者的GitHub仓库加入关注列表，自动追踪新版本发布并通知用户。日历应用通常外观陈旧，而注重美观的多需订阅；许多开源安卓应用虽有独特功能，界面却停留在2015年。MA Calendar则没有这些问题：它采用Material You设计，可从壁纸提取动态取色并应用于整个应用，界面简洁易导航，基础功能不藏在层层菜单之下。它还提供丰富的日历视图选项，作者最喜爱工作周摘要和月度加日程视图。此外它无需放弃现有日历，可连接Android系统内置日历。",
+              "source_url": "https://www.androidauthority.com/best-android-calendar-app-not-on-play-store-3745874/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-19T18:00:06+08:00"
+            },
+            {
+              "title": "一加16R或为中国一加Turbo 7 Pro的国际版",
+              "brief": "根据固件泄露信息，一加16R可能配备8700mAh电池，较此前提升17.5%，支持100W有线充电和有线反向充电。后置可能采用三星ISOCELL HP5两亿像素主摄和800万像素定焦超广角镜头，前置传感器型号尚未在固件中露出，预计至少为1600万像素。这一发现与此前的泄露相矛盾——此前称16R将搭载三颗5000万像素后置镜头；若16R确以Turbo 7 Pro为基础，则无法容纳三颗后置摄像头，因此最新发现的可信度更高。其他规格包括6.8英寸OLED屏幕，自适应刷新率最高185Hz，超过一加15R的165Hz；预装基于Android 17的ColorOS 17，配备星际灯光效果、超声波指纹、击杀和胜利特效及4D游戏震动、红外遥控和立体声扬声器。一加尚未官方确认16R，国际版发布可能即将提上日程。",
+              "source_url": "https://www.androidauthority.com/oneplus-16r-specs-firmware-leak-3748480/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-19T06:17:42+08:00"
+            }
+          ]
+        },
+        {
+          "name": "Engadget",
+          "articles": [
+            {
+              "title": "安卓用户应了解的 5 个 Gmail 新功能",
+              "brief": "Gmail 安卓应用最初只是内置的基础邮件客户端，仅提供自动同步、推送通知和基本附件查看等有限功能。多年来，谷歌通过持续更新将其打造成强大的通信和生产力工具。如今的 Gmail 安卓应用具备机器学习功能和完善的收件箱控制，融入 Gemini 后体验更加智能和连贯。其中值得关注的新功能包括：2026 年 9 月更新后，应用可自动识别邮件中的双重验证码，用户无需再手动翻找、记忆或复制一次性密码，大幅简化了身份验证流程。此外还有其他多项实用改进，可显著提升手机上使用 Gmail 的效率。",
+              "source_url": "https://www.engadget.com/2345442/recent-gmail-features-every-android-user-should-know/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-21T01:00:00+08:00"
+            },
+            {
+              "title": "20 件可以带上 TSA 安检的意外物品",
+              "brief": "通过 TSA 安检往往需要应对各种令人困惑的规定，比如花生酱被归类为液体、笔记本电脑有时需取出、充电宝必须随身携带等。不过 TSA 网站上列出的允许携带物品清单中，有些条目出人意料。例如光剑被特别提及，官方还附上愿原力与你同有的祝福，手提和托运均可携带；玩具机器人也没有问题，只需确保能放入行李架或前排座位下方；扫地机器人同样获得放行，但其电池须放在手提行李中。清单还标注了物品适用于手提还是托运行李，旅客打包前可先行查阅，避免在安检口遇到麻烦。",
+              "source_url": "https://www.engadget.com/2345444/unexpected-gadgets-allowed-take-through-tsa/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-21T00:45:00+08:00"
+            },
+            {
+              "title": "手机会记录位置共享历史吗？",
+              "brief": "iOS 和安卓都允许用户与亲友共享位置，时长可从几分钟到无限期。但两款系统都不会记录你曾经与谁共享过位置的历史，也无法查看对方查看了多少次你的位置，更不会在他人查看时发出通知。不过旧的聊天记录仍会留下痕迹：如果曾通过 iMessage 或 Google 消息以附件形式共享位置且未删除，对话中仍可见相关内容；通过 Google 地图分享的位置链接在会话结束后也可能留在消息中。iOS 上可通过查找、信息进行实时位置共享，苹果的报到功能则会在延迟未响应时自动通知紧急联系人。",
+              "source_url": "https://www.engadget.com/2345446/does-phone-keep-sharing-location-history/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-21T00:30:00+08:00"
+            },
+            {
+              "title": "三星 One UI 9 导致 Android Auto 故障的问题已修复",
+              "brief": "部分三星 Galaxy 手机用户反映，升级到基于 Android 17 的 One UI 9 后，Android Auto 出现卡顿和连接问题，包括旗舰机型 S26、S24 Ultra 以及中端机型 A55，即使用 USB 线连接也无法解决。这些问题出现在三星近几周陆续推送的最新系统更新之后，用户在 Reddit 和谷歌论坛上大量报告相关故障。据 9to5Google 报道，谷歌已开始推出修复方案，但尚未公布确切的发布时间或受影响设备的具体范围。One UI 9 本身带来了相机、隐私控制改进及 My FanCam 等 AI 工具，更新修复后用户可放心升级。",
+              "source_url": "https://www.engadget.com/2343091/samsung-one-ui-9-android-auto-issue-fixed/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-21T00:15:00+08:00"
+            },
+            {
+              "title": "便携式电站十年间的技术演变",
+              "brief": "得益于设计和电池技术的进步，如今的便携式电站真正做到了便携且强劲，许多产品可在停电、露营或紧急情况下为照明和小家电供电。新款产品普遍配备蓝牙或 Wi-Fi 连接，可通过手机应用查看充电状态、切换端口和设置充电计划。早期备用电源是笨重耗油的发电机，随后 Goal Zero、Jackery 等厂商推出新一代产品，Jackery 更率先将锂电池、充电器和插座整合进坚固箱体。约 2016 年时产品多采用 NMC 或 NCA 电芯，寿命仅 500 至 800 次循环且存在热失控风险；如今的磷酸铁锂化学体系更安全耐用，可承受 3000 至 4000 次循环后仍有 80% 容量，寿命约 8 至 10 年以上。",
+              "source_url": "https://www.engadget.com/2339681/portable-power-station-how-changed-2016-vs-2026/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-21T00:00:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "The Verge",
+          "articles": [
+            {
+              "title": "The Verge 发布 2026 儿童节日礼物指南",
+              "brief": "给朋友或亲人挑选好礼物并不容易，给孩子选礼物更难。玩具和游戏的潮流变化很快，年龄阶段和玩耍方式也各不相同，找到能让孩子开心的节日礼物如同瞄准移动靶。The Verge 的许多编辑本身是家长，因此团队为从幼儿到青少年乃至童心未泯的大人整理了一份覆盖各年龄段的趣味礼物清单，涵盖多种 gadget 和玩具，帮助读者在 2026 年假日季为家中不同年龄的孩子挑选到合适的礼物。",
+              "source_url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+              "source_name": "The Verge",
+              "published_at": "2026-12-19T10:00:00-05:00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "category": "更多",
+      "sources": [
+        {
+          "name": "IGN",
+          "articles": [
+            {
+              "title": "《生化奇兵》与《Judas》制作人肯·莱文称《GTA 6》点燃了整个行业",
+              "brief": "BioShock 与《Judas》的制作人肯·莱文在谈及《侠盗猎车手 6》（GTA 6）时表示，这款游戏已经为整个游戏行业带来了新的火花与动力。他认为该作的热度和影响力不仅局限于自身，还激发了行业内其他开发者的创作热情，对整个行业产生了积极的推动作用。作为业内知名制作人，莱文的这番评价反映出业界对 GTA 6 的普遍期待，该作被视为未来几年最具影响力的游戏作品之一。",
+              "source_url": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+              "source_name": "IGN",
+              "published_at": "2026-12-20T23:05:00+08:00"
+            }
+          ]
+        },
+        {
+          "name": "Solidot",
+          "articles": [
+            {
+              "title": "越来越多的欧美男性终身未婚",
+              "brief": "发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美11国逾2900万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚，这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍高于女性，且差距不断扩大。在大多数西方国家，女性完成高等教育的比例超过了男性，而以前男性通常有更高的教育水平和社会经济地位。伴随教育水平和经济独立程度提高，女性越来越倾向寻找教育程度和社会经济地位相近的伴侣，教育程度较低、经济地位较弱的男性因此面临更激烈的择偶竞争。研究人员认为应加强对男性教育的重视，提高男性的社会经济机会，而不是降低女性的机会。",
+              "source_url": "https://www.solidot.org/story?sid=86216",
+              "source_name": "Solidot",
+              "published_at": "2026-12-20T23:47:31+08:00"
+            }
+          ]
+        },
+        {
+          "name": "小众软件",
+          "articles": [
+            {
+              "title": "开源下载工具 Motrix 2.7.1：安全更新、NAS 部署、插件市场与 AI 支持",
+              "brief": "老牌开源下载工具 Motrix 在 8 月发布 2.0 测试版后，4 个月内更新至 2.7.1，并于 12 月 15 日和 19 日连续发布两次安全更新，建议 2.x 用户升级。新版提供独立服务端，支持 Docker 和 Node.js 部署，自带 Web 管理界面，并提供群晖、飞牛套件，可安装在 NAS 上替代 aria2。Motrix 还引入内置插件市场，支持自动重命名文件、下载完成后发送通知、解析网页媒体资源等功能，并可调用 yt-dlp 和 FFmpeg 下载视频、音频和字幕。官方命令行工具 @motrix/cli 让 AI Agent 可以创建任务、查看进度、连接远程服务端。其他更新包括批量添加磁力链接、按顺序自动编号重命名、Tracker 预览与失败恢复、下载记录保留等。安全更新主要限制外部工具写入目录、校验文件名与保存路径、加强 HTTP 请求头校验及插件调用 FFmpeg 的沙箱限制。需升级接收下载任务的桌面端或服务端，仅升级 CLI 无法修复安全问题。",
+              "source_url": "https://www.appinn.com/motrix-2-7-1/",
+              "source_name": "小众软件",
+              "published_at": "2026-12-19T21:53:25+08:00"
+            }
+          ]
+        },
+        {
+          "name": "cnBeta",
+          "articles": [
+            {
+              "title": "AMD板卡合作伙伴暂缓RX 9000系列涨价 或推迟至2027年1月",
+              "brief": "受GDDR6显存芯片价格从50美元涨至60美元影响，AMD已在10月和12月两次上调GPU与显存套件价格。但据ChannelGate报道，AMD的板卡AIB合作伙伴已暂停原定本月生效的新一轮涨价，多数品牌希望先清理现有库存、让市场趋稳，到明年1月可能仍会按原计划涨价。此次涨幅预计可观，将冲击玩家并拖累销量，Radeon RX 9000系列销量本已因高价下滑。个别日本零售商曾给出RX 9060 XT 16GB低至246美元的价格，但仅为个别现象。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591706.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-21T01:10:42+08:00"
+            },
+            {
+              "title": "英伟达开源《巫师4》森林演示：实时路径追踪6000万株动态植物",
+              "brief": "英伟达发布开源技术演示，可在RTX 4090上实时路径追踪6000万株动态植物，开发者可下载代码测试。植被是光线追踪中最重的负载之一，完整渲染需约160亿个实例。演示通过远处植物合并分组、簇加速结构、不透明度微映射和最远树木仅三个三角形绘制等方法，将内存降至原来八分之一，并用分区式加速结构只更新有运动的部分，帧时间缩短25%。测试在1440p内部分辨率下由DLSS光线重建输出4K画面，帧率高于60FPS，占用6GB显存。该技术已确认用于《巫师4》，目标2028年发售。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1591704.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-21T01:10:07+08:00"
+            },
+            {
+              "title": "研究称常规测试或高估超薄绝缘材料寿命 危及微芯片可靠性",
+              "brief": "维也纳工业大学格拉瑟教授参与、发表于《自然·电子学》的研究指出，传统击穿测试方法对几纳米厚的绝缘层不再可靠。厚绝缘层可通过升压测出击穿电压并换算，但纳米级薄膜在持续电应力下逐渐劣化，击穿是随机且与时间相关的现象，测试条件显著影响结果，可能高估寿命导致电子产品过早失效。研究提出在至少三种电压升高速率下实验，结合统计框架将电压加速效应与失效概率联系起来，从而快速预测材料寿命，帮助工程师确定工作电压上限，避免数月的传统耐久性测试。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1591702.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-21T01:09:12+08:00"
+            },
+            {
+              "title": "微软宣传8GB内存Win11笔记本称多任务最高快40% 网友质疑",
+              "brief": "微软广告称，8GB内存骁龙X Plus笔记本在26H2系统下完成打开20个Edge标签、4K视频和Office文件等多任务流程用时最多缩短40%，但脚注注明仅限该场景且非基准测试。报道称优化确实存在：系统可在内存中多保留约2GB活跃数据，Office应用减少约360MB占用，Edge闲置标签15分钟休眠。网友普遍不买账，认为应买16GB以上内存。在AI推高内存价格、厂商削减内存配置的背景下，微软宣传8GB够用显得尴尬，其Surface笔记本也出现价格涨、内存减半的情况。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591700.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-21T01:08:23+08:00"
+            },
+            {
+              "title": "罗曼太空望远镜新图像：上千万颗恒星呈现大麦哲伦云星棒",
+              "brief": "NASA罗曼太空望远镜在调试阶段观测了大麦哲伦云的恒星星棒，用于校准仪器，图像包含1000多万颗恒星。大麦哲伦云是银河系最大的卫星星系，其星棒偏离中心。通过多次拍摄同一区域，望远镜捕捉到食双星、造父变星和天琴RR型变星等变星的亮度变化，这些天体是测量宇宙距离阶梯的基础，有助于改进宇宙距离估计。大麦哲伦云化学组成接近早期宇宙星系，也为研究恒星形成提供机会。图像还包含多个发射星云和两个背景星系。望远镜计划最迟2027年1月1日开始全面科学运行。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1591698.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-21T01:06:41+08:00"
+            }
+          ]
+        },
+        {
+          "name": "IT之家",
+          "articles": [
+            {
+              "title": "Epic 喜加一：《Graveyard Keeper》游戏免费领取",
+              "brief": "Epic 平台推出喜加一活动，玩家可免费领取中世纪墓地经营模拟游戏《Graveyard Keeper》。该作被称为有史以来最不正经的墓地经营游戏，玩家可建造并经营自己的墓地，扩张到其他风险项目，寻找削减成本的捷径，利用一切可找到的资源。游戏中包含道德抉择、收集材料制作新物品、处理尸体任务以及探索神秘地牢等玩法，玩家可以磨碎尸体器官卖给当地屠夫，或踏上未知领地发现新的炼金原料。",
+              "source_url": "https://www.ithome.com/1/044/841.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-21T00:05:09+08:00"
+            },
+            {
+              "title": "《酒鬼女神的酒诡》销量突破 300 万，开发者称没有发布付费 DLC 的计划",
+              "brief": "独立游戏《酒鬼女神的酒诡》销量突破 300 万，开发者表示没有发布付费 DLC 的计划，但免费更新一些额外内容或许不会违反他的理念。该作于 12 月 8 日推出，Steam 国区售价 15 元，融合了俄罗斯轮盘赌、卡牌策略及轻度 Roguelike 元素。玩家需要与一位爱自己爱到想杀死自己的恶魔少女展开生死拼酒对决，从酒精度数未知的酒杯中选择自己喝下还是递给对手，还可通过特殊技能和卡牌查看酒杯内容、改变酒精度数、转移醉意等，最终让对手率先醉倒并吐出灵魂。",
+              "source_url": "https://www.ithome.com/1/044/840.htm",
+              "source_name": "IT之家",
+              "published_at": "2026-12-20T23:23:06+08:00"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
