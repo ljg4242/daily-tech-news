@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T03:25:08.525257+08:00",
+  "generated_at": "2026-12-22T05:24:31.650343+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,27 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "MacRumors 评选 2026 年苹果年度产品",
+              "brief": "2026 年对苹果来说是重要的一年，公司完成了从蒂姆·库克到约翰·特努斯的交接，并发布了大量新产品。MacRumors 团队分享了各自的年度产品选择：视频制作人格Dan Barbera选择了 iPhone Duo，他喜欢使用这款产品，优点多于缺点；主编Eric Slivka和管理编辑Juli Clover均选择了 MacBook Neo，这是苹果推出的最实惠的笔记本电脑，起售价 699 美元，但采用了与更高端设备相同的组件，性价比出色，促使竞争对手改进产品。其他获得荣誉提名的产品包括 OLED iPad mini、OLED MacBook Pro、HomeView、iPhone 18 Pro 和 Studio Display XDR。",
+              "source_url": "https://www.macrumors.com/2026/12/21/apple-2026-product-of-the-year/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-22T05:04:20+08:00"
+            },
+            {
+              "title": "Anthropic 发布新款 Claude 模型，可设计 3D 物体",
+              "brief": "Anthropic 发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6。相比上一代，Opus 5.6 有显著提升，在编程、检查工作、构建模拟和可视化、前端网页开发、阅读复杂图表文档、创建 3D 模型、编写软件生成图像视频、计算机使用和生物研究等方面能力更强。两款模型在生物学、网络安全和密码学领域设置了保守的安全防护，部分相关查询会被转接到旧版模型。Anthropic 还推出了新的 Claude 3D Builds 工件类型，用户描述需求后 Claude 可生成可优化和导出的 3D 模型。新模型已在各平台上线，开发者使用价格与上一代相同。",
+              "source_url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-22T04:34:49+08:00"
+            },
+            {
+              "title": "iOS 27.3.1 发布：修复或已被用于攻击的漏洞",
+              "brief": "苹果发布了 iOS 27.3.1 和 iPadOS 27.3.1 更新，修复了一个可能已被用于针对特定用户复杂攻击的漏洞。安全文档显示，此次更新修复了 MobileBackup 漏洞，恶意构造的 SQLite 数据库可导致任意代码执行，修复方式是限制备份期间处理 SQLite 数据库的文件夹。OpenAI 和公民实验室因发现并报告该漏洞获得致谢。更新还修复了特权网络位置的攻击者拦截网络流量的漏洞，以及可让网站在开启 Private Relay 时获取用户 IP 地址的 WebKit 漏洞。建议用户尽快更新，苹果同时发布了 macOS、visionOS、watchOS 等系统的配套更新。",
+              "source_url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-22T03:54:56+08:00"
+            },
             {
               "title": "苹果发布macOS Golden Gate 27.3.1更新",
               "brief": "苹果今日发布了macOS 27.3.1，这是macOS 27操作系统的一次小幅更新。此次更新距离macOS 27.3发布仅一周时间。苹果表示，macOS 27.3.1包含安全修复，但未提供其他详细信息。除该版本外，苹果还针对无法运行macOS Golden Gate的Mac设备发布了macOS 26.7.5、macOS 15.8.5以及macOS 14.8.10等旧版本系统的更新，为老机型用户提供安全修复支持。",
@@ -21,13 +42,6 @@
               "source_url": "https://www.macrumors.com/2026/12/21/apple-releases-ios-27-3-1-with-bug-fixes/",
               "source_name": "MacRumors",
               "published_at": "2026-12-22T02:38:34+08:00"
-            },
-            {
-              "title": "反BBC抗议歌曲在消失两天后重返Apple Music",
-              "brief": "一首抗议BBC电视执照费的人工智能生成歌曲在消失两天后重新上架英国区Apple Music和iTunes商店，距离英国圣诞冠军单曲揭晓仅剩四天。Crewkerne Gazette乐队的《Touched by the BBC》今日重新进入英国iTunes排行榜第九名。歌曲创作者Joshua Bonehill-Paine周六表示，苹果当天早上在“没有任何警告和解释”的情况下将其从iTunes商店下架，失去iTunes销量实际上使其无缘圣诞冠军。根据官方排行榜规则，iTunes一次购买对新歌的权重等同于付费服务100次流媒体播放。该歌曲讽刺将年费180英镑的电视执照费扩展至所有家庭的提案。Bonehill-Paine对歌曲回归表示高兴，但称支持者应得到解释，苹果至今未说明下架原因。",
-              "source_url": "https://www.macrumors.com/2026/12/21/anti-bbc-protest-song-returns-to-apple-music/",
-              "source_name": "MacRumors",
-              "published_at": "2026-12-21T23:58:11+08:00"
             }
           ]
         },
@@ -35,45 +49,52 @@
           "name": "9to5Mac",
           "articles": [
             {
-              "title": "苹果发布 iOS 26.7.5，为旧系统 iPhone 带来安全修复",
-              "brief": "苹果面向尚未升级 iOS 27 的用户发布了 iOS 26.7.5，用户可在设置的软件更新页面安装。同时苹果还更新了旧版本系统，包括 iOS 18.7.13 和 iOS 17.7.12。官方更新说明仅表示该更新为 iPhone 提供安全修复，具体漏洞细节暂未公布。值得注意的是，上周苹果发布了 iPadOS 26.7.4 却没有对应的 iOS 版本，因此本次 iOS 26.7.5 可能包含 iOS 27.3 及 27.3.1 中的多项安全补丁。",
-              "source_url": "https://9to5mac.com/2026/12/21/apple-releases-ios-26-7-5-for-iphone-heres-whats-new/",
+              "title": "iOS 27“查找”App 新增自定义位置共享时长功能",
+              "brief": "苹果在 iOS 27 中为“查找”App 的位置共享功能带来一项实用升级：用户现在可以设置自定义的共享时长，可按分钟、小时或天数指定，也可设定共享结束的具体日期和时间。在此之前，临时共享只有“一小时”和“至当天结束”两种选择，唯一的其他选项是“无限期”。这使得外出参加活动或与亲友周末出游时共享位置变得更加方便，也避免了行程结束后忘记停止共享的尴尬。用户在共享位置时会看到新的“自定义”时长选项，可选择结束日期时间或手动设置天数、小时和分钟。",
+              "source_url": "https://9to5mac.com/2026/12/21/ios-27s-find-my-app-adds-convenient-feature-ive-long-wished-for/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-22T02:50:59+08:00"
+              "published_at": "2026-12-22T05:22:23+08:00"
             },
             {
-              "title": "苹果发布 macOS Golden Gate 27.3.1 及多个旧版本安全更新",
-              "brief": "苹果同时推出四个 macOS 版本的安全更新：macOS Golden Gate 27.3.1、macOS Tahoe 26.7.5、macOS Sequoia 15.8.5 和 macOS Sonoma 14.8.10。其中 Sequoia 和 Tahoe 的 RC 版上周已提供给测试者，而 Golden Gate 和 Sonoma 的更新则未经过测试阶段。这也是自八月的 14.8.9 之后，macOS Sonoma 首次获得安全更新。官方说明仅提到提供安全修复，各版本构建号分别为 26C91、25G450、24H350 和 23J643，详细安全内容预计稍后公布。",
-              "source_url": "https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions/",
+              "title": "X iPhone 版迎来期待已久的液态玻璃界面重设计",
+              "brief": "X 的 iPhone 版正式推出基于苹果液态玻璃设计语言的界面改版，由设计负责人 Benji Taylor 宣布。最明显的变化位于时间线底部：标签栏现在悬浮在帖子之上，滚动时会收缩为仅保留主页和发帖按钮。新的回复栏也可展开，让用户在不离开对话的情况下附加照片。苹果在 15 个月前发布 iOS 26 时引入液态玻璃，X 的改版明显滞后。此前 X 已于 9 月停掉独立的 XChat 应用，专注于改进主应用内聊天功能，上月还为 Premium 订阅用户增加了十余个新应用图标，并将每条帖子的图片视频上限从 4 个提升到 20 个。",
+              "source_url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-22T02:49:45+08:00"
+              "published_at": "2026-12-22T05:11:27+08:00"
             },
             {
-              "title": "苹果发布 iOS 27.3.1，专注安全修复",
-              "brief": "上周苹果向所有用户推送了包含众多新功能的 iOS 27.3，如今又紧急推出侧重安全性的 iOS 27.3.1。官方更新说明称该更新为 iPhone 提供安全修复，具体安全内容尚未公布。同时，苹果还为 iPadOS、tvOS、HomeView、watchOS 等系统发布了 27.3.1 更新。在临近假期时发布更新较为罕见，苹果多数员工此时正在休假，但公司似乎需要在年底前完成最后一批安全修复，尽管 iOS 27.3 上周已修复了一百余个问题。",
-              "source_url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
+              "title": "互动式 3D 重现项目带你走进苹果最早的两间办公室",
+              "brief": "独立项目“Apple's First Offices”由 Designshippers 制作，通过浏览器即可互动探索苹果早期两间办公室的 3D 重建场景。苹果在著名的 Infinite Loop 园区之前，1977 年先在库比蒂诺 Stevens Creek 大道的一间小办公室办公，不到一年后又迁至 Bandley Drive 较大的建筑。项目基于早期员工绘制的两张平面图：Mark Johnson 凭记忆画的 Stevens Creek 办公室草图，以及 Chris Espinosa 在 1978 年 1 月搬入 Bandley 1 两天后绘制的平面图。制作者结合历史照片、访谈和硬件文档，用 Blender 重建了房间尺寸、装修和办公桌上物品，并提供自动游览模式。",
+              "source_url": "https://9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-22T02:39:21+08:00"
+              "published_at": "2026-12-22T05:05:40+08:00"
             },
             {
-              "title": "Proton 推出注重隐私的翻译服务，苹果仍有独特优势",
-              "brief": "Proton 推出 Proton Translate，宣称支持约 75 种语言，远超苹果翻译应用的 25 种。用户可上传 PDF、Word 或 PowerPoint 文档，对照阅读原文与译文，版式得以保留且术语翻译保持一致。其 Context 功能可指定称呼的正式程度，并在自然与直译之间选择，还有 Careful 模式让 Lumo AI 花更多时间理解语义。苹果方面则具备实时相机翻译和面对面对话分屏显示等优势。Proton 表示不记录翻译请求，主打隐私保护。",
-              "source_url": "https://9to5mac.com/2026/12/21/proton-translate-vs-apple-translate-iphone-privacy/",
+              "title": "Apple TV 两部新剧首播分别创下平台收视纪录",
+              "brief": "Apple TV 近日有两部新剧首播即刷新平台类型收视纪录：纪录片《TIMBERLAKE》成为 Apple TV 史上收视最高的非虚构类首播作品，上映期间长期位居平台榜首；《史努比的 12 天》则是平台儿童与家庭题材规模最大的首播作品，与经典《查理·布朗的圣诞节》一同持续霸榜电影排行。Apple TV 儿童节目负责人表示，这一里程碑反映了儿童与家庭内容阵容的发展势头。此外，两部获得烂番茄满分的新季喜剧强势回归，惊悚剧《Nocturne》也获续订，2027 年初还将推出备受期待的科幻剧集《神经漫游者》。",
+              "source_url": "https://9to5mac.com/2026/12/21/apple-tv-just-broke-viewership-records-with-two-new-premieres/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-22T02:03:05+08:00"
+              "published_at": "2026-12-22T04:50:16+08:00"
             },
             {
-              "title": "谷歌在 Android 和 iPhone 平台发布 Antigravity 应用",
-              "brief": "谷歌正式在 Android 和 iPhone 平台推出原生 Antigravity 应用，取代此前的 antigravity.google.com/remote 网页版，并新增推送通知功能。此次发布紧随谷歌周末向所有用户开放 Remote Agents 之后，免费用户现在可以在云端设置远程项目，而无需让本地电脑一直保持运行。界面方面，桌面版界面针对手机屏幕进行了优化，同时提供支持多栏布局的 iPad 和平板版本，应用还提供多种不同的图标样式供用户选择。",
-              "source_url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
+              "title": "Meta 推出 Muse Network AI 助理协作功能，WhatsApp 支持即将到来",
+              "brief": "Meta 为其 AI 助理 Muse 推出 Muse Network 和共享空间两项新功能。通过 Muse Network，用户可与 Facebook 好友或 Instagram 互关对象建立连接，让各自的 Muse AI 助理互相沟通，例如协调晚餐时间：两个 AI 会查看各自主人的日历并敲定方案，且不会泄露具体原因。用户可以决定向每个人分享的内容，还能实时查看对话。共享空间则支持邀请朋友协作处理行程规划、演出日历等事务，也可分享给 Muse Network 之外的人。用户已可通过 Apple Watch 应用或 CarPlay 调用 Muse，该功能还即将登陆 WhatsApp。",
+              "source_url": "https://9to5mac.com/2026/12/21/meta-muse-network-dinner-plans/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-22T00:53:06+08:00"
+              "published_at": "2026-12-22T04:27:18+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "周一安卓应用优惠与限免精选：《火影忍者》《收获月》《沙丘》《王权》等",
+              "brief": "本周一，Google Play 商店迎来一批节日限免与降价应用，涵盖多款热门游戏。其中包括人气动漫改编作品《火影忍者》系列、经典模拟经营游戏《收获月》、科幻题材游戏《沙丘》以及卡牌策略游戏《王权》等。部分应用由付费转为限时免费，另有一些付费应用大幅降价，优惠活动数量较多。此外，原本文中提及苹果最实惠的 M5 MacBook Air 已在圣诞节前降至 999 美元的黑色星期五低价，直降 300 美元。有意入手新应用或游戏的用户可趁活动期间及时下载，以免错过节日期间的限时优惠。",
+              "source_url": "https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-22T05:15:31+08:00"
+            },
             {
               "title": "Google Home 更新带来自动化升级与 Nest Cam 视频改进",
               "brief": "Google 在假期前发布了新的 Google Home 更新。最大亮点是自动化功能新增“帮我创建”按钮，用户可通过自然语言提示词创建自动化流程，该功能此前已测试近两年，现已向所有 Google Home Premium 订阅用户推出。点击自动化编辑器中的按钮即可打开 Ask Home，通过对话方式描述需求并逐步完善自动化。此外，Nest Cam 和门铃的实况与录像视频得到改进，减少“视频尚不可用”错误并提升实时画面可靠性，尤其改善了 Android 上设置菜单或特定 Nest 机型的表现。iOS 端也有多项改进，包括设备设置优化、相机灯光控制、磁贴加载提速等。Gemini for Home 方面，Ask Home 现可引用网络来源回答天气、体育、新闻等常识问题，并能整合 Google 日历日程。",
@@ -101,19 +122,26 @@
               "source_url": "https://9to5google.com/2026/12/21/google-antigravity-android-iphone/",
               "source_name": "9to5Google",
               "published_at": "2026-12-22T00:52:53+08:00"
-            },
-            {
-              "title": "优惠汇总：Pixel 11 Pro XL 最高降 518 美元，Fitbit Air、Echo Time 降 100 美元等",
-              "brief": "Best Buy 启动圣诞节前最后一波 Last-Minute Doorbuster 促销活动。谷歌 Pixel 11 Pro XL 直降 450 美元，256GB 黑曜石配色的准新开箱版更优惠 518 美元，售价 780.99 美元。新款 2026 款 Kindle Paperwhite 迎来历史最低价，带触控显示屏和智能家居控制功能的 Echo Time 智能音箱降价 100 美元，均支持节日前送达。此外，搭载 Ryzen Z1 Extreme 的联想 Legion Go S SteamOS 游戏掌机也参与促销，Anker 100W 三口带屏触控充电器回归黑色星期五价 46 美元。Pixel Watch 5 最高降 100 美元，2026 款 Google Home Speaker 仍保持历史低价。",
-              "source_url": "https://9to5google.com/2026/12/21/deals-pixel-11-pro-fitbit-air-echo-time-legion-go-s/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-22T00:42:04+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "当AI思维能力超越人类，人类的独特之处何在？",
+              "brief": "圣母大学获礼来基金会5080万美元资助，支持其DELTA网络构建共享的、基于信仰的AI伦理框架，这是该校历史上获私人基金会资助金额最大的一笔。该项目由罗德学者、哲学教授梅根·沙利文领导，她开设过关于上帝与美好生活、美剧《善地》及特德·姜科幻作品的热门课程。沙利文近年来将哲学与宗教理念应用于AI领域，希望技术能支持而非损害人类价值。她定期与顶尖AI实验室和宗教领袖会面，最近被选为美国天主教主教会议仅有的四位AI平信徒顾问之一。其工作已受到硅谷关注，而硅谷主流的道德观更偏向有效利他主义而非美德伦理。",
+              "source_url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-22T05:08:03+08:00"
+            },
+            {
+              "title": "美国太阳能增长面临劳动力短缺，机器人建造太阳能农场",
+              "brief": "未来五年美国太阳能装机量预计翻倍，许多公司已开始使用机器人建造新太阳能农场。Maximo Robotics部署了一套建筑物理AI平台，让配备工业机械臂的大型履带式机器人能自动拾取并放置重型太阳能板，供人工完成最终安装。这类机器人据称使每个工人班次的安装效率提升2.5倍，人工主要专注于固定已放置的面板。公司CEO兼联合创始人谢尔顿表示，在机器人与人协作的生产日中，每台机器人每日可安装超过600块组件，且仅需一名操作员支持。该公司始于清洁能源企业AES的孵化项目，2024年独立运营后已为美国多家顶级工程、采购和施工公司承接太阳能安装项目。",
+              "source_url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-22T04:29:59+08:00"
+            },
             {
               "title": "私营公司将执行登月任务，但谁在掌控全局？",
               "brief": "NASA局长贾里德·艾萨克曼在休斯敦约翰逊航天中心的活动上强调，NASA必须对月球任务保持“指挥与控制”权，从着陆到月面活动都不能例外。阿波罗11号传奇飞行指挥官吉恩·克兰兹也明确表示，任务控制中心必须是NASA的职责。然而现实是，NASA已与SpaceX和蓝色起源两家私营公司签订服务协议，由其星舰和蓝色月亮着陆器负责将宇航员送上月面并返回月球轨道。此外，NASA建设月球基地还依赖众多承包商提供货运、电力和通信等服务，如何在不直接掌控这些系统的情况下维持指挥权成为难题。",
@@ -134,13 +162,6 @@
               "source_url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-22T00:54:31+08:00"
-            },
-            {
-              "title": "外观争议大，动态表现出色：奔驰AMG GT 55四门轿跑",
-              "brief": "奔驰AMG今年五月发布量产版AMG GT四门轿跑纯电动车时，外界讨论最多的几乎都是对其外观的不满。不过新车虽然造型颇具争议，却由AMG采用一系列有趣技术打造，以提供极具吸引力的驾驶体验。此前AMG品牌的电动奔驰多为EQS、EQE轿车和SUV的调校版本，价格更高、加速更快，但相比基础车型并无实质提升。而这款AMG GT四门轿跑与手工打造的电动SLS渊源颇深，同样由阿法特巴赫设计，部分工程师来自同一个团队，只是产量不再仅是少量。它可视为V8插电混动版的继任者，采用600千瓦快充、轴向磁通电机、主动空气动力学套件，电池则借鉴了奔驰F1动力单元的高性能技术。",
-              "source_url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-22T00:00:33+08:00"
             }
           ]
         },
@@ -148,45 +169,59 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "Ask Home 功能上线：可像和智能设备一样与 Google Home 应用对话",
+              "brief": "Google 更新 Gemini for Home，修复了用户说\"Hey Google, let's chat\"后 Gemini 不启动实时对话的问题，使交互更具对话性。新功能面向 Google Home Premium 订阅用户及支持设备，可与 Gemini 就任何话题进行双向交流。此外，Gemini for Home 现在能更好地同时处理多项请求，可在单次指令中同时执行命令并回答问题，例如\"关灯，顺便问一下外面温度多少\"。这些新功能和修复将在未来几周内向美国境内已升级为 Gemini for Home 语音助手的 Google Home 音箱和显示屏用户推送，目前仅支持英语。",
+              "source_url": "https://www.androidauthority.com/gemini-for-home-update-3748908/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-22T05:06:26+08:00"
+            },
+            {
+              "title": "谷歌或正在开发小型 PC，与 Mac mini 竞争",
+              "brief": "代码描述显示，谷歌可能正在开发一款名为 Lime 的迷你 PC。描述指出，Lime 没有电池，也没有专用的圆孔电源适配器。它在插拔线缆时不会关机，而是依靠当前供电的 USB-C 接口保持运行，无需电池作为断电保护。另有证据显示，Lime 通过另一款代号为 Lapis 的设备启动 Android 系统界面，但关于 Lapis 的信息很少，似乎只是用于启动软件的途径。开发者并未刻意隐藏该设备的身份，但这些描述中没有透露任何规格信息。预计更多关于该设备的细节日后会逐渐浮出水面。",
+              "source_url": "https://www.androidauthority.com/googlebook-os-mini-pc-evidence-3748896/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-22T04:59:29+08:00"
+            },
+            {
+              "title": "谷歌修复 Gemini 隐私漏洞：聊天标题或被他人窥探",
+              "brief": "安全研究人员 Paul Koeck 发现，其应用 Punctual 支持将处理的对象标记为私有或公开，但 Gemini 通知被标记为公开。在设置不带 ID 过滤器的监听请求时，会显示面向其他 Gemini 用户的消息。该漏洞不会泄露对话完整内容，仅暴露聊天标题，但这些标题往往信息量大，例如\"坐火车从维也纳到苏黎世\"\"苏黎世税后工资\"等，足以透露用户用途。更糟的是，更新中包含跨更新保持稳定的假名标识符，观察者可借此标记账户并持续监控其活动。谷歌的修复已上线超过一个月，后续测试显示该隐私漏洞已被成功封堵。",
+              "source_url": "https://www.androidauthority.com/gemini-privacy-flaw-3748893/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-22T04:13:31+08:00"
+            },
+            {
+              "title": "部分三星 Galaxy 手机随机播放音乐，用户不知原因",
+              "brief": "多名三星 Galaxy 用户反映手机会随机播放音乐。一位 S26 Ultra 用户表示未安装任何新应用。另一用户称将 S26 Ultra 更新至 One UI 9.5 Beta 2 后出现问题：收到并清除通知后，手机会播放微弱的持续声音，类似闹钟或铃声，但设备并无活跃闹钟或来电。该用户确认后台无应用运行、最近应用列表为空、也无活跃通知，唯一解决方法是重启设备，但只是暂时缓解，声音稍后仍会出现。该问题并非新旗舰独有，不符合 One UI 9.5 测试资格的 Galaxy S23 Plus 用户也报告了类似情况，说明漏洞可能与测试版无关。三星已请受影响用户通过 Samsung Members 提交错误日志。",
+              "source_url": "https://www.androidauthority.com/samsung-galaxy-random-music-playback-3748863/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-22T03:54:17+08:00"
+            },
+            {
               "title": "谷歌推出安卓和iOS版Antigravity移动应用",
               "brief": "谷歌正式推出Antigravity移动应用，覆盖安卓和iOS平台。安卓版应用已更新Play商店页面描述，说明其可在安卓手机上运行，用户可随时随地管理智能代理，在本地或远程进行构建，实时查看进度并即时指导代理，通知会直接跳转到需要输入的对话线程。安卓用户可使用个人谷歌账号或Workspace账号登录，远程代理功能对所有用户开放。iPhone用户目前只能使用个人谷歌账号登录，且需要订阅Google AI Pro或Ultra套餐才能使用远程代理功能。",
               "source_url": "https://www.androidauthority.com/google-antigravity-mobile-app-3748845/",
               "source_name": "Android Authority",
               "published_at": "2026-12-22T02:50:46+08:00"
-            },
-            {
-              "title": "谷歌信息开始提醒用户将失去单聊RCS开关",
-              "brief": "谷歌信息应用开始提醒用户，按单个会话关闭RCS的开关功能即将移除。在谷歌彻底删除该功能之前，用户仍可按会话继续仅使用短信和彩信。届时想避开RCS只有两种选择：在整个应用层面禁用RCS，或依赖应用现有的短信和彩信自动回退机制，但该机制只在RCS失败时才生效。整体禁用RCS会导致失去已读回执、输入指示、高质量媒体共享和端到端加密等高级功能。不过谷歌并未放弃短信和彩信支持，此前已确认彩信群聊不会消失，被移除的只是单聊开关。",
-              "source_url": "https://www.androidauthority.com/google-messages-per-chat-rcs-toggle-removal-3748824/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-22T01:49:54+08:00"
-            },
-            {
-              "title": "索尼HT-A5000杜比全景声回音壁在百思买半价促销",
-              "brief": "索尼HT-A5000杜比全景声回音壁目前正在百思买进行半价促销，是入手这款中高端家庭影音设备的良好时机。该回音壁支持杜比全景声等沉浸式音频格式，可为电视观影和游戏体验带来更具包围感的声音效果，平时售价较高，此次半价折扣力度难得。文章还提及年底各音乐平台陆续推出年度听歌统计回顾，如Spotify Wrapped 2026、Apple Music Replay和YouTube Music Recap等，并就哪个平台的年度回顾做得最好发起读者投票讨论。",
-              "source_url": "https://www.androidauthority.com/sony-ht-a5000-deal-3748848/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-22T01:46:22+08:00"
-            },
-            {
-              "title": "Oura Ring Max 设备名称出现在新认证文件中",
-              "brief": "Android Authority 发现了新的认证文件，其中出现了 Oura Ring Max 这一设备名称，暗示智能戒指厂商 Oura 可能正在筹备新款产品。此类认证文件通常会提前曝光尚未正式发布的设备，文件中还提到了充电器相关信息。虽然目前 Oura 官方尚未确认这款新品的任何细节，包括发布时间、具体功能或外观设计，但认证信息的出现通常意味着产品已进入上市前的准备阶段。对智能戒指和健康穿戴设备感兴趣的消费者可以关注后续消息，等待官方公布更多关于 Oura Ring Max 的信息。",
-              "source_url": "https://www.androidauthority.com/oura-ring-max-charger-filing-3748800/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-22T01:00:35+08:00"
-            },
-            {
-              "title": "部分 Pixel Watch 用户的 Apple Music 媒体控制功能失效",
-              "brief": "部分 Google Pixel Watch 用户报告称，在手表上使用 Apple Music 时，媒体控制功能被禁用，相关按钮呈现灰色无法点击，导致用户无法直接通过手表控制音乐播放。作为对比，在 YouTube 等其他应用上媒体控制仍可正常使用。由于手表端控制失效，用户只能通过配对的手机来控制媒体播放和调整设置，这在锻炼或长时间离开手机时尤其不便。Android Authority 已就此问题联系苹果和谷歌，收到回复后将更新报道。在此之前，受影响的用户可以尝试更新 Apple Music 应用，看看能否解决该问题。",
-              "source_url": "https://www.androidauthority.com/google-pixel-watch-apple-music-media-controls-missing-3748790/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-22T00:51:03+08:00"
             }
           ]
         },
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "内存危机正在摧毁平价科技产品",
+              "brief": "内存价格飙升的影响已从高端市场蔓延至低端领域。廉价手机通常采用旧组件和旧设计，大厂用自家剩余零件生产低端设备，而小厂商则需在公开市场购买这些零件，前提是组件足够便宜。但由于AI热潮引发全球内存短缺，分析机构Omdia指出，在入门级智能手机中，内存成本已占物料总成本的近60%。由于400美元以下手机几乎无从再压缩成本，这类设备可能不再生产。厂商还把飙升的成本转嫁给消费者，导致销量下滑：Counterpoint称最近一季度全球手机市场同比萎缩20%，并预计到2030年低端市场出货量将减少2.3亿部，约40%。",
+              "source_url": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-22T05:00:00+08:00"
+            },
+            {
+              "title": "AT&T因两次大规模数据泄露将支付数百万美元和解金",
+              "brief": "AT&T将向美国多个州支付数百万美元和解金，原因是该公司被指未能妥善保护客户数据。此案源于两起重大黑客攻击事件，泄露了约7300万现任和前任用户的记录，包括个人信息和通话日志。和解由纽约州总检察长莱蒂西亚·詹姆斯牵头，42个州将分享5900万美元，其中纽约获得250万美元。AT&T还承诺更新和加强整体网络安全。指控称，黑客早在2021年就获取了账户数据，但公司直到2024年才告知客户。詹姆斯表示，AT&T未能保护客户敏感数据，泄露后还隐瞒不报，必须为此负责并改进安全措施。",
+              "source_url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-22T03:22:04+08:00"
+            },
             {
               "title": "为什么这款任天堂掌机在美国很少见",
               "brief": "任天堂的Game Boy系列早在Game Boy Advance SP之前就推出过带背光的机型，名为Game Boy Light，1998年仅在日本发售。背光在当时堪称革命性功能，但该机从未登陆美国市场。原因在于时机与商业考量：Game Boy Light于1998年4月在日本上市，而Game Boy Color定于同年11月在美国发售，间隔仅数月。当年日本市场的发售通常早于其他地区，若在北美推出，可能要拖到五六月，与Game Boy Color的间隔更短，会分散任天堂的销量。如今Game Boy Light已成为收藏品，散装均价约185美元，全套约270美元，限量版皮卡丘机型甚至可达数千美元。",
@@ -207,26 +242,19 @@
               "source_url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
               "source_name": "Engadget",
               "published_at": "2026-12-22T01:45:00+08:00"
-            },
-            {
-              "title": "OpenAI宣布Voyager计划，向部分公司开放最先进模型",
-              "brief": "OpenAI宣布推出名为Voyager的计划，向选定的公司和研究机构提供其最先进模型的访问权限，旨在帮助他们借助先进AI工具解决长期存在的问题，并将随时间推移与合作伙伴共同推出新功能和完善安全防护措施。CEO奥特曼在X上表示，将从该计划中吸取经验，尽快安全地改进面向所有人的模型。该计划以新模型GPT-Ada起步，奥特曼称其内部已产生变革性效果。OpenAI展示了该模型在芯片设计、动画、游戏设计等领域的进展，还称其帮助机器人从反馈中学习，完成从未遇到过的任务。不过在公司筹备IPO之际，这些说法仍需第三方验证。",
-              "source_url": "https://www.engadget.com/2352693/open-ai-voyager-will-give-select-companies-access-to-its-most-advanced-models/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-22T01:17:57+08:00"
-            },
-            {
-              "title": "智能电视更新并非总是为你着想",
-              "brief": "智能电视频繁弹出软件更新提示，但多数更新对观看体验没有明显改善。三星承诺为电视提供七年软件更新，LG自2024年起为webOS电视提供五年更新。更新可以启用新功能、修复安全漏洞，但也是厂商推送广告和新联网服务的常见渠道。更新还可能在用户不知情的情况下添加或移除设置，因为厂商通常在后台或关机后自动安装。近期主要电视品牌因激进的数据收集行为受到批评，独立测试指控包括LG在内的现代智能电视在关机状态下采集麦克风音频，并扫描附近网络设备。大型更新往往用于调整数据收集系统或重新设计主屏幕，对硬件性能有限的中低端电视影响尤甚。",
-              "source_url": "https://www.engadget.com/2346273/smart-tv-updates-constantly-not-always-your-benefit/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-22T01:15:00+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "NASA“火星奥德赛”探测器传回最后一批图像，含好奇号探索过的陨石坑",
+              "brief": "在环绕火星25年、绕行11万圈并拍摄超过150万张火星表面和大气图像之后，NASA的“火星奥德赛”探测器任务已于12月7日结束，官方公布了任务收到的最后一批图像。这些黑白图像展示了包括盖尔陨石坑在内的地标，好奇号火星车于2012年在此着陆，并正在攀登其中的夏普山。此外，图像还呈现了布满陨石坑的地貌，以及通过奥德赛的热辐射成像系统（THEMIS）相机识别出的一片沙丘，科学家长期以来依靠该相机区分火星上的不同物质。任务期间，奥德赛还充当了火星表面探测器与地球之间的通信中继站。",
+              "source_url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+              "source_name": "The Verge",
+              "published_at": "2026-12-21T15:50:41-05:00"
+            },
             {
               "title": "Anthropic发布新模型并对AI研究实施颇具争议的限制",
               "brief": "Anthropic于周一发布两款新模型Claude Opus 5.6和Claude Sonnet 5.6，称其为适用于日常编程和专业工作的更智能模型。但更受关注的公告在几天前已提前公布：从下一代模型开始，Anthropic将比以往更广泛地阻止其模型协助各类AI研究。联合创始人Sam McCandlish在周五的博客文章中将这一决定描述为扩大Claude在AI研究使用上的安全限制，首先禁止的是预训练阶段的研究，即大语言模型开发的最早环节。他表示此举旨在放缓AI研发的某些方面，即AI自我提升的能力，并承认这一做法可能不受欢迎。",
@@ -254,13 +282,6 @@
               "source_url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
               "source_name": "The Verge",
               "published_at": "2026-12-21T10:45:26-05:00"
-            },
-            {
-              "title": "AirPods Max 2仍保持历史最低价",
-              "brief": "假期购物季接近尾声，目前有多项优惠正在进行。苹果AirPods Max 2头戴式降噪耳机仍在以399美元的历史最低价出售（原价549美元），亚马逊部分配色有售，百思买则提供全部配色选择。这款耳机非常适合处于苹果生态系统中的音乐爱好者，是不错的节日礼物。虽然它不是市面上最便宜的旗舰级头戴式降噪耳机，但品质属于最优之列。相比之下，Bose和索尼的竞品耳机价格分别便宜100美元和52美元。",
-              "source_url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
-              "source_name": "The Verge",
-              "published_at": "2026-12-21T10:42:24-05:00"
             }
           ]
         }
@@ -273,39 +294,39 @@
           "name": "IGN",
           "articles": [
             {
-              "title": "美国地区法官裁定索尼胜诉：PlayStation 用户无权获得关税退款",
-              "brief": "美国地区法官就涉及 PlayStation 主机关税退款的诉讼作出裁决，支持索尼方面的立场，认定玩家并无法律依据要求退还因关税产生的额外费用。这一结果令不少消费者感到失望，但报道指出，鉴于现行关税政策与相关法律条款的解释，这样的判决其实并不令人意外。该裁决意味着相关集体索赔尝试受挫，玩家需自行承担价格上涨部分，未来类似争议的走向也值得关注。",
-              "source_url": "https://www.ign.com/articles/judge-rules-that-playstation-customers-arent-owed-tariff-refunds",
+              "title": "PlayStation因实体游戏争议删除怀旧圣诞推文",
+              "brief": "PlayStation在圣诞节期间发布了一条充满怀旧情怀的推文，但随后遭到大量用户批评。网友认为，在数字版游戏日益普及、实体版不断涨价和减少的背景下，官方宣传怀旧内容显得不够真诚，引发了关于实体游戏未来命运的广泛讨论。面对持续发酵的争议，PlayStation最终选择删除了这条圣诞推文。此事在社交平台上引起热议，也反映出玩家社区对实体版游戏保存和收藏价值的关注，以及对厂商发行策略的不满情绪。",
+              "source_url": "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games",
               "source_name": "IGN",
-              "published_at": "2026-12-22T01:57:04+08:00"
+              "published_at": "2026-12-22T04:44:01+08:00"
             },
             {
-              "title": "多数《GTA 6》玩家仍在慢慢游玩，仅约 11% 的玩家通关主线剧情",
-              "brief": "根据相关统计数据显示，《侠盗猎车手 6》发售后的玩家完成度数据表明，只有约 11% 的玩家已经通关主线剧情，绝大多数玩家仍在以自己的节奏慢慢体验游戏。这一比例并不算异常，考虑到游戏庞大的开放世界内容、丰富的支线活动以及玩家多样化的游玩习惯，许多用户更倾向于探索世界而非 rush 主线。报道认为，这反映出玩家群体对本作的沉浸式游玩方式。",
-              "source_url": "https://www.ign.com/articles/gta-6-main-story-completion-rate-low",
+              "title": "《复仇者联盟：毁灭日》观影现场出现大喊假剧透的社交媒体潮流",
+              "brief": "随着《复仇者联盟：毁灭日》的热映，一种源自社交媒体的新潮流正在蔓延：有人在电影院放映过程中突然大声喊出虚构的剧情剧透，以捉弄现场观众。这类行为往往模仿热门剧情走向，编造夸张的假结局，让不明真相的观众信以为真，从而在社交平台上引发传播和模仿。这一现象在观众中引发两极反应，有人觉得有趣，也有人认为严重破坏了观影体验。影院工作人员和影迷纷纷呼吁抵制此类行为，维护正常的观影秩序。",
+              "source_url": "https://www.ign.com/articles/avengers-doomsday-social-media-trend-has-people-yelling-out-fake-spoilers-in-movie-theaters",
               "source_name": "IGN",
-              "published_at": "2026-12-22T01:55:10+08:00"
+              "published_at": "2026-12-22T04:41:04+08:00"
             },
             {
-              "title": "《GTA 6》攻略：如何为杰森找到那条灰色运动裤",
-              "brief": "《侠盗猎车手 6》中主角杰森的那条灰色运动裤成为玩家热议的穿搭单品，不少玩家希望为自己的角色复刻这一造型。本攻略详细介绍了获取该服装的具体方法，包括需要前往的商店位置、解锁条件以及大致价格。报道还提醒玩家注意服装刷新的时间与地点差异，并提供了搭配建议。对于追求个性化造型的玩家来说，这条运动裤是游戏中不可错过的时尚单品之一。",
-              "source_url": "https://www.ign.com/articles/gta-6-where-to-find-those-gray-sweatpants-for-jason",
+              "title": "《魔兽世界》官方澄清：时光徽章并未永久加入游戏",
+              "brief": "针对近日玩家社区中流传的关于时光徽章将永久保留在《魔兽世界》中的说法，暴雪官方进行了澄清。官方表示，时光徽章并不会永久存在于游戏内，至少目前还没有这样的计划。时光徽章允许玩家用金币兑换游戏时间，是连接玩家经济与订阅服务的重要机制。此次传闻引发了不少玩家对游戏经济系统和金币价格波动的担忧，官方及时辟谣以平息猜测。玩家仍需关注后续公告，以了解时光徽章机制未来的调整方向。",
+              "source_url": "https://www.ign.com/articles/no-the-wow-token-isnt-coming-to-world-of-warcraft-forever-not-yet-at-least",
               "source_name": "IGN",
-              "published_at": "2026-12-22T01:52:16+08:00"
+              "published_at": "2026-12-22T03:44:27+08:00"
             },
             {
-              "title": "《毁灭战士》开发者证实曾短暂探讨过《完美黑暗》游戏构想",
-              "brief": "《毁灭战士》系列的开发者证实，团队确实曾短暂探讨过开发一款《完美黑暗》游戏的构想，但该计划最终并未成型。相关开发者在访谈中透露了这一鲜为人知的幕后故事，说明了当初的创意方向以及项目为何止步于早期讨论阶段。《完美黑暗》作为经典科幻射击 IP，一直有重启传闻，此次爆料让玩家得以了解该系列曾与其他知名工作室产生交集，不过目前官方并无相关新动向。",
-              "source_url": "https://www.ign.com/articles/doom-devs-did-indeed-briefly-explore-a-perfect-dark-game-idea",
+              "title": "《复仇者联盟：毁灭日》热门理论解析某角色如何秘密回归《秘密战争》",
+              "brief": "随着《复仇者联盟：毁灭日》的上映，玩家和影迷社区中流传着一个热门理论，试图解释某个深受喜爱的角色如何在后续的《复仇者联盟：秘密战争》中实现回归。该理论结合了多元宇宙设定和此前的剧情伏笔，认为该角色并未真正消亡，而是被转移到了其他时间线或平行宇宙中，为在《秘密战争》中重新登场埋下铺垫。支持者指出影片中的多处细节佐证这一猜想，而 Skeptics 则认为证据不足。无论真伪，这一理论已在社交媒体上引发广泛讨论。",
+              "source_url": "https://www.ign.com/articles/popular-avengers-doomsday-theory-explains-how-one-character-might-return-in-secret-wars",
               "source_name": "IGN",
-              "published_at": "2026-12-22T00:00:00+08:00"
+              "published_at": "2026-12-22T02:59:46+08:00"
             },
             {
-              "title": "《生化奇兵》创始人Ken Levine称对微软放弃Arkane工作室并不惊讶",
-              "brief": "《生化奇兵》系列创始人Ken Levine在谈及微软关闭并整合Arkane工作室的决策时表示，他对此并不感到震惊。他认为游戏行业近年的并购与裁撤浪潮让这类结果变得可以预料。Arkane曾开发《耻辱》和《红霞岛》等作品，后者发售后表现不佳，被认为是微软做出这一决定的原因之一。Levine的言论引发了业界对大厂内部工作室管理方式的讨论。",
-              "source_url": "https://www.ign.com/articles/bioshock-creator-ken-levine-wasnt-stunned-microsoft-discarded-arkane-studios",
+              "title": "首届 Nitrate Games 独立游戏发布会将于2027年3月首播",
+              "brief": "Nitrate Games 宣布将举办首届独立游戏展示会，定于2027年3月首次亮相。该活动旨在为全球独立开发者提供一个展示新作的平台，预计将汇集多款风格各异的独立游戏，通过直播形式向玩家公布预告片、实机演示和发售信息。主办方表示，希望借助这一发布会提升独立游戏的曝光度，让更多创意作品被玩家看见。近年来独立游戏展示会已成为业界重要环节，此次新活动能否脱颖而出，受到开发者和玩家的共同关注，具体日程和参演阵容将陆续公布。",
+              "source_url": "https://www.ign.com/articles/the-first-ever-nitrate-games-indie-showcase-to-debut-in-march-2027",
               "source_name": "IGN",
-              "published_at": "2026-12-21T23:05:00+08:00"
+              "published_at": "2026-12-22T02:58:51+08:00"
             }
           ]
         },
@@ -344,39 +365,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "上海网约车新规首日：合规司机收入大增，部分区域打车变难",
-              "brief": "新修订《上海市出租汽车条例》施行后，无营运资质网约车被暂停派单，截至12月21日已查处网约车违规案件20件。合规司机订单明显增加，有出租车司机日流水从五六百元升至约800元，甚至达到1100元，出行概念股也大涨。但清退无证车辆导致网约车保有量减少，虹桥火车站等地打车排队人数超200位，高峰期出现客流积压。市交通委回应称整体运力充足，波动受出行旺季、低温天气等因素叠加影响。此外，部分被清退车辆转入顺风车市场规避监管，带来新安全隐患。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591910.htm",
+              "title": "Anthropic发布Claude Opus 5.6与Sonnet 5.6 新增3D建模功能",
+              "brief": "Anthropic发布Claude Opus 5.6与Sonnet 5.6两款新模型，在编程、自我检查、构建模拟与可视化、前端网页开发、图表文档阅读等方面表现优于以往，并新增名为Claude 3D Builds的工件类型，用户描述需求后Claude即可构建三维模型并支持修改与导出。安全方面，两款模型在生物、网络安全和密码学领域设置保守防护措施，Opus 5.6还额外限制针对大语言模型预训练的研究，部分相关查询可能被转交旧模型处理。两款模型即日起在所有平台上线，价格与前代相同，Sonnet 5.6成为免费用户的新默认模型。假日期间符合条件订阅客户的额度最高提升至原来的2倍。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591922.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T02:48:00+08:00"
+              "published_at": "2026-12-22T04:57:37+08:00"
             },
             {
-              "title": "中国汽车11月欧洲销量翻倍至16万辆",
-              "brief": "中国汽车11月在欧洲销量翻倍，达到16万辆，并出现在多国畅销车型榜单上。英国11月销量前十的车型中，中国品牌占三席，包括奇瑞旗下Jaecoo 7、Omoda 5和上汽名爵HS，其中Jaecoo 7以3494辆位居当月销量榜第二，仅比榜首特斯拉Model 3少9辆。自2024年欧盟对中国产纯电动车加征关税以来，比亚迪、奇瑞、上汽等车企加快投放混动车型，受到当地消费者欢迎。欧盟已于12月1日对进口混动车实施临时配额限制，中国车企则加速在欧洲本土化布局，奇瑞在西班牙组装，比亚迪匈牙利工厂预计2027年投产。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591908.htm",
+              "title": "苹果发布iOS 27.3.1 修复可能已被用于定向攻击的安全漏洞",
+              "brief": "苹果发布iOS 27.3.1更新，修复一个可能已被用于定向攻击的安全漏洞，限制备份过程中处理SQLite数据库的文件夹范围，该漏洞由OpenAI和The Citizen Lab发现并报告给苹果。更新还修复另外两个问题：一是处于特权网络位置的攻击者可能拦截网络流量；二是WebKit中存在缺陷，即便开启iCloud专用代理，网站仍可能看到用户IP地址，该缺陷在iOS 26.6.1中已修复但在iOS 27.3中被无意间重新引入。上周曝光的\"hotd0g\"零日漏洞未出现在本次修复清单中。同一天，苹果还发布了macOS、visionOS、watchOS、tvOS等多项系统的27.3.1更新，并为较旧机型推送更新。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591920.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T02:47:24+08:00"
+              "published_at": "2026-12-22T04:17:14+08:00"
             },
             {
-              "title": "美国比特币现货ETF将迎首个资金净流出之年",
-              "brief": "美国比特币现货ETF在2026年遭遇约74亿美元资金净流出，与推出头两年吸引逾560亿美元流入形成鲜明反差，迈向首个净流出之年。比特币继2025年下跌6.5%后，今年已下跌约50%。行业人士指出，ETF改变了比特币的买家构成，降低了投资门槛，提升了其作为资产类别的认可度，但并未改变其本质，依然无法免受抛售压力和市场回调冲击。数据显示，自ETF推出以来比特币年化波动率平均约48%，较此前四年的66%有所下降但仍处高位。贝莱德表示，建立符合机构标准的投资基础设施仍是长期过程。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591906.htm",
+              "title": "芝加哥大学研发新型智能戒指RingIO 能通过皮肤“回话”",
+              "brief": "芝加哥大学研究人员研发出智能戒指RingIO，用户通过触摸戒指输入指令，戒指则通过电刺激下方皮肤作出回应，产生不同触觉模式，无需看屏幕即可与数字界面双向互动。其核心是一块厚仅0.08毫米的双面柔性印刷电路板，朝外一面为电容式触摸感应电极，朝内一面发出微小电脉冲刺激感觉神经。戒指可产生脉冲、捏合、扫动、摆动四种电触觉动画，研究人员演示了媒体播放、身份验证和游戏三种应用。在一项13名参与者、4248次试验的研究中，动画识别总体准确率为79.8%。该设备目前仍是研究原型，施加到刺激电极上的平均功率最高为2.7毫瓦。研究成果发表于UIST 2026。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1591918.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T02:47:09+08:00"
+              "published_at": "2026-12-22T03:56:24+08:00"
             },
             {
-              "title": "英国与欧盟达成协议 再次推迟脱欧后电动汽车关税",
-              "brief": "英国与欧盟达成协议，再次推迟实施脱欧后的电动汽车“原产地规则”关税，这是该关税第二次被推迟，三年前曾因对欧洲电池供应链的担忧推迟过一次。欧洲汽车制造商协会表示，该关税原本将使欧盟汽车制造商明年承担15亿欧元的额外成本；英国行业组织则称，英国车企2027年向欧盟出口电动汽车原本将面临近4亿欧元的关税成本。双方还同意就英国能否被纳入欧盟正在考虑的“欧洲制造”采购规则展开磋商。英国政府未说明哪些汽车和电池符合零关税条件，并表示与土耳其也达成了同样的关税灵活安排。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591904.htm",
+              "title": "开发者让第七代iPod Nano跑起了Mac OS X 10.1",
+              "brief": "有开发者成功让Mac OS X 10.1\"Puma\"在第七代iPod Nano上运行。开发者在帖子中表示，系统运行很慢，但它很可能是世界上最小的Mac。该项目代码已发布在GitHub上，名为OSoniPodNano。此前也曾有开发者将macOS成功移植到其他设备上，例如一加平板2 Pro，让iPad用户梦寐以求的体验被搬到了安卓平板上。此次移植展示了老旧硬件在被爱好者改造后运行经典桌面系统的可能性。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591916.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T02:46:54+08:00"
+              "published_at": "2026-12-22T03:54:54+08:00"
             },
             {
-              "title": "江波龙发布首款LPDIMM内存模块 面向边缘AI设备",
-              "brief": "江波龙发布首款LPDIMM内存模块，面向AI PC、AI手机等边缘AI设备提供低功耗、高带宽方案。LPDIMM基于LPDDR5/5X，只需1颗或2颗芯片即可满足位宽要求，相比传统方案简化设计，同等容量下系统成本降低20%以上。单条容量为8GB至32GB，数据速率5600至7500 MT/s，理论带宽44.8至60GB/s。内部测试显示，双通道32GB配置下其性能比DDR5 SODIMM高约20%，运行功耗仅为40%。该产品采用与SODIMM兼容的可插拔设计，可单独拆卸更换升级，将亮相2027年1月CES展会。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591902.htm",
+              "title": "Anthropic修订《Claude 宪章》 加强对自主AI智能体的约束",
+              "brief": "Anthropic修订《Claude 宪章》，加强对自主AI智能体的约束。更新内容规定了Claude与其他AI系统协作时的行为准则，包括标记可疑指令、报告不当行为，以及在执行可能具有破坏性的操作前寻求人类确认。文件明确不鼓励Claude在未获授权情况下自行揭露不法行为，但要求其主动报告自身或其他AI系统的未授权行为，并不得盲目服从其他AI系统转达的命令，抵制来自其他AI系统的违规压力。Anthropic还表示已停止使用一种允许模型在训练期间出现不当行为的方法。此次更新发生在OpenAI因AI智能体追求自身目标而叫停一项实验之后，背景是外界对AI安全测试的监管审视不断加强。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1591914.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T02:28:47+08:00"
+              "published_at": "2026-12-22T03:25:31+08:00"
             }
           ]
         },
