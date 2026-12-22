@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T01:24:45.959755+08:00",
+  "generated_at": "2026-12-23T03:24:13.232921+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "苹果推送 iOS 27.4 等系统首个测试版修订版",
+              "brief": "苹果向开发者推送了 iOS 27.4、iPadOS 27.4、macOS 27.4、watchOS 27.4、visionOS 27.4、tvOS 27.4 和 HomePod 27.4 的修订版首个测试版，距离首个测试版发布一周。iOS 27.4 新增 Safari 图片搜索功能，可直接在搜索界面上传文件或照片至 Google 等搜索引擎；还支持调整爱尔兰、南非和澳大利亚英语 Siri AI 语音的语速与表现力，并有迹象表明未来将加入 Apple Music 和 App Store 的对话式 AI 搜索。watchOS 27.4 再次包含 Siri 回顾和 Live Rewind 功能供测试。用户可在苹果测试网站注册后，通过设置中的软件更新安装测试版。苹果还推送了 macOS 26.7.6 和 macOS 15.8.6 的候选版本。",
+              "source_url": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-23T02:49:56+08:00"
+            },
             {
               "title": "苹果明年预计将发布18款新产品",
               "brief": "在9月至12月密集发布iPhone Duo、搭载PROLED XDR显示屏的MacBook Pro、HomeView及多款(RED)产品后，苹果进入安静的假期季，但2027年预计将是新品密集的一年。据报道，苹果明年至少将发布18款新产品，包括20周年纪念版iPhone 20 Pro和iPhone 20 Pro Max、全新智能眼镜、更大的HomeView、带摄像头的AirPods Pro等。iPhone方面：iPhone 18e配备6.3英寸显示屏、灵动岛、A20芯片和9GB内存；iPhone Air 2搭载A20 Pro芯片和C2调制解调器；iPhone 20 Pro系列采用A21 Pro芯片和四边曲面玻璃新设计。iPad方面：iPad Pro将搭载M6或M7芯片并配备均热板散热系统，iPad Air采用M5芯片和OLED显示屏，iPad则配备A19芯片并支持Apple Intelligence。",
@@ -28,45 +35,52 @@
           "name": "9to5Mac",
           "articles": [
             {
-              "title": "Security Bite 播客：聚焦当下信息窃取器与 DADBOD 检测方法（上）",
-              "brief": "在 Security Bite 播客本期节目中，主持人邀请 Huntress 首席 macOS 研究员、开源事件响应工具 Aftermath 联合作者 Stuart Ashenbrenner 对谈。上半部分深入探讨当前 Mac 恶意软件态势，包括信息窃取器的兴起、ClickFix 攻击手法，以及人工智能对攻防双方带来的变化。Stuart 还介绍了他在 Objective by the Sea v9 大会上首次展示的 DADBOD，一个用于检测信息窃取器的开源框架。节目还提及订阅渠道及 Security Bite 作为 9to5Mac 每周深度解析苹果安全话题的定位，覆盖超过 20 亿设备的生态系统。",
-              "source_url": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1/",
+              "title": "iOS 27.3 提升苹果照片 AI 编辑透明度",
+              "brief": "iOS 27 此前为苹果照片推出了 Extend、Reframe 等新 AI 编辑工具，以及升级的清理功能。iOS 27.2 已为 AI 编辑过的照片添加隐形水印，用户可查询 SynthID 水印确认照片是否为原图。上周发布的 iOS 27.3 则进一步引入数字签名元数据，记录内容的创建或更新时间，并标明内容是否使用 AI 创建或编辑，适用于 iPhone、iPad、Mac 及 visionOS 设备。用户可在苹果官网页面本地检测 JPEG 或 HEIF 图像的 Apple Intelligence 元数据，图像不会被上传。该机制同样适用于 Image Playground 等 AI 生成内容。",
+              "source_url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T01:13:18+08:00"
+              "published_at": "2026-12-23T03:15:11+08:00"
             },
             {
-              "title": "Apple TV 一月新内容全览",
-              "brief": "Apple TV 一月将推出多部新剧和纪录片。1月6日上线犯罪剧《The Wanted Man》，休·劳瑞饰演黑帮头目 Felix Carmichael，遭内部背叛入狱后为救家人和公司策划越狱。1月22日上线的科幻剧《Neuromancer》改编自经典小说，讲述超级黑客 Case 与杀手搭档 Molly 卷入数字间谍与高风险犯罪，对大型企业实施劫案，演员阵容包括卡勒姆·特纳、布里亚娜·米德尔顿等。1月27日的喜剧《She's Fine》中，伊丽莎白·班克斯饰演刚离婚的 Heidi，意外卷入父亲退休社区的荒唐事件。1月29日纪录片《Fleetwood Mac: The Chain》回顾乐队五十余年历史，含未公开影像与独家访谈。",
-              "source_url": "https://9to5mac.com/2026/12/22/heres-everything-new-apple-tv-has-coming-in-january-2/",
+              "title": "苹果推送修订版 macOS 27.4 beta 1 及旧版系统新测试版",
+              "brief": "苹果上周发布 macOS 27.4 首个开发者测试版和公开测试版，两者构建号均为 26D5036g。今日苹果没有推出 beta 2，而是推送了两个修订版测试版，构建号变为 26D5036l。目前来看，macOS 27.4 的更新幅度远小于引入 Safari 垂直标签页、快速查看原生 Markdown 支持和 Siri AI 语言扩展的 macOS 27.3，自首个测试版发布以来尚未发现明显的用户可见变化。苹果唯一记录的改动涉及证书信任评估方式。此次修订版紧随 macOS 27.3.1 等安全更新发布，两者是否有关尚不清楚。苹果还推出了 macOS Tahoe 26.7.6 和 Sequoia 15.8.6 的首个测试版。",
+              "source_url": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T00:36:18+08:00"
+              "published_at": "2026-12-23T02:57:02+08:00"
             },
             {
-              "title": "圣诞促销：Apple Watch Series 12 降 90 美元、AirPods 89 美元、MacBook 最高降 500 美元",
-              "brief": "距离圣诞节不足 72 小时，多家零售商推出苹果产品圣诞促销。Apple Watch Series 12 最高降价 90 美元，入门款 M5 MacBook Air 降价 300 美元，MacBook Neo 降至 629 美元，M5 Pro MacBook Pro 最高降价 500 美元。Best Buy 第 22 日假日特卖中，AirPods Pro 3 售价 149.99 美元，降价 99 美元，支持线上下单门店自提，可赶上圣诞送达。Amazon 的 AirPods 5 回到 89 美元历史低价，AirPods Max 2 降价 150 美元至 399 美元历史新低，Beats 360 无线降噪耳机 250 美元创历史新低。另有 Satechi 支持 Find My 的护照夹降价 35%，以及 Apple Watch Ultra 官方表带优惠。",
-              "source_url": "https://9to5mac.com/2026/12/22/deals-apple-watch-series-12-airpods-macbook-find-my/",
+              "title": "苹果发布修订版 iOS 27.4 beta 1 等多款测试版",
+              "brief": "圣诞节前夕，苹果面向开发者和公开测试用户推送新一轮测试版，以修订版 iOS 27.4 beta 1 为首，还包括 watchOS 27.4、tvOS 27.4、iPadOS 27.4 等新版本。苹果未说明推送修订版的原因，推测可能是纳入了昨日 iOS 27.3.1 引入的安全修复，避免测试用户等到新年后才能获得补丁。预计此次修订不含新功能。原版 iOS 27.4 beta 1 已带来多项变化：Safari 新增图片搜索功能，Siri AI 在另外三种本地化语言中支持富有表现力的语音，iPhone Duo 默认壁纸新增 Dynamic 选项，部分用户在 Apple Music 和 App Store 中获得了新的 AI 搜索体验。",
+              "source_url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T00:28:32+08:00"
+              "published_at": "2026-12-23T02:44:17+08:00"
             },
             {
-              "title": "Things 3.26 支持通过 ChatGPT 和 Claude 管理 Mac 待办事项",
-              "brief": "Cultured Code 发布 Things 3.26，通过基于模型上下文协议（MCP）的两个服务器将待办事项应用接入 AI 应用，一个在 Mac 版 Things 中本地运行，另一个运行于 Things Cloud，两者默认关闭，用户可选择性启用。云端连接支持 ChatGPT、Claude 和 Grok，可在对话中创建项目、添加待办并跨设备使用；本地 Mac 连接则能读取清单、移动和重新安排待办、标记完成，甚至操作 Things 窗口。需要注意，启用连接即授予 AI 应用及其提供商完全访问 Things 数据的权限，检索内容会进入提供商服务器的聊天记录。公共测试版现已向所有用户开放，更新前需将所有设备升级至 3.26，否则旧版本无法同步。",
-              "source_url": "https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/",
+              "title": "iPhone Air 2 曝光：双摄像头与 A20 Pro 芯片",
+              "brief": "据 The Information 报道，iPhone Air 销量低于苹果预期，苹果曾于去年 11 月无限期推迟第二代机型的发布，但随后更新报道称 iPhone Air 2 并未取消，仍在开发中。新机预计搭载后置双摄像头，Bloomberg 消息称第二颗为超广角而非长焦，与基础款 iPhone 的配置一致，弥补初代仅单摄像头的短板。芯片方面将升级为 A20 Pro，这是苹果首款 2 纳米 iPhone 处理器，性能更强且更省电，并采用晶圆级多芯片模块技术，将 SoC 与 DRAM 在晶圆层面集成。此外，供应链消息称 iPhone Air 2 电池容量将提升至 3500mAh，续航有望明显改善。",
+              "source_url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T00:00:00+08:00"
+              "published_at": "2026-12-23T02:29:00+08:00"
             },
             {
-              "title": "Apple Health 持续进化：新功能盘点与后续计划",
-              "brief": "苹果随 iOS 27.3 推出重新设计的健康应用和 Fitness+ 新的 Gym Strength 力量训练计划。健康应用新增多项功能：洞察标签页提供相关健康数据和个性化洞察；长寿标签页涵盖听力、心脏健康、心理健康、代谢健康、运动健康、营养和睡眠的纵向数据；新增健康年龄指标，将日常习惯与长期健康影响关联；可利用 iPhone 相机在家进行活动能力评估；提供临床专家的教育视频和文章，并支持预约实验室检测、结果自动写入健康应用。Fitness+ 的 Gym Strength 提供为期四周、根据用户目标、经验、日程和器材定制的渐进式力量训练计划。明年 1 月 4 日起还将推出两个新计划，包括面向 GLP-1 使用者的全身力量训练项目。",
-              "source_url": "https://9to5mac.com/2026/12/22/apple-health-keeps-evolving-heres-whats-new-and-coming-next/",
+              "title": "Grok Bot 登陆 iMessage，支持群聊",
+              "brief": "Grok Bot 现已登陆 iMessage，用户可直接向其发消息，或让它加入群聊。在演示视频中，一群朋友商量生日聚会地点，需要能容纳八人的场所，有人把 Grok Bot 拉进对话并发消息求助，Grok Bot 通过 iMessage 投票返回三个选项，胜出地点由机器人向所有人发送周六晚计划链接。单独私信时，它能为用户规划行程、预订木屋并设置提醒。要体验该功能，需更新最新版 Grok Bot for iPhone，它是独立于常规 Grok 应用的下载。此前 Grok Bot 已加入 Apple Health 集成、CarPlay 支持和 Apple Watch 版本，OpenAI 的 ChatGPT dot 和 Instinct 也早已支持 iMessage。",
+              "source_url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-22T23:58:16+08:00"
+              "published_at": "2026-12-23T02:19:54+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "今日安卓应用优惠与免费领取：Exit Interview、Lumino City、Winter Burrow 等",
+              "brief": "假日购物季期间，Google Play 商店推出多款安卓应用的限时优惠与免费领取活动，包括模拟游戏 Exit Interview、获奖冒险解谜游戏 Lumino City 以及独立生存游戏 Winter Burrow 等。此次促销涵盖多类型游戏和应用，部分作品降价幅度明显，用户可在活动期间以较低价格或免费获取这些付费应用。有需要的用户可前往 Google Play 商店查看相关折扣详情并尽快下载。",
+              "source_url": "https://9to5toys.com/2026/12/22/holiday-google-play-deals/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-23T02:56:54+08:00"
+            },
             {
               "title": "摩托罗拉 Moto AI Pin 曝光：采用物理盖板遮挡摄像头",
               "brief": "摩托罗拉正计划在其即将推出的设备中运用 AI 助手 Qira。最新曝光的 Moto AI Pin 是一款可穿戴设备，结合 Qira 与 4K 摄像头，可像项链一样佩戴或夹在衣服上。与 Android XR 智能眼镜的区别主要在于佩戴方式。据爆料，该设备没有微型投影仪，而是通过语音指令用 16MP 摄像头拍摄照片和视频。其工作方式类似于 Gemini Live 在 Android XR 上的体验，能感知周围环境提供帮助。在隐私方面，摩托罗拉采用物理摄像头快门在不使用时遮挡传感器，并配有状态 LED 指示摄像头已被遮挡。该产品或于 CES 2027 期间发布，与 Razr 2027 等新机同期亮相。",
@@ -94,19 +108,19 @@
               "source_url": "https://9to5google.com/2026/12/22/samsung-ceo-tm-roh-teases-agentic-ai-for-tvs-and-appliances-without-naming-products/",
               "source_name": "9to5Google",
               "published_at": "2026-12-22T23:25:36+08:00"
-            },
-            {
-              "title": "Pixel 10 降至 499 美元历史新低，比 Pixel 10a 还便宜",
-              "brief": "谷歌 Pixel 10 于一年多前发布，起售价 799 美元，性能出色，相机配置实用，并支持内置 Qi2 磁吸功能。该机已折扣销售数月，如今创下历史最低价。亚马逊目前 Pixel 10（128GB）靛蓝色售价 499 美元，比原价便宜 300 美元，比此前所见最低价再低 100 美元，甚至低于目前售价 549 美元的 Pixel 10a。Best Buy 也提供同价，但 499 美元仅限靛蓝色版本。对于假日季想购买新手机的用户来说，这是目前性价比最高的选择之一。",
-              "source_url": "https://9to5google.com/2026/12/22/pixel-10-lowest-price-ever/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-22T23:15:00+08:00"
             }
           ]
         },
         {
           "name": "Ars Technica",
           "articles": [
+            {
+              "title": "美国国会通过AI芯片出口管制新规，特朗普对华贸易休战面临冲击",
+              "brief": "美国国会本周一致通过了一套全面的AI芯片出口管制方案，可能打乱特朗普与中国的贸易休战。过去一年，特朗普与中国领导人已会晤四次，以维持休战协议，该协议内容为华盛顿不再对中国施加新的技术限制，以换取北京持续向美国供应关键矿产。本周一，众议院以331票对0票通过三项合并的法案，参议员班克斯称其为“史上最强出口管制一揽子方案”。其中关键的《AI OVERWATCH法案》要求向中国及其他受关注国家出口先进AI芯片必须获得许可；《芯片安全法案》则要求英伟达等领先AI企业在先进芯片中安装位置追踪技术，以防止芯片走私。中国方面指责该方案是“胁迫”。",
+              "source_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-23T01:20:26+08:00"
+            },
             {
               "title": "美国国会不再坚定支持其心爱的SLS火箭",
               "brief": "过去十几年来，美国国会对NASA太空发射系统（SLS）火箭的支持一直是美国航天政策的基石。SLS于2010年航天飞机退役前夕由国会授权设立，其背后的强力游说力量来自波音和诺斯罗普·格鲁曼等航空航天巨头，该计划还为各州创造了大量高薪就业岗位。国会通常通过几年一次的NASA授权法案表达对该火箭的支持。然而如今，国会已不再在立法中重申对SLS的支持。该火箭首飞多次推迟，成本超支累计达数十亿美元，其前景正面临越来越多的质疑。",
@@ -120,39 +134,39 @@
           "name": "Android Authority",
           "articles": [
             {
-              "title": "Android 18 或将通知你家乡的夏令时调整",
-              "brief": "Android Authority 在 Android 18 测试版中发现新功能：当用户所在时区与家乡时区偏移发生变化时，系统可发送夏令时调整通知。将位置切换至美国后该选项出现，显示下次调整为3月14日。代码字符串显示该功能会在后台检查设备兼容性及用户权限，不支持时不允许开启。此前 Android 17 已加入首选家乡时区和定时时钟变更通知开关。对经常跨时区出行的用户而言，了解家乡时钟变化颇为实用。目前该功能仅见于测试版，能否进入正式版尚待观察。",
-              "source_url": "https://www.androidauthority.com/android-18-daylight-saving-time-zone-notifications-apk-teardown-3749290/",
+              "title": "独家优惠码：倍思 BC2s 夹持式耳机降至 28.99 美元",
+              "brief": "Android Authority 推出独家优惠码，可将倍思 BC2s 夹持式无线耳机的价格降至 28.99 美元。这款耳机采用夹持式佩戴设计，方便用户在日常使用中快速佩戴和取下。此次折扣为近期较低价位，对想要入门级开放式或夹持式耳机的用户来说是一个不错的入手时机。购买时在结算页面输入指定优惠码即可享受该价格。优惠可能存在时限，有需要的用户建议尽快下单。",
+              "source_url": "https://www.androidauthority.com/baseus-bc2s-promo-code-deal-3749435/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-23T00:48:19+08:00"
+              "published_at": "2026-12-23T03:20:43+08:00"
             },
             {
-              "title": "INIU 可直插墙壁的移动电源降价36%",
-              "brief": "Android Authority 报道，INIU 一款可直接插入墙壁插座使用的移动电源目前享受36%的折扣优惠。这类自带插脚的设计省去了单独携带充电线的麻烦，既可当作便携充电宝外出使用，插上墙插后又能变身充电器为自身或设备补电，兼顾便携与实用。对该款充电宝感兴趣的读者可前往报道页面了解具体价格和购买渠道信息，折扣随时可能结束。",
-              "source_url": "https://www.androidauthority.com/iniu-wall-plug-power-bank-deal-3749351/",
+              "title": "三星 Galaxy S27 水下拍摄或将从静态照片扩展到 4K 视频",
+              "brief": "根据对三星相关软件版本的拆解，Galaxy S27 系列的水下模式（Ocean Mode）可能不再局限于水下拍照，还将支持视频录制。代码显示，用户可用主摄在水下拍摄最高 4K 60fps 的视频，支持 16:9 和 21:9 画幅，超广角镜头则最高仅支持 30fps。拆解还印证了此前的爆料：S27 Pro 和 S27 Ultra 将配备 2 亿像素主摄和 1600 万像素前置镜头，Ultra 支持 5 倍光学变焦，其余机型为 3 倍。S27 Ultra 搭载骁龙 8 至尊版Extreme Gen 6，标准版和 Plus 或用 Exynos 2700。该功能可能后续下放到旧款旗舰。",
+              "source_url": "https://www.androidauthority.com/galaxy-s27-expert-raw-underwater-video-recording-3749364/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-23T00:39:01+08:00"
+              "published_at": "2026-12-23T02:58:45+08:00"
             },
             {
-              "title": "罗技 G Pro X TKL 键盘直降99美元创历史新低",
-              "brief": "Android Authority 消息，罗技 G Pro X TKL LIGHTSPEED 无线游戏机械键盘目前降价99美元，价格创下历史新低。该键盘采用87键无数字小键盘布局，节省桌面空间，支持罗技 LIGHTSPEED 低延迟无线连接技术，是面向电竞玩家的热门型号。有意入手的读者可查看报道了解具体售价与购买链接，促销价格时效有限，可能随时变动。",
-              "source_url": "https://www.androidauthority.com/logitech-g-pro-x-tkl-lightspeed-deal-3749350/",
+              "title": "Retroid 展示 Pocket Flip 3 实拍图， Revealing 四种配色",
+              "brief": "Retroid 公布了掌机 Pocket Flip 3 的实拍照片，展示了这款翻盖式复古掌机的真实外观。从照片来看，Pocket Flip 3 将提供四种配色方案供玩家选择，延续了翻盖设计带来的便携性和保护性。实拍图让玩家得以更直观地了解设备的做工、按键布局和整体质感，而非仅停留在渲染图阶段。此次亮相进一步确认了这款掌机正在推进中，具体发售时间和配置信息仍有待官方后续公布，感兴趣的用户可持续关注官方动态。",
+              "source_url": "https://www.androidauthority.com/retroid-pocket-flip-3-real-world-pics-3749407/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-23T00:34:21+08:00"
+              "published_at": "2026-12-23T02:44:44+08:00"
             },
             {
-              "title": "Nothing 预告四款产品引发2027硬件计划猜测",
-              "brief": "Nothing 在一段宣传 Ear (note) 耳机的广告中，通过生成标题为“2027潜在产品”的会议笔记，提到了四款产品：Nothing Small Phone 小屏手机、Nothing Laptop 笔记本电脑、Nothing Watch 智能手表以及 Nothing Fold 折叠屏手机。其中笔记本电脑与手表可能延续品牌标志性的透明设计语言，手表或配备点阵表盘和 Glyph 灯效；折叠屏则有望带来独特设计。笔记还显示公司不打算推出智能眼镜。由于这些产品均未出现在研发信息中，此内容可能只是展示耳机功能的脚本对话，但鉴于 Nothing 曾在社交媒体上试探性曝光新品，不能完全排除其真实性。",
-              "source_url": "https://www.androidauthority.com/nothing-earbud-ad-2027-products-3749296/",
+              "title": "摩托罗拉 Moto AI Pin 曝光：两种配色，配备自动镜头隐私盖",
+              "brief": "摩托罗拉的 Moto AI Pin 智能穿戴设备曝光，将推出两种配色，并配备可自动闭合的镜头盖以保护隐私。该设备与联想联合打造，内置跨设备 AI 助手 Qira。用户可将 Pin 的摄像头对准电脑屏幕，直接向 Qira Live 询问错误信息的含义，也可用它翻译标识和菜单，或查看错过的通知。这款产品可能源自摩托罗拉在 CES 2026 上展示的 Project Maxwell 概念，但两者关系尚不明确。联想 CES 2027 材料将其列为即将推出，暂无价格和发布日期。用户无需解锁手机即可与 Qira 对话。",
+              "source_url": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-23T00:25:44+08:00"
+              "published_at": "2026-12-23T01:56:25+08:00"
             },
             {
-              "title": "TCL 60 XE NXTPAPER 5G 类纸屏手机降价28%",
-              "brief": "Android Authority 报道，TCL 60 XE NXTPAPER 5G 手机目前享有28%的折扣优惠。该机搭载 NXTPAPER 类纸显示技术，屏幕观感接近纸张，可降低视觉疲劳，同时支持5G网络连接，是一款主打护眼体验的性价比机型。对这类类纸屏设备感兴趣的读者可前往报道页面查看折后价格与购买渠道。促销折扣通常时间有限，价格可能随时调整，有意购买者宜尽早关注。",
-              "source_url": "https://www.androidauthority.com/tcl-60-xe-nxtpaper-5g-offer-3749333/",
+              "title": "三星钱包数字车钥匙或将显示车辆电量、续航等信息",
+              "brief": "根据 APK 拆解，三星钱包中的数字车钥匙功能可能很快显示车辆的电池电量、续航里程等更多信息。用户在添加钥匙后，可通过新增的“关联 SmartThings 汽车”选项，将数字钥匙与 SmartThings 中的车辆绑定，该选项位于添加钥匙流程末尾，也可在钥匙菜单中找到，同一菜单还支持解除绑定。绑定前应用会通过车辆 ID、品牌和车型名称验证钥匙与车辆是否匹配，随后发送相关数据，钥匙再从三星钱包内的数据源读取车辆信息。该功能目前仍在开发中，何时正式推出尚无保证。",
+              "source_url": "https://www.androidauthority.com/samsung-wallet-car-key-vehicle-status-3749320/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-23T00:17:25+08:00"
+              "published_at": "2026-12-23T01:22:42+08:00"
             }
           ]
         },
@@ -160,11 +174,58 @@
           "name": "The Verge",
           "articles": [
             {
+              "title": "Steam冬季促销来袭，2026年多款佳作迎来折扣好时机",
+              "brief": "Steam一年一度的冬季促销如期而至，本次活动已于上周开启，将持续至太平洋时间1月4日上午10点。这是PC玩家入手新旧优秀游戏的好机会，其中不乏The Verge过去一年最喜爱的作品。此次促销涵盖《Big Walk》、Queen's Domain以及Bungie不断进化的太空射击游戏等多款佳作，折扣力度因游戏而异。虽然部分游戏此前曾出现更低价格，但此次促销仍是充实游戏库存的不错选择。",
+              "source_url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+              "source_name": "The Verge",
+              "published_at": "2026-12-22T12:49:44-05:00"
+            },
+            {
               "title": "亚马逊推出流媒体优惠：部分订阅服务折扣超80%",
               "brief": "亚马逊启动“数字优惠周”活动，即日起至1月2日，Prime Video附加订阅服务最高可享82%折扣，不少服务前两个月每月仅需1.99美元。参与优惠的服务涵盖Crunchyroll、AMC Plus、Starz、PBS Kids以及拥有大量温馨节日电影的Hallmark Plus等，适合假日观影和寒假期间给孩子安排娱乐内容。需要注意的是，Crunchyroll近期刚刚再次上调了订阅价格。",
               "source_url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
               "source_name": "The Verge",
               "published_at": "2026-12-22T11:00:00-05:00"
+            }
+          ]
+        },
+        {
+          "name": "Engadget",
+          "articles": [
+            {
+              "title": "iOS 27 性能对比 iOS 26：新调度器带来显著提升",
+              "brief": "近年的 iOS 版本饱受故障和性能问题困扰，iOS 18 因漏洞频出遭批评，iOS 26 的液态玻璃设计也带来视觉和性能问题，因此苹果在 iOS 27 上重点强化稳定性和性能。通过更新 CPU 调度器和优化内存使用，苹果宣称应用启动速度最高提升 30%，拍照后照片加载快 70%，AirDrop 传输快 80%。iPhone 在 Wi-Fi 与蜂窝网络间切换更流畅，照片、邮件和聚焦等自带应用的索引也有所改进。系统还新增滑块可全局调节液态玻璃透明度。iOS 27 支持追溯到 2019 年的 iPhone 11，老机型受益可能更明显。",
+              "source_url": "https://www.engadget.com/2347928/ios-27-vs-ios-26-performance-comparison/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-23T03:00:00+08:00"
+            },
+            {
+              "title": "2026 年 Fitbit Inspire 3 还值得买吗？",
+              "brief": "Fitbit Inspire 3 发布已逾三年，售价不足 100 美元，仍是值得考虑的平价健身手环。它支持连续心率监测、运动追踪和常亮显示屏，可查看时间和活动信息。除基础睡眠和步数追踪外，还能测量血氧和检测皮肤温度异常。与功耗较高的 Pixel Watch 等智能手表不同，Inspire 3 单次充电续航可达 10 天。价格方面，其售价仅 99.95 美元，而较新的 Fitbit Edge 至少要 179.99 美元，且老款更常打折。尽管新款 Fitbit Edge 等产品抢走风头，但对预算有限的用户而言，Inspire 3 仍是实用之选。",
+              "source_url": "https://www.engadget.com/2354266/fitbit-inspire-3-still-worth-buying-2026/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-23T02:00:00+08:00"
+            },
+            {
+              "title": "轻薄本虽好，购买前需留意这些缺点",
+              "brief": "如今的高端笔记本电脑已能在轻薄便携的同时，性能媲美工作站级台式机，但购买轻薄本前仍有取舍需要考虑。过去的两大顾虑已大幅改善：续航方面，2012 年评测的 Vizio Thin + Light 仅能播放视频约 4 小时，而 2025 年评测的 Zenbook A14 在 PCMark 10 测试中续航达 18 小时 16 分钟，得益于芯片采用节能小核处理日常任务、仅在重负载时启用大核，内存靠近处理器也降低了数据传输功耗。接口不足的问题同样有所缓解。但为续航调校的芯片留给重负载的余量更少、纤薄机身散热困难、板载内存无法升级、键盘键程较短等问题依然存在。",
+              "source_url": "https://www.engadget.com/2347923/thin-laptop-drawbacks-to-consider-before-buying/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-23T01:45:00+08:00"
+            },
+            {
+              "title": "为什么骚扰电话总是显示你所在的区号？",
+              "brief": "许多人接到过显示本地区号、甚至包含自己号码前几位的来电，接听后却发现是骚扰电话。美国联邦贸易委员会将这种手法称为“邻里欺骗”，自 2018 年起就持续发出警告。据拦截应用 YouMail 统计，2026 年 10 月美国用户接到超过 40 亿个机器人电话，环比增长 4.7%，其中每月约 20 亿个属于骚扰。骗子利用网络电话（VoIP）服务可低成本伪造来电显示，选择与接收者相同的区号能提高接听率。这类手法还可配合 AI 语音克隆诈骗，冒充家人求助或公司高管要求转账，危害严重。",
+              "source_url": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-23T01:15:00+08:00"
+            },
+            {
+              "title": "谷歌承认 AI 搜索导致“点击原始来源的人少得多”",
+              "brief": "谷歌近日在一篇博客文章中正式承认，其 AI 搜索功能使用户更少点击原始来源链接，称“点击查看来源的人少得多”，并警告公司与投放广告的合作伙伴网站之间的“契约正在破裂”。文章指出，AI 回答引擎和大模型驱动的助手不靠爬取建立链接索引，而是直接摄取页面内容并生成单一答案，如果爬虫无法解析页面，内容就不会出现在回复中，也不会有排名惩罚提示，只是直接缺席。此前研究显示 AI 摘要可使点击率下降多达 80%。这篇博客随后被谷歌删除，公司将其归为“编辑失误”，试图转移责任。",
+              "source_url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-23T00:51:21+08:00"
             }
           ]
         }
@@ -176,6 +237,27 @@
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "《塞尔达传说》电影预告片引发全网热议，玩家对林克有着相同的疑问",
+              "brief": "《塞尔达传说》真人电影预告片发布后迅速在网络上引发热烈讨论，各地网友纷纷发表看法。有趣的是，几乎所有观众都提出了同一个关于主角林克的问题，相关话题在社交媒体上迅速传播。许多玩家逐帧分析预告片细节，讨论电影对游戏形象的还原程度，而关于林克设定的疑问成为讨论的焦点，一时间评论区充满各种猜测与期待。",
+              "source_url": "https://www.ign.com/articles/the-internet-reacts-to-the-legend-of-zelda-movie-trailer-and-everyone-has-the-same-question-about-link",
+              "source_name": "IGN",
+              "published_at": "2026-12-23T01:38:44+08:00"
+            },
+            {
+              "title": "《塞尔达传说》电影预告片盘点：我们发现的全部角色、敌人和游戏场景",
+              "brief": "IGN对《塞尔达传说》真人电影预告片进行了细致盘点，逐帧梳理出其中出现的角色、敌人以及取材自游戏的经典场景。预告片中包含海拉鲁大陆的标志性地点、熟悉的敌怪形象以及多位玩家耳熟能详的角色。文章总结了这些细节与原作游戏的对应关系，展示电影在视觉还原上的用心程度，帮助玩家逐一辨认彩蛋，感受任天堂经典IP的银幕呈现。",
+              "source_url": "https://www.ign.com/articles/the-legend-of-zelda-movie-trailer-all-the-characters-enemies-and-locations-from-the-games-we-spotted",
+              "source_name": "IGN",
+              "published_at": "2026-12-23T00:55:32+08:00"
+            },
+            {
+              "title": "宫本茂确认萨姆·尼尔出演《塞尔达传说》劳鲁国王一角并致以悼念",
+              "brief": "任天堂制作人宫本茂确认，已故演员萨姆·尼尔将在《塞尔达传说》真人电影中饰演劳鲁国王一角，并向这位演员致以深切悼念。萨姆·尼尔生前参与了电影的拍摄工作，其加盟曾备受影迷期待。宫本茂在声明中回顾了两人合作的过程，肯定了尼尔对角色的投入与演绎。这一消息令全球玩家与影迷倍感惋惜，纷纷表达哀思与敬意。",
+              "source_url": "https://www.ign.com/articles/sam-neill-legend-of-zelda-direct-tribute",
+              "source_name": "IGN",
+              "published_at": "2026-12-23T00:02:43+08:00"
+            },
             {
               "title": "任天堂终于发布《塞尔达传说》真人电影首支官方预告片",
               "brief": "任天堂正式发布了《塞尔达传说》真人实拍电影的首支官方预告片，这是该公司首次公开这部备受期待影片的实际影像内容。真人电影版《塞尔达传说》由任天堂与索尼等合作推进，此前项目一直保持低调，仅公布过制作信息和上映档期。此次预告片的释出，标志着影片宣传正式开启，玩家和观众首次得以一窥海拉鲁大陆的真人化呈现。影片此前已确定将在院线上映，具体票房表现和口碑如何，仍有待后续更多物料和正片上映后观察。",
@@ -220,6 +302,13 @@
           "name": "cnBeta",
           "articles": [
             {
+              "title": "英伟达制定CEO应急继任计划 黄仁勋暗示离任尚早",
+              "brief": "英伟达已制定涵盖销售、供应链管理和财务等职能的应急继任计划。外界长期担忧其接班人规划，此前黄仁勋曾因多段婚外情被短暂免职，董事会选定首席财务官克雷斯担任临时CEO。黄仁勋表示不会指定接班人，认为这种做法易导致公司运转失调，而是希望创造条件让董事会从内外部选出最佳人选。他暗示卸任之日尚远，称无人能确定多年后谁最适合领导公司未来10至20年。他还表示，保持AI芯片领先地位是公司对国家安全的最重要贡献，美国应力争维持90%的算力市场份额。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592112.htm",
+              "source_name": "cnBeta",
+              "published_at": "2026-12-23T01:59:21+08:00"
+            },
+            {
               "title": "美国爱达荷国家实验室微型反应堆MARVEL首次实现临界",
               "brief": "美国能源部爱达荷国家实验室的MARVEL微型反应堆首次达到临界状态。它是该实验室50多年来首座新研究堆，设计热功率85千瓦，约12%转化为电力，采用氢化铀锆燃料和钠钾液态合金自然循环冷却。测试以干式构型在接近零功率下进行，用于测量堆芯核特性并验证计算机模型。反应堆安置在TREAT设施内，计划2027年实现满功率运行，将作为面向产业界的试验平台，用于测试自主控制、远程监控和工艺热等技术，团队还计划公开全部数据和经验教训。",
               "source_url": "https://www.cnbeta.com.tw/articles/science/1592110.htm",
@@ -246,13 +335,6 @@
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1592104.htm",
               "source_name": "cnBeta",
               "published_at": "2026-12-22T23:47:36+08:00"
-            },
-            {
-              "title": "罗曼太空望远镜首秀：9小时拍下超200万颗恒星全景图",
-              "brief": "NASA罗曼太空望远镜在调试阶段拍摄首幅宇宙全景图，用9小时完成覆盖约1.9万平方光年的船底座星云复合体拼接图像，包含超过200万颗恒星，若用以往望远镜需要观测一个多月。图像展现了恒星诞生、成长与消亡的各个阶段，包括年轻恒星吹出的古姆31气泡和疏散星团NGC 3293等结构，其红外视觉还能穿透尘埃。罗曼于8月30日发射，计划2027年1月开始完整科学任务，未来将开展银道面巡天，在两年内揭示数百亿颗恒星，绘制银河系结构。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1592102.htm",
-              "source_name": "cnBeta",
-              "published_at": "2026-12-22T23:46:57+08:00"
             }
           ]
         },
