@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T17:24:12.014085+08:00",
+  "generated_at": "2026-12-22T19:24:03.396881+08:00",
   "sections": [
     {
       "category": "主要",
@@ -49,6 +49,13 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "Apple @ Work 播客：23 年 Mac 咨询经验谈供应商、设备管理与 AI 支持",
+              "brief": "本期 Apple @ Work 播客邀请 Second Son Consulting 的 Rob Calvert，分享其为企业管理 Mac 长达 23 年的经验。节目讨论了新冠疫情如何在一夜之间将其洛杉矶两小时车程内的客户群转变为全国性远程办公体系，以及托管服务提供商为何需要多租户设备管理方案。此外还介绍了该公司的开源工具 Baseline，这是一款不依赖特定 MDM 的零接触部署工具，以及用于 macOS 重启提醒的 Renew。节目可在 Apple Podcasts、Spotify 等平台收听。",
+              "source_url": "https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-22T19:00:00+08:00"
+            },
+            {
               "title": "WhatsApp 正在测试通过邮件提醒用户新消息和来电",
               "brief": "据 WABetaInfo 报道，WhatsApp 正在 iOS 和 Android 上测试一项新功能，允许用户选择开启邮件提醒，获知尚待送达设备的消息和来电。该提醒针对的是未能及时收到新消息或来电的用户，而非难以跟上聊天进度的人。邮件提醒只显示有多少聊天和群组有新消息，不包含消息内容、姓名和头像，同时会告知未接来电数量，以及设备离线期间被加入的新群组数量。该功能默认关闭，用户可在应用的通知设置中开启，前提是账号绑定了邮箱。用户可随时在设置中关闭，或直接通过邮件退订。目前该功能正逐步推送给部分测试版用户，预计未来几周覆盖更多用户，尚无全员上线时间表。",
               "source_url": "https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/",
@@ -75,13 +82,6 @@
               "source_url": "https://9to5mac.com/2026/12/21/x-liquid-glass-iphone/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-22T05:11:27+08:00"
-            },
-            {
-              "title": "互动式 3D 重现项目带你走进苹果最早的两间办公室",
-              "brief": "独立项目“Apple's First Offices”由 Designshippers 制作，通过浏览器即可互动探索苹果早期两间办公室的 3D 重建场景。苹果在著名的 Infinite Loop 园区之前，1977 年先在库比蒂诺 Stevens Creek 大道的一间小办公室办公，不到一年后又迁至 Bandley Drive 较大的建筑。项目基于早期员工绘制的两张平面图：Mark Johnson 凭记忆画的 Stevens Creek 办公室草图，以及 Chris Espinosa 在 1978 年 1 月搬入 Bandley 1 两天后绘制的平面图。制作者结合历史照片、访谈和硬件文档，用 Blender 重建了房间尺寸、装修和办公桌上物品，并提供自动游览模式。",
-              "source_url": "https://9to5mac.com/2026/12/21/this-interactive-3d-recreation-lets-you-walk-through-apples-first-two-offices/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-22T05:05:40+08:00"
             }
           ]
         },
@@ -169,39 +169,39 @@
           "name": "Android Authority",
           "articles": [
             {
-              "title": "Verizon 确认 2027 年 1 月起老用户无限流量套餐每条线路最高涨价 5 美元",
-              "brief": "Verizon 确认将于 2027 年 1 月对保留的旧版无限流量套餐涨价，每条线路最高上调 5 美元。受影响的用户将获得更多热点数据，额外支付 5 美元的用户可获得 100GB 热点流量，现有折扣和娱乐权益保持不变。当前的新版套餐及平板、智能手表等设备套餐不受影响。这并非 Verizon 首次上调老套餐价格：2024 年 3 月曾每线涨价 4 美元，同年又将 AutoPay 自动扣款折扣从 10 美元减至 5 美元。经历三项调整后，受影响用户每月将比 2024 年初多付 14 美元，四口之家一年多支出 672 美元。部分用户已转向新版套餐或 Visible、US Mobile 等更便宜的选择，而 Verizon 新推出的 45 美元预付套餐反而可能是廉价替代方案。",
-              "source_url": "https://www.androidauthority.com/verizon-grandfathered-unlimited-plan-price-hike-january-2027-3749088/",
+              "title": "Google Wallet 或将新增专属优惠专区，优惠内容不再与登机牌混在一起",
+              "brief": "Android Authority 通过 APK 拆解发现，Google Wallet 正在开发一个独立的优惠专区，用于集中存放用户保存的优惠券和促销信息。该专区将出现在搜索标签页中，位于已保存的通行证和支付方式之间，拥有独立卡片，无内容时显示购物袋插图。Google 还准备了两条引导提示文案和一个查看优惠按钮，说明新专区只是改变优惠的展示位置，通行证和优惠的条款与条件保持不变。对于在 Wallet 中保存了大量通行证的用户来说，这一改动将让查找优惠券更加方便，无需在众多通行证中滚动翻找。该功能尚未正式上线。",
+              "source_url": "https://www.androidauthority.com/google-wallet-offers-section-apk-teardown-3749173/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-22T17:10:11+08:00"
+              "published_at": "2026-12-22T19:14:53+08:00"
             },
             {
-              "title": "Jolla smartPad 平板可在 Sailfish OS 上运行安卓应用，背面可选电子墨水屏",
-              "brief": "Jolla 推出 smartPad 平板，运行 Sailfish OS，并通过 AppSupport 兼容层支持安卓应用，公司建议用户下单前查询所需应用尤其是银行类应用的兼容性，也可安装 microG 替代谷歌服务并通过 Aurora Store 获取应用。平板支持 Wi-Fi 6E、蓝牙 5.4、NFC，并配有物理隐私开关。预售价为 649 欧元（约 695 美元），1 月后涨至 849 欧元；电子墨水背屏售价 299 欧元。产品将在欧盟国家、英国、挪威和瑞士发售，美国不在名单中，预计 2027 年 7 月 1 日至 8 月 31 日发货。预订购分社区版和创始人版两种方式，目标为 3000 台，目前仅有约 290 台预订。Jolla 此前的 Jolla Tablet 众筹曾因产能问题退款大部分支持者，但近年已交付超过 1.3 万部 Jolla Phone。",
-              "source_url": "https://www.androidauthority.com/jolla-smartpad-e-ink-tablet-3749084/",
+              "title": "Samsung News 已停止服务，One UI 9.5 或可一键切换至 Google Discover",
+              "brief": "三星新闻应用 Samsung News 已正式关闭，应用内通知称将通过服务收集的个人信息及时删除，除非法律要求保留。Android Authority 在 One UI 9.5 测试版热修复中发现一个专为仍将 Samsung News 设为媒体页面的用户准备的切换界面。在 Galaxy S26 Ultra 上测试显示，从主屏幕右滑会出现 Samsung News 不再可用的提示，点击开启 Discover 即可将 Google Discover 设为媒体页，点击暂不则关闭该页面。该界面未出现在正式版 One UI 9 中。此外，应用代码显示其将于2027年3月22日彻底停止连接三星新闻服务器。Samsung News 于2023年取代 Samsung Free 推出，三星尚未公布继任者。",
+              "source_url": "https://www.androidauthority.com/samsung-news-discontinued-one-ui-9-5-google-discover-apk-teardown-3749155/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-22T16:33:35+08:00"
+              "published_at": "2026-12-22T18:40:42+08:00"
             },
             {
-              "title": "三星发布 Exynos Modem 2700 基带，或为部分 Galaxy S27 带来卫星通信升级",
-              "brief": "三星发布 Exynos Modem 2700 基带芯片，重点强化卫星通信能力，可为部分 Galaxy S27 系列手机带来显著升级。该芯片采用与上代相同的 4nm 制程工艺，封装尺寸缩小 16%，为手机内部节省更多空间，可用于容纳更大电池。三星未公布峰值上下行速率。目前该基带已进入量产阶段，预计明年初搭载于部分 Galaxy 旗舰手机。搭载骁龙芯片的 Galaxy S27 机型预计使用高通 X105 基带，同样具备卫星通信增强功能。在联发科和高通近年纷纷推出 AI 基带的背景下，重视偏远地区通信能力的用户值得关注三星即将发布的新机。",
-              "source_url": "https://www.androidauthority.com/samsung-exynos-modem-2700-3749078/",
+              "title": "Android 版 Gemini 或将支持聊天内搜索和折叠长回复",
+              "brief": "Android Authority 发现 Google 正在为 Android 版 Gemini 测试两项新功能。其一是聊天内搜索：选项出现在对话右上角的三点菜单中，选择后会弹出搜索栏，显示匹配数量并提供上下翻动箭头，匹配的词句以黄色高亮，当前选中结果带蓝色边框。值得注意的是，Gemini 网页版尚无对应的专属功能。其二是折叠长回复：在已启用的界面中，回复操作旁出现向上箭头，可折叠冗长回复，点击向下箭头可再次展开，较短回复则没有此控件。Google 此前曾为冗长用户提问开发过类似控件。随着 Gemini 推出主动式智能体并整合聊天与任务模式，这两项功能将有助于用户更方便地浏览长对话。两者均未正式上线。",
+              "source_url": "https://www.androidauthority.com/gemini-find-in-chat-collapse-responses-3749134/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-22T16:31:10+08:00"
+              "published_at": "2026-12-22T18:27:32+08:00"
             },
             {
-              "title": "Morphe 补丁让 Gemini 语音指令控制 Android Auto 上的 YouTube Music",
-              "brief": "开发者 Morphe 发布补丁，让用户在 Android Auto 上通过 Gemini 语音指令控制 YouTube Music。安装补丁后需在 Android Auto 开发者设置中启用未知来源，并向 Gemini 添加自定义指令。首次指令可能失败，之后的指令无需在末尾附加特定唤醒词即可生效。支持的指令包括播放指定歌曲、专辑、艺人、播放列表和播客，还可请求喜欢的歌曲、Supermix 或 Discover Mix，以及暂停、恢复、喜欢和不喜欢等操作。不过目前仍无法通过 Gemini 随机播放音乐或将歌曲添加到资料库和播放列表，艺人电台请求也不太稳定。补丁可从 Morphe Manager 的 GitHub 页面获取。",
-              "source_url": "https://www.androidauthority.com/morphe-patch-gemini-voice-commands-youtube-music-android-auto-3749067/",
+              "title": "调查：YouTube Music 主导手机端，Spotify 在车载场景更受欢迎",
+              "brief": "Android Authority 的读者调查显示，在车载音乐流媒体平台的选择上，Spotify 获胜，而 YouTube Music 紧随其后。这一结果与此前的多项调查形成鲜明对比，在2025年年中以来的三次关于常用或偏好平台的投票中，YouTube Music 均获得过半支持。车内场景可能需要不同的功能，Spotify 在这方面优势明显，例如 Spotify Jam 允许乘客用手机将歌曲加入车内共享队列，而 YouTube Music 只有协作播放列表。另一项2025年的调查显示，五分之二的受访者至少使用两个流媒体平台，因此不少家庭可能在车上用 Spotify、在家用 YouTube Music。此外，其他平台获得超过11%的选票，超过 Amazon Music 的8%、Apple Music 的6.3%和 Tidal 的4.6%。",
+              "source_url": "https://www.androidauthority.com/spotify-youtube-music-car-poll-results-3749034/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-22T16:25:58+08:00"
+              "published_at": "2026-12-22T18:00:32+08:00"
             },
             {
-              "title": "三星推送稳定版 One UI 9 Watch，为 Galaxy Watch 6 带来 Watch 9 功能",
-              "brief": "三星开始向 Galaxy Watch 6 系列推送稳定版 One UI 9 Watch（基于 Wear OS 7），带来多项 Galaxy Watch 9 的功能。更新包括重新设计的 Galaxy Wearable 应用、可将时钟围绕照片中人物排列的人像表盘、帮助用户寻找停车位置或营地的改进版指南针应用，以及根据睡眠习惯和目标提供个性化指导的健康追踪功能。不过并非所有 Watch 9 功能都会下放：每日心脏负荷和健身指数需要 Watch 7 或更新机型，改进版睡眠教练则支持到 Watch 4。此前 Watch 8 系列、Watch 7 和初代 Watch Ultra 已陆续收到更新，目前仅剩 Watch 5、Watch 5 Pro 和 Watch FE 待更新。美国地区的推送时间尚未确认，用户可通过 Galaxy Wearable 应用手动检查更新。",
-              "source_url": "https://www.androidauthority.com/galaxy-watch-6-one-ui-9-watch-wear-os-7-stable-update-3749028/",
+              "title": "Pixel Now Playing、Shazam 与 Circle to Search：Android 歌曲识别对比测试",
+              "brief": "Android Authority 对 Android 平台上三种歌曲识别方式进行了对比测试：Pixel 的 Now Playing、Shazam 以及 Circle to Search。为避免偏向某一服务商，测试者选取了50首跨越不同年代、流派和流行程度的歌曲，包括小众独立另类音乐和上世纪50年代以来的流行冠军单曲，还加入了翻唱、采样或与其他热门歌曲相似的作品，以及现场版和原声版，并包含南非语、祖鲁语等非英语本地歌曲及古典和纯音乐曲目。测试在四种场景下进行：理想环境、典型环境、嘈杂环境和车内环境。切换不同服务时，手机与音源保持相同距离。理想条件使用音量50%的 Spotify 播放，识别设备距离约15厘米；典型条件则从电脑扬声器播放，距离约一米。",
+              "source_url": "https://www.androidauthority.com/pixel-now-playing-vs-shazam-vs-circle-to-search-comparison-3748074/",
               "source_name": "Android Authority",
-              "published_at": "2026-12-22T15:33:33+08:00"
+              "published_at": "2026-12-22T18:00:09+08:00"
             }
           ]
         },
@@ -249,6 +249,13 @@
           "name": "The Verge",
           "articles": [
             {
+              "title": "Meta 推出 Muse Network，AI 智能体现在可以互相交流",
+              "brief": "Meta 宣布为其 Muse 智能体推出新功能，使它们能够相互沟通并围绕共同目标展开协作。新发布的 Muse Network 是一个社交系统，让用户的个人 Muse 能够与家人、朋友和同事拥有的 Muse 建立连接，各智能体可在后台进行协调并交换信息，使双方在规划活动或日常事务时保持同步。Meta 给出的应用示例包括：伴侣或父母协调接送孩子上学、根据航班时刻调整行程安排，或好友之间规划生日聚会和度假旅行并兼顾所有参与者的偏好。Meta 表示，每位用户仍独立管理自己的 Muse、偏好设置和上下文信息，各 Muse 智能体之间通过安全的方式进行通信。",
+              "source_url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+              "source_name": "The Verge",
+              "published_at": "2026-12-22T05:41:22-05:00"
+            },
+            {
               "title": "英伟达丑闻促使国会收紧芯片出口管制",
               "brief": "在英伟达爆发重大安全丑闻后，美国国会在年末最后几周迅速通过三项芯片出口管制法案。众议院周一以331票对0票通过包含《AI OVERWATCH法案》《MATCH法案》和《芯片安全法案》的一揽子法案，并送交总统特朗普签署。此前参议院已一致同意通过该立法，尽管这些法案最初附带的更广泛的年度国防开支 package 未能通过。这些法案合在一起将赋予国会对先进人工智能芯片国际销售更强的监督权，旨在加强对高端芯片出口的管控。",
               "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
@@ -275,13 +282,6 @@
               "source_url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
               "source_name": "The Verge",
               "published_at": "2026-12-21T15:50:41-05:00"
-            },
-            {
-              "title": "Anthropic发布新模型并对AI研究实施颇具争议的限制",
-              "brief": "Anthropic于周一发布两款新模型Claude Opus 5.6和Claude Sonnet 5.6，称其为适用于日常编程和专业工作的更智能模型。但更受关注的公告在几天前已提前公布：从下一代模型开始，Anthropic将比以往更广泛地阻止其模型协助各类AI研究。联合创始人Sam McCandlish在周五的博客文章中将这一决定描述为扩大Claude在AI研究使用上的安全限制，首先禁止的是预训练阶段的研究，即大语言模型开发的最早环节。他表示此举旨在放缓AI研发的某些方面，即AI自我提升的能力，并承认这一做法可能不受欢迎。",
-              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-              "source_name": "The Verge",
-              "published_at": "2026-12-21T14:00:00-05:00"
             }
           ]
         }
@@ -334,6 +334,20 @@
           "name": "Solidot",
           "articles": [
             {
+              "title": "ShinyHunters 成员被控雇凶杀人",
+              "brief": "数据盗窃和勒索组织 ShinyHunters 的一名成员在荷兰被控雇凶杀人。荷兰于2026年9月逮捕了24岁的 Pepijn van der Stap，他涉嫌策划该组织的勒索活动，并雇凶谋杀创始成员 El Mainy 和 Lenoir，两人均为法国公民，已于2025年6月被捕。Van der Stap 曾在2023年认罪，承认以 Umbreon 为名从事黑客活动，被判四年监禁一年缓刑。检方指控他在2025年3月至2026年9月间担任 ShinyHunters 头目，并于2026年9月试图雇凶谋杀 El Mainy 及前 Google 安全研究员 Larsen，向每个目标开价1比特币。他在法庭上否认指控，声称自己只是打零工维护服务器，但承认持有价值逾1500万欧元的数字货币。",
+              "source_url": "https://www.solidot.org/story?sid=86232",
+              "source_name": "Solidot",
+              "published_at": "2026-12-22T18:26:34+08:00"
+            },
+            {
+              "title": "EFF 发布浏览器扩展过滤搜索结果中的 AI 生成内容",
+              "brief": "EFF 发布了名为 Just the Links 的浏览器扩展，让搜索结果只展示网站链接，自动过滤 AI 摘要和回答等 AI 生成内容。它无法过滤网页中的 AI 生成内容，但确保用户直接获得网站链接，而非被动接受 AI 生成的信息。本月早些时候，Google 同意支付10亿美元和解 FTC 的指控，其被控欺骗性地向儿童推广 AI 服务 Gemini，和解的一部分是为学校提供退出 AI 功能的选项。EFF 表示该扩展已被部分学校和图书馆安装。扩展利用微软 Bing 官方提供的方案，在搜索网址后添加参数；Google 的方案则由用户发现。",
+              "source_url": "https://www.solidot.org/story?sid=86231",
+              "source_name": "Solidot",
+              "published_at": "2026-12-22T17:30:53+08:00"
+            },
+            {
               "title": "Meta 被控从安娜的档案下载并上传海量盗版电子书",
               "brief": "根据图书作者和出版商递交的最新法庭文件，Meta 通过 BitTorrent 协议从影子图书馆安娜的档案下载了 333 TiB 的盗版电子书，并通过做种上传了 82 TiB 的数据。原告称，这是美国历史上已知规模最大的未经授权的受版权保护作品文件共享行为，持续时间长达 21 个月，即 2022 年 10 月至 2024 年 6 月。原告在法庭动议中指出，Meta 一度动用逾 2000 台 AWS 服务器从事下载活动，除直接侵权外还通过做种协助侵权，理应承担法律责任。递交动议当天，安娜的档案因某种执法行动宣布关闭。Meta 需在 1 月 12 日前作出回应。",
               "source_url": "https://www.solidot.org/story?sid=86230",
@@ -353,26 +367,19 @@
               "source_url": "https://www.solidot.org/story?sid=86228",
               "source_name": "Solidot",
               "published_at": "2026-12-22T14:24:28+08:00"
-            },
-            {
-              "title": "2026 年度汉字揭晓：智",
-              "brief": "由中国国家语言资源监测与研究中心、商务印书馆联合主办的活动宣布了 2026 年的年度汉字为智。经过语料库大数据推荐、专家评议和网民投票等环节的层层筛选，智、词元（token）、人、人工智能治理分别当选中国 2026 年度国内字、国内词、国际字、国际词。此次评选结果反映出人工智能技术在语言生活中的显著影响力，年度字词的发布也成为观察社会关注热点和语言使用变化的一个重要窗口，引发媒体和公众的广泛讨论与关注。",
-              "source_url": "https://www.solidot.org/story?sid=86227",
-              "source_name": "Solidot",
-              "published_at": "2026-12-22T14:15:02+08:00"
-            },
-            {
-              "title": "darktable 5.8.0 释出",
-              "brief": "照片编辑软件 darktable 释出 5.8.0 版本。主要新变化包括：基于 spektrafilm 项目的新模拟胶片色调映射，可模拟胶片曝光、显影、光学放大和扫描过程；HDR 自动对齐不同曝光的照片；新增 Model Context Protocol（MCP）服务器，允许支持 MCP 的 AI 智能体操作 raw 管线；Windows 打印功能支持打印视图；Wayland 支持广色域和 HDR 显示；新增 saturation curve 模块调整饱和度和明亮度；新增 Contrast and Texture 模块控制局部和整体对比度；新增 Masks 面板统一绘制、参数、栅格和组合蒙版等。",
-              "source_url": "https://www.solidot.org/story?sid=86226",
-              "source_name": "Solidot",
-              "published_at": "2026-12-22T00:27:57+08:00"
             }
           ]
         },
         {
           "name": "小众软件",
           "articles": [
+            {
+              "title": "安娜的档案关闭 6 天后，都发生了什么？",
+              "brief": "全球知名影子图书馆安娜的档案于2026年12月16日宣布停止运营，团队失去服务器及数据访问权限，大部分捐款无法取出。此前他们已通过25386个BT种子向全球公开约1.67亿个文件。关闭6天后，多个社区项目迅速出现：开源项目ATor实时监测种子健康状况，最初统计显示6390个种子无人做种涉及321TB数据，7194个种子仅剩1至2人做种；它还能根据用户提供的闲置硬盘容量自动生成优先保存的种子清单，即使只有100GB空间也能参与保种。Swarmholler项目则可将安娜的档案图书和论文索引保存本地，包含1186万条记录的索引仅占1.71GiB，支持离线搜索及通过DOI查找开放获取论文。另有Elephant等项目让闲置硬盘参与分布式存储，社区也在讨论重建档案的可能，同时提醒警惕假冒网站。",
+              "source_url": "https://www.appinn.com/annas-archive-six-days-later/",
+              "source_name": "小众软件",
+              "published_at": "2026-12-22T17:13:05+08:00"
+            },
             {
               "title": "无中心服务器的开源组网工具 Rayfish，挑战 Tailscale、EasyTier",
               "brief": "Rayfish 是一款基于 Rust 开发的开源 P2P 组网工具，无需注册账号，也无需部署中心服务器，只需一个邀请码即可让不同地点的设备加入同一虚拟局域网，实现远程访问、内网穿透和文件传输。它基于 iroh 库并采用 QUIC 协议，通过分布式哈希表发现设备，并根据设备加密身份生成固定 IPv6 地址，省去中心协调服务器。设备间自动尝试 NAT 穿透直连，无法直连时通过可自建的 iroh 中继服务器传输加密数据。Rayfish 支持 Windows、macOS、Linux、Android 和 FreeBSD，提供 Magic DNS、文件传输、出口节点、Mesh SSH、多设备身份、本地防火墙及 Rootless 模式等功能。",
@@ -400,39 +407,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "《愤怒的小鸟3》烂番茄新鲜度31% MC综合评分43分",
-              "brief": "动画电影《愤怒的小鸟3》目前收录13篇影评，烂番茄好评率为31%；Metacritic收录9篇影评，得分为43分。丹尼·麦克布莱德等原配音演员回归，新加盟的还有莉莉·詹姆斯、MrBeast、琪琪·帕尔默等人。影评评价不一：The A.V. Club给出67分，称赞配音出色、节奏恰当；TheWrap给出60分，认为其表现符合预期但没有惊喜；The Hollywood Reporter和Variety各给50分，前者认为动画画面平淡但配音弥补了不足，后者认为情景喜剧式的家庭故事框架削弱了创意和活力；IGN指出笑料密集但片长拖沓；《卫报》给出40分，认为系列乐趣消失；Next Best Picture给30分，批评故事东拼西凑。",
-              "source_url": "https://www.cnbeta.com.tw/articles/movie/1592036.htm",
+              "title": "英伟达暂停供货 英特尔GPU有望拿下中国1340亿元大单",
+              "brief": "据报道，某中国客户承诺采购约合1340亿元的英特尔Crescent Island GPU，作为英伟达RTX PRO 5500的替代产品。此前英伟达该款GPU虽符合美国出口管制规定，但目前已暂停对华出货。Crescent Island隶属于英特尔D系列GPU，专为AI推理设计，采用Xe3P架构，最高配备480GB LPDDR5X显存，显存带宽达1.5TB/s，FP8算力达1.3 PFLOPS。英特尔向中国客户报价8000至11000美元，低于英伟达RTX PRO 5500此前约11400美元的报价。英特尔预计每年可供应超过50万颗，并计划将年产量提升至100万颗，预计2027年第二季度启动规模化量产。不过其售价与上市时间尚未正式公布，供应计划也可能受美国出口管制政策影响，采购承诺能否转化为实际订单仍存在不确定性。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592062.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T16:10:44+08:00"
+              "published_at": "2026-12-22T18:48:23+08:00"
             },
             {
-              "title": "网约车新规：既为市场秩序“较真”，也要为市民体验“兜底”",
-              "brief": "上海网约车新规清退不合规运力，旨在把被违规低价运力抢占的市场空间还给持证司机，推动全行业在同一规则下公平竞争，消除无证营运的安全隐患。官方数据显示，当地合规网约车十余万辆，搭配两万余辆巡游出租车，日均订单量稳定在两百万单以上，网传一夜清退八万车的说法并不属实。但新规落地后也带来波动：虹桥枢纽等客流集中区域高峰时段排队人数动辄两百人，叫车等待时间明显变长；部分合规司机接单选择增多，低价订单接单意愿下降，乘客出行成本上升。文章认为，治理不能只算安全账和管理账，还要算市民出行体验账，需通过动态调配运力、平台优化派单规则等方式，实现秩序与便利的平衡，避免合规化代价全部转嫁给乘客。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592034.htm",
+              "title": "EFF推出浏览器扩展\"Just the Links\" 屏蔽搜索AI摘要",
+              "brief": "电子前哨基金会（EFF）推出浏览器扩展\"Just the Links\"，可让Google和必应搜索结果回归纯链接，去掉AI摘要。该扩展通过修改搜索网址实现：必应附加\"&noAI=1\"参数，Google则附加\"&tbs=1\"。它支持桌面端Firefox、Chrome、Safari、Vivaldi、Brave和Edge，以及Android版Firefox和iOS版Safari。EFF表示该软件不收集或分享用户信息，屏蔽完全在设备本地完成。测试显示，启用扩展后Google与必应的AI概览消失，传统结果移到最前，且保留了产品面板等搜索功能，这是Google自带的\"网页\"筛选做不到的。但扩展无法过滤网页中的AI生成内容，且依赖变通手段，若搜索引擎改变机制可能失效。EFF称已有学校和图书馆安装该扩展，并表示希望搜索巨头提供原生AI退出选项，让扩展变得没有必要。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592060.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T16:10:01+08:00"
+              "published_at": "2026-12-22T18:42:29+08:00"
             },
             {
-              "title": "马斯克：2028年星舰一次发射可为星链新增约100Tb容量",
-              "brief": "马斯克表示星链卫星带宽将持续提高，到2028年，星舰单次飞行可新增约100Tb网络容量，该数字指一艘星舰部署的卫星合计新增容量，并非用户上网速率。现款V3卫星单星下行容量为1Tbps，上行容量160Gbps，约为V2卫星的10倍和22倍，每颗卫星配备6条400Gbps星间激光链路。SpaceX此前规划一艘星舰最多部署60颗V3卫星，单次发射增加约61Tbps下行容量，马斯克此次给出的100Tb目标较此前规划提高约64%。他表示提升将来自星舰携带更多载荷和卫星单星带宽提高两个方面，但尚未披露届时搭载卫星数量和单星带宽，该数字仍属目标预测。在12月21日的星舰第16次试飞中，SpaceX已完成全部24颗星链V3卫星的部署。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592032.htm",
+              "title": "三星发布2nm制程Exynos 2700 采用并排封装缓解发热",
+              "brief": "三星发布采用2nm制程的Exynos 2700芯片，CPU采用多核设计，包括超大核与大核等共十颗核心。与Exynos 2600相比，CPU性能最高提升19%，能效最高提升38%；自研Xclipse 970 GPU性能最高提升33%，能效提升40%，新增专用矩阵加速器使计算吞吐量最高提升至4倍。针对以往过热降频问题，新芯片引入并排（SbS）封装技术，将DRAM置于处理器芯片旁边而非堆叠其上方，热阻最高降低20%，使持续高负载下频率更稳定。NPU升级为40K MAC，面向智能体AI负载性能提升33%，能效提升50%。影像支持最高3.2亿像素传感器和8K视频编解码，存储支持UFS 4.1/5.0和LPDDR5X。配套基带Exynos Modem 2700采用4nm工艺，封装尺寸缩小最高16%，并大幅升级卫星通信支持。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592058.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T16:08:56+08:00"
+              "published_at": "2026-12-22T17:47:45+08:00"
             },
             {
-              "title": "星舰第16次试飞回收：一台发动机疑似失效 仍被“筷子”精准接住",
-              "brief": "航天摄影师约翰·克劳斯·麦卡锡发布的照片显示，星舰第16次试飞中超级重型助推器底部火焰分布不对称，疑似着陆燃烧期间一台中央“猛禽”发动机未正常点燃，飞控系统随即调整发动机点火组合，由其他发动机补偿推力和姿态控制。马斯克转发了相关照片，称发动机燃烧排列正在补偿一台失效的中央发动机，设计鲁棒性令人难以置信，但未说明异常具体原因。SpaceX截至发稿尚未发布发动机运行报告。官方数据显示，助推器在起飞后约6分04秒开始着陆燃烧，约6分29秒被发射塔机械臂接住。此次回收是SpaceX首次接住V3版本超级重型助推器，也是该型助推器第四次实现塔架回收。星舰上面级已进入约275公里高的轨道并部署24颗星链V3卫星。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592030.htm",
+              "title": "微软2027年将继续更新Xbox主机系统 重点改进个性化与社交",
+              "brief": "微软Xbox Experiences团队负责人表示，2027年将继续保持主机系统更新节奏，重点改进个性化与社交功能，让玩家更自由地定制主机界面，展现自己的身份和喜好。他表示团队经过2026年的实践，已更擅长快速回应用户反馈，将论坛建议转化为实用功能，明年还会加大力度，并称对2027年的计划更加兴奋。2026年，微软为Xbox主机增加了多项个性化功能，包括自定义开机动画、全屏动态背景、从最近运行列表移除应用、逐游戏关闭快速恢复、新增Mythic成就、远程游玩分辨率提升至1440p、云游戏时主机可继续下载游戏等。与此同时，微软正在开发代号Project Helix的下一代Xbox硬件，计划2027年起向开发者寄送早期样机，掌机与家用主机的上市时间则尚属传闻。",
+              "source_url": "https://www.cnbeta.com.tw/articles/game/1592056.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T16:08:40+08:00"
+              "published_at": "2026-12-22T17:42:54+08:00"
             },
             {
-              "title": "OpenAI展示GPT-Ada机器人：约20分钟学会弹钢琴片段 还能做家务",
-              "brief": "OpenAI展示其最强模型GPT-Ada的机器人能力：机器人约20分钟内学会弹奏一段59个音的钢琴片段，全部音弹对。研究员在对话框中像钢琴老师一样指出弹奏问题，GPT-Ada在两次试弹之间先在模拟器中尝试不同手部动作，再回到真机验证。OpenAI说明，该演示由四次操作、约73分钟素材压缩而成，不能理解为机器人20分钟学会了整首钢琴曲。在另一组测试中，真机和仿真机器人完成50项家庭与制造任务，包括用钥匙开挂锁、在传送带上分拣积木等；在从3D打印机取出花瓶的演示中，GPT-Ada发现花瓶倾斜后能用腕部摄像头观察并指挥机械臂摆正。OpenAI称其在真机和仿真环境中均优于此前模型，在BEHAVIOR-1K 2026基准100项任务中完成率为60.8%，高于对比模型的40.4%，但数据尚未经第三方验证。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592028.htm",
+              "title": "DeepSeek拟首次向普通用户收费 大模型定价模式引关注",
+              "brief": "DeepSeek拟首次向普通用户推出按量付费服务。网页端及App端将默认免费，用户用完免费额度后可自行开启付费功能，并可在免费和付费模式间切换。目前具体免费额度及上线时间尚未公布。此前DeepSeek已在消费者端上线价格展示功能，其API方面V4.1 Flash模型每百万Token输入、输出价格分别为2元和8元，V4 Pro模型为9元和27元，空闲时段价格减半。实测显示简单对话单次成本在0.05元以内。国内豆包、千问、Kimi等AI应用已推出不同档位订阅服务或加油包。同日，OpenAI通过Voyager计划向部分企业开放前沿模型GPT-Ada，Anthropic发布Claude Sonnet 5.6并向免费用户开放。业内分析认为，算力成本上升推动厂商探索付费模式，未来订阅制与按量计费将长期共存，订阅制或占优。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592054.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T16:08:23+08:00"
+              "published_at": "2026-12-22T17:37:14+08:00"
             }
           ]
         },
@@ -440,45 +447,52 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "全球首款 27 英寸喷墨打印 OLED 显示器微星 PRO MAX OLED 271UPJW12 开售，首发 4999 元",
-              "brief": "微星 PRO MAX OLED 271UPJW12 显示器正式开售，首发价 4999 元，是全球首款 27 英寸喷墨打印 OLED 显示器，面板由 TCL 华星供应。其采用 RGB 条纹子像素排列，分辨率 3840×2160，刷新率 120Hz，像素密度约 163 至 164 PPI，显示文字和桌面界面时边缘更干净，可减少彩边现象。色彩方面覆盖 99% DCI-P3 色域，色准 Delta E≤2，SDR 亮度 300 尼特，HDR 峰值亮度 1000 尼特，通过 VESA DisplayHDR True Black 500 认证。屏幕采用防眩光涂层，硬度提升至 3H，配备 OLED Auto Care 防护机制，通过 Eyesafe 3.0 认证，接口包括 2 个 HDMI 2.1、1 个 DisplayPort 1.4a 和支持 15W PD 供电的 USB-C 等。TCL 华星武汉印刷 OLED 产线产能已提升至每月 9K 大板，良率约 70%。",
-              "source_url": "https://www.ithome.com/1/045/814.htm",
+              "title": "攻击者一夜扫描 4400 万个地址，锁定 17775 台 Teltonika 工业路由器",
+              "brief": "据 Lupovis 报告，攻击者扫描了约 4400 万个网络地址，通过网页图标（favicon）指纹识别出 17775 台暴露在公网的 Teltonika RutOS 路由器。攻击者随后下载并拆解 7.06 至 7.27 等十余个版本的 RutOS 固件，用模拟器运行，对登录页面、Web API 及文件辅助程序开展模糊测试，尝试常见密码和出厂默认密码登录，并测试自行签名的管理员令牌能否绕过身份验证，还准备利用自定义启动脚本建立持久化访问。不过 Lupovis 强调，目前没有确认的成功入侵证据。Teltonika 设备广泛用于零售、车辆、能源及工业网络，一旦被控影响较大。建议用户及时更新固件，避免管理界面暴露公网，使用 RMS 或 VPN 远程管理，并修改默认密码、检查启动脚本。",
+              "source_url": "https://www.ithome.com/1/045/912.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-22T17:17:09+08:00"
+              "published_at": "2026-12-22T19:22:13+08:00"
             },
             {
-              "title": "谷歌改版 YouTube 界面引用户强烈不满：侧边栏无法折叠、常用功能难找",
-              "brief": "据原报道，谷歌对 YouTube 界面进行改版，侧边栏无法再折叠隐藏，部分用户还发现侧边栏按钮新增了鼠标悬停动画。许多用户对此表达强烈不满，质疑谷歌为何取消隐藏侧边栏选项。新版布局造成的屏幕空间浪费也引发担忧，部分用户指出，加宽后的侧边栏可能影响视频缩略图的正常显示和浏览体验。还有用户认为，YouTube 频繁改动界面打乱了肌肉记忆，导致他们更难进入熟悉的功能页面。截至目前，谷歌尚未回应这些批评。此前 YouTube 曾因“半浅半深”界面测试引发关注，谷歌回应称这不是 Bug，而是在测试“拼接”功能以增强沉浸感。",
-              "source_url": "https://www.ithome.com/1/045/813.htm",
+              "title": "豆包工作接入 Kimi K3.2 Flash 模型，面向高频任务场景",
+              "brief": "豆包工作现已接入月之暗面最新发布的 Kimi K3.2 Flash 模型。该模型是月之暗面的首个 Flash 模型，拥有 100 万 tokens 上下文，原生支持图片和视频输入。基准测试显示，K3.2 Flash 在代码、推理和 Agent 任务上均有不错的表现，但在月之暗面模型家族中，K3.1 Pro 在更难的任务上仍然更强，与其他前沿模型相比 K3.2 Flash 能力也有明显差距。此外，Kimi K3.2 Flash 在华为昇腾 950DT、平头哥真武 890 等国产芯片上进行了优化适配，可充分发挥国产芯片算力进行无损的高效推理工作。",
+              "source_url": "https://www.ithome.com/1/045/910.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-22T17:16:06+08:00"
+              "published_at": "2026-12-22T19:15:20+08:00"
             },
             {
-              "title": "手游《三国志：王道天下》开启预下载：四端同步互通、12 月 24 日公测",
-              "brief": "手游《三国志：王道天下》已开启预下载，将于 12 月 24 日公测。游戏支持四端同步互通，PC、安卓官服、iOS 官服、鸿蒙官服使用官服账号（即哔哩哔哩游戏账号或手机号）即可实现互通畅玩。公开信息显示，该游戏采用 3D 建模重塑经典角色与九州大地图，并加入了可参与养成与跨赛季保留的主公系统。玩法在传统同盟攻城与赛季博弈之外，引入战前布阵、兵种克制、移速射程与地形站位等维度。大地图还设有寻访名士与收集奇闻的“风物志”探索内容。该游戏与光荣特库摩相关IP合作，由B站发行。",
-              "source_url": "https://www.ithome.com/1/045/812.htm",
+              "title": "奥迪回应 A6L 终端价低至 26 万元：官方建议零售价未调整",
+              "brief": "针对奥迪 A6L 终端价低至 26 万元的报道，奥迪回应称官方建议零售价未调整，以经销商实际说明为准。据报道，26 万元级报价对应第八代（C8）A6L 40 TFSI 豪华动感型，指导价 42.79 万元。懂车帝显示该车型补贴后 26.71 万元起，汽车之家报价 26.96 万元起，置换价格可低至 25.66 万元，较指导价优惠约 16 万元。多家奥迪经销商确认该低价车型已售罄停产，处于清库收尾阶段。仍在售的第八代 45 TFSI 臻选动感型裸车价约 27 万元。全新一代 A6L 于 2026 年 3 月 25 日上市，起售价 32.29 万元，与第八代同堂销售，新一代车型部分经销商报价也已降至 29 万元左右。",
+              "source_url": "https://www.ithome.com/1/045/903.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-22T17:14:50+08:00"
+              "published_at": "2026-12-22T19:03:02+08:00"
             },
             {
-              "title": "苹果 iPhone 斜挎挂绳京东自营降至 188 元新低",
-              "brief": "苹果 iPhone 斜挎挂绳在京东自营平台降价，原价 449 元，现降至 188 元，创下新低，适合出游旅拍使用。这款斜挎挂绳可安装在特定的 Apple 手机壳上，方便用户解放双手，轻松携带 iPhone。挂绳由 100% 再生 PET 纱线窄幅机织而成，工艺精美，触感顺滑，上身垂坠且舒适。挂绳上的不锈钢滑扣可轻松调节长度，内嵌的柔性磁体可将交叠的两层挂绳整齐固定。产品兼容 iPhone 18 Pro、iPhone 17 系列等多款机型的 MagSafe 保护壳，挂绳最大长度 2080 毫米，最小长度 1080 毫米。",
-              "source_url": "https://www.ithome.com/1/045/810.htm",
+              "title": "《白色相簿 2 视觉增强版》2027 年 3 月 25 日发售，支持中文",
+              "brief": "经典 Galgame《白色相簿 2 视觉增强版》宣布将于 2027 年 3 月 25 日发售，登陆 PC（Windows/Steam）和 Switch 平台。本作除新增剧情 CG 外，还将收录此前通过广播剧 CD、小说等媒介推出的内容。Steam 版将首次实现多语言支持，除日语外还支持英语、简体中文和繁体中文。《白色相簿 2 序章》最初发售于 2010 年 3 月 26 日；《白色相簿 2 终章》延期至 2011 年 12 月 22 日发售，含终章和最终章两个章节。本作还发行过 PS3、PS Vita 版，PC 扩展版发售于 2018 年 2 月 14 日。作品于 2013 年 4 月宣布动画化，同年秋季播出，声优维持原班人马。",
+              "source_url": "https://www.ithome.com/1/045/902.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-22T17:13:46+08:00"
+              "published_at": "2026-12-22T18:59:40+08:00"
             },
             {
-              "title": "远航汽车被曝方向盘加热需付费试用，回应称购车时已明确告知",
-              "brief": "据经视《经视直播》报道，大运集团一名负责新能源汽车业务的工作人员表示，在车主购车过程中，车企已将选购车型的功能配置向车主明确告知，车主也应当完全知晓。该工作人员还表示，目前该款车辆确实已停止销售，但已售出车辆的售后服务仍在正常运行。此前有车主反映远航汽车方向盘加热功能需付费试用，每次 30 分钟共 2 次。另据新黄河报道，一名远航汽车销售人员表示，若所购车辆包含这一配置，首任车主可终身免费使用，相关承诺可写进购车协议。远航 Y6 厂商指导价为 26.98 万元起，两个低配版本的方向盘加热为选装功能，其余版本为标配。",
-              "source_url": "https://www.ithome.com/1/045/809.htm",
+              "title": "长城汽车：轻量化决不能以牺牲安全性为代价",
+              "brief": "长城汽车就汽车轻量化话题发声，强调轻量化是用科学的方式降低汽车自重，不是把车做薄，而是在材料和工艺上做文章。长城汽车指出，镁合金材料比钢轻得多，用在汽车零件上能实现大幅降低自重，搭配半固态注射工艺，可进一步提升零件的刚度与韧性。长城汽车还直言，汽车轻量化决不能以牺牲安全性为代价。",
+              "source_url": "https://www.ithome.com/1/045/900.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-22T17:12:53+08:00"
+              "published_at": "2026-12-22T18:52:15+08:00"
             }
           ]
         },
         {
           "name": "蓝点网",
           "articles": [
+            {
+              "title": "微软重绘Windows XP经典壁纸 蓝天绿丘融合Windows 11风格并有星空夜景",
+              "brief": "微软设计团队基于Windows XP经典壁纸重绘出新版本，保留了蓝天、白云和绿色山丘的标志性构图，并将山丘处理成柔和曲线与褶皱造型，整体风格与Windows 11默认壁纸相融合。新壁纸提供浅色版和深色版，浅色版以明亮天空和绿丘为主，深色版天空色调较深，左上角可见星空。壁纸提供5K尺寸，分辨率为5000x2813，适合高清及4K显示器使用，用户在其他设备上使用时可自行裁剪。此次发布旨在庆祝Windows Insider 2026结束，微软感谢预览成员全年的反馈。",
+              "source_url": "https://www.landian.news/download/156513.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-22T17:30:00+08:00"
+            },
             {
               "title": "Meta Muse新增网络功能 支持不同AI智能体互相沟通协作",
               "brief": "Meta日前推出Muse Network，让用户的个人AI智能体Muse可以与家人、朋友或同事的Muse智能体直接沟通。用户授权后，智能体可协调日程、交换信息和跟进共同任务。Meta同时开放Muse的共享空间功能，用户可邀请他人共同整理购物清单、旅行计划或项目素材。不同智能体之间通过加密通道通信，每个会话使用独立环境和会话智能体，生成的回复经单独审核机制过滤，系统会决定是否发送或请求用户确认。用户还可针对不同联系人设置分享规则，随时调整可分享的内容。这两项功能将在Muse已提供服务的地区推出，Muse Network后续还将接入WhatsApp。",
@@ -506,13 +520,6 @@
               "source_url": "https://www.landian.news/archives/156454.html",
               "source_name": "蓝点网",
               "published_at": "2026-12-22T15:30:00+08:00"
-            },
-            {
-              "title": "OpenWrt修复存在13年的高危漏洞：无需密码即可在路由器上执行root命令",
-              "brief": "开源路由系统OpenWrt在25.12.7稳定版更新中修复影响网页管理服务uhttpd的严重安全漏洞。该漏洞位于LuCI网页管理界面使用的ubus接口中，由uhttpd-mod-ubus组件提供，部分无需登录处理的请求存在堆内存破坏问题，攻击者可未经身份验证即以root权限执行任意命令，研究人员已在ARM64设备上演示利用。OpenWrt默认防火墙会阻止WAN侧访问，仅局域网可访问时风险较低，但若设备暴露公网应立即升级。无法升级的用户可检查公网配置或停用uhttpd，改用SSH管理路由器。",
-              "source_url": "https://www.landian.news/archives/156453.html",
-              "source_name": "蓝点网",
-              "published_at": "2026-12-22T15:00:00+08:00"
             }
           ]
         }
