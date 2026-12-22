@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T03:24:13.232921+08:00",
+  "generated_at": "2026-12-23T05:24:04.525650+08:00",
   "sections": [
     {
       "category": "主要",
@@ -35,39 +35,39 @@
           "name": "9to5Mac",
           "articles": [
             {
-              "title": "iOS 27.3 提升苹果照片 AI 编辑透明度",
-              "brief": "iOS 27 此前为苹果照片推出了 Extend、Reframe 等新 AI 编辑工具，以及升级的清理功能。iOS 27.2 已为 AI 编辑过的照片添加隐形水印，用户可查询 SynthID 水印确认照片是否为原图。上周发布的 iOS 27.3 则进一步引入数字签名元数据，记录内容的创建或更新时间，并标明内容是否使用 AI 创建或编辑，适用于 iPhone、iPad、Mac 及 visionOS 设备。用户可在苹果官网页面本地检测 JPEG 或 HEIF 图像的 Apple Intelligence 元数据，图像不会被上传。该机制同样适用于 Image Playground 等 AI 生成内容。",
-              "source_url": "https://9to5mac.com/2026/12/22/ios-27-3-makes-apple-photos-more-transparent-about-ai-heres-whats-new/",
+              "title": "HomePod 上的 Siri AI 对部分智能家居配件存在兼容问题",
+              "brief": "苹果为 HomePod mini 2 带来 Siri AI，但部分第三方智能家居配件可能因此无法正常工作。苹果在新支持文档中解释称，一些第三方配件是针对经典版 Siri 开发的，但未具体说明受影响的配件有哪些。受影响的用户可以在任意 HomePod 音箱上切换回经典版 Siri 来恢复使用：在 iPhone、iPad 或 Mac 上打开家庭 App，依次进入更多（…）→ 家庭设置 → Siri，选择相应的 HomePod 设备后从 Siri AI 切换为经典版 Siri 即可。苹果建议遇到问题的用户通过此方法尝试解决。",
+              "source_url": "https://9to5mac.com/2026/12/22/siri-ai-homepod-smart-home-accessories/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T03:15:11+08:00"
+              "published_at": "2026-12-23T05:21:35+08:00"
             },
             {
-              "title": "苹果推送修订版 macOS 27.4 beta 1 及旧版系统新测试版",
-              "brief": "苹果上周发布 macOS 27.4 首个开发者测试版和公开测试版，两者构建号均为 26D5036g。今日苹果没有推出 beta 2，而是推送了两个修订版测试版，构建号变为 26D5036l。目前来看，macOS 27.4 的更新幅度远小于引入 Safari 垂直标签页、快速查看原生 Markdown 支持和 Siri AI 语言扩展的 macOS 27.3，自首个测试版发布以来尚未发现明显的用户可见变化。苹果唯一记录的改动涉及证书信任评估方式。此次修订版紧随 macOS 27.3.1 等安全更新发布，两者是否有关尚不清楚。苹果还推出了 macOS Tahoe 26.7.6 和 Sequoia 15.8.6 的首个测试版。",
-              "source_url": "https://9to5mac.com/2026/12/22/apple-rolls-out-updated-macos-27-4-beta-1-plus-new-betas-for-older-macos-versions/",
+              "title": "OpenAI 为 Microsoft Office 带来共享 ChatGPT 历史记录功能",
+              "brief": "OpenAI 更新了 Excel、Word 和 PowerPoint 插件，新增共享 ChatGPT 历史记录、技能、插件、账户记忆和智能建议提示词等功能。该插件面向所有 ChatGPT 计划开放，包括免费版。此前在 Mac 上 Excel 中开始的对话只能保留在该应用内，更新后三个应用中的新对话会同步显示在跨设备的 ChatGPT 历史中。记忆功能方面，Word 和 PowerPoint 已支持，但 Excel 文档仍显示表格对话无法访问记忆。该更新面向 Google Sheets 插件暂不可用，目前正在逐步推出，用户可从 Microsoft Marketplace 安装插件。",
+              "source_url": "https://9to5mac.com/2026/12/22/chatgpt-microsoft-office-shared-history/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T02:57:02+08:00"
+              "published_at": "2026-12-23T04:27:02+08:00"
             },
             {
-              "title": "苹果发布修订版 iOS 27.4 beta 1 等多款测试版",
-              "brief": "圣诞节前夕，苹果面向开发者和公开测试用户推送新一轮测试版，以修订版 iOS 27.4 beta 1 为首，还包括 watchOS 27.4、tvOS 27.4、iPadOS 27.4 等新版本。苹果未说明推送修订版的原因，推测可能是纳入了昨日 iOS 27.3.1 引入的安全修复，避免测试用户等到新年后才能获得补丁。预计此次修订不含新功能。原版 iOS 27.4 beta 1 已带来多项变化：Safari 新增图片搜索功能，Siri AI 在另外三种本地化语言中支持富有表现力的语音，iPhone Duo 默认壁纸新增 Dynamic 选项，部分用户在 Apple Music 和 App Store 中获得了新的 AI 搜索体验。",
-              "source_url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
+              "title": "iOS 27 支持两台 iPhone 使用同一电话号码",
+              "brief": "iOS 27 新增的 iPhone 接力功能让拥有多台 iPhone 的用户可以在两台设备上保留同一电话号码。设置后，一台 iPhone 成为主 iPhone，另一台成为共享号码的次 iPhone。呼叫转移、来电显示等运营商服务只能在主 iPhone 上管理。切换设备时，只需解锁想要使用的手机，号码便会自动在该设备上激活，屏幕顶部会显示“已切换至此 iPhone”的提示。同一号码同一时间只能在一台 iPhone 上使用。目前运营商支持有限，苹果计划尽快扩展到更多运营商。",
+              "source_url": "https://9to5mac.com/2026/12/22/ios-27-lets-you-use-two-iphones-with-the-same-phone-number/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T02:44:17+08:00"
+              "published_at": "2026-12-23T04:21:24+08:00"
             },
             {
-              "title": "iPhone Air 2 曝光：双摄像头与 A20 Pro 芯片",
-              "brief": "据 The Information 报道，iPhone Air 销量低于苹果预期，苹果曾于去年 11 月无限期推迟第二代机型的发布，但随后更新报道称 iPhone Air 2 并未取消，仍在开发中。新机预计搭载后置双摄像头，Bloomberg 消息称第二颗为超广角而非长焦，与基础款 iPhone 的配置一致，弥补初代仅单摄像头的短板。芯片方面将升级为 A20 Pro，这是苹果首款 2 纳米 iPhone 处理器，性能更强且更省电，并采用晶圆级多芯片模块技术，将 SoC 与 DRAM 在晶圆层面集成。此外，供应链消息称 iPhone Air 2 电池容量将提升至 3500mAh，续航有望明显改善。",
-              "source_url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
+              "title": "苹果被要求在韩国公开承认 App Store 违规行为",
+              "brief": "韩国媒体通信委员会此前以违反电信商业法为由，对苹果和谷歌处以罚款并下达纠正命令。委员会认定两家公司通过收取 26% 佣金及附加限制，实质上强制开发者使用自家应用内购买系统，并无理拖延应用审核。此外，苹果在 2015 年 7 月至 2023 年 1 月间对韩国开发者存在歧视，按含增值税的价格计算 30% 佣金，而对海外开发者则剔除增值税。苹果被处以约 208.1 亿韩元（约 1550 万美元）罚款，并被要求公开披露违规行为。目前苹果已在韩国官网 App Store 页面顶部及专门页面发布相关声明。",
+              "source_url": "https://9to5mac.com/2026/12/22/apple-ordered-to-publicly-acknowledge-app-store-violations-in-south-korea/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T02:29:00+08:00"
+              "published_at": "2026-12-23T04:20:17+08:00"
             },
             {
-              "title": "Grok Bot 登陆 iMessage，支持群聊",
-              "brief": "Grok Bot 现已登陆 iMessage，用户可直接向其发消息，或让它加入群聊。在演示视频中，一群朋友商量生日聚会地点，需要能容纳八人的场所，有人把 Grok Bot 拉进对话并发消息求助，Grok Bot 通过 iMessage 投票返回三个选项，胜出地点由机器人向所有人发送周六晚计划链接。单独私信时，它能为用户规划行程、预订木屋并设置提醒。要体验该功能，需更新最新版 Grok Bot for iPhone，它是独立于常规 Grok 应用的下载。此前 Grok Bot 已加入 Apple Health 集成、CarPlay 支持和 Apple Watch 版本，OpenAI 的 ChatGPT dot 和 Instinct 也早已支持 iMessage。",
-              "source_url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
+              "title": "Claude 现可在 iPhone 和 Mac 上代用户登录网站",
+              "brief": "Anthropic 为 Claude 推出保存的登录信息功能，用户可以保存与 Claude 配合使用的网站登录凭据。当任务需要登录时，Claude 可以自行登录并继续完成任务。默认情况下，每次登录都需要用户通过 passkey 进行批准，Anthropic 建议仅使用苹果设备的用户将 passkey 存储在苹果的密码 App 中。用户也可以为个别网站选择“始终允许”，让 Claude 无需事先询问即可登录。该功能目前在 Claude Pro、Max 和 Ultra 订阅用户中进行 Beta 测试，覆盖美国地区，支持 Mac 和 iOS 设备。",
+              "source_url": "https://9to5mac.com/2026/12/22/claude-saved-logins-iphone-mac/",
               "source_name": "9to5Mac",
-              "published_at": "2026-12-23T02:19:54+08:00"
+              "published_at": "2026-12-23T04:07:05+08:00"
             }
           ]
         },
@@ -115,18 +115,39 @@
           "name": "Ars Technica",
           "articles": [
             {
+              "title": "unusual helpers：直升机伐树与铁路链锯机器人",
+              "brief": "纽约大都会运输署（MTA）正在试用挂载圆形锯片的直升机修剪铁路沿线的树枝，而日本铁路公司则部署了最新版本的遥控链锯机器人。直升机航空伐树已商业化运营四十多年，公用事业和铁路公司常用于电力线和铁轨附近；日本铁路维护机器人则于2024年才开始修剪悬垂树枝。直升机方式已被证明是商业上可行的选择，但两种方法各有优势，未来可能互为补充，而非在所有场景中都由一种取代另一种。两者仍依赖人工操作，并需要地面人员清理落下的树枝。",
+              "source_url": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-23T04:54:28+08:00"
+            },
+            {
+              "title": "八年之久的 Linux 内核漏洞可让攻击者获得 root 权限",
+              "brief": "安全研究人员发现 Linux 内核中一个长期存在的漏洞\"Dirty Wrap\"（编号 CVE-2026-145930），CVSS 严重性评分为 7.8（高危）。该漏洞可让无特权的本地用户在几秒内获得系统 root 权限，其根源可追溯到 2018 年 12 月。漏洞于 12 月 16 日公开披露。攻击者需要已在系统中取得立足点并具备本地代码执行能力才能利用，并非独立的远程漏洞。测试显示该漏洞影响 Debian、Fedora、RHEL、SUSE、Amazon Linux 等发行版，许多 Ubuntu 安装仍易受攻击。漏洞涉及 kTLS 与页面缓存之间的交互，此前类似漏洞的缓解措施对它无效，威胁覆盖桌面、云和企业环境。",
+              "source_url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-23T04:30:45+08:00"
+            },
+            {
+              "title": "美国公布起诉书，揭露两名 ShinyHunters 核心黑客",
+              "brief": "美国司法部周一公开一份大陪审团起诉书，揭露黑客组织 ShinyHunters 的两名核心成员：23 岁的 Adel Zohair El Mainy 和 27 岁的 Rafael Lenoir，均为法国人，美方与法国当局合作于去年将二人逮捕，目前他们在法国受审。起诉书指控两人于 2020 至 2021 年间参与入侵并窃取 60 多家公司数据的计划，其中许多是美国公司；2023 至 2025 年间，他们还被指创建和运营犯罪市场 BreachForums，该平台拥有 29.2 万名成员，可买卖窃取的信息。二人面临共谋和电信诈骗共谋等指控，最高刑期可达数十年。此前该组织成员 Sebastien Raoult 已被引渡并于 2024 年被判三年监禁。",
+              "source_url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-23T03:55:05+08:00"
+            },
+            {
+              "title": "真人版《塞尔达传说》电影发布首支预告片",
+              "brief": "任天堂热门游戏《塞尔达传说：时之笛》重制版今年发售，真人电影版《塞尔达传说》将于明年上映，官方预告片已于近日发布。改编塞尔达的尝试至少已持续十年，2007 年曾有电脑动画电影提案，但任天堂因 1993 年真人版《超级马里奥兄弟》电影票房惨败而否决。2023 年《超级马里奥兄弟大电影》的商业成功重新点燃兴趣，年底任天堂与索尼影业开始开发该项目，由韦斯·波尔执导、T.S. Nowlin 编剧，两人曾合作《移动迷宫》三部曲。影片主角是海拉鲁大陆的精灵少年林克与海利亚公主塞尔达，他们联手对抗魔王加农多夫，后者企图夺取由勇气、智慧和力量组成的三角神力。制作人宫本茂介绍了这支预告片。",
+              "source_url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-23T03:30:18+08:00"
+            },
+            {
               "title": "美国国会通过AI芯片出口管制新规，特朗普对华贸易休战面临冲击",
               "brief": "美国国会本周一致通过了一套全面的AI芯片出口管制方案，可能打乱特朗普与中国的贸易休战。过去一年，特朗普与中国领导人已会晤四次，以维持休战协议，该协议内容为华盛顿不再对中国施加新的技术限制，以换取北京持续向美国供应关键矿产。本周一，众议院以331票对0票通过三项合并的法案，参议员班克斯称其为“史上最强出口管制一揽子方案”。其中关键的《AI OVERWATCH法案》要求向中国及其他受关注国家出口先进AI芯片必须获得许可；《芯片安全法案》则要求英伟达等领先AI企业在先进芯片中安装位置追踪技术，以防止芯片走私。中国方面指责该方案是“胁迫”。",
               "source_url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
               "source_name": "Ars Technica",
               "published_at": "2026-12-23T01:20:26+08:00"
-            },
-            {
-              "title": "美国国会不再坚定支持其心爱的SLS火箭",
-              "brief": "过去十几年来，美国国会对NASA太空发射系统（SLS）火箭的支持一直是美国航天政策的基石。SLS于2010年航天飞机退役前夕由国会授权设立，其背后的强力游说力量来自波音和诺斯罗普·格鲁曼等航空航天巨头，该计划还为各州创造了大量高薪就业岗位。国会通常通过几年一次的NASA授权法案表达对该火箭的支持。然而如今，国会已不再在立法中重申对SLS的支持。该火箭首飞多次推迟，成本超支累计达数十亿美元，其前景正面临越来越多的质疑。",
-              "source_url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-              "source_name": "Ars Technica",
-              "published_at": "2026-12-22T23:22:25+08:00"
             }
           ]
         },
@@ -134,45 +155,52 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "佳明 Instinct 3 Solar 降价 200 美元创历史新低",
+              "brief": "佳明 Instinct 3 Solar 太阳能版智能手表目前在亚马逊迎来大幅折扣，价格直降 200 美元，创下历史新低。这款手表以出色的续航和坚固的三防设计著称，太阳能充电功能可进一步延长使用时间，适合户外运动爱好者。此外，谷歌近期推出 Wear OS 7.1 更新，Pixel Watch 4 和 5 在解锁配对的 Pixel 10 或 11 手机时可自动解锁。有购表计划的用户可抓住这次难得的降价机会。",
+              "source_url": "https://www.androidauthority.com/garmin-instinct-3-solar-amazon-deal-3749468/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-23T05:15:30+08:00"
+            },
+            {
+              "title": "谷歌与通用汽车推出支持离线使用的 Gemini 车载助手",
+              "brief": "谷歌与通用汽车合作推出由 Gemini 驱动的 OnStar AI 助手。该助手经过通用汽车车辆信息训练，用户可询问远光灯是否为自动模式、了解单踏板驾驶的工作原理，或让它打开充电口，还能转接 OnStar 人工顾问。离线方面，座舱命令在本地处理，较开放的请求交由云端 Gemini，即使无信号也能继续对话。该助手正通过 OTA 分阶段推送至 2027 款凯迪拉克 LYRIQ，包含在 OnStar Basics 中不额外收费，用户可随时切回原助手。2027 款雪佛兰 Silverado 和 GMC Sierra 明年也将配备。",
+              "source_url": "https://www.androidauthority.com/gm-onstar-ai-assistant-google-gemini-3749444/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-23T05:06:16+08:00"
+            },
+            {
+              "title": "Chromecast with Google TV 用户反映设备频繁忘记音量控制设置",
+              "brief": "多名 Chromecast with Google TV 用户反映，设备频繁忘记遥控器的音量控制偏好设置。有用户表示每次打开电视都需重新切换到 Chromecast 内置扬声器才能调节音量，关机后又会自动切回电视音频。多位用户证实该问题在近期更新后才出现，有人称在三台不同品牌的电视上都遇到此问题，还有人表示两三周前首次发现。依赖 HDMI-CEC 控制的用户也报告类似问题，可通过 CEC 开关电视但无法调节音量，而 Google TV Streamer 则正常。目前尚不清楚是哪次更新引入了该问题，相关报告最早可追溯至 11 月底。",
+              "source_url": "https://www.androidauthority.com/chromecast-volume-control-bug-update-3749429/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-23T05:03:15+08:00"
+            },
+            {
+              "title": "X 平台出现媒体播放故障，现已恢复正常",
+              "brief": "2026 年 12 月 22 日下午 1 点左右，社交平台 X（前身为 Twitter）出现大规模故障，Downdetector 上报告数量超过 9000 条。用户仍可访问网站并查看帖子，但主要是媒体播放功能受到影响，视频和 GIF 无法加载，页面显示“媒体无法播放”的提示，刷新页面或点击播放器重载按钮均无效。随后故障报告数量大幅下降，仅剩几百条，表明问题已得到解决，平台恢复正常运行。",
+              "source_url": "https://www.androidauthority.com/x-media-playback-issues-3749430/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-23T03:36:16+08:00"
+            },
+            {
               "title": "独家优惠码：倍思 BC2s 夹持式耳机降至 28.99 美元",
               "brief": "Android Authority 推出独家优惠码，可将倍思 BC2s 夹持式无线耳机的价格降至 28.99 美元。这款耳机采用夹持式佩戴设计，方便用户在日常使用中快速佩戴和取下。此次折扣为近期较低价位，对想要入门级开放式或夹持式耳机的用户来说是一个不错的入手时机。购买时在结算页面输入指定优惠码即可享受该价格。优惠可能存在时限，有需要的用户建议尽快下单。",
               "source_url": "https://www.androidauthority.com/baseus-bc2s-promo-code-deal-3749435/",
               "source_name": "Android Authority",
               "published_at": "2026-12-23T03:20:43+08:00"
-            },
-            {
-              "title": "三星 Galaxy S27 水下拍摄或将从静态照片扩展到 4K 视频",
-              "brief": "根据对三星相关软件版本的拆解，Galaxy S27 系列的水下模式（Ocean Mode）可能不再局限于水下拍照，还将支持视频录制。代码显示，用户可用主摄在水下拍摄最高 4K 60fps 的视频，支持 16:9 和 21:9 画幅，超广角镜头则最高仅支持 30fps。拆解还印证了此前的爆料：S27 Pro 和 S27 Ultra 将配备 2 亿像素主摄和 1600 万像素前置镜头，Ultra 支持 5 倍光学变焦，其余机型为 3 倍。S27 Ultra 搭载骁龙 8 至尊版Extreme Gen 6，标准版和 Plus 或用 Exynos 2700。该功能可能后续下放到旧款旗舰。",
-              "source_url": "https://www.androidauthority.com/galaxy-s27-expert-raw-underwater-video-recording-3749364/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-23T02:58:45+08:00"
-            },
-            {
-              "title": "Retroid 展示 Pocket Flip 3 实拍图， Revealing 四种配色",
-              "brief": "Retroid 公布了掌机 Pocket Flip 3 的实拍照片，展示了这款翻盖式复古掌机的真实外观。从照片来看，Pocket Flip 3 将提供四种配色方案供玩家选择，延续了翻盖设计带来的便携性和保护性。实拍图让玩家得以更直观地了解设备的做工、按键布局和整体质感，而非仅停留在渲染图阶段。此次亮相进一步确认了这款掌机正在推进中，具体发售时间和配置信息仍有待官方后续公布，感兴趣的用户可持续关注官方动态。",
-              "source_url": "https://www.androidauthority.com/retroid-pocket-flip-3-real-world-pics-3749407/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-23T02:44:44+08:00"
-            },
-            {
-              "title": "摩托罗拉 Moto AI Pin 曝光：两种配色，配备自动镜头隐私盖",
-              "brief": "摩托罗拉的 Moto AI Pin 智能穿戴设备曝光，将推出两种配色，并配备可自动闭合的镜头盖以保护隐私。该设备与联想联合打造，内置跨设备 AI 助手 Qira。用户可将 Pin 的摄像头对准电脑屏幕，直接向 Qira Live 询问错误信息的含义，也可用它翻译标识和菜单，或查看错过的通知。这款产品可能源自摩托罗拉在 CES 2026 上展示的 Project Maxwell 概念，但两者关系尚不明确。联想 CES 2027 材料将其列为即将推出，暂无价格和发布日期。用户无需解锁手机即可与 Qira 对话。",
-              "source_url": "https://www.androidauthority.com/moto-ai-pin-leak-3749394/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-23T01:56:25+08:00"
-            },
-            {
-              "title": "三星钱包数字车钥匙或将显示车辆电量、续航等信息",
-              "brief": "根据 APK 拆解，三星钱包中的数字车钥匙功能可能很快显示车辆的电池电量、续航里程等更多信息。用户在添加钥匙后，可通过新增的“关联 SmartThings 汽车”选项，将数字钥匙与 SmartThings 中的车辆绑定，该选项位于添加钥匙流程末尾，也可在钥匙菜单中找到，同一菜单还支持解除绑定。绑定前应用会通过车辆 ID、品牌和车型名称验证钥匙与车辆是否匹配，随后发送相关数据，钥匙再从三星钱包内的数据源读取车辆信息。该功能目前仍在开发中，何时正式推出尚无保证。",
-              "source_url": "https://www.androidauthority.com/samsung-wallet-car-key-vehicle-status-3749320/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-23T01:22:42+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "数学家要求OpenAI拿出证据",
+              "brief": "OpenAI和Anthropic宣称解决了世界上一些最重大的数学难题，却不愿遵守该领域的基本规则——展示解题过程，甚至没有正式公布这些发现，最新一次震动数学界的公告只是周六晚间通过一个平淡的网站更新发布。两家公司不断向数学家批量抛出所谓成果，既不关心成果如何被接受，也不解释其含义，令研究人员不得不自行梳理。如今，感到失望的数学家们要求这些AI实验室拿出证据，公开证明其成果。",
+              "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+              "source_name": "The Verge",
+              "published_at": "2026-12-22T14:43:10-05:00"
+            },
             {
               "title": "Steam冬季促销来袭，2026年多款佳作迎来折扣好时机",
               "brief": "Steam一年一度的冬季促销如期而至，本次活动已于上周开启，将持续至太平洋时间1月4日上午10点。这是PC玩家入手新旧优秀游戏的好机会，其中不乏The Verge过去一年最喜爱的作品。此次促销涵盖《Big Walk》、Queen's Domain以及Bungie不断进化的太空射击游戏等多款佳作，折扣力度因游戏而异。虽然部分游戏此前曾出现更低价格，但此次促销仍是充实游戏库存的不错选择。",
@@ -192,6 +220,13 @@
         {
           "name": "Engadget",
           "articles": [
+            {
+              "title": "科技公司合并后，你的数据会怎样？",
+              "brief": "DoorDash 以170亿美元收购 Instacart 的交易引发用户数据归属疑问。目前两应用仍独立运营，交易还可能面临反垄断审查。一旦完成，DashPass 和 Instacart+ 会员将合并为单一会员费，暗示账户最终会整合。两家公司的隐私政策均规定，出售或合并时客户信息可能被披露或转让，DoorDash 甚至称数据可能成为交易中的\"转让资产\"。美国联邦贸易委员会要求收购方遵守收集数据时的隐私承诺，若要实质性改变用途，须先获得用户明确同意，相关请求通常通过邮件或应用内弹窗送达。加州等地居民还拥有数据权利。",
+              "source_url": "https://www.engadget.com/2347931/tech-companies-merge-what-happens-to-data/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-23T05:00:00+08:00"
+            },
             {
               "title": "iOS 27 性能对比 iOS 26：新调度器带来显著提升",
               "brief": "近年的 iOS 版本饱受故障和性能问题困扰，iOS 18 因漏洞频出遭批评，iOS 26 的液态玻璃设计也带来视觉和性能问题，因此苹果在 iOS 27 上重点强化稳定性和性能。通过更新 CPU 调度器和优化内存使用，苹果宣称应用启动速度最高提升 30%，拍照后照片加载快 70%，AirDrop 传输快 80%。iPhone 在 Wi-Fi 与蜂窝网络间切换更流畅，照片、邮件和聚焦等自带应用的索引也有所改进。系统还新增滑块可全局调节液态玻璃透明度。iOS 27 支持追溯到 2019 年的 iPhone 11，老机型受益可能更明显。",
@@ -219,13 +254,6 @@
               "source_url": "https://www.engadget.com/2347910/spam-calls-use-your-area-code-why/",
               "source_name": "Engadget",
               "published_at": "2026-12-23T01:15:00+08:00"
-            },
-            {
-              "title": "谷歌承认 AI 搜索导致“点击原始来源的人少得多”",
-              "brief": "谷歌近日在一篇博客文章中正式承认，其 AI 搜索功能使用户更少点击原始来源链接，称“点击查看来源的人少得多”，并警告公司与投放广告的合作伙伴网站之间的“契约正在破裂”。文章指出，AI 回答引擎和大模型驱动的助手不靠爬取建立链接索引，而是直接摄取页面内容并生成单一答案，如果爬虫无法解析页面，内容就不会出现在回复中，也不会有排名惩罚提示，只是直接缺席。此前研究显示 AI 摘要可使点击率下降多达 80%。这篇博客随后被谷歌删除，公司将其归为“编辑失误”，试图转移责任。",
-              "source_url": "https://www.engadget.com/2354185/google-admits-far-fewer-people-click-through-to-see-the-source-in-search/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-23T00:51:21+08:00"
             }
           ]
         }
@@ -237,6 +265,13 @@
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "独立开发者回应主播xQc直播中用AI克隆其游戏",
+              "brief": "独立开发者近日公开发声，回应知名主播xQc在直播过程中借助人工智能工具克隆其原创游戏一事。该主播在直播时使用AI快速复刻了游戏的核心玩法与内容，引发广泛争议。开发者对此表示不满，认为这种行为侵犯了原创者的劳动成果，也暴露出AI克隆技术在游戏行业中带来的版权与伦理问题。事件在玩家社区和开发者群体中激起讨论，许多人关注独立游戏创意保护以及AI工具滥用的边界，事件后续进展受到业界持续关注。",
+              "source_url": "https://www.ign.com/articles/solo-dev-reacts-to-streamer-xqc-cloning-game-with-ai",
+              "source_name": "IGN",
+              "published_at": "2026-12-23T02:45:03+08:00"
+            },
             {
               "title": "《塞尔达传说》电影预告片引发全网热议，玩家对林克有着相同的疑问",
               "brief": "《塞尔达传说》真人电影预告片发布后迅速在网络上引发热烈讨论，各地网友纷纷发表看法。有趣的是，几乎所有观众都提出了同一个关于主角林克的问题，相关话题在社交媒体上迅速传播。许多玩家逐帧分析预告片细节，讨论电影对游戏形象的还原程度，而关于林克设定的疑问成为讨论的焦点，一时间评论区充满各种猜测与期待。",
@@ -302,39 +337,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "英伟达制定CEO应急继任计划 黄仁勋暗示离任尚早",
-              "brief": "英伟达已制定涵盖销售、供应链管理和财务等职能的应急继任计划。外界长期担忧其接班人规划，此前黄仁勋曾因多段婚外情被短暂免职，董事会选定首席财务官克雷斯担任临时CEO。黄仁勋表示不会指定接班人，认为这种做法易导致公司运转失调，而是希望创造条件让董事会从内外部选出最佳人选。他暗示卸任之日尚远，称无人能确定多年后谁最适合领导公司未来10至20年。他还表示，保持AI芯片领先地位是公司对国家安全的最重要贡献，美国应力争维持90%的算力市场份额。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592112.htm",
+              "title": "微软为Windows搜索增添换算、计算、VPN连接等功能 向“全能工具”演进",
+              "brief": "微软正在持续增强Windows搜索功能，使其逐步演变为一个“全能工具”。新版本在搜索框中直接集成了单位换算、数学计算等实用能力，用户无需打开专门应用即可完成日常操作。此外，搜索功能还新增了VPN连接等系统设置入口，用户通过搜索即可快速找到并访问相关设置项。这一系列改进使Windows搜索从单纯查找文件和应用的工具，转变为可执行多种任务的综合入口，进一步提升了系统使用效率，也体现了微软对操作系统内置工具持续优化的方向。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592122.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-23T01:59:21+08:00"
+              "published_at": "2026-12-23T04:32:03+08:00"
             },
             {
-              "title": "美国爱达荷国家实验室微型反应堆MARVEL首次实现临界",
-              "brief": "美国能源部爱达荷国家实验室的MARVEL微型反应堆首次达到临界状态。它是该实验室50多年来首座新研究堆，设计热功率85千瓦，约12%转化为电力，采用氢化铀锆燃料和钠钾液态合金自然循环冷却。测试以干式构型在接近零功率下进行，用于测量堆芯核特性并验证计算机模型。反应堆安置在TREAT设施内，计划2027年实现满功率运行，将作为面向产业界的试验平台，用于测试自主控制、远程监控和工艺热等技术，团队还计划公开全部数据和经验教训。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1592110.htm",
+              "title": "SpaceX完成史上首次“星舰”与助推器双回收 实现前所未有的成功",
+              "brief": "SpaceX在第16次试飞中完成历史性突破，星舰飞船和超重型助推器首次在同一次飞行中全部被回收。23号助推器升空后完成回转点火，返回发射塔并由“筷子”机械臂接住，这是第三代超重型助推器的首次回收。43号飞船入轨后释放24颗星链V3卫星，随后完成离轨点火，以腹部朝前姿态再入大气层，最终同样被发射塔机械臂接住。此次成功证明火箭两级均可自主返回并复用，消除了高频发射的主要障碍，验证了隔热罩性能与制导精度，为轨道加注、登月和火星任务奠定基础，并将大幅降低单次飞行成本。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1592120.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-23T00:43:57+08:00"
+              "published_at": "2026-12-23T03:56:50+08:00"
             },
             {
-              "title": "Aurora Silicon公测版发布：Linux可在M1至M6全系苹果芯片Mac上运行",
-              "brief": "Aurora Silicon发布首个公测版，使Linux能够运行在M1至M6全系苹果芯片Mac上。该项目并非独立发行版，而是通过提供经过修改的Linux内核和定制硬件驱动，让其他发行版在苹果硬件上顺畅运行，并提供Fedora Remix、Arch Linux ARM、Debian、NixOS和Ubuntu等兼容发行版。目前已支持GPU硬件光线追踪、ProMotion、HDR、摄像头、音频、Touch ID和安全隔区等功能。项目得益于Asahi Linux的成果，但作为公测版尚不完善，用户需谨慎使用并经常保存工作。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592108.htm",
+              "title": "5美元树莓派助力改装玩家解锁英伟达GPU隐藏核心 核心数翻倍但性能未翻倍",
+              "brief": "改装玩家斯凯利用价值5美元的树莓派成功解锁英伟达A30X显卡的隐藏核心，将流式多处理器从56个增至112个，CUDA核心数量翻倍。由于两款显卡基于同一颗GA100芯片，部分完好的SM单元被出厂屏蔽以避免与高端型号竞争。破解可能采用电压故障注入方式，通过精确的电压跌落干扰芯片校验机制。但因功耗上限限制，性能并未翻倍：FP32性能达16.2万亿次浮点运算每秒，比官方数据高约57%，FP16反而低于标称值。复现还需运气，显存仍为24GB。类似解锁已使CMP 170HX价格从200美元飙升至1000美元以上。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592118.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-23T00:30:12+08:00"
+              "published_at": "2026-12-23T03:53:48+08:00"
             },
             {
-              "title": "苹果发布iPhone Duo护理指南：开合需像翻书，勿向铰链缝隙塞东西",
-              "brief": "苹果针对折叠屏产品iPhone Duo发布了护理指南。文档说明应通过将两半机身向两侧拉开的方式打开设备，就像翻开一本书，可打开至完全平放，但不要超过该角度或使用过大力量，也不要用力拉扯铰链。苹果同时要求不要让指甲、大头针、取卡针、牙签和清洁工具等进入铰链与机身之间的缝隙。指南还提醒不要撕下内屏纳米纹理覆盖层、不要在其上贴膜，也不要用尖锐物体或指甲按压内屏。该文档发布于12月21日，被认为是对用户实际错误操作和铰链投诉的回应。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592106.htm",
+              "title": "标普下调英伟达信用评级 直指高层管理人员失职",
+              "brief": "标普全球下调英伟达信用评级，并直指公司高层管理人员存在失职行为。此前英伟达首席执行官黄仁勋因个人问题一度离任后复职，公司治理问题受到外界关注。标普上月表示，围绕潜在出口管制违规行为的疑问暴露出英伟达管理和治理框架中的薄弱环节，成为本次评级调整的重要依据。该评级机构认为，公司在合规管理和治理架构上的不足反映出高层管理的失职。此次下调评级对英伟达的融资成本和市场信誉可能产生影响，也促使公司强化供应链监管与治理体系。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592116.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T23:47:56+08:00"
+              "published_at": "2026-12-23T03:27:13+08:00"
             },
             {
-              "title": "美国国会芯片出口管制法案过关：赢家与输家盘点",
-              "brief": "美国国会以足以推翻总统否决的多数票通过一揽子芯片出口管制法案，改变商务部管控技术流向的方式，特朗普是否会签署尚不明朗。赢家包括推动法案的两党议员、OpenAI和Anthropic，以及游说《MATCH法案》的美光科技。输家包括积极游说反对但中国业务将大幅受限的英伟达及黄仁勋本人、特朗普政府、商务部长卢特尼克、Google等云服务商，以及无法获得先进算力和中国芯片制造商将陷入困境的中国AI产业，而华为等企业或从中受益。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592104.htm",
+              "title": "借助AI的网络攻击呈指数级增长 网络安全公司和受害机构不堪重负",
+              "brief": "随着AI工具日益进步且易于获取，网络攻击呈指数级增长。CrowdStrike报告显示，AI辅助网络入侵事件从9月的42起增至10月的172起，再到11月的457起。谷歌威胁情报团队预测，AI黑客攻击将在三至六个月内从少量人工干预发展至完全自主实施。近期遭攻击的机构包括加拿大政府、DoorDash、英国就业与养老金部及欧盟委员会。事件响应公司约六周前已满负荷运转，甚至拒绝预付六位数费用的客户。美国国家标准与技术研究院今年已记录约12.6万个漏洞，远超去年的48150个，凸显AI发现漏洞能力之强，许多机构因无法及时修补漏洞而被迫暂停运营。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1592114.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-22T23:47:36+08:00"
+              "published_at": "2026-12-23T03:27:00+08:00"
             }
           ]
         },
