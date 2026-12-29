@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29T07:23:23.210131+08:00",
+  "generated_at": "2026-12-29T09:23:30.154013+08:00",
   "sections": [
     {
       "category": "主要",
@@ -49,6 +49,13 @@
           "name": "9to5Google",
           "articles": [
             {
+              "title": "Android 2026年12月Google系统更新内容一览",
+              "brief": "Google发布了2026年12月的Android系统更新，涵盖Google Play服务、Play商店、Android TV、Auto及PC等组件，部分功能面向终端用户，部分面向开发者。Google Play服务v26.52新增：用户可直接通过存储通知使用Google Play结算完成Google One存储空间升级。Play商店v54.7修复了导航标签的显示问题，改善整体观感，并在应用详情页新增促销信息横幅，方便用户查看未安装应用的订阅优惠活动。Play服务v26.51中，内置Google服务的车辆现已支持在手机上使用通行密钥登录Google账户，即使开启高级保护计划也可使用。更新可通过设置应用中的系统服务页面完成。需注意，更新日志中出现的功能并不代表已全面推送，部分功能可能需要数月才能正式上线。",
+              "source_url": "https://9to5google.com/2026/12/28/december-2026-google-system-updates/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-29T09:21:00+08:00"
+            },
+            {
               "title": "三星最新2亿像素传感器比Galaxy S26 Ultra所用传感器大40%",
               "brief": "三星发布ISOCELL HPU传感器，首次将2亿像素分辨率集成到接近1英寸的传感器中。其主要规格包括：16384×12288（200MP）分辨率、0.7µm像素尺寸、DeepPix技术、1/1.1英寸规格（比ISOCELL HPC大40%）、150FPS 12.5MP连拍、支持8K/30FPS、4K/180FPS和1080P/360FPS视频、1x到4x连续传感器内变焦以及最高16-bit RAW输出。尽管性能远超Galaxy S26 Ultra所用的ISOCELL HPC，但该传感器据称并非用于三星自家旗舰。Galaxy S27 Ultra预计采用新的ISOCELL HPA传感器，而顶级的ISOCELL HPU传闻将用于即将推出的Vivo X500 Ultra。三星计划2月发布Galaxy S27系列，Vivo X500 Ultra则预计3月或4月上市。",
               "source_url": "https://9to5google.com/2026/12/28/samsungs-latest-200mp-camera-sensor-is-40-larger-than-the-one-in-the-galaxy-s26-ultra/",
@@ -75,13 +82,6 @@
               "source_url": "https://9to5google.com/2026/12/28/motorola-razr-flex-iphone-duo-size-teaser/",
               "source_name": "9to5Google",
               "published_at": "2026-12-29T02:05:00+08:00"
-            },
-            {
-              "title": "One UI 9.5 引入 AI 照片历史记录功能，借鉴 Google Pixel",
-              "brief": "三星在 One UI 9.5 中为相册应用引入了类似 Google Pixel 的 AI 照片内容凭证功能，可为照片记录编辑历史和 AI 处理信息。该功能能够显示图片是否经过 AI 修改以及具体执行了哪些编辑操作，帮助用户了解照片的真实来源和处理过程，提升透明度。这一设计思路与 Google 在 Pixel 设备上的做法一致，体现了三星在照片真实性管理方面向谷歌学习的趋势。",
-              "source_url": "https://9to5google.com/2026/12/28/samsung-galaxy-ai-photos-content-credentials-one-ui-9-5/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-29T01:45:00+08:00"
             }
           ]
         },
@@ -155,6 +155,27 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "电动车行驶中电量耗尽会发生什么？",
+              "brief": "电动车电量耗尽不像燃油车那样可以拎着油桶去附近加油站买油，而且充电通常比加油耗时更久。目前新款电动车单次充电续航在200至500多英里之间，卡车和豪华车型偏高，而菲亚特500e等小型廉价车型续航则短得多。坡度、极端天气和驾驶风格等因素会显著缩短实际续航。电量耗尽不仅意味着拖车，还可能影响汽车的12伏小电瓶，长时间处于极低电量状态也会加速电池老化，不过偶尔跑光一次电量不太可能损坏电机或电池。",
+              "source_url": "https://www.engadget.com/2354127/ev-runs-out-of-battery-power-while-driving-what-happens/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-29T08:30:00+08:00"
+            },
+            {
+              "title": "手机充电时为什么会发热？何时需要担心？",
+              "brief": "充电时手机发热属正常现象。电流输入时，电源与锂离子电池之间的电流和电压差异使电子从正极移向负极，未能转化为功的能量会变成热量。随着电池充满，充电速度会放缓，电源管理芯片会调节充电过程，因此充电中略微温热是自然的。需要担心的是手机烫到无法舒适握持的程度：电子元件过热会损坏，系统会通过降低亮度、限制信号、减缓或暂停充电乃至关机来控制热量。若设备过热应拔掉电源并移至阴凉处；若出现异味、异响、冒烟或膨胀，应用非反应性工具将其移到通风开阔处，小型锂电池火灾可用水或ABC灭火器扑灭。",
+              "source_url": "https://www.engadget.com/2354132/causes-phone-hot-while-charging/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-29T08:00:00+08:00"
+            },
+            {
+              "title": "Fitbit的睡眠模式是什么？何时使用？",
+              "brief": "Fitbit的睡眠模式并非用于记录睡眠质量，设备会自动检测你静止一小时以上来跟踪睡眠，无需开启该功能。睡眠模式相当于专为夜间定制的免打扰模式：它会静音通知、调暗屏幕，即使抬腕屏幕也保持熄灭，避免夜间翻身时屏幕亮起干扰睡眠。2019年起配备屏幕的机型基本都支持该功能，从Versa 2开始，新款设备无需手动激活。它与Apple Watch的影院模式类似，但可设置为随睡眠计划自动开启。与免打扰模式的区别在于，免打扰只静音通知、来电等提醒，而睡眠模式还会调暗屏幕，白天使用免打扰模式更合适。",
+              "source_url": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-29T07:30:00+08:00"
+            },
+            {
               "title": "旧Fitbit别急着扔：迁移Google Health后哪些功能仍可用",
               "brief": "Google一直在推动Fitbit用户迁移到新的Google Health应用，不少用户担心旧设备会失去功能。自2026年5月19日起，所有Fitbit用户必须迁移到Google账号，未在7月15日前完成迁移的用户，其历史数据已被删除。不过就新数据记录而言，迁移前使用的核心功能，如步数、睡眠和心率监测等，预计仍可正常使用，用户可继续记录从步行到大重量力量训练等各类活动。对于无法负担新设备或依赖健康数据管理的用户来说，现有设备依然有使用价值。",
               "source_url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
@@ -167,27 +188,6 @@
               "source_url": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
               "source_name": "Engadget",
               "published_at": "2026-12-29T03:30:00+08:00"
-            },
-            {
-              "title": "在任意浏览器中阻止视频自动播放的简单方法",
-              "brief": "自动播放的视频不仅消耗流量和手机电量，还可能在公共交通或安静的办公室里以全音量播放广告，令人尴尬。其实各大主流浏览器都可以屏蔽或静音这些视频，只需找到相关设置即可。大多数浏览器默认已阻止带声音的媒体自动播放，但这并非万无一失，而且仅静音无法节省流量。以Chrome为例，虽然没有直接禁止自动播放的设置，但可以将网站声音设为默认静音：点击右上角三个点，进入设置，选择隐私与安全，打开网站设置，在更多内容设置中找到声音选项，选择不允许网站播放声音，还可将常用网站加入允许列表。Android版Chrome操作流程类似。",
-              "source_url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-29T03:00:00+08:00"
-            },
-            {
-              "title": "使用OLED显示器的五个缺点（烧屏除外）",
-              "brief": "OLED显示器如今是游戏玩家的高端首选：亮部物体在暗背景中格外突出，每个像素可独立关闭以呈现LCD无法比拟的纯黑，没有背光溢光问题，像素响应也快。但它并非完美。除最受关注的烧屏问题外，还需考虑其他缺点。首先是全屏亮度不如宣传的那么高：OLED显示器在大面积亮画面时的亮度通常低于更亮的LCD产品，尤其是mini-LED背光机型。显示明亮风景或白色文档、浏览器页面等大面积亮内容时，屏幕会随亮区扩大而降低亮度，小光源在暗背景下的惊艳效果难以保持，这在日常办公时也会受到影响。",
-              "source_url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-29T02:15:00+08:00"
-            },
-            {
-              "title": "Costco和其他零售商卖电视的巧妙伎俩",
-              "brief": "Costco卖电视已久，表面上看与其他零售商无异，但它常以自有型号编号出售电视，借此绕开最低广告定价政策。下次在Costco看到价格低得离谱的电视时，可以查一下型号，与沃尔玛等地同品牌、同型号、同尺寸的产品对比。Costco的部分机型略有精简，比如少一两个HDMI接口或缺少内置智能功能，但许多与宣传完全一致，且因批量采购，价格往往更低。专属型号编号还让比价变得更难：即使电视外观和接口完全相同，只要型号编号差一个字符，商店就无需匹配其他零售商的价格。不过Costco承诺，若30天内其自身降价，会退还差价。",
-              "source_url": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-29T01:45:00+08:00"
             }
           ]
         },
@@ -323,45 +323,59 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "三星 One UI 9.5 新功能曝光：为每张照片记录拍摄与编辑全程信息",
-              "brief": "三星正在 One UI 9.5 中扩大内容凭证功能的覆盖范围。此前，三星只为经 Galaxy AI 编辑的图像添加内容凭证，方便用户查看照片是否使用过 AI。而在 One UI 9.5 测试版中，该功能覆盖所有相机照片：用户按下快门时，系统会自动记录拍摄所用的手机型号和拍摄时间。此后在图库应用中对照片所做的编辑，即使未调用 Galaxy AI，也会被写入记录。若使用第三方应用修图，只有应用本身支持内容凭证（如 Adobe 旗下应用）才会被记录。测试还发现，照片转成视频后记录不会中断，生成的视频会完整继承原照片记录，并新增一条说明注明视频由 AI 工具创建。",
-              "source_url": "https://www.ithome.com/1/048/820.htm",
+              "title": "华为 nova 17 手机四款配色揭晓：纯色、渐变都有",
+              "brief": "华为 nova 17 手机的四款配色正式揭晓，涵盖纯色和渐变两种风格，宣传语为“肆意出彩”。新机已定档 2027 年 1 月 5 日 14:30 发布。据爆料，nova 17 系列共有三款机型：标准版和超能版搭载麒麟 9010S 处理器，nova 17 View 阔直板手机疑似首发麒麟 9015S 处理器，并有望采用三摄加长焦方案。超能版和标准版采用常规比例设计，配备万级毫安时大电池，大内存版本为 8GB+512GB；阔直板顶配为 12GB+1TB，配备 7000mAh 电池、66W 有线充电和 50W 无线充电，后置 2 亿像素红枫三摄，包含 3.7 倍潜望长焦，机身厚 6.68mm，重 199g。",
+              "source_url": "https://www.ithome.com/1/048/848.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-29T07:15:45+08:00"
+              "published_at": "2026-12-29T09:22:14+08:00"
             },
             {
-              "title": "OpenAI Codex 新功能：iPhone 上可直接制作和预览应用",
-              "brief": "OpenAI 今年 5 月将 Codex 引入 iPhone 版 ChatGPT，用户可用手机远程启动 Mac 版 Codex 中的任务并查看进度。在 Codex Cloud 中，运行任务的计算机由 OpenAI 提供。现在起，用户可在聊天窗口旁实时预览自己开发的 iPhone 应用，Codex 每修改一处，用户都能立即上手体验。据支持文档，应用预览在浏览器中运行，支持苹果 SwiftUI 的部分功能；点击聊天中的私密链接，应用不会安装到 iPhone 上。要完成原生应用的构建、签名和安装，仍需一台运行 Xcode 的 Mac。拥有 Codex Cloud 访问权限的 ChatGPT Plus、Pro 和 Business 用户均可使用该功能，操作时只需在 iPhone 版 ChatGPT 中打开 Codex，选择云端环境，描述想做的应用并生成预览即可。",
-              "source_url": "https://www.ithome.com/1/048/819.htm",
+              "title": "黄仁勋再向慈善机构捐赠 93.3 万股英伟达股票",
+              "brief": "英伟达 CEO 黄仁勋再次向慈善机构捐赠 93.3 万股英伟达股票，其中包括 1.1 万股转入捐赠者建议基金。按照英伟达 12 月 28 日收盘股价 141.85 美元计算，此次捐赠的股票价值约 1.3 亿美元，约合 8.7 亿元人民币。黄仁勋曾在今年 9 月赠出合计 43.8 万股公司股票，其中 29.2 万股赠予黄仁勋夫妇基金会，14.6 万股赠予一家捐赠人建议基金。黄仁勋与洛丽基金会是由黄仁勋及其妻子洛丽于 2007 年共同创立的私人慈善基金会，基金会的资产主要由英伟达股票组成。",
+              "source_url": "https://www.ithome.com/1/048/847.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-29T07:12:12+08:00"
+              "published_at": "2026-12-29T09:21:14+08:00"
             },
             {
-              "title": "OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览功能",
-              "brief": "OpenAI 宣布为 Codex Cloud 推出 iOS 应用实时预览功能，面向 ChatGPT Plus、Pro 和 Business 订阅用户开放。OpenAI 于今年 5 月将 Codex 引入 iPhone 版 ChatGPT，当时用户可用手机操控 Mac 上的 Codex 任务；而 Codex Cloud 的运行环境由 OpenAI 提供。iOS 应用实时预览窗口可直接显示在聊天界面旁，AI 完成修改时用户可立即体验。在官方演示中，用户输入提示词“为我的 iOS 游戏添加后空翻动作”，AI 修改 Tricks.swift 文件，为滑板游戏添加了“后空翻”按钮，体验时游戏角色冲上跳台并腾空翻转。该功能在浏览器运行，支持 SwiftUI 框架部分功能，私密链接不会将应用安装到 iPhone 上；完成原生应用构建、签名和安装仍需运行 Xcode 的 Mac。",
-              "source_url": "https://www.ithome.com/1/048/818.htm",
+              "title": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存",
+              "brief": "VZMORE 预告了 AX9 Max (Gen 2) 迷你主机，该机型并未选择传统的 DDR SO-DIMM 或板载 LPDDR 内存，而是采用 LPDDR5X-8533 LPCAMM2 内存模组，结合了 LPDDR5X 的高速高能效和模块化设计的可更换性，成为首批选择 LPCAMM2 内存的迷你主机之一。AX9 Max (Gen 2) 配备 V-Boost Pro 技术，支持最高 80W 性能释放，并提供 2 个 M.2 2280 (PCIe Gen4 ×4) 盘位。这款迷你主机预计于 2027 年第二季度启动量产，并在全球市场上市。",
+              "source_url": "https://www.ithome.com/1/048/845.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-29T07:07:48+08:00"
+              "published_at": "2026-12-29T09:11:57+08:00"
             },
             {
-              "title": "民间团队推出 PC 版《密特罗德究极 4 穿越未知》移植，支持 FSR 4 超分",
-              "brief": "《密特罗德究极 4 穿越未知》原本仅登陆 Switch 和 Switch 2 平台，Prime4PC 项目借助开发者 drakolordx7 的 nxrecomp 框架，以原生方式运行 Switch 版 1.1.0 版本游戏，采用 Vulkan 图形接口而非传统模拟器方案。该移植版支持解锁帧率、自定义分辨率和超宽屏，提供 FSR 1、FSR 3.1 和 FSR 4 三种超分方案，暂停菜单集成画面设置，兼容手柄与键鼠，支持导入模拟器存档，覆盖 Windows、Linux 和 ARM64 平台。由于原版游戏缺少 FSR 4 所需的运动矢量数据，项目通过每帧细微抖动采集细节，并根据深度信息和镜头轨迹推算运动矢量。开发者截图显示游戏帧率最高达 227 FPS，1% 低帧为 121 FPS。不过运动矢量重建仅限镜头运动，快速移动物体可能出现重影，DLSS、帧生成和鼠标直接瞄准尚未实现。开发者已在 RX 9070 XT、RTX 3050 笔记本 GPU 和骁龙 X Elite 平台测试。",
-              "source_url": "https://www.ithome.com/1/048/817.htm",
+              "title": "微软更新 Copilot Cowork 模型清单：5 款 Claude 在列，MAI 缺席",
+              "brief": "微软更新了 Copilot Cowork 的模型清单，共列出五款 Claude 模型（Opus 5.6、Opus 5.5、Sonnet 5.6、Sonnet 5.5、Fable 5.2）、两款 OpenAI 模型（GPT 6.2 Sol、GPT 6.2 Astra）、一款 Grok 4.7 模型和一款 Mistral Large 4 模型，但微软自家 MAI 系列模型并未出现。Copilot Cowork 是 Microsoft 365 Copilot 中的 AI 工作智能体，用户用自然语言描述想要的结果，它会规划步骤并代为执行，并根据请求类型和复杂度挑选模型。据报道，微软每年向 Anthropic 支付超过 20 亿美元，微软 AI 首席执行官苏莱曼曾表示目标是减少并最终消除这笔支出。",
+              "source_url": "https://www.ithome.com/1/048/844.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-29T07:02:44+08:00"
+              "published_at": "2026-12-29T09:11:28+08:00"
             },
             {
-              "title": "vivo Pad FE 平板曝光：搭载紫光展锐 T7300 芯片，支持 15W 充电",
-              "brief": "据曝光的 Google Play 支持设备列表，vivo 一款型号为 VP2601 的新平板被指向为 vivo Pad FE。其 SoC 信息显示为 8 核设计，包含 2 颗主频 2.2GHz 的 Cortex-A78 大核和 6 颗主频 2.0GHz 的 Cortex-A55 小核，GPU 为 950MHz 的 Mali-G57，被指为采用 6nm 工艺的紫光展锐 T7300 处理器。该平板配备 4GB 内存，预装 Android 17 系统，屏幕分辨率为 1200×1920 像素，像素密度 300dpi，具体尺寸未披露。从曝光外观看，机身正面边框较为均匀，前置摄像头位于横向边框附近。该平板已通过印度 BIS、阿联酋 TDRA 和马来西亚 SIRIM 等机构认证，TDRA 信息显示其为仅支持 Wi-Fi 的版本，TÜV 莱茵认证表明其支持 15W 有线充电。",
-              "source_url": "https://www.ithome.com/1/048/816.htm",
+              "title": "腾讯首款 3D 枪战手游《全民突击》停服，已运营 11 年",
+              "brief": "腾讯首款 3D 枪战手游《全民突击》今日正式停服，该游戏于 2015 年推出，支持 iOS 与 Android 双平台，融合 FPS 与 TPS 双重视角，采用定点瞄准射击与掩体躲避机制。腾讯对该游戏发起了停运补偿活动：2026 年 10 月 29 日 11 点前购买过产品且账户内有付费钻石留存的用户，可根据账号余额领取《英雄联盟手游》《和平精英》《无畏契约：能源行动》《欢乐麻将手游》相关礼包，余额越高礼包价值越大，最高档余额超过 5000 时按余额除以 5000 进位取整领取多个 500 元礼包。补偿活动时间为 2026 年 10 月 29 日 11:00 至 12 月 29 日 11:00。",
+              "source_url": "https://www.ithome.com/1/048/843.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-29T06:49:37+08:00"
+              "published_at": "2026-12-29T09:11:07+08:00"
             }
           ]
         },
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "索尼下架AI生成的《鬼灭之刃》电影，创作者作出回应",
+              "brief": "据IGN报道，一部由人工智能生成的《鬼灭之刃》电影已被索尼下架处理。该作品未经授权使用了《鬼灭之刃》的相关知识产权内容，引发了版权方的关注。索尼方面采取了下架措施，以保护其持有的IP权益。该AI生成作品的创作者随后对此事作出了公开回应，就作品被下架一事表明了自己的立场和看法。此事件再次引发业界对AI生成内容与版权保护之间冲突的讨论，凸显了AI创作工具在使用受版权保护素材时所面临的法律风险。",
+              "source_url": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
+              "source_name": "IGN",
+              "published_at": "2026-12-29T06:55:46+08:00"
+            },
+            {
+              "title": "罗伯特·艾格斯对执导《黑暗之魂》或《血源诅咒》电影毫无兴趣",
+              "brief": "据IGN报道，尽管众多粉丝希望罗伯特·艾格斯能执导《黑暗之魂》或《血源诅咒》的电影改编作品，但这位以《女巫》《灯塔》《诺斯费拉图》等暗黑风格影片闻名的导演明确表示，他对这类项目毫无兴趣。艾格斯的影像风格与魂系游戏的阴郁氛围高度契合，因此长期以来被玩家视为该系列电影化的理想人选。不过他本人对此并不热衷，直接否定了粉丝们的这一期待，意味着魂系游戏真人影视化若要推进，还需寻找其他导演人选。",
+              "source_url": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+              "source_name": "IGN",
+              "published_at": "2026-12-29T06:53:17+08:00"
+            },
             {
               "title": "《哈利·波特》剧集首播三天吸引4680万观众，刷新HBO收视纪录",
               "brief": "据IGN报道，《哈利·波特》剧集正式首播，上线前三天内吸引了4680万观众观看，成绩十分惊人。这一数据大幅超越了HBO此前的所有纪录，成为该平台历史上开播表现最强的剧集之一。如此亮眼的首播成绩显示出这部改编自经典小说的剧集拥有庞大的观众基础和极高的关注度，也为后续剧集的播出奠定了坚实的收视基础，被形容为摧毁式的纪录表现。",
@@ -382,13 +396,18 @@
               "source_url": "https://www.ign.com/articles/playstation-privacy-policy-update-allows-sony-to-develop-and-train-ai-with-users-personal-information",
               "source_name": "IGN",
               "published_at": "2026-12-29T02:28:19+08:00"
-            },
+            }
+          ]
+        },
+        {
+          "name": "蓝点网",
+          "articles": [
             {
-              "title": "《GTA6》演员称游戏是“浪费时间”，自己不打算玩这款R星新作",
-              "brief": "《侠盗猎车手6》的一位参演演员近日表示，玩电子游戏是“浪费时间”，并称自己没有计划游玩自己参与出演的这款Rockstar新作。这一言论引发玩家讨论，有人认为演员本人并非玩家，只需专注于表演工作即可；也有人对其态度感到意外。尽管如此，该演员在游戏中的角色表现仍备受期待，《GTA6》作为Rockstar的旗舰作品，发售后预计将吸引全球大量玩家关注。",
-              "source_url": "https://www.ign.com/articles/gta-6-actor-calls-gaming-wasted-time-and-has-no-plans-to-play-rockstars-latest-title-himself",
-              "source_name": "IGN",
-              "published_at": "2026-12-29T02:14:43+08:00"
+              "title": "MITNC许可证更新至1.1版，改为按AI公司行为判定排除对象",
+              "brief": "MITNC许可证（原名MIT+NO CLAUDE）已从1.0版更新至1.1版，新名称为MIT+No Capture，不再直接点名排除Anthropic，改为按行为判定排除对象。新版规定，凡利用公开作品训练通用基础AI模型，并对公众模型屏蔽或削弱合法科研、安全等研究，或仅向受邀和独家合作伙伴提供前沿模型能力而未按公平条款向公众开放的AI公司，均被排除在外，不得使用相关项目。该许可证因歧视特定群体不符合OSI开源定义，仍不属于标准开源许可证。目前已有超过2700个仓库采用该许可证表达态度。",
+              "source_url": "https://www.landian.news/archives/156721.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-29T09:00:00+08:00"
             }
           ]
         }
