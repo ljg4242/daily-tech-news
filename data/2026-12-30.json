@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T03:23:57.022924+08:00",
+  "generated_at": "2026-12-30T05:23:44.711880+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "Anthropic 移除扫描用户设备的 Claude“间谍软件”代码",
+              "brief": "Anthropic 在 Claude 桌面应用中加入未公开的欺诈检测测试，于 12 月 15 日至 27 日期间运行名为 Umber Finch 的数据收集软件，采集设备 ID、硬件序列号、CPU 和 GPU 信息、磁盘加密状态，以及键盘操作次数、开机时长和屏幕锁定状态等。该代码于 12 月 26 日被研究人员发现后引发用户强烈不满，被指为间谍软件。开发者 Addy Osmani 称这是为打击转售 Claude 账号行为的测试。Anthropic 确认测试已结束并移除代码，称测试覆盖不到 10% 的免费及付费账户，未读取聊天记录或输入内容，将删除所收集信息，并承诺未来测试更透明。",
+              "source_url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-30T03:23:53+08:00"
+            },
             {
               "title": "新年好礼：Apple Watch Series 12 直降 100 美元",
               "brief": "亚马逊目前对 Apple Watch Series 12 提供全时最低价优惠，适合想在新年实现健康目标的用户入手。42mm GPS 版本售价从 399 美元降至 299 美元，优惠 100 美元，追平该机型历史最低价；46mm GPS 版本同样降价 100 美元，现价 349 美元，原价为 449 美元。参与此次促销的配色包括黑色铝金属、深古铜色铝金属、浅金色铝金属和太空灰色铝金属。MacRumors 提醒用户，其与部分商家存在联盟合作关系，通过链接购买可能获得少量佣金，用于维持网站运营。此外，读者可访问 MacRumors 的苹果优惠汇总页面查看过去一周的最佳折扣，也可订阅优惠通讯，及时获取假日季期间的重要折扣信息，避免错过大促。",
@@ -28,38 +35,52 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "WhatsApp 正在测试更便捷的方式，帮助 iPhone 用户查找近期照片、视频和链接",
+              "brief": "WhatsApp 正在为 iPhone 版本测试一项新功能，让用户更方便地查找近期分享过的照片、视频和链接。目前用户若想回看媒体内容，需要在聊天记录中翻找，操作较为繁琐。新功能旨在提供更直观的入口，用户可以快速浏览和定位最近收发过的图片、视频以及链接等媒体内容，提升在聊天中检索信息的效率。该功能目前处于测试阶段，预计将在后续版本更新中逐步向用户推出。",
+              "source_url": "https://9to5mac.com/2026/12/29/whatsapp-testing-easier-way-to-find-recent-photos-videos-and-links-on-iphone/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-30T05:16:50+08:00"
+            },
+            {
+              "title": "HomeView 推出全新壁挂支架选项，具备一项关键优势",
+              "brief": "HomeView 正在推出一款全新的壁挂支架选项，其最大亮点在于一项关键优势，使用户在家居环境中安装设备更加方便实用。相比现有的安装方案，新壁挂选项在设计和使用体验上有所改进，可以更好地将设备固定在墙面上，同时兼顾美观与实用性，适合用于智能家居场景。该产品的推出为希望将设备嵌入墙面环境的用户提供了新的选择，进一步丰富了 HomeView 的配件生态。",
+              "source_url": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-30T04:13:56+08:00"
+            },
+            {
+              "title": "watchOS 27 为 Apple Watch 表盘带来三项全新更新",
+              "brief": "watchOS 27 为 Apple Watch 表盘带来了三项新更新，进一步丰富了表盘的个性化和自定义体验。此次更新涉及表盘的展示方式与细节优化，用户在搭配不同表盘时能获得更多选择和更精细的调整空间。这些改进使 Apple Watch 的表盘系统在视觉和功能上都有所提升，用户可以在更新系统后体验新的表盘特性，按照个人喜好定制专属的腕上显示效果。",
+              "source_url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-30T04:11:12+08:00"
+            },
+            {
+              "title": "如何在 Apple TV、iPhone 和 iPad 上免费观看新年夜落球仪式",
+              "brief": "新年夜即将到来，用户可以通过 Apple TV、iPhone 和 iPad 免费观看纽约时代广场的新年落球仪式直播。文章介绍了具体的观看方法，包括可用的观看渠道和操作步骤，让用户无需付费即可在苹果设备上收看这场跨年盛事的实况画面。无论是通过电视大屏还是移动设备小屏，用户都能选择合适的方式观看落球倒计时，与全球观众一起迎接新年到来。",
+              "source_url": "https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-30T04:00:35+08:00"
+            },
+            {
               "title": "Apple TV最新被砍剧集大多合理，唯有一部令人惋惜",
               "brief": "Apple TV近日宣布砍掉多部剧集，引发用户关注。从整体情况来看，这些被取消的剧集大多有其合理之处，比如收视率不佳、成本过高或与平台战略不符等原因，取消决定符合Apple TV的内容规划思路。不过其中有一部剧集的取消令观众感到意外和遗憾，被认为不应在此批被砍名单之中。文章逐一分析了各部被取消剧集的情况，指出现有的取消决定基本说得通，唯独这一部例外。作者认为Apple TV在内容取舍上虽有明确逻辑，但仍有个别作品值得平台继续投入。",
               "source_url": "https://9to5mac.com/2026/12/29/apple-tvs-latest-canceled-shows-make-sense-except-for-one/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-30T02:39:50+08:00"
-            },
-            {
-              "title": "实测：这款 MagSafe 配件优化 iPhone 充电方式",
-              "brief": "9to5Mac 发布上手视频，介绍一款新的 MagSafe 配件，其设计旨在优化 iPhone 的充电方式。该配件通过磁吸方式连接 iPhone，改进了无线充电时的摆放位置和角度，使设备更容易对准充电线圈，从而提升充电效率和稳定性。视频展示了产品的外观设计、吸附力度以及与不同 iPhone 机型配合使用的实际体验，帮助用户了解这款配件在日常使用中能否带来更便捷的充电体验。",
-              "source_url": "https://9to5mac.com/2026/12/29/hands-on-this-magsafe-accessory-optimizes-the-way-you-charge-your-iphone-video/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-30T01:03:22+08:00"
-            },
-            {
-              "title": "爆料：iPhone 主屏幕新改动正在开发中",
-              "brief": "据最新爆料，苹果正在为 iPhone 开发主屏幕方面的改动。消息人士透露的相关信息显示，iOS 未来的版本将对主屏幕的布局和显示方式进行调整，可能涉及图标排列、小组件呈现等方面的变化，进一步提升个性化程度和使用效率。目前苹果官方尚未确认这些改动，具体功能细节和新特性何时随系统更新推出仍不得而知，需等待后续更多爆料或苹果在开发者大会等场合的正式公布。",
-              "source_url": "https://9to5mac.com/2026/12/29/new-home-screen-changes-in-the-works-for-iphone-per-leak/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-30T00:27:09+08:00"
-            },
-            {
-              "title": "iPhone 20 Pro、iPhone Air 2 等新机型细节曝光",
-              "brief": "关于苹果未来 iPhone 机型的更多细节近日曝光，涉及 iPhone 20 Pro 和 iPhone Air 2 等产品。爆料信息显示，这些新机型在设计、硬件配置等方面将有相应升级，其中 iPhone Air 2 可能延续轻薄化路线，iPhone 20 Pro 则有望在性能和影像功能上进一步提升。目前这些信息均来自供应链和分析渠道，苹果官方尚未确认，最终配置与发布时间还需以官方消息为准。",
-              "source_url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-29T23:52:03+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "Pixel Watch 5 长期评测：也许它已不再适合我",
+              "brief": "9to5Google 发布 Pixel Watch 5 长期评测视频。作者认为 Pixel Watch 4 是谷歌可穿戴设备的重要节点，而 Pixel Watch 5 延续相同设计，没有重大升级。此次他选择 41mm 小尺寸版本，相比初代表现大幅提升，佩戴在细手腕上也协调自然。缎面处理比预期更耐用，日常佩戴未出现划痕。屏幕表面仍采用普通玻璃，作者认为设计已臻成熟，应升级为蓝宝石玻璃以提升耐用性。",
+              "source_url": "https://9to5google.com/2026/12/29/pixel-watch-5-long-term-review-maybe-this-aint-for-me-anymore-video/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-30T01:00:00+08:00"
+            },
             {
               "title": "Fitbit Air 已开始追踪呼吸质量数据，谷歌健康支持尚待推出",
               "brief": "呼吸质量是谷歌健康应用在 Pixel Watch 上追踪的指标，但目前尚未在 Fitbit Air 上提供。谷歌表示该功能即将推出，但一直没有明确发布日期。近日一位 Fitbit Air 用户发现，Google Takeout 数据下载服务中已包含 Fitbit Air 追踪的呼吸质量数据，追踪似乎在本月初就已开始，为谷歌健康功能上线后调取数据做好了准备。谷歌介绍，该功能每天早晨显示夜间处于最佳呼吸状态的时间百分比，并在每月第一天提供月度评估，将逐晚数据转化为长期图景，帮助用户发现持续存在的呼吸模式变化，进而调整睡眠姿势、晚间饮酒、卧室通风等习惯，或咨询医疗专业人士，以提升白天精力。",
@@ -94,6 +115,13 @@
           "name": "Android Authority",
           "articles": [
             {
+              "title": "三星 Galaxy Buds 3 Pro 和 4 Pro 现可作为获 FDA 认证的助听器使用",
+              "brief": "三星宣布其 Galaxy Buds 3 Pro 和 Galaxy Buds 4 Pro 无线耳机已获得美国食品药品监督管理局（FDA）的许可，可作为非处方助听器使用。用户只需通过配套应用开启助听功能，即可将耳机用于日常听力辅助。这一功能此前已在 Galaxy Buds 2 Pro 上推出，如今扩展到新一代产品，意味着轻度至中度听障人士无需购买专业助听设备，也能借助耳机改善听力体验，进一步提升了耳机的健康相关实用价值。",
+              "source_url": "https://www.androidauthority.com/galaxy-buds-hearing-aid-3750746/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-30T03:49:09+08:00"
+            },
+            {
               "title": "视频预览展示 One UI 9.5 文字提取功能升级",
               "brief": "Android Authority 发布了一段视频预览，展示三星 One UI 9.5 在文字提取方面的功能升级。从标题信息来看，此次升级涉及建议框选（suggest framing）与多选（multi-select）文字提取等新特性，用户在截图中提取文字时可能会获得更智能的框选建议，并支持同时选取多段文字。不过该文章页面目前被 Cloudflare 安全服务拦截，提示需启用 Cookie 并显示了访问被阻止的信息，正文具体细节暂时无法完整获取。",
               "source_url": "https://www.androidauthority.com/one-ui-9-5-suggest-framing-multi-select-text-extraction-3750736/",
@@ -127,6 +155,13 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "三星 Galaxy 新手机究竟能用多久？",
+              "brief": "三星新款手机价格不菲，Galaxy S26 Ultra 超过 1000 美元，Z Fold 8 Ultra 更是高达 1800 美元起，因此其使用寿命备受关注。目前三星承诺所有 S、Z 和 A 系列机型可获得七年主流 Android 版本更新及安全补丁，也就是说今天购买的手机软件支持至少延续到 2033 年。更新不仅关系到安全防护，也影响应用兼容性，开发者会逐步放弃对旧版本系统的支持。不过硬件层面的情况较为复杂，电池健康度和性能老化可能让手机在实际使用中提前变得难以胜任，部分新功能因配置限制无法运行。",
+              "source_url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-30T05:00:00+08:00"
+            },
+            {
               "title": "五个可提升工作效率的 MacBook Pro 设置",
               "brief": "MacBook Pro 一直是工作电脑的推荐之选，搭载苹果自研芯片后性能强大、续航持久。但 macOS 中许多最实用的功能默认并未开启，用户常为排列窗口、翻找通知或重复填写地址而浪费时间。文章介绍了五项能加快日常操作、帮助保持专注的设置，其中分屏多任务尤其有用：将光标悬停在窗口左上角的绿色按钮上即可选择多种布局，也可把窗口拖到屏幕左右边缘快速分屏。这些技巧大多同样适用于 MacBook Air、MacBook Neo 和台式 Mac，部分选项可能需升级到 macOS 27 Golden Gate 才能找到。",
               "source_url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
@@ -153,13 +188,6 @@
               "source_url": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
               "source_name": "Engadget",
               "published_at": "2026-12-30T01:45:00+08:00"
-            },
-            {
-              "title": "三星在美国为部分 Galaxy Buds 推出助听器功能",
-              "brief": "三星已向美国 Galaxy Buds 3 Pro 和 Buds 4 Pro 用户推出一套助听器功能，此前该软件今年早些时候已获 FDA 批准。更新内容包括传统助听工具、听力测试和嘈杂环境下的耳朵保护软件。助听软件根据听力测试结果提供个性化声音放大，用户可进一步自行调整，类似苹果在 AirPods Pro 上的做法。该功能获批用于自觉轻度至中度听力损失人群。听力测试可将成人分为从正常到极重度在内的七个听力等级，仅需五分钟，三星称其准确度可与专业听力师评估媲美。保护功能在环境噪音超过 80 分贝时自动降低音量，最多可降低约 20 分贝。",
-              "source_url": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-30T01:28:22+08:00"
             }
           ]
         },
@@ -186,6 +214,13 @@
           "name": "Ars Technica",
           "articles": [
             {
+              "title": "政治立场压倒个人经验：党派分歧蔓延至抗抑郁药物议题",
+              "brief": "美国在进化论、气候变化和疫苗安全等科学议题上长期存在党派极化。研究者Bethany Albertson和Michael Shepherd发现，RFK Jr.关于抗抑郁药物的言论正在加剧另一议题的党派分歧。2026年初，肯尼迪宣布联邦政府将设法限制抗抑郁药的使用，并声称这类药物被过度处方、戒断比海洛因更困难，但未能提供证据支持其说法。民调显示，他的表态使党派在此问题上观点差异扩大，即使受访者本人有过用药经验，也仍受政治立场影响。",
+              "source_url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+              "source_name": "Ars Technica",
+              "published_at": "2026-12-30T04:41:40+08:00"
+            },
+            {
               "title": "水凝胶浸泡海绵助鸡蛋从13米高空坠落完好无损",
               "brief": "鸡蛋坠落实验是物理课上的经典项目，学生需设计装置保护鸡蛋从高处落地不破碎，但大多数鸡蛋都会摔破。据发表在《先进功能材料》期刊上的新论文，中国清华大学研究人员开发出一种低成本水凝胶，将其浸泡在普通海绵中后，成功保护鸡蛋从13米（近42英尺）高处坠落而不破裂，六次实验中有五次鸡蛋包括蛋黄在内仍然完好。从物理角度看，这种水凝胶属于剪切增稠型非牛顿流体，与番茄酱类似，受力时粘度增大。当受到冲击时，水凝胶颗粒间的摩擦力触发液态向固态的转变，从而吸收冲击能量，保护内部物体。",
               "source_url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
@@ -202,6 +237,13 @@
         {
           "name": "IGN",
           "articles": [
+            {
+              "title": "漫威将通过导演解说音轨鼓励观众二刷《复仇者联盟：毁灭日》",
+              "brief": "漫威宣布《复仇者联盟：毁灭日》将推出全新导演解说音轨，以此鼓励观众多次走进影院观影。此举延续了此前部分影片通过附加内容提升重映票房的策略，旨在延长影片的院线生命周期并吸引影迷反复观看。导演解说音轨通常会分享拍摄幕后、创作理念与细节彩蛋，为观众提供区别于普通放映的观影体验。该片的发行安排显示出漫威对这部新作票房表现和观众粘性的信心。",
+              "source_url": "https://www.ign.com/articles/marvel-is-encouraging-repeat-viewings-of-avengers-doomsday-thanks-to-new-directors-commentary",
+              "source_name": "IGN",
+              "published_at": "2026-12-30T03:54:30+08:00"
+            },
             {
               "title": "凯文·费奇称漫威影业正在开发名为“正典地图”的新技术",
               "brief": "漫威影业总裁凯文·费奇透露，工作室正在开发一项被称为“正典地图”（Canon Map）的新技术。该工具旨在梳理和追踪漫威电影宇宙庞大复杂的作品体系，帮助创作团队厘清各影视项目之间的时间线与连续性关系，避免剧情出现矛盾。随着漫威作品数量不断增加，这一内部管理系统被认为将有助于维护整个宇宙故事的正典一致性。",
@@ -229,13 +271,6 @@
               "source_url": "https://www.ign.com/articles/marbles-on-stream-dev-defiant-in-the-face-of-ai-backlash",
               "source_name": "IGN",
               "published_at": "2026-12-30T00:55:07+08:00"
-            },
-            {
-              "title": "《战锤40K：黑暗异端》在确认延期一个月后公布新发售日期",
-              "brief": "《战锤40K：黑暗异端》（Warhammer: 40,000: Dark Heresy）此前被确认延期一个月发售，官方现已公布新的发售日期。这款以战锤40K宇宙为背景的游戏受到玩家关注，延期消息公布后，开发团队确定了新的上市时间。玩家可以依据新的发售日期安排购买和游玩计划，游戏的其他相关信息可关注后续官方公告。",
-              "source_url": "https://www.ign.com/articles/warhammer-40000-dark-heresy-gets-new-release-date-after-month-long-delay-confirmation",
-              "source_name": "IGN",
-              "published_at": "2026-12-29T23:38:59+08:00"
             }
           ]
         },
@@ -288,39 +323,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "ReBIOS开源项目为Windows 11弃用传统BIOS之后的老旧硬件留出一条路",
-              "brief": "微软在Windows 11中逐步淘汰对传统BIOS的支持后，大量老旧硬件面临无法继续获得系统支持的困境。ReBIOS开源项目旨在为这些设备提供一条出路，帮助用户绕过相关限制，让缺乏UEFI固件的旧电脑也能继续运行新系统。该项目通过社区协作的方式开发，为那些不愿或无力更换硬件的用户提供免费的解决方案，从而延长老旧电脑的使用寿命，减少电子垃圾的产生。对于仍在使用旧设备的用户而言，这一开源项目提供了低成本延续设备可用性的途径。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593160.htm",
+              "title": "内存短缺引发职场盗窃潮：内存、固态硬盘与显卡接连失窃",
+              "brief": "随着内存和存储产品价格飙升，职场盗窃案件明显增多。据Tom's Hardware报道，一家电池制造工厂的设备监控系统固态硬盘失窃，系统前一晚还正常运转，次日早晨已瘫痪，硬盘不知去向，警方正调取监控录像但尚未锁定嫌疑人。此外，韩国一家信息通信公司有员工在试图从仓库盗取一块老旧显卡时被当场抓获。此类盗窃不仅带来直接损失，还可能导致生产中断、系统重新配置耗时数小时甚至数天，给企业造成的损失可能远超被盗物品本身的价值。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593184.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-30T03:22:15+08:00"
+              "published_at": "2026-12-30T05:16:32+08:00"
             },
             {
-              "title": "美国监管部门升级特斯拉电子门把手调查 涉约370万辆车",
-              "brief": "美国国家公路交通安全管理局（NHTSA）将针对特斯拉电子门把手的调查升级为工程分析。此前收到投诉29起，其中有人被困的情况引发关注；启动初步评估时投诉为23起，其中22起涉及人员被困。本次调查涉及约370万辆车，涵盖Model S、Model X、Model 3、Model Y及Cybertruck，覆盖所有配备外部电子门把手且外部无可手动应急机械解锁装置的车型。监管部门将借此进一步判断问题的影响范围及潜在安全风险。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593158.htm",
+              "title": "海水变暖改变迁徙路线，南佛罗里达冬季黑鳍鲨数量锐减九成",
+              "brief": "佛罗里达大西洋大学研究团队在2011年至2021年间沿南佛罗里达约84英里海岸线开展176次航空调查，发现冬季聚集的黑鳍鲨从超过12000条降至不足1200条，降幅超过90%。研究期间该海域冬季平均水温上升1.2摄氏度，最大鲨群多出现在水温低于26摄氏度时。鲨鱼偏好的温度栖息地向北移动，提前结束南下迁徙。黑鳍鲨常在近岸游动，是造成美国东海岸多数鲨鱼咬人事件的原因，北部海域水更浑浊，可能增加意外咬伤风险，温度变化还可能重塑海洋生态系统。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1593182.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-30T02:37:08+08:00"
+              "published_at": "2026-12-30T05:16:08+08:00"
             },
             {
-              "title": "USDT市场份额连续高位运行创纪录 释放比特币看跌信号",
-              "brief": "USDT在加密货币总市值中的占比持续维持在9%以上高位，这一现象通常被视为投资者避险的信号，表明资金正从高波动资产转向美元挂钩资产。比特币虽从近40000美元反弹至48000美元，但USDT份额迟迟未回落，令反弹力度受到质疑。数据显示，截至12月29日，USDT流通规模降至1691.1亿美元，30天内下降约2.5%，较一年前下降近10%；USDC流通规模691.6亿美元，年内下降9%。加密货币总市值年内缩水约40%至1.76万亿美元，稳定币总市值同比缩水近8%至2770亿美元，整体呈现资本外流特征。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593156.htm",
+              "title": "美国AI政策风险之下，欧洲企业转向Mistral和中国模型",
+              "brief": "此前Anthropic曾限制非美国公民使用部分模型并短暂暂停访问，虽限制后来解除，但事件促使欧洲企业重新评估AI服务中断风险。德国数字营销公司Radyant将日常任务迁至Mistral Small 4，核心业务交给中国智谱的GLM-5.3；网络安全公司BaseFortify也将部分任务迁至Mistral并在Scaleway基础设施上运行GLM-5.3。Scaleway已在其欧洲数据中心提供GLM-5.3等中国模型。教育支付公司Qualy采取多模型策略，瑞典Factor10面向客户的AI功能全部采用Mistral，德国Klarx则因成本和效果考虑部分迁移。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593180.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-30T02:35:44+08:00"
+              "published_at": "2026-12-30T03:33:51+08:00"
             },
             {
-              "title": "新型窃密木马AmcaStealer可绕过Chrome加密保护 窃取用户密码与Cookie",
-              "brief": "安全公司ThreatMon披露新型窃密木马AmcaStealer，其首个样本于12月4日出现，至12月23日已发现四个版本。该木马内含Python载荷，专门破解Chrome 127于2024年引入的应用绑定加密（ABE），采用获取SYSTEM权限、向Chrome进程注入恶意代码等五种方法突破防护，进而窃取登录凭据、Cookie、银行账号、浏览历史等敏感信息。它还针对十种加密货币钱包扩展、疑似含助记词的文档及Discord令牌、FTP凭据，并通过硬编码的Discord Webhook外传数据，同时在注册表中添加伪装条目以在重启后存活。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593154.htm",
+              "title": "消费者用AI智能体代办退款退订，真人客服面临新挑战",
+              "brief": "越来越多消费者使用个人AI智能体联系客服办理退款、退订等事务。TTEC有客服人员发现，部分对话由AI发起，这些AI难以完成身份验证，会编造理由继续沟通，甚至同时与多名客服交谈。Cresta研究分析了约570万次客服对话，发现四周内个人AI智能体发起的电话量翻倍，文字对话量增长37%；被识别为AI的来电中Meta旗下Muse占31%，xAI的Grok Bot占14%。不过AI完成任务的成功率仅约一半。真人客服即使察觉对方是AI，仍须按真人标准服务，否则可能影响考核。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593178.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-30T02:01:18+08:00"
+              "published_at": "2026-12-30T03:33:33+08:00"
             },
             {
-              "title": "川崎重工CEO：人形机器人不属于生产线 专用机器才是重工业的答案",
-              "brief": "川崎重工首席执行官表示，尽管人形机器人近年来备受关注，但它们并不适合部署在重工业生产线上。他认为，重工业制造的答案是专用机器，而非通用型人形机器人。人形机器人更多适用于为人类设计的环境，例如服务业等场景，而在工厂车间中，针对特定任务优化的专用自动化设备在效率、可靠性和成本方面更具优势。他强调川崎重工将继续专注于专用机器人技术的研发，以满足制造业的实际需求。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593152.htm",
+              "title": "Claude桌面端被曝暗藏加密检测模块，执行153次系统查询",
+              "brief": "有开发者逆向发现Claude桌面端藏有一个约255KB的加密文件，需联网由服务端下发解密许可后在内存中解密运行。测试显示内层程序执行了153次系统查询，生成包含136个字段的设备画像，涵盖调试与注入检测、虚拟机、硬件标识、网络代理、键鼠敲击次数等。Anthropic员工承认这是针对账号贩子的反滥用测试，称未读取聊天记录，测试已关闭，但也承认代码采集范围超出测试所需，个人套餐用户在办公设备上登录也可能被扫描，且iOS和Android客户端同样包含同类代码。半年前Claude Code也曾被曝藏有未披露的追踪代码。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593176.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-30T01:57:03+08:00"
+              "published_at": "2026-12-30T03:33:12+08:00"
             }
           ]
         },
