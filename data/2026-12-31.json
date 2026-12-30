@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "generated_at": "2026-12-31T05:23:47.233677+08:00",
+  "generated_at": "2026-12-31T07:23:49.950345+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "2027年苹果新品前瞻：AI眼镜、iPhone 20、机器人HomeView等",
+              "brief": "2026年苹果发布了众多新品，2027年预计还将推出更多设备。明年是iPhone问世20周年，苹果计划推出特别产品，同时首款与Meta眼镜竞争的AI智能眼镜也有望亮相。iPhone 18将于2027年初发布，而非2026年9月与Pro机型同期推出。据曝光的模型机，iPhone 18镜头下方取消凸台设计，外观更接近iPhone 17e，仍采用纵向排列的广角与超广角双摄。该机搭载A20芯片、9GB内存和C2基带芯片，定价可能与iPhone 17持平。同期还将推出iPhone 18e，配备6.3英寸显示屏和灵动岛。此外还有AI眼镜、iPhone 20和机器人HomeView等新品值得期待。",
+              "source_url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-31T05:44:10+08:00"
+            },
             {
               "title": "Meta AI 负责人因贬低人类言论公开道歉",
               "brief": "Meta 首席 AI 官王以恒就此前贬低人类智商并使用侮辱性词汇的言论道歉。《纽约时报》获得了他夏季与创业者的约 45 分钟谈话录音。他在谈话中表示 AI 将比人类更擅长赚钱和经营企业，并称人类很愚蠢。他还描绘了 AI 公司将掏空人类社会与经济的灰暗前景，称自己加入 Meta 是为了参与人类历史上最重要的变革。扎克伯格 2025 年重组 Meta AI 部门，选定这位 29 岁亿万富翁领导团队。在王以恒主导下，Meta 推出迄今最成功的 AI 产品 Muse，该智能体已集成于 Facebook 和 Instagram，被数百万人使用，目前位列美国 App Store 免费榜第二名。",
@@ -35,38 +42,52 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "Mozilla称欧盟DMA帮助Firefox新增800万用户",
+              "brief": "苹果与欧盟委员会围绕《数字市场法》合规问题多次交涉，包括关于合规措施是否达标的数轮讨论，以及因限制开发者引导用户使用App Store外替代方案而被处以的5亿欧元罚款（苹果已上诉）。为遵守DMA，苹果在iOS和iPadOS中加入浏览器选择屏，欧盟用户首次打开Safari时会看到列表，最多包含该平台及国家前一年下载量最高的11款候选浏览器。Firefox均出现在所有选择屏中。Mozilla CEO Anthony Enzor-DeMeo表示，仅凭DMA就为Firefox带来了超过800万用户，认为该法提醒了用户自己拥有选择权。",
+              "source_url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-31T07:09:50+08:00"
+            },
+            {
+              "title": "NSA推动后量子加密之际iMessage的安全现状",
+              "brief": "美国多家机构呼吁加快向后量子密码迁移，要求立即停用数字签名算法（DSA）、已弃用的Diffie-Hellman组等，并敦促企业尽快弃用P-256和Ed25519等椭圆曲线。苹果在2024年的iOS 17.4中为iMessage加入名为PQ3的后量子加密：将P-256与后量子密码结合用于建立和定期刷新消息加密密钥；同时iPhone使用安全隔区内受保护的P-256密钥和ECDSA为每条iMessage签名，供接收方验证消息来源。NIST建议弃用P-256，2027年12月31日后不再单独批准其用于新签名。声明未提供任何iMessage被攻破或PQ3保护的旧对话可被解密的证据。",
+              "source_url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-31T06:56:06+08:00"
+            },
+            {
+              "title": "2027年起Apple TV将面临巴西新内容配额要求",
+              "brief": "苹果服务高级副总裁Eddy Cue曾透露，按订阅用户计巴西是Apple TV第二大且增长最快的市场，但苹果尚未在巴西资助影视制作。如今相关法案已签署生效：自2027年12月起，流媒体平台的目录中至少须有2%的合格巴西内容，此后每年提高1.6个百分点，至2032年达到10%，且其中至少50%须为独立巴西内容。法律还规定平台须在搜索、推荐、专属栏目和首页位置提升巴西内容的可见度，并对符合条件的流媒体收入征收累进税，最高3%，平台可通过采购独立巴西内容抵扣最多60%的税款。",
+              "source_url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-31T04:32:01+08:00"
+            },
+            {
+              "title": "iOS 28传闻：明年iPhone的三大新功能",
+              "brief": "据彭博社Mark Gurman报道，苹果正在为iOS 28及其他操作系统重塑多任务处理，相关功能预计成为6月WWDC的重点。自iPhone Duo独特多任务系统推出后，基础iPhone多任务近年变化甚微，苹果或将利用iPhone 20 Pro更大的屏幕赋予新的多任务能力。其次，MacRumors援引多方消息称iOS 28将对通知系统进行重大改造，包括通知中心的大幅变化，可能涉及按应用类型更好地分类通知。第三，据Gurman报道，苹果正在开发能代用户完成任务的自主AI代理，Siri最早明年就可能更像一个代理，苹果还在招聘Siri代理建模机器学习研究工程师。",
+              "source_url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-31T03:45:59+08:00"
+            },
+            {
               "title": "苹果钱包数字身份证在美国多州更实用",
               "brief": "苹果钱包旨在通过提供数字信用卡、证件和票据等取代实体钱包。iOS 26 推出的数字身份证功能面向持有美国护照的用户，可在 TSA 安检和 iOS 年龄验证中使用，但年龄验证取决于当地立法。今年得克萨斯州率先要求苹果验证用户年龄，本周加利福尼亚州也采取同样措施，这意味着美国两个最大的州现在都要求在 iOS 中进行年龄验证才能解锁全部功能。根据各州法律，未确认年满 18 岁的用户在下载应用时会受到限制，可能需要加入家人共享群组或启用其他安全功能。苹果提供自拍、验证实体驾照或信用卡等多种成年验证方式，而在 iPhone 上设置数字身份证后，用户可通过钱包应用完成年龄验证，无需提交额外文件即可解除限制。",
               "source_url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-31T02:26:34+08:00"
-            },
-            {
-              "title": "iOS 27 照片应用隐藏四大实用功能盘点",
-              "brief": "iOS 27 为照片应用带来了四个容易被忽略的隐藏功能。其一，照片星级评分功能默认关闭，需在设置的“照片-查看选项”中开启“显示星级评分控件”，之后可按星级筛选整理照片。其二，新增“将视频帧存储为照片”功能，在观看视频时暂停并点击右上角三点图标即可保存全分辨率帧，无需截图裁剪。其三，共享相簿获得升级，支持分享全分辨率照片、用任意表情符号回应、轻松保存图片，安卓和 Windows 用户也可通过网页添加照片，但旧相簿需升级到新版本。其四，新增关键词功能帮助整理照片库。",
-              "source_url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-31T00:51:19+08:00"
-            },
-            {
-              "title": "9to5Mac 播客：2026 年苹果年度回顾",
-              "brief": "9to5Mac Happy Hour 播客第 623 期回顾 2026 年苹果的大事，包括iPhone 新品发布、产品价格上调以及苹果 50 周年纪念等内容。在 Happy Hour Plus 节目中，主持人 Benjamin 和 Chance 还回顾了自己去年年度预测的命中情况。用户可订阅 Happy Hour Plus 获取无广告版本、节目前后附加内容和额外节目，价格为每月 5 美元或每年 50 美元，2027 年 1 月 1 日前使用优惠码 HOLIDAY 可享年付方案八折。节目由 Ema 和 Square 赞助，观众可在 Apple Podcasts、Overcast 和 Spotify 平台收听并提交问题反馈。",
-              "source_url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-31T00:46:44+08:00"
-            },
-            {
-              "title": "iOS 27 新增信息应用设置：可隐藏文本框语音按钮",
-              "brief": "iOS 27 修复了大量漏洞并满足多项用户长期请求，其中信息应用新增一项设置，允许用户隐藏位于文本输入框右侧的语音按钮。该按钮多年来位置固定，但许多用户很少使用，且极易误触。关闭方法为：打开“设置”，进入“应用-信息”，点击“在文本框中显示”，选择“无”即可。关闭后仍可通过点击加号打开 iMessage 应用并选择“音频”来发送语音消息。此外，若希望保留该按钮，现在还可将其功能固定设置为“录制音频”或“开始听写”，不再像以前那样动态切换。",
-              "source_url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-30T23:45:10+08:00"
             }
           ]
         },
         {
           "name": "9to5Google",
           "articles": [
+            {
+              "title": "Gmail 安卓版设置页面迎来 Material 3 Expressive 大改版",
+              "brief": "Gmail 安卓版设置页面正在推出采用 Material 3 Expressive 设计的新界面，取代原先以“常规”偏好开头、后接账户列表的旧版页面。新设计布局更一体化，利用 M3 Expressive 容器优化间距，将所有设置归入六大类别，每项均配有图标：账户通知（邮件通知、来电响铃）、Gmail 中的应用（Chat、Meet）、收件箱（AI 收件箱、收件箱类型与自定义、邮件偏好）、撰写和回复（假期自动回复、移动端签名、写作辅助）、常规（主题、滚动时隐藏底部导航、数据用法、数据隐私）、帮助与反馈。目前来看功能没有损失。该改版过去几周逐步推送，Gmail 2026.12.07.x 版本已全面可用，iOS 端也可用。Google Meet 设置近期也已获得 M3 Expressive 更新，Chat 已有，而 Docs、Drive、Keep、Sheets、Slides 和 Tasks 尚未更新。",
+              "source_url": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
+              "source_name": "9to5Google",
+              "published_at": "2026-12-31T06:03:04+08:00"
+            },
             {
               "title": "Google Antigravity 安卓版在 Play 商店下载量突破 100 万",
               "brief": "Google Antigravity 的安卓应用在 Play 商店的下载量已突破 100 万次，评分 4.3 星，评论数接近 2000 条，位居免费生产力应用榜第六。此前上周五该应用下载量刚超过 50 万。与此同时，桌面版自 12 月 24 日以来没有发布新版本，但 Google 昨日通过服务器端更新推出了四项新功能：桌面端应用新增增强型文件查看器，支持 HTML、图表、表格、Markdown、笔记本及图片等远程代理内容的侧边栏预览；网页端远程会话支持“在新沙箱中分支”，可拆分会话副本并行工作且保留代码和文件；网页端远程代理上线交互式 MCP 应用，可直接操作仪表盘和工具界面而无需阅读原始 JSON；插件在桌面与网页端同步，安装登录一次即可跨平台使用。",
@@ -94,13 +115,6 @@
               "source_url": "https://9to5google.com/2026/12/30/samsung-galaxy-s28-ultra-gets-a-major-telephoto-camera-upgrade-report/",
               "source_name": "9to5Google",
               "published_at": "2026-12-31T00:35:00+08:00"
-            },
-            {
-              "title": "荣耀800与荣耀Magic V7曝光，两款机型均采用更宽设计",
-              "brief": "荣耀两款新机曝光，均跟随中国厂商掀起的更宽机身设计趋势。荣耀Magic V7是下一代折叠屏手机，外观比Magic V6更矮更宽，但不及iPhone Duo、Galaxy Z Fold 8等机型宽。更值得注意的是其后置第三颗摄像头，此前只有小米和华为推出过配备潜望三摄的宽折叠屏，而苹果和三星的新款折叠屏仅有主摄和超广角。该机据称配备7000mAh电池，比苹果、三星同类产品高出50%，预计在2027年3月1日至4日的MWC上发布，6月或7月全球上市，并采用ARRI影像科学与破纪录的下一代硅碳电池。荣耀800则延续中端系列，配备类似Honor 700的背屏、8000mAh电池、三颗200MP摄像头（或仅Pro版）、骁龙8 Elite系列芯片及更宽的新设计，规格直逼入门旗舰。",
-              "source_url": "https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/",
-              "source_name": "9to5Google",
-              "published_at": "2026-12-31T00:23:57+08:00"
             }
           ]
         },
@@ -134,6 +148,13 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "CES 2027 已公布电视新品汇总",
+              "brief": "CES 2027 将于1月6日正式开幕，各大电视厂商已提前公布新品，今年的重点是 Micro RGB 面板技术。这种技术也被称为 RGB Mini LED，通过独立控制红绿蓝三色 LED，取代传统白色或蓝色 LED 加滤色层或量子点的方案，可带来更精准的色彩和更高对比度。LG 已率先公布 Quad Color Micro RGB AI TV，采用116英寸面板和 RGBC 四色系统，在原有 RGB 基础上加入青色 LED，据称可覆盖 BT.2020 色域标准的130%，支持最高180Hz 可变刷新率，搭载 Alpha 11 AI Processor 27 芯片。厂商还将结合 AI 功能打造差异化卖点。",
+              "source_url": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-31T07:04:48+08:00"
+            },
+            {
               "title": "为何家用风力发电不如太阳能实用",
               "brief": "在 designing 家庭能源系统时，消费者可在屋顶光伏板与家用风力涡轮机之间选择，但专家普遍认为，太阳能电池板对大多数家庭，尤其是城市和郊区环境而言是更优选择。原因在于：太阳能板所需空间更小，对外部变量的依赖更低，且能源来源更加稳定和可靠。相比之下，风力涡轮机不仅需要大量空间，还更容易受到地面障碍物和许多无法控制的外部因素影响。不过，这并不意味着应完全放弃风力发电。对于拥有充足空间、地形干扰有限且常年多风的农村用户来说，风力发电可能更高效。最终选择取决于家庭的实际条件，因此在投入高昂的安装费用前，应先确认所选能源是否值得投资。",
               "source_url": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
@@ -160,19 +181,19 @@
               "source_url": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
               "source_name": "Engadget",
               "published_at": "2026-12-31T01:45:00+08:00"
-            },
-            {
-              "title": "Snap 同意支付 3.5 亿美元和解未成年人社交媒体成瘾诉讼",
-              "brief": "据《纽约时报》报道，Snap 将支付至少 3.5 亿美元，与来自 39 个州和地方的两党总检察长组成的团体就儿童安全诉讼达成和解。这笔款项将在八年内支付给参与各州及地区，包括华盛顿特区。据 SEC 文件，若其他州加入和解条款，赔偿总额可能升至 5 亿美元。作为和解的一部分，Snap 承诺调整平台以降低儿童使用风险，包括为 13 至 17 岁青少年设置每日使用时限、限制夜间访问、减少上课时间的通知，并赋予家长更多控制权，例如青少年聊天默认保留七天、家长可查看好友列表和群聊。相关变更将待法院批准后在美国推出。纽约州总检察长表示将继续保护儿童、对抗青少年心理健康危机。",
-              "source_url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-31T01:24:54+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "美国环保署暂缓关闭其在线档案库",
+              "brief": "美国环境保护署（EPA）最初计划于12月31日关闭其可搜索的网络档案库，如今表示将暂时保留这一收录数万份历史记录的数据库。该档案保存了可追溯至1990年代的EPA研究与政策历史，是科学家和倡导者追踪该机构工作的重要资源。此前数十个健康与环保组织反对关闭该档案库的计划。在特朗普政府推进撤销环境保护措施、并试图删除联邦网站上有关气候变化和公共健康信息之际，EPA的这一决定意味着这些记录短期内仍可公开查阅。",
+              "source_url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+              "source_name": "The Verge",
+              "published_at": "2026-12-30T17:59:07-05:00"
+            },
             {
               "title": "特朗普签署法案，禁止预测市场押注战争与死亡",
               "brief": "白宫周二晚间宣布，总统已签署新法案《死亡押注法》（S.4035），进一步扩大对商品期货交易委员会（CFTC）注册预测市场可提供合约的限制。Kalshi、Polymarket等平台此前已不得提供被认定为违反公共利益的投注，该法案将此类限制成文化，并新增条款，规定凡在挂牌时“可合理预期”其结果主要取决于某人死亡或遭受身体伤害的合约均被禁止。此法案针对的是涉及战争、死亡等事件的预测市场押注行为。",
@@ -192,6 +213,13 @@
         {
           "name": "Android Authority",
           "articles": [
+            {
+              "title": "摩托罗拉Razr Flex 27保护壳泄露，引发Qi2配件适配疑问",
+              "brief": "有关摩托罗拉Razr Flex 27保护壳的泄露信息引发了外界关注。此次泄露的配件信息让人们开始讨论该款折叠屏手机与Qi2无线充电磁吸配件的适配问题。由于折叠屏手机机身结构特殊，保护壳的设计会直接影响Qi2磁吸配件能否正常安装和使用。从泄露的保护壳细节来看，Razr Flex 27在配件生态方面可能存在一些需要权衡之处，用户若想同时使用保护壳和Qi2磁吸充电配件，或许会面临适配上的限制。这一泄露为外界提前了解该机配件兼容性提供了参考。",
+              "source_url": "https://www.androidauthority.com/motorola-razr-flex-case-leak-3751127/",
+              "source_name": "Android Authority",
+              "published_at": "2026-12-31T05:24:43+08:00"
+            },
             {
               "title": "YouTube Shorts 出现漏洞致视频未播完就被跳过",
               "brief": "Android Authority 报道，YouTube Shorts 近期出现一个漏洞，导致短视频在尚未播放完毕时就被自动跳过，用户无法完整观看当前视频内容。这一问题影响了 Shorts 的正常浏览体验，不少用户反馈视频会提前切换到下一条。目前该问题已被公开报道，尚不清楚漏洞的具体成因和波及范围，用户需等待谷歌方面发布修复。",
@@ -219,13 +247,6 @@
               "source_url": "https://www.androidauthority.com/galaxy-watch-hrv-drop-3751069/",
               "source_name": "Android Authority",
               "published_at": "2026-12-31T01:17:03+08:00"
-            },
-            {
-              "title": "Pixel 快捷设置漏洞致移动数据开关反复被隐藏，谷歌标记已修复但问题依旧",
-              "brief": "部分谷歌 Pixel 手机用户遭遇快捷设置面板的异常问题：移动数据磁贴会不断被自动隐藏，即使用户手动将其重新添加到快捷设置面板中，该开关仍会在之后再次消失，导致用户难以快速切换移动数据。谷歌已在问题追踪系统中将此漏洞标记为已修复，但实际用户体验显示问题依然存在，移动数据磁贴仍会继续被隐藏。这一问题影响了用户的日常使用便利性，受影响的 Pixel 用户仍在等待真正的修复方案推送到位。",
-              "source_url": "https://www.androidauthority.com/google-pixel-mobile-data-quick-settings-tile-bug-3751066/",
-              "source_name": "Android Authority",
-              "published_at": "2026-12-31T00:42:44+08:00"
             }
           ]
         }
@@ -297,39 +318,39 @@
           "name": "cnBeta",
           "articles": [
             {
-              "title": "一种线虫在胚胎期删除六成以上自身DNA 原因至今成谜",
-              "brief": "英国华威大学、威康桑格研究所和斯坦福大学的国际团队在《美国国家科学院院刊》发表研究称，线虫A. rhodense在胚胎阶段会系统性清除约61%的DNA，只有日后产生卵子和精子的细胞保留完整基因组。早期测序技术难以识别大段重复序列，团队2019年曾误判其基因组异常小，后借助长读长测序才发现真实规模。该线虫生殖细胞保留约1.8亿个DNA字母，体细胞仅用约6000万个。清除在28个特定位置精确切割，使7条染色体分裂为14条，被清除部分多为重复序列和跳跃基因残余。为何演化出如此复杂的过程仍是未解之谜，相关机制或为未来基因组编辑提供新思路。",
-              "source_url": "https://www.cnbeta.com.tw/articles/science/1593414.htm",
+              "title": "GPT-6.3 Astra被指输出变差 用户晒同提示词对比 OpenAI称能力未变",
+              "brief": "有用户Marcel在X上发布对比视频，使用相同提示词分别于12月18日和12月30日测试GPT-6.3 Astra，发现火车、图书馆、星空等场景的画面构图出现差异，例如极光下火车的车头位置和烟雾明显程度不同。他猜测差异可能与算力供应有关，但对比不足以确定原因。此前OpenAI的Tibo已于12月21日回应称，模型上线后推理档位和能力没有改变，团队只是在优化基础设施和算力资源调度。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593424.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-31T03:54:35+08:00"
+              "published_at": "2026-12-31T06:29:02+08:00"
             },
             {
-              "title": "微软客服被指用盗版激活脚本激活Windows 11许可证",
-              "brief": "一名Reddit用户发帖称，微软客服在帮助其激活Windows 11时，通过PowerShell运行了一条命令，事后发现指向Massgrave团队的破解激活工具Microsoft Activation Scripts（MAS），用户已向微软投诉。类似事件此前已有多次：2023年一名程序员购买正版Windows 10密钥失效，微软技术人员远程运行了同样指向Massgrave脚本的命令；2025年12月也有开发者称客服用MAS激活其Windows 11专业版。微软曾表示此类做法违反公司政策并展开调查，但最新事件暂未回应。难点在于用户难以判断重新激活的是否为原购许可证，且日后系统可能被标记异常，责任归属也不明确。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593412.htm",
+              "title": "声波驱动的智能眼镜有望助力面瘫治疗",
+              "brief": "康奈尔大学团队开发出名为EMOTE的声波智能眼镜，通过镜腿上的扬声器向面部发射超声波，再用麦克风接收反射回声，借助机器学习模型解读声学图案，追踪面部运动，全程不拍摄图像，比摄像头方案算力需求更低、隐私更好。在22名面瘫患者的测试中，EMOTE的评估结果与医学专家基于eFACE临床标准的判断总体一致。团队计划未来加入电刺激功能，发展为可穿戴设备，帮助瘫痪面部肌肉恢复运动。",
+              "source_url": "https://www.cnbeta.com.tw/articles/science/1593422.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-31T03:34:17+08:00"
+              "published_at": "2026-12-31T06:23:40+08:00"
             },
             {
-              "title": "英特尔首款Nova Lake-H笔记本处理器现身Geekbench",
-              "brief": "英特尔尚未发布的Nova Lake-H移动处理器首次出现在Geekbench跑分平台上。12月30日的跑分记录来自戴尔未发布的Pro Precision 5 14S笔记本，处理器为16核的酷睿Ultra 9 4950H，采用4个性能核、8个能效核加4个低功耗能效核的组合，三级缓存18MB，最高加速频率约5.2GHz，与此前流传的规格基本吻合。核显具体配置未披露，此前消息称同系列4970H将配备12个Xe3P核显单元。成绩方面，酷睿Ultra 9 4950H单核2676分、多核16766分，与前代酷睿Ultra 9 285H相比并不突出，单核差距尤为明显，但早期工程样品成绩通常会随后续提升。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593410.htm",
+              "title": "Grok\"蒸馏\"Claude引争议 马斯克炮轰《纽约时报》",
+              "brief": "《纽约时报》援引知情人士称，SpaceX团队曾收集约10万个由Claude完成的编程任务样例用于训练Grok编程模型，这种\"蒸馏\"做法被Anthropic服务条款禁止，Anthropic今年1月还曾切断SpaceX的访问权限。马斯克回应称，Grok训练用了约130万亿词元，少量Claude样例无关紧要，企业使用AI工具不应让供应商获得数据所有权，并称争议已解决，特斯拉上周与Anthropic签署长期协议。另据报道，Anthropic每月向SpaceX支付30亿美元租用算力。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593420.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-31T03:33:23+08:00"
+              "published_at": "2026-12-31T06:21:25+08:00"
             },
             {
-              "title": "索尼PS6 APU现身AMD新版RDNA 5驱动 硬件测试或已进入实质阶段",
-              "brief": "在AMD新版RDNA 5驱动代码中，出现了疑似索尼PS6所用的APU代号，命名符合AMD为游戏主机定制芯片使用变形金刚角色代号的惯例。论坛用户指出，AMD正在测试AT2（AlphaTrion2），还有AT Lite1 B0及已知的ATLite3等配置。这些新APU中至少有一款将用于PlayStation 6或传闻中的PS6掌机版，但具体硬件配置尚未与代号对应。其中B0步进意味着该APU至少已经历第二次版本迭代。传闻显示掌机版将配备2颗Zen 6 LP核心、4颗Zen 6c核心及16个RDNA 5计算单元；主机版Orion APU预计拥有7至8颗Zen 6c核心、2颗Zen 6 LP核心及52至54个RDNA 5计算单元。",
-              "source_url": "https://www.cnbeta.com.tw/articles/game/1593408.htm",
+              "title": "HBO《哈利波特》剧组揭秘斯内普造型 脏辫发梢蘸黑蜡",
+              "brief": "HBO剧版《哈利波特》中斯内普的造型与电影版不同，采用脏辫发型。剧组透露，所有脏辫和假发均在工作室手工制作，辫子末端先修尖再浸入黑色蜡液形成尖头，辫间还编入制作和服用的银色丝线，光照下微微闪光。化妆团队延续\"金属炼金术\"风格，将疤痕设计成施魔法出岔子留下的痕迹，参考了非洲河流河道、闪电纹路和油水混合的斑纹。部分书迷认为这是在为既定决定找理由。目前斯内普仅出场几十秒，后续戏份会更多。",
+              "source_url": "https://www.cnbeta.com.tw/articles/movie/1593418.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-31T03:33:01+08:00"
+              "published_at": "2026-12-31T05:26:37+08:00"
             },
             {
-              "title": "Anthropic称曾挫败与Google AI遭窃类似的入侵企图 未发现数据被盗",
-              "brief": "Google此前披露，攻击者在12月24日至25日期间窃取了其两款新发布的AI模型Gemini 4 Hydrogen和Gemini 4 Carbon的软件代码，专家称这是硅谷大型企业首次公开披露的AI技术被盗事件。Anthropic随后表示，公司也曾挫败一起类似的入侵企图，未发现数据被盗。目前无法确定两起事件是否为同一攻击者，各国AI企业的先进技术是间谍活动的主要目标。Google按重大网络安全事件规定向美国证券交易委员会提交披露文件，称未发现模型遭篡改、内部人员参与或数据被未授权访问的迹象。此外，法国AI公司Mistral也在两天前称遭遇影响测试环境的安全事件。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593406.htm",
+              "title": "漫威影业总裁费奇称AI进入电影制作不可避免 漫威尚未使用",
+              "brief": "漫威影业总裁凯文·费奇表示，人工智能进入电影制作是不可避免的，漫威最终会找到使用它的办法，但到目前为止尚未使用过。他解释说，提高制作效率、降低成本可能是考虑使用AI的主要动机，因为拍摄这类电影花费巨大。在好莱坞，AI的使用已成为争议话题，从视觉特效到后期制作许多环节都能应用，但其对艺术家就业和创作者权益的影响引发担忧。费奇未透露漫威何时或如何在项目中引入AI，具体计划尚待观察。",
+              "source_url": "https://www.cnbeta.com.tw/articles/movie/1593416.htm",
               "source_name": "cnBeta",
-              "published_at": "2026-12-31T03:32:21+08:00"
+              "published_at": "2026-12-31T05:26:22+08:00"
             }
           ]
         },
@@ -337,39 +358,39 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "工信部：我国前 11 个月移动互联网接入流量达 4187 亿 GB，同比增长 16.7%",
-              "brief": "工信部数据显示，前 11 个月我国移动互联网接入流量较快增长，电信业务收入累计完成 1.57 万亿元，同比下降 2.8%；按上年不变价计算的电信业务总量同比增长 7.1%。截至 11 月末，三家基础电信企业及中国广电的移动电话用户达 18.53 亿户，比上年末净增 2658 万户，其中 5G 移动电话用户达 13.3 亿户，净增 1.26 亿户，占比 71.8%。此外，移动物联网终端用户达 31.1 亿户，净增 2.22 亿户；互联网电视用户达 4.06 亿户，减少 205.9 万户。",
-              "source_url": "https://www.ithome.com/1/050/063.htm",
+              "title": "前微软高管：C# 扼杀 Win11 客户端开发，AI 时代应回归 Win32",
+              "brief": "前微软高管索贝斯基公开表示，微软当年放弃 Win32 作为应用开发基础是一个错误，真正扼杀微软客户端开发的是 C#。他认为在 AI 编码智能体日益普及的今天，诞生于上世纪 90 年代的 Win32 API 完全可以胜任现代应用所需的一切工作。他指出问题根源在于微软内部权力格局：负责 Visual Studio 的开发者部门逐渐发展成盈利业务，不满由 Windows 团队把持平台入口，不断推出自己的开发框架替代 Win32 方案。这一观点他已坚持近 13 年，而微软近年虽推荐 WinUI 3，自家产品却并未统一采用。",
+              "source_url": "https://www.ithome.com/1/050/070.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-31T00:18:41+08:00"
+              "published_at": "2026-12-31T07:22:14+08:00"
             },
             {
-              "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》限时 24 小时免费领取",
-              "brief": "Epic 平台推出喜加一活动，类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure）限时 24 小时免费领取。游戏中玩家扮演寄居蟹克里尔，需将周围的垃圾用作外壳，抵御强大敌人的攻击，踏上寻宝之旅以买回被收回的贝壳，并揭开被污染海洋背后的黑暗秘密。在这个海底社会中，垃圾是宝贵资源，但也伴随着名为“污泥”的神秘感染。克里尔可从海洋居民处学会各种鲜味招式，穿越藻森林、珊瑚礁、沙堡城市和深海战壕。游戏为新玩家提供辅助选项，同时为硬核玩家保留挑战性。",
-              "source_url": "https://www.ithome.com/1/050/062.htm",
+              "title": "黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图",
+              "brief": "谷歌此前发文披露，12 月 24 日和 25 日，攻击者窃取了旗下两款新近发布的 AI 模型 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的软件代码，这是硅谷大型企业首次公开披露 AI 技术被盗事件。最新消息称 Anthropic 也发现并挫败了类似的入侵企图，但目前无法确认入侵谷歌和试图入侵 Anthropic 的是否为同一攻击者。专家表示，其他 AI 企业曝出遭到入侵或险遭入侵的消息只是时间问题。谷歌按重大网络安全事件披露要求向美国证监会提交文件，称未发现模型遭篡改、内部人员参与或客户及训练数据被未经授权访问的迹象。此外法国 AI 企业 Mistral 也宣布遭遇安全事件。",
+              "source_url": "https://www.ithome.com/1/050/069.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-31T00:05:28+08:00"
+              "published_at": "2026-12-31T07:05:16+08:00"
             },
             {
-              "title": "马斯克旗下 SpaceX 被曝用 Anthropic 模型训练 Grok，相关员工遭永久封禁",
-              "brief": "据媒体报道，SpaceX 一年多以来一直借助 Anthropic 的模型优化 Grok，多次被 Anthropic 封禁后寻找新的规避办法。Anthropic 发现后对 SpaceX 相关员工采取封禁措施，SpaceX 随后关闭相关员工的模型访问权限，并叫停利用 Anthropic 模型训练 Grok 的项目。十余名 SpaceX 现任及前员工证实了这一情况。SpaceX 曾计划收集 100 万个 Anthropic 模型完成编程任务的逐步示例，在收集约 10 万个示例后停止。此后，特斯拉部分工程师恢复了 Claude 使用权限，但参与 Grok 训练的 SpaceX 员工被永久切断访问权限。",
-              "source_url": "https://www.ithome.com/1/050/061.htm",
+              "title": "正版 Win11 激活失败，微软客服竟用破解脚本救场",
+              "brief": "一名 Reddit 用户披露，其购买的正版 Windows 11 激活失败，联系微软寻求支持后，技术人员通过聊天未能解决问题，随后用户授予远程访问权限，技术人员在 PowerShell 中运行了一条包含网址的命令，系统随即激活。用户事后查看发现该网址指向 Massgrave 组织发布的 Microsoft Activation Scripts 激活破解程序，该用户已向微软投诉。媒体无法独立核实其经历，但该帖链接了 2023 年 3 月的一起相似事件，当时微软技术人员远程运行的命令同样指向 Massgrave 脚本。微软当时回应称相关做法违反公司政策。",
+              "source_url": "https://www.ithome.com/1/050/068.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-30T23:58:41+08:00"
+              "published_at": "2026-12-31T07:05:09+08:00"
             },
             {
-              "title": "索尼 PS6 芯片疑遭曝光：AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
-              "brief": "有用户在 AMD RDNA 5 驱动代码中发现 ATLite1 和 ATLite3 两个条目，其中 ATLite1 已标记为 B0 修订版本。由于 AMD 此前曾使用 Lite 后缀命名游戏主机 GPU（如 PS5 的 Navi10Lite），推测这两款芯片与索尼下一代游戏硬件有关，两种配置可能分别对应传闻中的 PS6 家用主机 Orion 和 PS6 掌机 Canis，但索尼和 AMD 均未确认。B0 修订通常意味着芯片经初步测试后进行了问题修复和设计改进。索尼 CEO 十时裕树此前表示，PS5 累计销量已达 1 亿台，索尼没有必要积极推动新一代主机换代。",
-              "source_url": "https://www.ithome.com/1/050/060.htm",
+              "title": "上市 7 年，腾讯国行任天堂 Switch 今日起停止维修服务",
+              "brief": "腾讯宣布，自今日起停止 Nintendo Switch 主机、Nintendo Switch 主机（OLED 版）及相关配件的维修服务，相关客户服务也同步停止。若用户有维修需求，须在此日期前与客服中心联络申请处理；12 月 31 日前寄件送修的情形不受维修服务结束时间影响。配件范围包括 Joy-Con、主机基座、电源适配器、专业手柄、充电握把、充电支架、Ring-Con 及精灵球 Plus 等。腾讯官方还建议用户至少每半年为产品充满一次电，以避免电池长期不充电导致无法再充电。腾讯于 2019 年代理引进国行 Switch，首发售价 2099 元，距今已超过 7 年。",
+              "source_url": "https://www.ithome.com/1/050/067.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-30T23:57:59+08:00"
+              "published_at": "2026-12-31T07:00:52+08:00"
             },
             {
-              "title": "“AI 用 4 分钟破解马航 MH370 坠毁之谜”系假新闻，模拟扫描被包装成真实发现",
-              "brief": "网传 GPT-6.3 Astra 用 4 分钟定位马航 MH370 残骸的消息在 X 平台浏览量超 56 万次，但经 AI 服务平台 OrcaRouter 核查，目前没有任何证据证明 AI 找到了飞机残骸。其唯一公开成果是六天前明确标注为“模拟”的声呐扫描演示，原始帖文未提供具体坐标、真实声呐图像或研究报告。网传 97.4% 的“声纳定位准确率”实际源自澳大利亚运输安全局 2017 年报告中的搜索覆盖质量统计数据。现实中，MH370 深海搜寻已于 12 月 6 日由 Ocean Infinity 恢复，计划开展 60 天，若找到残骸马方将支付 7000 万美元。",
-              "source_url": "https://www.ithome.com/1/050/058.htm",
+              "title": "想用磁吸得靠手机壳：摩托罗拉首款宽折叠手机 Razr Flex 27 再曝",
+              "brief": "摩托罗拉首款宽折叠手机 Razr Flex 27 再度曝光，此次流出的是手机壳信息。该机配备 4.97 英寸外屏和 6.92 英寸可折叠内屏，传闻搭载高通骁龙 8 Gen 5 处理器，电池容量 5000 毫安时，后置双 50MP 摄像头，内外屏各有一颗 32MP 打孔自拍镜头，定价可能低于竞争对手。曝光图片展示了摩托罗拉官方保护壳和 Zagg 透明保护壳，两者均内置 Qi2 充电用磁吸环。不过该机仅支持 Qi2 扩展功率配置文件，不支持磁吸功率配置文件，机身没有内置磁铁，要使用磁吸配件必须搭配兼容的保护壳，且无线充电线圈位置偏低。",
+              "source_url": "https://www.ithome.com/1/050/066.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-30T23:39:26+08:00"
+              "published_at": "2026-12-31T06:55:57+08:00"
             }
           ]
         }
