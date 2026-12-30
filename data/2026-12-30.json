@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T07:23:40.689759+08:00",
+  "generated_at": "2026-12-30T09:23:31.419080+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "黑客窃取谷歌 Gemini AI 代码",
+              "brief": "谷歌今天表示，公司在12月24日至25日遭遇网络入侵。攻击者利用涉及员工凭证的漏洞，访问了 Gemini 模型的云端测试环境，并在安全团队封堵前窃取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。专家称这是硅谷大公司首次披露 AI 技术被盗。谷歌称未发现模型被篡改、内部人员参与或客户及训练数据被访问的迹象，也不确定攻击者是否获取了模型权重。苹果与谷歌有合作，其基础模型基于 Gemini，但苹果表示不使用面向客户开放的 Gemini 模型，Siri AI 等功能预计不受影响。谷歌正配合执法部门调查此次攻击。",
+              "source_url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+              "source_name": "MacRumors",
+              "published_at": "2026-12-30T08:48:39+08:00"
+            },
             {
               "title": "Anthropic 移除扫描用户设备的 Claude“间谍软件”代码",
               "brief": "Anthropic 在 Claude 桌面应用中加入未公开的欺诈检测测试，于 12 月 15 日至 27 日期间运行名为 Umber Finch 的数据收集软件，采集设备 ID、硬件序列号、CPU 和 GPU 信息、磁盘加密状态，以及键盘操作次数、开机时长和屏幕锁定状态等。该代码于 12 月 26 日被研究人员发现后引发用户强烈不满，被指为间谍软件。开发者 Addy Osmani 称这是为打击转售 Claude 账号行为的测试。Anthropic 确认测试已结束并移除代码，称测试覆盖不到 10% 的免费及付费账户，未读取聊天记录或输入内容，将删除所收集信息，并承诺未来测试更透明。",
@@ -35,6 +42,13 @@
           "name": "9to5Mac",
           "articles": [
             {
+              "title": "苹果在加州为新 Apple 账户推出年龄确认要求",
+              "brief": "苹果已开始在加利福尼亚州为新注册的 Apple 账户推行年龄确认机制，以遵守当地相关法律对未成年人网络保护的规定。用户在创建新账户时需要提供出生日期等年龄信息，系统将据此确认用户年龄，并对未成年人账户施加相应的家长控制与内容限制措施。该要求目前适用于加州地区的新账户注册流程，苹果此前已在其他地区逐步引入类似机制，此次扩展覆盖加州，意味着更多新用户在注册时将遇到年龄验证步骤。现有用户可自行在账户设置中补充或更新年龄信息。",
+              "source_url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+              "source_name": "9to5Mac",
+              "published_at": "2026-12-30T08:14:24+08:00"
+            },
+            {
               "title": "AirPods Pro 3 疑似存在奇怪漏洞，可能正在吞噬你的 iPhone 存储空间",
               "brief": "9to5Mac 报道称，部分用户发现 AirPods Pro 3 存在一个奇怪漏洞，可能导致 iPhone 的存储空间被异常占用。受影响的用户在检查设备存储时，发现与 AirPods 相关的数据体积异常庞大，远超正常水平，进而造成可用空间明显减少。这一问题引起了社区广泛讨论，用户纷纷反馈类似情况。目前苹果官方尚未对此作出回应，尚不清楚该漏洞的具体成因及影响范围。受影响的用户可以留意系统更新，或暂时通过重新配对 AirPods 等方式尝试缓解存储被占用的问题。",
               "source_url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
@@ -61,13 +75,6 @@
               "source_url": "https://9to5mac.com/2026/12/29/homeview-is-getting-a-new-wall-mount-option-with-one-key-advantage/",
               "source_name": "9to5Mac",
               "published_at": "2026-12-30T04:13:56+08:00"
-            },
-            {
-              "title": "watchOS 27 为 Apple Watch 表盘带来三项全新更新",
-              "brief": "watchOS 27 为 Apple Watch 表盘带来了三项新更新，进一步丰富了表盘的个性化和自定义体验。此次更新涉及表盘的展示方式与细节优化，用户在搭配不同表盘时能获得更多选择和更精细的调整空间。这些改进使 Apple Watch 的表盘系统在视觉和功能上都有所提升，用户可以在更新系统后体验新的表盘特性，按照个人喜好定制专属的腕上显示效果。",
-              "source_url": "https://9to5mac.com/2026/12/29/watchos-27-has-three-new-updates-for-apple-watch-faces/",
-              "source_name": "9to5Mac",
-              "published_at": "2026-12-30T04:11:12+08:00"
             }
           ]
         },
@@ -155,6 +162,20 @@
           "name": "Engadget",
           "articles": [
             {
+              "title": "如何在 Chrome 中屏蔽任意网站",
+              "brief": "无论是为家用电脑营造安全上网环境、减少分心，还是避开满是虚假病毒弹窗的网站，用户都可能希望 Chrome 不打开某些特定网站。借助 Chrome 扩展以及谷歌内置的安全功能，可以实现更有针对性或更通用的屏蔽。对于 NSFW 内容，最快的方法是开启谷歌的 SafeSearch，过滤显性链接、图片和文字，但它并不能完全屏蔽此类网站。如需更强的防护，可进入 Chrome 设置中的隐私与安全选项，开启安全 DNS，并切换为 CleanBrowsing 等服务，从而有效限制不良网站的访问。",
+              "source_url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-30T09:00:00+08:00"
+            },
+            {
+              "title": "为什么有些 USB 接口是白色的",
+              "brief": "电脑后置面板上的 USB 接口颜色其实暗藏线索。白色接口通常代表 USB 1.0，即这一连接标准的最初版本。USB 1.0 或 1.1 接口的数据传输速率仅为 1.5 Mbps 至 12 Mbps，远低于如今的产品，连接存储设备时传输速度会大幅变慢，充电速度同样迟缓。由于 USB 具备向下兼容性，这些接口大多仍能正常工作，但建议只用于连接鼠标、键盘等对速度要求不高的基础设备。需要注意的是，接口颜色只是一种行业惯例，白色并不一定就意味着 USB 1.0。",
+              "source_url": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+              "source_name": "Engadget",
+              "published_at": "2026-12-30T08:00:00+08:00"
+            },
+            {
               "title": "苹果将审查 iCloud 公开链接，安全性引关注",
               "brief": "苹果将在 iOS 27.3 更新中审查 iCloud 公开链接是否存在\"有害内容\"，政策适用于 iOS、iPadOS、macOS 和 visionOS 设备，涵盖 iCloud 照片和 iCloud 云盘中的文件分享链接。用户通过 iCloud 分享内容时通常有两种隐私选项：\"指定的人\"可限制传播范围但分享不便；\"任何有链接的人\"则更灵活，允许接收者继续转发。但根据新政策，通过\"任何有链接的人\"分享的内容将不再享有端到端加密保护。苹果未公开\"有害内容\"的定义，也未确认公开发布日期，但 27.3 更新已提供给开发者，预计 12 月或 1 月正式推出。该版本还将带来多项设计改动和 Siri AI 扩展，但新链接政策对用户安全的影响可能最为重大。",
               "source_url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
@@ -174,26 +195,19 @@
               "source_url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
               "source_name": "Engadget",
               "published_at": "2026-12-30T05:00:00+08:00"
-            },
-            {
-              "title": "五个可提升工作效率的 MacBook Pro 设置",
-              "brief": "MacBook Pro 一直是工作电脑的推荐之选，搭载苹果自研芯片后性能强大、续航持久。但 macOS 中许多最实用的功能默认并未开启，用户常为排列窗口、翻找通知或重复填写地址而浪费时间。文章介绍了五项能加快日常操作、帮助保持专注的设置，其中分屏多任务尤其有用：将光标悬停在窗口左上角的绿色按钮上即可选择多种布局，也可把窗口拖到屏幕左右边缘快速分屏。这些技巧大多同样适用于 MacBook Air、MacBook Neo 和台式 Mac，部分选项可能需升级到 macOS 27 Golden Gate 才能找到。",
-              "source_url": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-30T03:00:00+08:00"
-            },
-            {
-              "title": "马斯克、扎克伯格与奥特曼将就 AI 安全出席国会听证",
-              "brief": "美国众议院能源和商务委员会候任主席弗兰克·帕隆宣布，五家领先 AI 公司的 CEO 将于 2 月 9 日就 AI 安全问题在国会作证，包括 SpaceX CEO 马斯克、Meta CEO 扎克伯格、OpenAI CEO 奥特曼、Anthropic CEO 阿莫迪和谷歌 CEO 皮查伊。帕隆表示美国民众希望国会为 AI 制定规则，将建立强有力的可执行护栏。这将是民主党下月控制参众两院后的首批重要听证会之一，议员们可能就 AI 安全和网络事件质询这些 CEO。民调显示美国人对 AI 行业的看法日趋负面，数据中心也是上月选举的核心议题。",
-              "source_url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-              "source_name": "Engadget",
-              "published_at": "2026-12-30T02:23:59+08:00"
             }
           ]
         },
         {
           "name": "The Verge",
           "articles": [
+            {
+              "title": "特朗普对古巴的打击令关键能源航运通道面临风险",
+              "brief": "特朗普政府本周对古巴军事设施的打击，突然使主要石油和天然气航运通道的安全受到质疑。美国是全球最大的液化天然气出口国，这些液化天然气几乎全部从墨西哥湾沿岸出发，并途经古巴附近海域。白宫试图将对古巴的打击描述为“保障西半球安全”的必要行动，其中包括佛罗里达海峡和尤卡坦海峡，约94%的能源运输需经过这些水域。能源分析人士原本并不担心古巴威胁墨西哥湾沿岸的油轮，直到美国政府袭击哈瓦那，局势才发生改变。",
+              "source_url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+              "source_name": "The Verge",
+              "published_at": "2026-12-29T18:24:45-05:00"
+            },
             {
               "title": "Meta AI 负责人称人类“愚蠢”，并预言人类无需工作的后 AI 社会",
               "brief": "据《纽约时报》报道，Meta 29 岁的首席 AI 官亚历山大·王（Alexandr Wang）在一场面向初创公司创始人的私人活动上表示，Meta 等公司正在开发的 AI 迟早会超越人类能力，并称人类很愚蠢、AI 在经营企业方面一定会比人类做得更好。该录音与 Meta 及扎克伯格一贯对外塑造的 AI 愿景基调明显不同。王随后回应称，这些言论是在探讨可能情景时的发言，被“明显断章取义”。",
@@ -245,6 +259,20 @@
           "name": "IGN",
           "articles": [
             {
+              "title": "迈克尔·C·霍尔：看《嗜血法医：原罪》太别扭 因看他人模仿自己而停看",
+              "brief": "据IGN报道，曾主演《嗜血法医》的演员迈克尔·C·霍尔表示，他不得不停止观看衍生前剧集《嗜血法医：原罪》，原因是看到另一位演员在剧中模仿自己的表演方式让他感到十分怪异。他坦言，观看别人演绎自己塑造的经典角色是一种奇特的体验，难以适应。该剧讲述年轻版德克斯特的故事，由新演员出演主角，而霍尔虽未参与演出，但对此类翻演自己角色的作品仍感到不适，因此选择不再继续追看该剧。",
+              "source_url": "https://www.ign.com/articles/michael-c-hall-had-to-stop-watching-dexter-original-sin-because-it-was-weird-to-see-someone-imitating-him",
+              "source_name": "IGN",
+              "published_at": "2026-12-30T07:38:26+08:00"
+            },
+            {
+              "title": "GTA6诉讼文件曝光：R星与指控角色形象侵权演员的往来邮件公开",
+              "brief": "据IGN报道，《侠盗猎车手6》相关诉讼的文件披露了Rockstar Games与一名起诉演员之间的往来邮件。该演员指控游戏中的角色布比·艾克使用了其形象和肖像，认为R星未经授权擅自参照其外貌与风格塑造角色。公开的邮件内容展示了双方就角色设计问题进行的沟通，为这场涉及肖像权争议的官司提供了新的细节。此案引发业界对游戏中角色形象与真人相似度法律边界问题的关注，案件仍在进一步审理之中。",
+              "source_url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+              "source_name": "IGN",
+              "published_at": "2026-12-30T07:22:11+08:00"
+            },
+            {
               "title": "戴夫·菲洛尼：回归《克隆人战争》和《义军崛起》角色不代表星战求稳",
               "brief": "IGN 撰文报道，星战制作人戴夫·菲洛尼回应外界质疑，坚称在新作品中继续使用《克隆人战争》和《义军崛起》中的经典角色，并不意味着星球大战系列在创作上趋于保守、只吃老本。菲洛尼认为，这些角色本身就承载着丰富的故事潜力，延续他们的旅程是对剧情的深入拓展，而非简单重复。他强调，续写熟悉角色与开拓新故事并不冲突，团队仍在为星战宇宙注入新的创意和方向，回归旧角色只是叙事选择的一部分，未来也会有全新角色登场。",
               "source_url": "https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-rebels-characters-doesnt-mean-star-wars-is-playing-it-safe",
@@ -264,20 +292,6 @@
               "source_url": "https://www.ign.com/articles/kevin-feige-says-marvel-studios-is-working-on-new-tech-called-the-canon-map",
               "source_name": "IGN",
               "published_at": "2026-12-30T02:06:04+08:00"
-            },
-            {
-              "title": "《刺猬索尼克4》玩具曝光：艾米、金属索尼克及骑恐龙的纳克鲁斯首次亮相",
-              "brief": "《刺猬索尼克4》电影相关玩具首次曝光，由玩具厂商JAKKS Pacific推出。此次公布的玩具展示了多个新角色造型，包括粉色刺猬艾米、反派金属索尼克，以及骑着霸王龙的纳克鲁斯，为影片剧情提供了新线索。玩具的提前亮相让影迷得以一窥电影中的角色设计，也预示着相关周边产品将随电影上映同步推出。",
-              "source_url": "https://www.ign.com/articles/sonic-the-hedgehog-4-movie-toys-jakks-pacific",
-              "source_name": "IGN",
-              "published_at": "2026-12-30T02:00:00+08:00"
-            },
-            {
-              "title": "《骑马与砍杀2》大型《权力的游戏》Mod因涉嫌偏见与侵权被下架",
-              "brief": "《骑马与砍杀2：霸主》的一个大型《权力的游戏》转换模组已被下架。该Mod因涉嫌持有偏见言论以及侵犯版权而引发争议，随后被移除。此Mod曾将游戏世界改造为维斯特洛大陆，颇受玩家欢迎。下架事件在玩家社区引发广泛讨论，也再次将Mod制作中的版权边界与社区行为规范问题推到台前。",
-              "source_url": "https://www.ign.com/articles/mount-and-blade-bannerlord-game-of-thrones-conversion-mod-taken-down",
-              "source_name": "IGN",
-              "published_at": "2026-12-30T01:47:27+08:00"
             }
           ]
         },
@@ -370,39 +384,51 @@
           "name": "IT之家",
           "articles": [
             {
-              "title": "何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱",
-              "brief": "何小鹏表示，小鹏在研发自动驾驶技术的同时，也开发了供汽车和人形机器人共用的物理AI架构，约75%的汽车技术可用于人形机器人。IRON计划明年1月启动量产，设计上无须人工遥控即可自主完成日常任务。小鹏计划先开拓企业市场，再面向个人消费者，客户希望机器人在服装店、药店、博物馆等场所承担迎宾、导购和咨询工作。公司计划到2027年第一季度让IRON支持30至40种语言。何小鹏预测，人形机器人将成为小鹏的第三大增长动力，三到四年后该业务将比汽车更赚钱。",
-              "source_url": "https://www.ithome.com/1/049/446.htm",
+              "title": "vivo 预告新机 Y700 Pro Max：二代半固态电池、6 年持久流畅",
+              "brief": "vivo 官方预告“耐用科技旗舰”新机 Y700 Pro Max，公布五大耐用科技：超耐摔微晶玻璃加航空铝金属中框、潜航防水架构加声学防水透气膜、采用第二代半固态技术的 12300mAh 抗极寒蓝海电池、寰宇增强通信 5.0 及行业首创信号雷达图（或将通过 OTA 推送），以及 6 年流畅久用如新和 10 倍超亮远光灯。此前爆料称新机采用天圆地方经典设计，主打抗摔耐用，暂定 1 月发布，号称同档最强外围配置。",
+              "source_url": "https://www.ithome.com/1/049/466.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-30T07:22:37+08:00"
+              "published_at": "2026-12-30T09:17:46+08:00"
             },
             {
-              "title": "Meta首席AI官汪滔被曝私下称“人类太蠢了”，本人回应遭断章取义",
-              "brief": "据报道，Meta首席AI官汪滔在一段录音中发表了对人类和AI的争议性言论，称AI将取代人类劳动者，但政府可以对AI创造的财富进行再分配。汪滔随后回应称，他本着辩论精神发表上述言论，旨在探讨一些具有争议的未来情景，但部分言语遭到了明显的断章取义。他表示自己非常重视AI带来的风险，认为围绕这些风险展开辩论十分重要，并坚信这些风险可以缓解，这正是团队每天在实验室从事的工作。风险投资人尼尔·梅塔解释称，录音出自Greenoaks的一场内部活动，他当时要求汪滔讨论一些与AI有关、可能令人不安的未来场景。",
-              "source_url": "https://www.ithome.com/1/049/445.htm",
+              "title": "30 岁夫妻沉迷短剧互相猜疑失眠崩溃，双双就医",
+              "brief": "一对 30 岁夫妻最初只是用短剧打发时间，后来吃饭、睡前都抱着手机，长期沉浸在冲突反转的剧情中，思想潜移默化受影响。生活中一点小事就让他们联想到短剧桥段，无端猜测对方，争吵增多，沟通减少，信任消耗，焦虑敏感易怒情绪明显，睡眠和工作状态严重受影响。经心理医生开导，两人症状得到缓解。医生提醒，短剧是刻意加工的娱乐产品，不可当作现实相处参照；专家指出沉迷背后往往是未被满足的心理需求，应正视需求，增加与身边人的互动。",
+              "source_url": "https://www.ithome.com/1/049/463.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-30T07:19:29+08:00"
+              "published_at": "2026-12-30T09:07:55+08:00"
             },
             {
-              "title": "Anthropic工程师就Claude桌面版“越界”防欺诈测试致歉：大家完全有理由生气",
-              "brief": "Anthropic工程师奥斯马尼就Claude桌面版隐藏系统指纹检测的防欺诈测试公开致歉，承认代码检测范围超出实际需要，公司本该更透明。该测试于12月15日启动、27日结束，涉及不到10%的Free、Pro、Max和Ultra桌面版账户，未读取用户聊天记录和输入内容，收集的信息正在删除。Claude的iOS和Android客户端也含类似代码，公司正清除相关数据。奥斯马尼表示光说对不起挽回不了信任，会努力重新赢得用户信任。此外，一名用户用检测工具Pangram检测其道歉声明，结果显示100%由AI生成，奥斯马尼回应称声明由人工撰写和审核。",
-              "source_url": "https://www.ithome.com/1/049/444.htm",
+              "title": "苹果调整加州 Apple 账户机制：需确认年龄才能下载 18+ 应用",
+              "brief": "苹果对美国加利福尼亚州地区的 Apple 账户注册机制作出调整，用户需确认自己年满 18 周岁才能下载年龄分级为 18+ 的应用程序。若选择不确认年满 18 周岁，仍可继续使用设备，但下载 18+ 应用前必须完成年龄确认。未满 18 周岁的用户创建 Apple 账户前，需由年满 18 周岁的成年人核实出生日期，对方可选择将其加入“家庭共享”群组；未满 18 周岁用户必须加入“家庭共享”才能下载或购买 18+ 应用。加州未满 13 周岁儿童必须使用父母或监护人创建的儿童账户。",
+              "source_url": "https://www.ithome.com/1/049/462.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-30T07:13:23+08:00"
+              "published_at": "2026-12-30T09:04:49+08:00"
             },
             {
-              "title": "补齐最大短板：iPhone Duo 3有望首发苹果二代屏下摄像头",
-              "brief": "据爆料人yeux1122消息，苹果正在测试第二代屏下FaceTime摄像头技术，目标是在摄像头正上方屏幕区域与其他区域保持相同亮度的前提下，让更多光线抵达传感器。测试邀请了多家韩国企业参与，希望整合摄像头光学元件与显示屏结构、缩小组件体积，并提升良率、降低成本。现款iPhone Duo是苹果首款采用屏下摄像头的设备，但评测人员批评其400万像素摄像头拍摄的自拍照细节不足。2028年恰与第三代iPhone Duo预期发布时间重合，据称该机型还将引入Face ID、操作按钮和长焦摄像头，并采用更轻薄设计。",
-              "source_url": "https://www.ithome.com/1/049/443.htm",
+              "title": "英特尔 Nova Lake NPU 算力暴涨 492.31%，支持逐级超频微调",
+              "brief": "英特尔 Nova Lake 处理器的 NPU 6 单元运行频率为 2.35GHz，INT8 算力最高可达 77 TOPS，较此前外界流传的 73 和 74 TOPS 略有上调。前代 Arrow Lake 桌面处理器（酷睿 Ultra 200S 系列）的 NPU 仅能提供约 13 INT8 TOPS，NPU 6 的算力是其近六倍，增幅达 492.31%，部分 AI 负载中有望带来明显性能增益。与 Panther Lake 相比，Nova Lake 的 NPU 算力也高出 27 TOPS，并支持 50MHz 逐级超频微调。",
+              "source_url": "https://www.ithome.com/1/049/461.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-30T07:06:34+08:00"
+              "published_at": "2026-12-30T08:55:54+08:00"
             },
             {
-              "title": "谷歌AI芯片产量明年或将追平英伟达，消息称Meta已同意大笔TPU算力订单",
-              "brief": "据报道，谷歌TPU芯片产量明年可能追平英伟达，Meta已同意大笔TPU算力订单。谷歌及Crux AI均拒绝置评，英伟达和Meta未回应置评请求，台积电则表示不对市场传闻发表评论。一名计算行业高管表示，英伟达近两个月动荡对竞争格局的影响堪称一场地震。一年前，AI芯片买家通常不愿公开讨论英伟达替代方案，担心得罪这家优待忠实客户的供应商，如今越来越多企业开始考虑AMD和谷歌方案，对CUDA平台的依赖度也在下降。不过英伟达此前表示产品供不应求，预计下一财年营收增长75%，突破7000亿美元。",
-              "source_url": "https://www.ithome.com/1/049/442.htm",
+              "title": "格力推出家用冰箱十年免费包修服务",
+              "brief": "格力电器推出家用冰箱十年免费包修服务，若冰箱发生非人为质量问题，官方将提供免费上门维修，不收取维修费用。格力电器曾于 2021 年发布公告，宣布对当年 3 月 1 日起销售的制冷量小于或等于 14000W 的分体挂壁式和分体立柜式家用空调实行十年包修政策，是中国家用空调行业迄今承诺的最长包修期。董事长董明珠在 2025 年 1 月曾表示，十年免费包修是自我挑战，目前一万台中只有三台需要维修，梦想是未来 100% 不需要维修。",
+              "source_url": "https://www.ithome.com/1/049/460.htm",
               "source_name": "IT之家",
-              "published_at": "2026-12-30T07:03:39+08:00"
+              "published_at": "2026-12-30T08:51:18+08:00"
+            }
+          ]
+        },
+        {
+          "name": "蓝点网",
+          "articles": [
+            {
+              "title": "字节宣布锤子/坚果手机云相册停止服务 用户需在2027年6月27日前导出数据",
+              "brief": "字节跳动于12月29日发布公告，宣布因业务调整，欢喜云中的云相册功能将于2027年3月29日停止服务，届时云端照片将无法继续上传、同步、查看和下载。此次停服仅涉及云相册功能，锤子和坚果手机的本地相册、通话、短信、拍照及已安装应用均不受影响。不过部分用户在同步后删除本地副本或刷机，云端可能成为照片唯一副本，因此字节建议所有开启过云相册的用户登录导出网站检查。用户可访问 export.smartisan.com 用锤子账号登录并打包下载全部照片，最终数据取回截止日为2027年6月27日。若无法登录，可发邮件申请人工核验恢复账号。",
+              "source_url": "https://www.landian.news/archives/156735.html",
+              "source_name": "蓝点网",
+              "published_at": "2026-12-30T09:00:00+08:00"
             }
           ]
         }
