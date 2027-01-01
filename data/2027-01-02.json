@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T03:23:15.890377+08:00",
+  "generated_at": "2027-01-02T05:22:57.787597+08:00",
   "sections": [
     {
       "category": "主要",
@@ -8,6 +8,13 @@
         {
           "name": "MacRumors",
           "articles": [
+            {
+              "title": "20年前苹果预告其史上最重大产品发布会",
+              "brief": "20年前的2007年1月1日，苹果在官网首页放置了一句11字的预告信息：“最初的30年只是开始，欢迎来到2007年。”此时距离乔布斯发布初代iPhone仅剩8天，而苹果当时尚未确认正在研发手机。苹果此前也有类似做法，2002年Macworld大会前曾每日发布不同预告，当年发布了首款平板iMac。乔布斯于2006年9月还以“iTV”为代号预览了Apple TV。MacRumors论坛上，有用户吐槽还要等30年才有iPhone，也有人准确预测了iTV和Apple Phone两个主要发布内容，还有人认为一周内不会出现革命性产品。一周后，乔布斯在Macworld大会上正式发布初代iPhone，称其为一款改变一切的革命性产品。",
+              "source_url": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/",
+              "source_name": "MacRumors",
+              "published_at": "2027-01-02T04:00:12+08:00"
+            },
             {
               "title": "苹果新年大促销：Mac mini 和 Mac Studio 创历史新低价",
               "brief": "MacRumors 2027 年新年促销汇总显示，多款苹果产品在本周迎来折扣。Amazon 上 Apple Watch Series 12（42mm GPS）降价 100 美元至 299 美元，46mm GPS 版降至 349 美元。Mac 方面，M6 Mac mini 16GB/512GB 直降 199 美元至 899.99 美元，24GB/512GB 版为 1099.99 美元，M5 Pro 版为 1499.99 美元；M5 Max Mac Studio 36GB/512GB 直降 299 美元至 2199.99 美元，均为历史新低价。此外，13 英寸和 15 英寸 M5 MacBook Air（16GB/512GB）分别降价 300 美元至 999 美元和 1199 美元，与假期期间的最低价持平。",
@@ -286,6 +293,13 @@
           "name": "cnBeta",
           "articles": [
             {
+              "title": "古巴承认在遭美国轰炸的设施内制造“防御性”无人机",
+              "brief": "古巴方面表示，遭美国轰炸的设施内生产的是防御性无人机，这些业务刚刚起步，属于用于加强国家防御的新技术。美方声称打击古巴无人机和导弹项目的原因，是这些项目具备打击美国领土的能力。古巴官员强调，无论从哪个角度看这些无人机都不可能具有进攻性，古巴不研制进攻性武器，但他未否认华盛顿为证明袭击正当性而公布照片的真实性。他还介绍，这些无人机配备小型电动马达，航程不会超过10公里，目前正评估将其用于地面炮兵部队的观测任务。古巴军事力量装备老化，实力逊于美国，面对远程打击时较为脆弱。",
+              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593730.htm",
+              "source_name": "cnBeta",
+              "published_at": "2027-01-02T03:49:50+08:00"
+            },
+            {
               "title": "SpaceX称Grok 5用22万块英伟达GPU训练11天 已在火箭制导测试中“饱和”",
               "brief": "SpaceX发布Grok 5测试版，称其拥有1.8万亿参数、上下文窗口57.6万token，是首个基于公司全新C++技术栈编写的模型，在22万块英伟达GPU上仅用11天完成训练，并针对Blackwell GPU做了微调。SpaceX表示其推理引擎以纯CUDA编写，未使用外部内核库或通信库，每块GPU处理的token数比上代多5倍。该模型在制导、导航与控制测试中得分94.8%，超过所有前沿模型并达到测试上限。成本方面，智能体编码任务每项4.27美元，约为竞品四分之一。",
               "source_url": "https://www.cnbeta.com.tw/articles/tech/1593728.htm",
@@ -312,13 +326,6 @@
               "source_url": "https://www.cnbeta.com.tw/articles/science/1593722.htm",
               "source_name": "cnBeta",
               "published_at": "2027-01-02T00:14:28+08:00"
-            },
-            {
-              "title": "Cloudflare将于1月9日起在比利时停止提供1.1.1.1公共DNS服务",
-              "brief": "因布鲁塞尔法语区商事法院应DAZN和The 12th Player请求，要求Cloudflare、Google和思科通过公共DNS解析器封锁涉嫌侵权网站，Cloudflare宣布将于1月9日起在比利时停止提供1.1.1.1公共DNS服务。Cloudflare认为执行法院要求须从根本上改变解析器运作方式，且此举对遏制盗版收效甚微，但若不履行将被每天处以10万欧元罚款，公司只能退出该国市场，已提起上诉。公司警告该变化或造成较大干扰，比利时政府部门、医院、大学、银行及欧盟机构均在使用该服务，部分设备还将其硬编码在配置中。IP定位在比利时的用户将收到DNS错误，法国北部和荷兰南部部分地区也可能受影响，公司建议用户改用其他解析器。",
-              "source_url": "https://www.cnbeta.com.tw/articles/tech/1593720.htm",
-              "source_name": "cnBeta",
-              "published_at": "2027-01-02T00:14:02+08:00"
             }
           ]
         },
